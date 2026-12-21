@@ -221,7 +221,7 @@ for(const [code,href] of Object.entries(context.window.IDEA_TELARANA_SOURCE_INFO
  assert.equal(infographic.attrs["aria-label"],"Ver infografía de F"+code);
 }
 const f01Analysis=context.window.IdeaLabSourceAnalysis.cell({order:1,book:false});
-assert.equal(f01Analysis.children[0].href,"/la-telarana/analisis-fuente/?f=01&v=colores-por-tipo");
+assert.equal(f01Analysis.children[0].href,"/la-telarana/analisis-fuente/?f=01&v=pasajes-01167");
 assert(f01Analysis.children[1].textContent.includes("Transcripción íntegra pública"));
 const f01Row=opts.body.children.find(item=>item.children[0].textContent==="F01");
 assert.equal(f01Row.children[9].children[0].href,f01Analysis.children[0].href);

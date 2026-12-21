@@ -89,7 +89,8 @@
 @media(min-width:821px){
  .evidence-source .native-results{position:absolute;top:2px;right:0;width:var(--f01-side);min-width:0}
  .evidence-source .evidence-connector rect,.evidence-source .evidence-connector text{display:none}
- .evidence-source .native-results .inventory-card{position:relative}
+ /* Las fichas sobresalen de su fila. Las líneas siguientes no deben interceptar los clics. */
+ .evidence-source .native-results .inventory-card{position:relative;z-index:2}
  .evidence-source .native-results .inventory-card[open]{z-index:3}
  .evidence-source .native-results .inventory-detail{position:absolute;top:100%;left:0;right:0;max-height:min(50vh,320px);overflow:auto;background:#193844;border:1px solid #426471;box-shadow:0 6px 12px #08151d99}
 }

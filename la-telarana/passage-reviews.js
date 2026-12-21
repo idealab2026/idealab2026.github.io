@@ -368,6 +368,6910 @@ const reviews = {
           ],
           "observation": "Se registra la tesis que defiende el invitado y su respuesta a una pregunta sobre la autoría. Queda sin corroborar."
         }
+      ],
+      "cv26-kitchen": [
+        {
+          "range": [
+            87,
+            93
+          ],
+          "time": "00:02:52",
+          "spans": [
+            {
+              "index": 88,
+              "start": 10,
+              "end": 37
+            },
+            {
+              "index": 91,
+              "start": 14,
+              "end": 24
+            }
+          ],
+          "observation": "El invitado acaba de intervenir en el juicio. La crónica permite identificar la causa pese a la grafía del subtítulo.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20260728/juicio-kitchen-visto-para-sentencia-tras-informe-defensor-exchofer-barcenas/17171234.shtml",
+            "label": "RTVE · cierre del juicio Kitchen"
+          }
+        }
+      ],
+      "cv26-tandem": [
+        {
+          "range": [
+            125,
+            139
+          ],
+          "time": "00:04:13",
+          "spans": [
+            {
+              "index": 127,
+              "start": 11,
+              "end": 35
+            },
+            {
+              "index": 130,
+              "start": 9,
+              "end": 37
+            },
+            {
+              "index": 131,
+              "start": 17,
+              "end": 25
+            },
+            {
+              "index": 132,
+              "start": 12,
+              "end": 34
+            },
+            {
+              "index": 134,
+              "start": 0,
+              "end": 23
+            }
+          ],
+          "observation": "La fecha y el registro sitúan el relato en Tándem. Villarejo sostiene que le faltó acceso al material para defenderse. La cronología identifica la causa.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://elpais.com/espana/2023-07-25/la-audiencia-encaja-la-primera-pieza-del-puzle-sobre-el-presunto-grupo-criminal-de-villarejo.html",
+            "label": "El País · cronología periodística del caso Tándem"
+          }
+        }
+      ],
+      "cv26-edge-002": [
+        {
+          "range": [
+            125,
+            139
+          ],
+          "time": "00:04:13",
+          "spans": [
+            {
+              "index": 127,
+              "start": 11,
+              "end": 35
+            },
+            {
+              "index": 130,
+              "start": 9,
+              "end": 37
+            },
+            {
+              "index": 131,
+              "start": 17,
+              "end": 25
+            },
+            {
+              "index": 132,
+              "start": 12,
+              "end": 34
+            },
+            {
+              "index": 134,
+              "start": 0,
+              "end": 23
+            }
+          ],
+          "observation": "La fecha y el registro sitúan el relato en Tándem. Villarejo sostiene que le faltó acceso al material para defenderse. La cronología identifica la causa.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://elpais.com/espana/2023-07-25/la-audiencia-encaja-la-primera-pieza-del-puzle-sobre-el-presunto-grupo-criminal-de-villarejo.html",
+            "label": "El País · cronología periodística del caso Tándem"
+          }
+        }
+      ],
+      "cv26-edge-004": [
+        {
+          "range": [
+            345,
+            357
+          ],
+          "time": "00:12:22",
+          "spans": [
+            {
+              "index": 346,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "index": 350,
+              "start": 3,
+              "end": 27
+            },
+            {
+              "index": 351,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 352,
+              "start": 3,
+              "end": 21
+            }
+          ],
+          "observation": "Villarejo describe su denuncia y explica a qué juzgado atribuye la custodia del material.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-006": [
+        {
+          "range": [
+            195,
+            208
+          ],
+          "time": "00:06:48",
+          "spans": [
+            {
+              "index": 195,
+              "start": 32,
+              "end": 34
+            },
+            {
+              "index": 196,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 198,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 200,
+              "start": 0,
+              "end": 28
+            },
+            {
+              "index": 206,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "index": 207,
+              "start": 18,
+              "end": 32
+            }
+          ],
+          "observation": "El invitado refiere lo que dice haber oído declarar sobre el tratamiento de los archivos. Se habla de parar el trabajo, sin acreditar un borrado.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1591,
+            1598
+          ],
+          "time": "00:56:48",
+          "spans": [
+            {
+              "index": 1592,
+              "start": 7,
+              "end": 28
+            },
+            {
+              "index": 1593,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 1594,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 1595,
+              "start": 4,
+              "end": 22
+            }
+          ],
+          "observation": "Aquí describe una petición de custodia. La petición por sí sola no acredita una entrega efectiva.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-dolset": [
+        {
+          "range": [
+            179,
+            193
+          ],
+          "time": "00:06:11",
+          "spans": [
+            {
+              "index": 179,
+              "start": 24,
+              "end": 39
+            },
+            {
+              "index": 184,
+              "start": 0,
+              "end": 31
+            },
+            {
+              "index": 189,
+              "start": 0,
+              "end": 32
+            },
+            {
+              "index": 190,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El invitado atribuye a otra persona una afirmación sobre una compra. El apellido aparece deformado en los subtítulos. La crónica identifica a Pérez Dolset y permite contrastar su propia versión.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20260504/directo-exdirector-del-cni-sanz-roldan-exdao-perez-dolset-protagonizan-quinta-semana-del-juicio-del-caso-kitchen/17051967.shtml",
+            "label": "RTVE · crónica de la declaración testifical"
+          }
+        }
+      ],
+      "cv26-edge-007": [
+        {
+          "range": [
+            179,
+            193
+          ],
+          "time": "00:06:11",
+          "spans": [
+            {
+              "index": 179,
+              "start": 24,
+              "end": 39
+            },
+            {
+              "index": 184,
+              "start": 0,
+              "end": 31
+            },
+            {
+              "index": 189,
+              "start": 0,
+              "end": 32
+            },
+            {
+              "index": 190,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El invitado atribuye a otra persona una afirmación sobre una compra. El apellido aparece deformado en los subtítulos. La crónica identifica a Pérez Dolset y permite contrastar su propia versión.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20260504/directo-exdirector-del-cni-sanz-roldan-exdao-perez-dolset-protagonizan-quinta-semana-del-juicio-del-caso-kitchen/17051967.shtml",
+            "label": "RTVE · crónica de la declaración testifical"
+          }
+        },
+        {
+          "range": [
+            241,
+            252
+          ],
+          "time": "00:08:32",
+          "spans": [
+            {
+              "index": 241,
+              "start": 31,
+              "end": 37
+            },
+            {
+              "index": 243,
+              "start": 0,
+              "end": 32
+            },
+            {
+              "index": 244,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 246,
+              "start": 26,
+              "end": 37
+            },
+            {
+              "index": 247,
+              "start": 20,
+              "end": 38
+            }
+          ],
+          "observation": "El entrevistado continúa el relato sobre el informático. El subtítulo cambia la grafía del apellido. La supuesta intervención en la causa es su versión.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20260504/directo-exdirector-del-cni-sanz-roldan-exdao-perez-dolset-protagonizan-quinta-semana-del-juicio-del-caso-kitchen/17051967.shtml",
+            "label": "RTVE · crónica de la declaración testifical"
+          }
+        }
+      ],
+      "cv26-edge-008": [
+        {
+          "range": [
+            404,
+            414
+          ],
+          "time": "00:14:24",
+          "spans": [
+            {
+              "index": 405,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 406,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 409,
+              "start": 21,
+              "end": 28
+            },
+            {
+              "index": 410,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 413,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "Villarejo contrapone la investigación del supuesto proveedor y la aceptación de audios que le atribuye. Es una objeción del entrevistado.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-de-egea": [
+        {
+          "range": [
+            1568,
+            1578
+          ],
+          "time": "00:56:03",
+          "spans": [
+            {
+              "index": 1569,
+              "start": 15,
+              "end": 38
+            },
+            {
+              "index": 1572,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 1573,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1576,
+              "start": 11,
+              "end": 18
+            }
+          ],
+          "observation": "El invitado identifica por apellido al instructor a quien dice haber escrito tras la detención. La referencia judicial completa su nombre.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.europapress.es/nacional/noticia-juez-caso-villarejo-renunciara-plaza-magistrado-refuerzo-audiencia-nacional-20181211204733.html",
+            "label": "Europa Press · anuncio de renuncia 11-12-2018"
+          }
+        }
+      ],
+      "cv26-edge-009": [
+        {
+          "range": [
+            1568,
+            1578
+          ],
+          "time": "00:56:03",
+          "spans": [
+            {
+              "index": 1569,
+              "start": 15,
+              "end": 38
+            },
+            {
+              "index": 1572,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 1573,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1576,
+              "start": 11,
+              "end": 18
+            }
+          ],
+          "observation": "El invitado identifica por apellido al instructor a quien dice haber escrito tras la detención. La referencia judicial completa su nombre.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.europapress.es/nacional/noticia-juez-caso-villarejo-renunciara-plaza-magistrado-refuerzo-audiencia-nacional-20181211204733.html",
+            "label": "Europa Press · anuncio de renuncia 11-12-2018"
+          }
+        }
+      ],
+      "cv26-edge-010": [
+        {
+          "range": [
+            3680,
+            3688
+          ],
+          "time": "02:10:57",
+          "spans": [
+            {
+              "index": 3682,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 3683,
+              "start": 8,
+              "end": 38
+            },
+            {
+              "index": 3687,
+              "start": 15,
+              "end": 32
+            }
+          ],
+          "observation": "El invitado reconstruye una intención que atribuye a Sanz Roldán. Las palabras que pone en boca de terceros no son una grabación de esa conversación.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-011": [
+        {
+          "range": [
+            1585,
+            1596
+          ],
+          "time": "00:56:38",
+          "spans": [
+            {
+              "index": 1586,
+              "start": 9,
+              "end": 12
+            },
+            {
+              "index": 1587,
+              "start": 24,
+              "end": 32
+            },
+            {
+              "index": 1589,
+              "start": 17,
+              "end": 27
+            },
+            {
+              "index": 1594,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "El entrevistado distingue a Sanz Roldán del organismo. El nombramiento en el BOE acredita el cargo. Las imputaciones del invitado quedan sin corroborar.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2009-11129",
+            "label": "BOE · Real Decreto 1091/2009"
+          }
+        }
+      ],
+      "cv26-edge-012": [
+        {
+          "range": [
+            445,
+            447
+          ],
+          "time": "00:15:45",
+          "spans": [
+            {
+              "index": 445,
+              "start": 3,
+              "end": 32
+            },
+            {
+              "index": 446,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "Declaración en primera persona sobre la colaboración con miembros del CNI.",
+          "support": "literal"
+        }
+      ],
+      "cv26-edge-013": [
+        {
+          "range": [
+            456,
+            459
+          ],
+          "time": "00:16:04",
+          "spans": [
+            {
+              "index": 456,
+              "start": 3,
+              "end": 20
+            },
+            {
+              "index": 457,
+              "start": 0,
+              "end": 30
+            },
+            {
+              "index": 458,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Sitúa su colaboración con el CESID en los años ochenta y menciona su excedencia.",
+          "support": "literal"
+        }
+      ],
+      "cv26-edge-049": [
+        {
+          "range": [
+            157,
+            166
+          ],
+          "time": "00:05:25",
+          "spans": [
+            {
+              "index": 159,
+              "start": 11,
+              "end": 33
+            },
+            {
+              "index": 162,
+              "start": 5,
+              "end": 19
+            },
+            {
+              "index": 164,
+              "start": 11,
+              "end": 25
+            },
+            {
+              "index": 165,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El nombre y el programa identifican al entrevistador. Villarejo explica las condiciones que dice haber puesto.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            172,
+            180
+          ],
+          "time": "00:06:00",
+          "spans": [
+            {
+              "index": 172,
+              "start": 8,
+              "end": 23
+            },
+            {
+              "index": 176,
+              "start": 29,
+              "end": 38
+            },
+            {
+              "index": 177,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 179,
+              "start": 24,
+              "end": 39
+            }
+          ],
+          "observation": "Relata el desacuerdo posterior sobre la edición. Solo se recoge la versión del invitado.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-ariza": [
+        {
+          "range": [
+            327,
+            332
+          ],
+          "time": "00:11:37",
+          "spans": [
+            {
+              "index": 329,
+              "start": 15,
+              "end": 25
+            },
+            {
+              "index": 330,
+              "start": 10,
+              "end": 23
+            },
+            {
+              "index": 331,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "El invitado usa solo el apellido. La identificación como Julio Ariza queda por contrastar.",
+          "support": "contexto"
+        }
+      ],
+      "cv26-plus-caso": [
+        {
+          "range": [
+            327,
+            338
+          ],
+          "time": "00:11:37",
+          "spans": [
+            {
+              "index": 329,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 333,
+              "start": 11,
+              "end": 30
+            },
+            {
+              "index": 334,
+              "start": 16,
+              "end": 38
+            },
+            {
+              "index": 335,
+              "start": 9,
+              "end": 27
+            }
+          ],
+          "observation": "El pasaje relaciona el nombre de la compañía con una supuesta mediación según Villarejo. No demuestra esa intervención ni especifica un procedimiento de rescate.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-124": [
+        {
+          "range": [
+            327,
+            338
+          ],
+          "time": "00:11:37",
+          "spans": [
+            {
+              "index": 329,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 333,
+              "start": 11,
+              "end": 30
+            },
+            {
+              "index": 334,
+              "start": 16,
+              "end": 38
+            },
+            {
+              "index": 335,
+              "start": 9,
+              "end": 27
+            }
+          ],
+          "observation": "El pasaje relaciona el nombre de la compañía con una supuesta mediación según Villarejo. No demuestra esa intervención ni especifica un procedimiento de rescate.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-125": [
+        {
+          "range": [
+            327,
+            338
+          ],
+          "time": "00:11:37",
+          "spans": [
+            {
+              "index": 329,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 333,
+              "start": 11,
+              "end": 30
+            },
+            {
+              "index": 334,
+              "start": 16,
+              "end": 38
+            },
+            {
+              "index": 335,
+              "start": 9,
+              "end": 27
+            }
+          ],
+          "observation": "El pasaje relaciona el nombre de la compañía con una supuesta mediación según Villarejo. No demuestra esa intervención ni especifica un procedimiento de rescate.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-plus-ultra": [
+        {
+          "range": [
+            334,
+            335
+          ],
+          "time": "00:11:57",
+          "spans": [
+            {
+              "index": 334,
+              "start": 28,
+              "end": 38
+            }
+          ],
+          "observation": "El invitado nombra a la compañía al formular una alegación sobre una mediación.",
+          "support": "literal"
+        }
+      ],
+      "cv26-casa-real": [
+        {
+          "range": [
+            591,
+            598
+          ],
+          "time": "00:20:37",
+          "spans": [
+            {
+              "index": 592,
+              "start": 4,
+              "end": 12
+            },
+            {
+              "index": 593,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 593,
+              "start": 25,
+              "end": 36
+            },
+            {
+              "index": 596,
+              "start": 0,
+              "end": 37
+            }
+          ],
+          "observation": "Se menciona la monarquía como institución. Casa Real es la categoría usada en el grafo y aquí no se atribuye actuación a su personal.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229&p=20260520",
+            "label": "BOE · Constitución Española"
+          }
+        }
+      ],
+      "cv26-edge-023": [
+        {
+          "range": [
+            810,
+            820
+          ],
+          "time": "00:28:09",
+          "spans": [
+            {
+              "index": 812,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 812,
+              "start": 14,
+              "end": 25
+            },
+            {
+              "index": 813,
+              "start": 11,
+              "end": 30
+            },
+            {
+              "index": 814,
+              "start": 0,
+              "end": 29
+            },
+            {
+              "index": 818,
+              "start": 0,
+              "end": 10
+            }
+          ],
+          "observation": "La abdicación identifica a Juan Carlos I. La influencia que le atribuye el entrevistado en los nombramientos no se acredita con esa referencia.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.casareal.es/ES/corona/Paginas/ley-organica-abdicacion.aspx",
+            "label": "Casa de S. M. el Rey · abdicación de Juan Carlos I"
+          }
+        }
+      ],
+      "cv26-edge-024": [
+        {
+          "range": [
+            492,
+            501
+          ],
+          "time": "00:17:20",
+          "spans": [
+            {
+              "index": 493,
+              "start": 19,
+              "end": 29
+            },
+            {
+              "index": 494,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 498,
+              "start": 17,
+              "end": 28
+            },
+            {
+              "index": 499,
+              "start": 0,
+              "end": 19
+            }
+          ],
+          "observation": "Villarejo atribuye un propósito a Sanz Roldán. El referente de «su señor» se aclara en el segundo pasaje.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            506,
+            512
+          ],
+          "time": "00:17:45",
+          "spans": [
+            {
+              "index": 506,
+              "start": 5,
+              "end": 22
+            },
+            {
+              "index": 508,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 509,
+              "start": 6,
+              "end": 17
+            },
+            {
+              "index": 511,
+              "start": 0,
+              "end": 19
+            }
+          ],
+          "observation": "El diálogo precisa a quién se referían. La valoración del resultado pertenece al invitado.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-025": [
+        {
+          "range": [
+            598,
+            610
+          ],
+          "time": "00:20:53",
+          "spans": [
+            {
+              "index": 599,
+              "start": 30,
+              "end": 38
+            },
+            {
+              "index": 603,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 604,
+              "start": 13,
+              "end": 24
+            },
+            {
+              "index": 605,
+              "start": 13,
+              "end": 31
+            },
+            {
+              "index": 606,
+              "start": 7,
+              "end": 20
+            }
+          ],
+          "observation": "El entrevistado atribuye intermediarios comunes al rey y a la familia Pujol en conjunto. No individualiza una operación de Jordi Pujol ni aporta documentación bancaria.",
+          "support": "contexto"
+        }
+      ],
+      "cv26-interior": [
+        {
+          "range": [
+            684,
+            688
+          ],
+          "time": "00:23:50",
+          "spans": [
+            {
+              "index": 684,
+              "start": 7,
+              "end": 29
+            },
+            {
+              "index": 685,
+              "start": 0,
+              "end": 33
+            },
+            {
+              "index": 686,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 686,
+              "start": 21,
+              "end": 37
+            }
+          ],
+          "observation": "El nombre del ministerio ocupa dos líneas. Villarejo afirma que siguió colaborando durante la excedencia.",
+          "support": "literal"
+        }
+      ],
+      "cv26-edge-129": [
+        {
+          "range": [
+            684,
+            688
+          ],
+          "time": "00:23:50",
+          "spans": [
+            {
+              "index": 684,
+              "start": 7,
+              "end": 29
+            },
+            {
+              "index": 685,
+              "start": 0,
+              "end": 33
+            },
+            {
+              "index": 686,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 686,
+              "start": 21,
+              "end": 37
+            }
+          ],
+          "observation": "El nombre del ministerio ocupa dos líneas. Villarejo afirma que siguió colaborando durante la excedencia.",
+          "support": "literal"
+        },
+        {
+          "range": [
+            759,
+            768
+          ],
+          "time": "00:26:23",
+          "spans": [
+            {
+              "index": 760,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "index": 762,
+              "start": 29,
+              "end": 38
+            },
+            {
+              "index": 763,
+              "start": 13,
+              "end": 35
+            },
+            {
+              "index": 764,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 767,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "El invitado atribuye al ministro una negociación sobre su vuelta y describe el objetivo que, según él, tenía el servicio.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-policia": [
+        {
+          "range": [
+            675,
+            683
+          ],
+          "time": "00:23:29",
+          "spans": [
+            {
+              "index": 676,
+              "start": 10,
+              "end": 25
+            },
+            {
+              "index": 677,
+              "start": 10,
+              "end": 25
+            },
+            {
+              "index": 678,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "index": 682,
+              "start": 16,
+              "end": 34
+            }
+          ],
+          "observation": "Villarejo narra su ingreso y sus primeros destinos. La adscripción policial se completa con el pasaje en que distingue sus funciones posteriores.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20230510/villarejo-asegura-congreso-operacion-cataluna-se-diseno-entranas-presidencia-rajoy/2445195.shtml",
+            "label": "RTVE · comparecencia de Villarejo en el Congreso"
+          }
+        },
+        {
+          "range": [
+            3427,
+            3437
+          ],
+          "time": "02:01:55",
+          "spans": [
+            {
+              "index": 3427,
+              "start": 20,
+              "end": 29
+            },
+            {
+              "index": 3429,
+              "start": 7,
+              "end": 21
+            },
+            {
+              "index": 3430,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 3436,
+              "start": 0,
+              "end": 24
+            }
+          ],
+          "observation": "Distingue su etapa de comisario del trabajo que dice haber desempeñado al volver. El subtítulo no da la denominación completa del cuerpo.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-128": [
+        {
+          "range": [
+            675,
+            683
+          ],
+          "time": "00:23:29",
+          "spans": [
+            {
+              "index": 676,
+              "start": 10,
+              "end": 25
+            },
+            {
+              "index": 677,
+              "start": 10,
+              "end": 25
+            },
+            {
+              "index": 678,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "index": 682,
+              "start": 16,
+              "end": 34
+            }
+          ],
+          "observation": "Villarejo narra su ingreso y sus primeros destinos. La adscripción policial se completa con el pasaje en que distingue sus funciones posteriores.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20230510/villarejo-asegura-congreso-operacion-cataluna-se-diseno-entranas-presidencia-rajoy/2445195.shtml",
+            "label": "RTVE · comparecencia de Villarejo en el Congreso"
+          }
+        },
+        {
+          "range": [
+            3427,
+            3437
+          ],
+          "time": "02:01:55",
+          "spans": [
+            {
+              "index": 3427,
+              "start": 20,
+              "end": 29
+            },
+            {
+              "index": 3429,
+              "start": 7,
+              "end": 21
+            },
+            {
+              "index": 3430,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 3436,
+              "start": 0,
+              "end": 24
+            }
+          ],
+          "observation": "Distingue su etapa de comisario del trabajo que dice haber desempeñado al volver. El subtítulo no da la denominación completa del cuerpo.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-019": [
+        {
+          "range": [
+            794,
+            804
+          ],
+          "time": "00:27:37",
+          "spans": [
+            {
+              "index": 794,
+              "start": 33,
+              "end": 36
+            },
+            {
+              "index": 795,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 797,
+              "start": 13,
+              "end": 26
+            },
+            {
+              "index": 803,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El relato atribuye el cambio a Soraya. El decreto documenta la adscripción a Presidencia y no los motivos personales.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2011-19939",
+            "label": "BOE · Real Decreto 1823/2011"
+          }
+        }
+      ],
+      "cv26-defensa": [
+        {
+          "range": [
+            804,
+            809
+          ],
+          "time": "00:27:59",
+          "spans": [
+            {
+              "index": 804,
+              "start": 27,
+              "end": 36
+            },
+            {
+              "index": 806,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 807,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "Se identifica el ministerio por la respuesta y el nombre de pila por el contexto del relevo. El decreto acredita el regreso del CNI a Defensa.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-7575",
+            "label": "BOE · Real Decreto 355/2018"
+          }
+        }
+      ],
+      "cv26-edge-020": [
+        {
+          "range": [
+            804,
+            809
+          ],
+          "time": "00:27:59",
+          "spans": [
+            {
+              "index": 804,
+              "start": 27,
+              "end": 36
+            },
+            {
+              "index": 806,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 807,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "Se identifica el ministerio por la respuesta y el nombre de pila por el contexto del relevo. El decreto acredita el regreso del CNI a Defensa.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-7575",
+            "label": "BOE · Real Decreto 355/2018"
+          }
+        }
+      ],
+      "cv26-edge-021": [
+        {
+          "range": [
+            787,
+            795
+          ],
+          "time": "00:27:18",
+          "spans": [
+            {
+              "index": 788,
+              "start": 10,
+              "end": 26
+            },
+            {
+              "index": 790,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 792,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 793,
+              "start": 10,
+              "end": 14
+            }
+          ],
+          "observation": "Se compara a dos dirigentes en relación con el PP. La referencia de su comité ejecutivo precisa el cargo de Rajoy.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20120218/listado-del-comite-ejecutivo-nacional-del-pp/499157.shtml",
+            "label": "RTVE · comité ejecutivo del PP de 2012"
+          }
+        }
+      ],
+      "cv26-edge-018": [
+        {
+          "range": [
+            791,
+            797
+          ],
+          "time": "00:27:29",
+          "spans": [
+            {
+              "index": 792,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 793,
+              "start": 10,
+              "end": 14
+            },
+            {
+              "index": 793,
+              "start": 33,
+              "end": 37
+            },
+            {
+              "index": 794,
+              "start": 33,
+              "end": 36
+            }
+          ],
+          "observation": "La entrevista menciona a Bono al hablar de los nombramientos. Su cartera de Defensa consta en el decreto de nombramiento.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://boe.es/buscar/doc.php?id=BOE-A-2004-6893&lang=es",
+            "label": "BOE · nombramiento del Gobierno de 2004"
+          }
+        }
+      ],
+      "cv26-edge-022": [
+        {
+          "range": [
+            2475,
+            2482
+          ],
+          "time": "01:27:56",
+          "spans": [
+            {
+              "index": 2476,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 2480,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 2481,
+              "start": 15,
+              "end": 23
+            }
+          ],
+          "observation": "Villarejo sitúa el relato en un cambio de Gobierno. El decreto firmado por Zapatero es el que vincula a Bono con su gabinete.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://boe.es/buscar/doc.php?id=BOE-A-2004-6893&lang=es",
+            "label": "BOE · nombramiento del Gobierno de 2004"
+          }
+        },
+        {
+          "range": [
+            2521,
+            2530
+          ],
+          "time": "01:29:32",
+          "spans": [
+            {
+              "index": 2521,
+              "start": 22,
+              "end": 34
+            },
+            {
+              "index": 2524,
+              "start": 9,
+              "end": 19
+            },
+            {
+              "index": 2525,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "En ese relato sobre la etapa de Zapatero se cita a Bono al hablar de facturas. Su cargo se comprueba en el BOE.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://boe.es/buscar/doc.php?id=BOE-A-2004-6893&lang=es",
+            "label": "BOE · nombramiento del Gobierno de 2004"
+          }
+        }
+      ],
+      "cv26-edge-017": [
+        {
+          "range": [
+            2328,
+            2335
+          ],
+          "time": "01:22:35",
+          "spans": [
+            {
+              "index": 2329,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 2330,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 2333,
+              "start": 17,
+              "end": 29
+            },
+            {
+              "index": 2334,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Se menciona a Saiz en el diálogo sobre los servicios de inteligencia. El nombramiento como director del CNI consta en el BOE.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-7004",
+            "label": "BOE · RD 607/2004"
+          }
+        }
+      ],
+      "cv26-edge-032": [
+        {
+          "range": [
+            877,
+            887
+          ],
+          "time": "00:30:32",
+          "spans": [
+            {
+              "index": 881,
+              "start": 15,
+              "end": 25
+            },
+            {
+              "index": 882,
+              "start": 3,
+              "end": 28
+            },
+            {
+              "index": 883,
+              "start": 0,
+              "end": 19
+            }
+          ],
+          "observation": "El entrevistado alude a una persona de CiU al narrar sus averiguaciones. Es una alusión individual y no atribuye la conducta a la coalición en conjunto.",
+          "support": "contexto"
+        }
+      ],
+      "cv26-jordi-pujol": [
+        {
+          "range": [
+            1829,
+            1833
+          ],
+          "time": "01:05:19",
+          "spans": [
+            {
+              "index": 1829,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 1829,
+              "start": 33,
+              "end": 39
+            },
+            {
+              "index": 1831,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El apellido aparece en singular en la historia sobre la familia. En este pasaje falta el nombre de pila. Se conserva la referencia familiar sin dar por acreditada una contratación personal.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20251123/caso-pujol-historia-fortuna-oculta/16818295.shtml",
+            "label": "RTVE · miembros de la familia Pujol"
+          }
+        }
+      ],
+      "cv26-pujol-ferrusola": [
+        {
+          "range": [
+            906,
+            911
+          ],
+          "time": "00:31:38",
+          "spans": [
+            {
+              "index": 907,
+              "start": 25,
+              "end": 33
+            },
+            {
+              "index": 908,
+              "start": 16,
+              "end": 28
+            },
+            {
+              "index": 909,
+              "start": 3,
+              "end": 32
+            }
+          ],
+          "observation": "No identifica al hijo. La documentación identifica a Jordi Pujol Ferrusola como primogénito, pero no permite asignarle la operación descrita aquí.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20251123/caso-pujol-historia-fortuna-oculta/16818295.shtml",
+            "label": "RTVE · miembros de la familia Pujol"
+          }
+        }
+      ],
+      "cv26-edge-027": [
+        {
+          "range": [
+            906,
+            911
+          ],
+          "time": "00:31:38",
+          "spans": [
+            {
+              "index": 907,
+              "start": 25,
+              "end": 33
+            },
+            {
+              "index": 908,
+              "start": 16,
+              "end": 28
+            },
+            {
+              "index": 909,
+              "start": 3,
+              "end": 32
+            }
+          ],
+          "observation": "No identifica al hijo. La documentación identifica a Jordi Pujol Ferrusola como primogénito, pero no permite asignarle la operación descrita aquí.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20251123/caso-pujol-historia-fortuna-oculta/16818295.shtml",
+            "label": "RTVE · miembros de la familia Pujol"
+          }
+        }
+      ],
+      "cv26-edge-028": [
+        {
+          "range": [
+            1924,
+            1929
+          ],
+          "time": "01:08:11",
+          "spans": [
+            {
+              "index": 1925,
+              "start": 15,
+              "end": 40
+            },
+            {
+              "index": 1926,
+              "start": 17,
+              "end": 26
+            }
+          ],
+          "observation": "El parentesco de Jordi Pujol Ferrusola consta en la documentación familiar. El relato deja sin identificar al autor de la supuesta carta.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20251123/caso-pujol-historia-fortuna-oculta/16818295.shtml",
+            "label": "RTVE · miembros de la familia Pujol"
+          }
+        }
+      ],
+      "cv26-pujol": [
+        {
+          "range": [
+            888,
+            893
+          ],
+          "time": "00:31:00",
+          "spans": [
+            {
+              "index": 888,
+              "start": 24,
+              "end": 38
+            },
+            {
+              "index": 889,
+              "start": 27,
+              "end": 36
+            },
+            {
+              "index": 890,
+              "start": 10,
+              "end": 16
+            },
+            {
+              "index": 890,
+              "start": 28,
+              "end": 37
+            },
+            {
+              "index": 892,
+              "start": 7,
+              "end": 27
+            }
+          ],
+          "observation": "El invitado explica qué seguimiento atribuye a su trabajo y en qué países lo sitúa.",
+          "support": "literal"
+        }
+      ],
+      "cv26-edge-029": [
+        {
+          "range": [
+            1812,
+            1824
+          ],
+          "time": "01:04:39",
+          "spans": [
+            {
+              "index": 1813,
+              "start": 8,
+              "end": 13
+            },
+            {
+              "index": 1815,
+              "start": 0,
+              "end": 35
+            },
+            {
+              "index": 1818,
+              "start": 3,
+              "end": 21
+            },
+            {
+              "index": 1822,
+              "start": 16,
+              "end": 34
+            }
+          ],
+          "observation": "El mismo relato enlaza la investigación económica de la familia con la operación a través de una fuente de información.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-030": [
+        {
+          "range": [
+            1816,
+            1824
+          ],
+          "time": "01:04:48",
+          "spans": [
+            {
+              "index": 1818,
+              "start": 3,
+              "end": 38
+            },
+            {
+              "index": 1819,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 1821,
+              "start": 4,
+              "end": 26
+            },
+            {
+              "index": 1822,
+              "start": 16,
+              "end": 34
+            }
+          ],
+          "observation": "Al hablar en primera persona, Villarejo se incluye en el trabajo de la operación e identifica a Javier de la Rosa como fuente. No aporta aquí justificantes de pagos.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-031": [
+        {
+          "range": [
+            1816,
+            1824
+          ],
+          "time": "01:04:48",
+          "spans": [
+            {
+              "index": 1818,
+              "start": 3,
+              "end": 38
+            },
+            {
+              "index": 1819,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 1821,
+              "start": 4,
+              "end": 26
+            },
+            {
+              "index": 1822,
+              "start": 16,
+              "end": 34
+            }
+          ],
+          "observation": "Al hablar en primera persona, Villarejo se incluye en el trabajo de la operación e identifica a Javier de la Rosa como fuente. No aporta aquí justificantes de pagos.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-131": [
+        {
+          "range": [
+            1816,
+            1824
+          ],
+          "time": "01:04:48",
+          "spans": [
+            {
+              "index": 1818,
+              "start": 3,
+              "end": 38
+            },
+            {
+              "index": 1819,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 1821,
+              "start": 4,
+              "end": 26
+            },
+            {
+              "index": 1822,
+              "start": 16,
+              "end": 34
+            }
+          ],
+          "observation": "Al hablar en primera persona, Villarejo se incluye en el trabajo de la operación e identifica a Javier de la Rosa como fuente. No aporta aquí justificantes de pagos.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-033": [
+        {
+          "range": [
+            897,
+            905
+          ],
+          "time": "00:31:18",
+          "spans": [
+            {
+              "index": 900,
+              "start": 7,
+              "end": 16
+            },
+            {
+              "index": 900,
+              "start": 24,
+              "end": 34
+            },
+            {
+              "index": 901,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 904,
+              "start": 4,
+              "end": 19
+            }
+          ],
+          "observation": "El invitado nombra al banco al formular una acusación. No muestra transferencias ni una resolución que la acredite.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-034": [
+        {
+          "range": [
+            903,
+            912
+          ],
+          "time": "00:31:32",
+          "spans": [
+            {
+              "index": 904,
+              "start": 4,
+              "end": 19
+            },
+            {
+              "index": 907,
+              "start": 3,
+              "end": 14
+            },
+            {
+              "index": 911,
+              "start": 27,
+              "end": 37
+            }
+          ],
+          "observation": "El apellido y el nombre de pila permiten reconocer a Emilio Botín. La historia de la entidad documenta su cargo, sin confirmar el préstamo relatado.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.santander.com/es/sobre-nosotros/nuestra-historia",
+            "label": "Banco Santander · historia de la entidad"
+          }
+        }
+      ],
+      "cv26-edge-035": [
+        {
+          "range": [
+            917,
+            924
+          ],
+          "time": "00:32:10",
+          "spans": [
+            {
+              "index": 917,
+              "start": 25,
+              "end": 38
+            },
+            {
+              "index": 919,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 920,
+              "start": 28,
+              "end": 39
+            }
+          ],
+          "observation": "La alusión al importe remite a la operación que acaba de atribuir a los Pujol. Se refiere a locales, sin acreditar una participación societaria.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-136": [
+        {
+          "range": [
+            881,
+            893
+          ],
+          "time": "00:30:42",
+          "spans": [
+            {
+              "index": 882,
+              "start": 3,
+              "end": 28
+            },
+            {
+              "index": 889,
+              "start": 27,
+              "end": 36
+            }
+          ],
+          "observation": "La conversación pasa de un miembro sin nombre de CiU a la familia Pujol. El vínculo de dirección de Jordi Pujol con CiU procede de la documentación política.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/play/videos/informativo-24h/jordi-pujol-dimite-como-presidente-honorifico-cdc-ciu-su-sueldo-vitalicio/2687216/",
+            "label": "RTVE · cargos de Jordi Pujol en CDC y CiU"
+          }
+        }
+      ],
+      "cv26-ciu": [
+        {
+          "range": [
+            882,
+            883
+          ],
+          "time": "00:30:47",
+          "spans": [
+            {
+              "index": 882,
+              "start": 3,
+              "end": 28
+            }
+          ],
+          "observation": "El hablante desarrolla las siglas de la coalición en esta misma línea.",
+          "support": "literal"
+        }
+      ],
+      "cv26-ferraz": [
+        {
+          "range": [
+            950,
+            958
+          ],
+          "time": "00:33:22",
+          "spans": [
+            {
+              "index": 953,
+              "start": 0,
+              "end": 33
+            },
+            {
+              "index": 954,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 955,
+              "start": 9,
+              "end": 15
+            },
+            {
+              "index": 957,
+              "start": 4,
+              "end": 15
+            }
+          ],
+          "observation": "El invitado sitúa la reunión en Ferraz y la asocia a la carta de Sánchez. La referencia de prensa identifica la sede del PSOE.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.eldebate.com/espana/20250605/leire-diez-dolset-entregaron-cerdan-audios-villarejo-reunion-secreta-celebrada-ferraz_304542.html",
+            "label": "El Debate · versión de Patricia López sobre la entrega de audios"
+          }
+        }
+      ],
+      "cv26-edge-036": [
+        {
+          "range": [
+            950,
+            958
+          ],
+          "time": "00:33:22",
+          "spans": [
+            {
+              "index": 953,
+              "start": 0,
+              "end": 33
+            },
+            {
+              "index": 954,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 955,
+              "start": 9,
+              "end": 15
+            },
+            {
+              "index": 957,
+              "start": 4,
+              "end": 15
+            }
+          ],
+          "observation": "El invitado sitúa la reunión en Ferraz y la asocia a la carta de Sánchez. La referencia de prensa identifica la sede del PSOE.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.eldebate.com/espana/20250605/leire-diez-dolset-entregaron-cerdan-audios-villarejo-reunion-secreta-celebrada-ferraz_304542.html",
+            "label": "El Debate · versión de Patricia López sobre la entrega de audios"
+          }
+        }
+      ],
+      "cv26-edge-037": [
+        {
+          "range": [
+            954,
+            958
+          ],
+          "time": "00:33:34",
+          "spans": [
+            {
+              "index": 954,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 955,
+              "start": 9,
+              "end": 15
+            },
+            {
+              "index": 956,
+              "start": 8,
+              "end": 14
+            }
+          ],
+          "observation": "El relato vincula los audios a una persona cuyo apellido se transcribe con variantes. La asistencia de Pérez Dolset procede de su versión recogida en prensa.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.vozpopuli.com/tribunales/dolset-niega-su-reunion-con-sanchez-en-moncloa-pero-reconoce-que-queria-trasladarle-las-grabaciones-de-villarejo.html",
+            "label": "Vozpópuli · versión de Pérez Dolset sobre la reunión"
+          }
+        }
+      ],
+      "cv26-edge-039": [
+        {
+          "range": [
+            179,
+            186
+          ],
+          "time": "00:06:11",
+          "spans": [
+            {
+              "index": 179,
+              "start": 24,
+              "end": 39
+            },
+            {
+              "index": 184,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "Aquí solo se identifica a la periodista al hablar del programa de televisión. La referencia sobre su participación en la reunión es periodística.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.eldebate.com/espana/20250605/leire-diez-dolset-entregaron-cerdan-audios-villarejo-reunion-secreta-celebrada-ferraz_304542.html",
+            "label": "El Debate · versión de Patricia López sobre la entrega de audios"
+          }
+        },
+        {
+          "range": [
+            952,
+            958
+          ],
+          "time": "00:33:28",
+          "spans": [
+            {
+              "index": 954,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 955,
+              "start": 9,
+              "end": 15
+            },
+            {
+              "index": 955,
+              "start": 32,
+              "end": 38
+            }
+          ],
+          "observation": "Este es el encuentro al que remite la relación. La frase no nombra a Patricia López. La crónica recoge su versión sobre la entrega de los audios.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.eldebate.com/espana/20250605/leire-diez-dolset-entregaron-cerdan-audios-villarejo-reunion-secreta-celebrada-ferraz_304542.html",
+            "label": "El Debate · versión de Patricia López sobre la entrega de audios"
+          }
+        }
+      ],
+      "cv26-edge-044": [
+        {
+          "range": [
+            952,
+            961
+          ],
+          "time": "00:33:28",
+          "spans": [
+            {
+              "index": 954,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 955,
+              "start": 9,
+              "end": 15
+            },
+            {
+              "index": 955,
+              "start": 19,
+              "end": 38
+            },
+            {
+              "index": 957,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 959,
+              "start": 5,
+              "end": 17
+            }
+          ],
+          "observation": "Villarejo distingue los audios y la nota que, según dice, se llevaron a la reunión. Su origen no queda probado.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-audios-medios": [
+        {
+          "range": [
+            1705,
+            1713
+          ],
+          "time": "01:00:46",
+          "spans": [
+            {
+              "index": 1707,
+              "start": 9,
+              "end": 25
+            },
+            {
+              "index": 1708,
+              "start": 6,
+              "end": 16
+            },
+            {
+              "index": 1709,
+              "start": 16,
+              "end": 40
+            },
+            {
+              "index": 1712,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "Villarejo reconstruye una denuncia que atribuye a Pérez. El enlace aporta contexto judicial y no acredita la supuesta exigencia.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.publico.es/politica/cloacas-interior-florentino-perez-director-cni-me-dijo-hiciera-caso-dosieres-villarejo-inventaba.html",
+            "label": "Público · crónica declaración 14-11-2019"
+          }
+        }
+      ],
+      "cv26-edge-048": [
+        {
+          "range": [
+            1705,
+            1713
+          ],
+          "time": "01:00:46",
+          "spans": [
+            {
+              "index": 1707,
+              "start": 9,
+              "end": 25
+            },
+            {
+              "index": 1708,
+              "start": 6,
+              "end": 16
+            },
+            {
+              "index": 1709,
+              "start": 16,
+              "end": 40
+            },
+            {
+              "index": 1712,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "Villarejo reconstruye una denuncia que atribuye a Pérez. El enlace aporta contexto judicial y no acredita la supuesta exigencia.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.publico.es/politica/cloacas-interior-florentino-perez-director-cni-me-dijo-hiciera-caso-dosieres-villarejo-inventaba.html",
+            "label": "Público · crónica declaración 14-11-2019"
+          }
+        },
+        {
+          "range": [
+            1753,
+            1760
+          ],
+          "time": "01:02:43",
+          "spans": [
+            {
+              "index": 1754,
+              "start": 22,
+              "end": 36
+            },
+            {
+              "index": 1755,
+              "start": 18,
+              "end": 38
+            },
+            {
+              "index": 1758,
+              "start": 2,
+              "end": 20
+            }
+          ],
+          "observation": "El invitado dramatiza un supuesto cambio de posición. No es una cita judicial literal de Pérez.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-045": [
+        {
+          "range": [
+            1713,
+            1720
+          ],
+          "time": "01:01:08",
+          "spans": [
+            {
+              "index": 1715,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 1716,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "index": 1717,
+              "start": 10,
+              "end": 31
+            },
+            {
+              "index": 1719,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "Villarejo identifica dos medios al reconstruir la denuncia. La información judicial permite contrastar el archivo de la pieza. No se establece responsabilidad de los directores.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.europapress.es/nacional/noticia-juez-archiva-investigacion-contra-moncloacom-confidencial-extorsion-caso-villarejo-20200130190656.html",
+            "label": "Europa Press · archivo pieza 19 30-01-2020"
+          }
+        },
+        {
+          "range": [
+            1741,
+            1748
+          ],
+          "time": "01:02:16",
+          "spans": [
+            {
+              "index": 1741,
+              "start": 4,
+              "end": 29
+            },
+            {
+              "index": 1746,
+              "start": 17,
+              "end": 28
+            },
+            {
+              "index": 1747,
+              "start": 4,
+              "end": 16
+            }
+          ],
+          "observation": "El invitado vuelve a mencionar juntos a los dos medios al hablar de la tramitación de la causa.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.europapress.es/nacional/noticia-juez-archiva-investigacion-contra-moncloacom-confidencial-extorsion-caso-villarejo-20200130190656.html",
+            "label": "Europa Press · archivo pieza 19 30-01-2020"
+          }
+        }
+      ],
+      "cv26-edge-046": [
+        {
+          "range": [
+            1713,
+            1720
+          ],
+          "time": "01:01:08",
+          "spans": [
+            {
+              "index": 1715,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 1716,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "index": 1717,
+              "start": 10,
+              "end": 31
+            },
+            {
+              "index": 1719,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "Villarejo identifica dos medios al reconstruir la denuncia. La información judicial permite contrastar el archivo de la pieza. No se establece responsabilidad de los directores.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.europapress.es/nacional/noticia-juez-archiva-investigacion-contra-moncloacom-confidencial-extorsion-caso-villarejo-20200130190656.html",
+            "label": "Europa Press · archivo pieza 19 30-01-2020"
+          }
+        },
+        {
+          "range": [
+            1741,
+            1748
+          ],
+          "time": "01:02:16",
+          "spans": [
+            {
+              "index": 1741,
+              "start": 4,
+              "end": 29
+            },
+            {
+              "index": 1746,
+              "start": 17,
+              "end": 28
+            },
+            {
+              "index": 1747,
+              "start": 4,
+              "end": 16
+            }
+          ],
+          "observation": "El invitado vuelve a mencionar juntos a los dos medios al hablar de la tramitación de la causa.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.europapress.es/nacional/noticia-juez-archiva-investigacion-contra-moncloacom-confidencial-extorsion-caso-villarejo-20200130190656.html",
+            "label": "Europa Press · archivo pieza 19 30-01-2020"
+          }
+        }
+      ],
+      "cv26-edge-047": [
+        {
+          "range": [
+            1730,
+            1741
+          ],
+          "time": "01:01:49",
+          "spans": [
+            {
+              "index": 1733,
+              "start": 16,
+              "end": 39
+            },
+            {
+              "index": 1734,
+              "start": 4,
+              "end": 28
+            },
+            {
+              "index": 1735,
+              "start": 17,
+              "end": 24
+            },
+            {
+              "index": 1736,
+              "start": 9,
+              "end": 17
+            },
+            {
+              "index": 1738,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "El propio entrevistado interpreta una referencia anónima como alusión a Ferreras. Es una atribución indirecta.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-127": [
+        {
+          "range": [
+            3462,
+            3471
+          ],
+          "time": "02:03:11",
+          "spans": [
+            {
+              "index": 3464,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3465,
+              "start": 21,
+              "end": 34
+            },
+            {
+              "index": 3466,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 3470,
+              "start": 13,
+              "end": 30
+            }
+          ],
+          "observation": "El invitado cuenta que tras salir de prisión pidió a las cámaras que dejaran de esperarlo ante su casa. El nombre del canal ocupa dos líneas.",
+          "support": "literal"
+        }
+      ],
+      "cv26-edge-126": [
+        {
+          "range": [
+            3700,
+            3710
+          ],
+          "time": "02:11:43",
+          "spans": [
+            {
+              "index": 3702,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 3705,
+              "start": 17,
+              "end": 34
+            },
+            {
+              "index": 3707,
+              "start": 0,
+              "end": 36
+            }
+          ],
+          "observation": "Relaciona una portada de El Mundo con su informe sobre las escuchas. La referencia documental concierne a la nota interna, no a la fecha exacta de la portada.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://elpais.com/diario/1995/06/25/espana/804031205_850215.html",
+            "label": "El País · nota interna 05-12-1994, crónica 25-06-1995"
+          }
+        },
+        {
+          "range": [
+            4051,
+            4057
+          ],
+          "time": "02:24:08",
+          "spans": [
+            {
+              "index": 4051,
+              "start": 27,
+              "end": 34
+            },
+            {
+              "index": 4052,
+              "start": 3,
+              "end": 16
+            },
+            {
+              "index": 4053,
+              "start": 0,
+              "end": 34
+            }
+          ],
+          "observation": "El invitado recuerda una petición de contacto con un periodista y la relaciona con otra portada sobre Francia.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-saunas": [
+        {
+          "range": [
+            964,
+            972
+          ],
+          "time": "00:33:58",
+          "spans": [
+            {
+              "index": 966,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "index": 968,
+              "start": 7,
+              "end": 31
+            },
+            {
+              "index": 969,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 970,
+              "start": 18,
+              "end": 28
+            },
+            {
+              "index": 971,
+              "start": 0,
+              "end": 10
+            }
+          ],
+          "observation": "El invitado atribuye al suegro la condición de fuente. La mención de micrófonos se formula como pregunta. Esos dos elementos deben distinguirse.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.newtral.es/saunas-suegro-sanchez/20250715/",
+            "label": "Newtral · contraste de autos y contexto, 15-07-2025"
+          }
+        },
+        {
+          "range": [
+            1108,
+            1117
+          ],
+          "time": "00:39:15",
+          "spans": [
+            {
+              "index": 1108,
+              "start": 13,
+              "end": 36
+            },
+            {
+              "index": 1110,
+              "start": 16,
+              "end": 31
+            },
+            {
+              "index": 1114,
+              "start": 22,
+              "end": 39
+            },
+            {
+              "index": 1116,
+              "start": 9,
+              "end": 30
+            }
+          ],
+          "observation": "El entrevistado explica el funcionamiento que atribuye a unos equipos de grabación. No muestra en este pasaje las grabaciones.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-053": [
+        {
+          "range": [
+            978,
+            986
+          ],
+          "time": "00:34:23",
+          "spans": [
+            {
+              "index": 979,
+              "start": 13,
+              "end": 23
+            },
+            {
+              "index": 980,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 981,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 984,
+              "start": 0,
+              "end": 34
+            },
+            {
+              "index": 985,
+              "start": 5,
+              "end": 24
+            }
+          ],
+          "observation": "Villarejo identifica al coautor y dice que el libro reproduce la nota. La ficha bibliográfica acredita la obra, sin validar su contenido.",
+          "support": "literal",
+          "documentEvidence": {
+            "url": "https://www.casadellibro.com/libro-las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/9798275864502/17893728",
+            "label": "Casa del Libro · ficha bibliográfica"
+          }
+        },
+        {
+          "range": [
+            1206,
+            1209
+          ],
+          "time": "00:42:40",
+          "spans": [
+            {
+              "index": 1206,
+              "start": 13,
+              "end": 40
+            },
+            {
+              "index": 1207,
+              "start": 4,
+              "end": 22
+            }
+          ],
+          "observation": "El invitado se atribuye la elaboración del informe y lo fecha en 2014.",
+          "support": "literal"
+        }
+      ],
+      "cv26-edge-054": [
+        {
+          "range": [
+            978,
+            986
+          ],
+          "time": "00:34:23",
+          "spans": [
+            {
+              "index": 979,
+              "start": 13,
+              "end": 23
+            },
+            {
+              "index": 980,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 981,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 984,
+              "start": 0,
+              "end": 34
+            },
+            {
+              "index": 985,
+              "start": 5,
+              "end": 24
+            }
+          ],
+          "observation": "Villarejo identifica al coautor y dice que el libro reproduce la nota. La ficha bibliográfica acredita la obra, sin validar su contenido.",
+          "support": "literal",
+          "documentEvidence": {
+            "url": "https://www.casadellibro.com/libro-las-saunas-la-filmoteca-secreta-en-poder-de-pedro-sanchez/9798275864502/17893728",
+            "label": "Casa del Libro · ficha bibliográfica"
+          }
+        }
+      ],
+      "cv26-franco": [
+        {
+          "range": [
+            995,
+            996
+          ],
+          "time": "00:34:56",
+          "spans": [
+            {
+              "index": 995,
+              "start": 9,
+              "end": 31
+            }
+          ],
+          "observation": "Villarejo utiliza la muerte de Franco como referencia temporal al hablar de cambios sociales.",
+          "support": "literal"
+        }
+      ],
+      "cv26-primarias": [
+        {
+          "range": [
+            1318,
+            1329
+          ],
+          "time": "00:46:48",
+          "spans": [
+            {
+              "index": 1320,
+              "start": 13,
+              "end": 33
+            },
+            {
+              "index": 1321,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1323,
+              "start": 3,
+              "end": 20
+            },
+            {
+              "index": 1326,
+              "start": 10,
+              "end": 19
+            },
+            {
+              "index": 1327,
+              "start": 32,
+              "end": 38
+            },
+            {
+              "index": 1328,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El diálogo pasa de grabaciones a una pregunta sobre dinero. La respuesta relaciona ambos temas con las primarias, sin mostrar un movimiento bancario que los conecte.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://elpais.com/politica/2017/03/28/actualidad/1490686282_840601.html",
+            "label": "El País · 28-03-2017"
+          }
+        }
+      ],
+      "cv26-edge-055": [
+        {
+          "range": [
+            1318,
+            1329
+          ],
+          "time": "00:46:48",
+          "spans": [
+            {
+              "index": 1320,
+              "start": 13,
+              "end": 33
+            },
+            {
+              "index": 1321,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1323,
+              "start": 3,
+              "end": 20
+            },
+            {
+              "index": 1326,
+              "start": 10,
+              "end": 19
+            },
+            {
+              "index": 1327,
+              "start": 32,
+              "end": 38
+            },
+            {
+              "index": 1328,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El diálogo pasa de grabaciones a una pregunta sobre dinero. La respuesta relaciona ambos temas con las primarias, sin mostrar un movimiento bancario que los conecte.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://elpais.com/politica/2017/03/28/actualidad/1490686282_840601.html",
+            "label": "El País · 28-03-2017"
+          }
+        }
+      ],
+      "cv26-edge-056": [
+        {
+          "range": [
+            1306,
+            1317
+          ],
+          "time": "00:46:22",
+          "spans": [
+            {
+              "index": 1308,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 1313,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1314,
+              "start": 0,
+              "end": 35
+            }
+          ],
+          "observation": "Identifica al político y presenta su interpretación como una convicción atribuida a sus fuentes. La hipótesis de financiación se desarrolla después.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1322,
+            1338
+          ],
+          "time": "00:46:56",
+          "spans": [
+            {
+              "index": 1323,
+              "start": 3,
+              "end": 20
+            },
+            {
+              "index": 1326,
+              "start": 10,
+              "end": 19
+            },
+            {
+              "index": 1330,
+              "start": 9,
+              "end": 16
+            },
+            {
+              "index": 1334,
+              "start": 21,
+              "end": 33
+            },
+            {
+              "index": 1336,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "Describe un supuesto sistema de aportaciones. La comparecencia sobre Bancal de Rosas sirve para contrastar la financiación, sin dar por acreditada la acusación.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/fichasenador/intervencionessenador/index.html?id1=10089&lang=va_ES&legis=12&tipo=715",
+            "label": "Senado · sesión 18"
+          }
+        }
+      ],
+      "cv26-edge-057": [
+        {
+          "range": [
+            1326,
+            1329
+          ],
+          "time": "00:47:05",
+          "spans": [
+            {
+              "index": 1326,
+              "start": 10,
+              "end": 19
+            },
+            {
+              "index": 1327,
+              "start": 32,
+              "end": 38
+            },
+            {
+              "index": 1328,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "Se nombra el proceso de primarias y la plataforma de financiación. La documentación lo sitúa en el PSOE.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://elpais.com/politica/2017/03/28/actualidad/1490686282_840601.html",
+            "label": "El País · 28-03-2017"
+          }
+        },
+        {
+          "range": [
+            1337,
+            1342
+          ],
+          "time": "00:47:38",
+          "spans": [
+            {
+              "index": 1337,
+              "start": 20,
+              "end": 36
+            },
+            {
+              "index": 1338,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 1338,
+              "start": 12,
+              "end": 31
+            }
+          ],
+          "observation": "El invitado pone una objeción sobre los gastos en boca de otra facción del PSOE.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-058": [
+        {
+          "range": [
+            1351,
+            1357
+          ],
+          "time": "00:48:10",
+          "spans": [
+            {
+              "index": 1352,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 1353,
+              "start": 20,
+              "end": 35
+            },
+            {
+              "index": 1354,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 1355,
+              "start": 22,
+              "end": 39
+            }
+          ],
+          "observation": "Afirma que mantenía una buena relación con Rubalcaba. Esa afirmación no documenta una entrega de informes.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            1372,
+            1380
+          ],
+          "time": "00:48:53",
+          "spans": [
+            {
+              "index": 1373,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 1375,
+              "start": 8,
+              "end": 33
+            },
+            {
+              "index": 1377,
+              "start": 9,
+              "end": 19
+            },
+            {
+              "index": 1378,
+              "start": 12,
+              "end": 27
+            }
+          ],
+          "observation": "Al referirse a peticiones de información habla del entorno del político y evita concretar el contenido.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-059": [
+        {
+          "range": [
+            1306,
+            1313
+          ],
+          "time": "00:46:22",
+          "spans": [
+            {
+              "index": 1308,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 1310,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 1311,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "Este es el primer término de la comparación editorial. Se recoge un juicio del entrevistado sobre Sánchez.",
+          "support": "contexto"
+        },
+        {
+          "range": [
+            1355,
+            1365
+          ],
+          "time": "00:48:18",
+          "spans": [
+            {
+              "index": 1355,
+              "start": 30,
+              "end": 39
+            },
+            {
+              "index": 1356,
+              "start": 18,
+              "end": 30
+            },
+            {
+              "index": 1359,
+              "start": 11,
+              "end": 27
+            },
+            {
+              "index": 1363,
+              "start": 14,
+              "end": 29
+            }
+          ],
+          "observation": "La valoración de Rubalcaba aporta el segundo término de la comparación. Contrastar ambos juicios no implica una actuación conjunta.",
+          "support": "contexto"
+        }
+      ],
+      "cv26-confidencial": [
+        {
+          "range": [
+            1746,
+            1748
+          ],
+          "time": "01:02:28",
+          "spans": [
+            {
+              "index": 1746,
+              "start": 17,
+              "end": 28
+            },
+            {
+              "index": 1747,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "El nombre del segundo medio se lee en la continuación de la frase que enumera los dos.",
+          "support": "literal",
+          "documentEvidence": {
+            "url": "https://www.europapress.es/nacional/noticia-juez-archiva-investigacion-contra-moncloacom-confidencial-extorsion-caso-villarejo-20200130190656.html",
+            "label": "Europa Press · archivo pieza 19 30-01-2020"
+          }
+        }
+      ],
+      "cv26-sabiniano-gomez": [
+        {
+          "range": [
+            964,
+            970
+          ],
+          "time": "00:33:58",
+          "spans": [
+            {
+              "index": 966,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "index": 968,
+              "start": 7,
+              "end": 16
+            },
+            {
+              "index": 969,
+              "start": 0,
+              "end": 19
+            }
+          ],
+          "observation": "La entrevista usa el parentesco. La crónica identifica a Sabiniano Gómez como suegro del presidente. Su supuesto papel de fuente procede del testimonio.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.newtral.es/saunas-suegro-sanchez/20250715/",
+            "label": "Newtral · identificación familiar y contexto judicial"
+          }
+        }
+      ],
+      "cv26-edge-050": [
+        {
+          "range": [
+            964,
+            970
+          ],
+          "time": "00:33:58",
+          "spans": [
+            {
+              "index": 966,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "index": 968,
+              "start": 7,
+              "end": 16
+            },
+            {
+              "index": 969,
+              "start": 0,
+              "end": 19
+            }
+          ],
+          "observation": "La entrevista usa el parentesco. La crónica identifica a Sabiniano Gómez como suegro del presidente. Su supuesto papel de fuente procede del testimonio.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.newtral.es/saunas-suegro-sanchez/20250715/",
+            "label": "Newtral · identificación familiar y contexto judicial"
+          }
+        }
+      ],
+      "cv26-begona-gomez": [
+        {
+          "range": [
+            1183,
+            1184
+          ],
+          "time": "00:41:59",
+          "spans": [
+            {
+              "index": 1183,
+              "start": 0,
+              "end": 38
+            }
+          ],
+          "observation": "Se nombra a Begoña y se menciona a su padre. La documentación completa los apellidos y el nombre del padre. La gestión de cuentas es una afirmación del invitado.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.newtral.es/saunas-suegro-sanchez/20250715/",
+            "label": "Newtral · identificación familiar y contexto judicial"
+          }
+        }
+      ],
+      "cv26-edge-051": [
+        {
+          "range": [
+            1183,
+            1184
+          ],
+          "time": "00:41:59",
+          "spans": [
+            {
+              "index": 1183,
+              "start": 0,
+              "end": 38
+            }
+          ],
+          "observation": "Se nombra a Begoña y se menciona a su padre. La documentación completa los apellidos y el nombre del padre. La gestión de cuentas es una afirmación del invitado.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.newtral.es/saunas-suegro-sanchez/20250715/",
+            "label": "Newtral · identificación familiar y contexto judicial"
+          }
+        }
+      ],
+      "cv26-edge-052": [
+        {
+          "range": [
+            1052,
+            1056
+          ],
+          "time": "00:37:05",
+          "spans": [
+            {
+              "index": 1052,
+              "start": 20,
+              "end": 27
+            },
+            {
+              "index": 1053,
+              "start": 6,
+              "end": 33
+            }
+          ],
+          "observation": "La expresión identifica el parentesco. La referencia complementaria precisa los nombres de Begoña Gómez y Pedro Sánchez.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.newtral.es/saunas-suegro-sanchez/20250715/",
+            "label": "Newtral · identificación familiar y contexto judicial"
+          }
+        }
+      ],
+      "cv26-edge-135": [
+        {
+          "range": [
+            1224,
+            1228
+          ],
+          "time": "00:43:19",
+          "spans": [
+            {
+              "index": 1224,
+              "start": 28,
+              "end": 33
+            },
+            {
+              "index": 1225,
+              "start": 0,
+              "end": 39
+            }
+          ],
+          "observation": "Villarejo nombra al político y al partido. La elección como secretario general está documentada aparte.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20170521/directo-elecciones-primarias-del-psoe/1549221.shtml",
+            "label": "RTVE · elección de Pedro Sánchez en las primarias"
+          }
+        }
+      ],
+      "cv26-edge-060": [
+        {
+          "range": [
+            1242,
+            1252
+          ],
+          "time": "00:43:57",
+          "spans": [
+            {
+              "index": 1243,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1250,
+              "start": 14,
+              "end": 36
+            },
+            {
+              "index": 1251,
+              "start": 0,
+              "end": 30
+            }
+          ],
+          "observation": "Villarejo vincula la operación con la investigación de las cuentas de Bárcenas. Su valoración sobre las autorizaciones es parte del testimonio.",
+          "support": "literal",
+          "documentEvidence": {
+            "url": "https://www.congreso.es/backoffice_doc/prensa/notas_prensa/87915_1643879930633.pdf",
+            "label": "Congreso de los Diputados · informe y documentación de comisión sobre Kitchen"
+          }
+        },
+        {
+          "range": [
+            3531,
+            3540
+          ],
+          "time": "02:05:36",
+          "spans": [
+            {
+              "index": 3532,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3535,
+              "start": 3,
+              "end": 20
+            },
+            {
+              "index": 3536,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 3539,
+              "start": 17,
+              "end": 32
+            }
+          ],
+          "observation": "El invitado expone su hipótesis sobre el origen de la denominación y el papel de Bárcenas. No la presenta aquí con pruebas.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-061": [
+        {
+          "range": [
+            3497,
+            3506
+          ],
+          "time": "02:04:19",
+          "spans": [
+            {
+              "index": 3498,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 3499,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 3504,
+              "start": 8,
+              "end": 27
+            }
+          ],
+          "observation": "El presentador pregunta por Rajoy y la respuesta relaciona su actuación con la búsqueda de dinero. La atribución es del invitado.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            3517,
+            3529
+          ],
+          "time": "02:05:01",
+          "spans": [
+            {
+              "index": 3518,
+              "start": 21,
+              "end": 26
+            },
+            {
+              "index": 3520,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 3522,
+              "start": 0,
+              "end": 28
+            },
+            {
+              "index": 3527,
+              "start": 0,
+              "end": 23
+            }
+          ],
+          "observation": "El entrevistado atribuye a Rajoy una intención. Él mismo precisa que no oyó las supuestas grabaciones.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-062": [
+        {
+          "range": [
+            3588,
+            3598
+          ],
+          "time": "02:07:46",
+          "spans": [
+            {
+              "index": 3588,
+              "start": 16,
+              "end": 35
+            },
+            {
+              "index": 3591,
+              "start": 4,
+              "end": 20
+            },
+            {
+              "index": 3596,
+              "start": 24,
+              "end": 38
+            }
+          ],
+          "observation": "Villarejo reconstruye palabras de Cospedal. El documento enlazado permite contrastar su situación procesal sin convertir ese relato en un encargo acreditado.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://efe.com/espana/2026-11-23/dolores-cospedal-imputada-caso-kitchen-audios-villarejo/",
+            "label": "EFE · rechazo de nueva imputación 23-11-2026"
+          }
+        }
+      ],
+      "cv26-fernandez-diaz": [
+        {
+          "range": [
+            1242,
+            1252
+          ],
+          "time": "00:43:57",
+          "spans": [
+            {
+              "index": 1243,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1251,
+              "start": 22,
+              "end": 30
+            }
+          ],
+          "observation": "Se identifican el procedimiento y Bárcenas. El nombre del ministro y su vínculo institucional con la operación proceden del informe parlamentario recogido por RTVE. No se le nombra aquí.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20220204/congreso-ratifica-rajoy-conocia-espionaje-operacion-kitchen-barcenas-pp/2280700.shtml",
+            "label": "RTVE · conclusiones de la comisión parlamentaria sobre Kitchen"
+          }
+        }
+      ],
+      "cv26-edge-063": [
+        {
+          "range": [
+            1242,
+            1252
+          ],
+          "time": "00:43:57",
+          "spans": [
+            {
+              "index": 1243,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1251,
+              "start": 22,
+              "end": 30
+            }
+          ],
+          "observation": "Se identifican el procedimiento y Bárcenas. El nombre del ministro y su vínculo institucional con la operación proceden del informe parlamentario recogido por RTVE. No se le nombra aquí.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20220204/congreso-ratifica-rajoy-conocia-espionaje-operacion-kitchen-barcenas-pp/2280700.shtml",
+            "label": "RTVE · conclusiones de la comisión parlamentaria sobre Kitchen"
+          }
+        }
+      ],
+      "cv26-francisco-martinez": [
+        {
+          "range": [
+            1213,
+            1221
+          ],
+          "time": "00:42:56",
+          "spans": [
+            {
+              "index": 1214,
+              "start": 31,
+              "end": 37
+            },
+            {
+              "index": 1216,
+              "start": 16,
+              "end": 36
+            },
+            {
+              "index": 1219,
+              "start": 0,
+              "end": 21
+            }
+          ],
+          "observation": "La transcripción da el cargo y el contenido de la conversación. La resolución comentada identifica al interlocutor como Francisco Martínez.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://elpais.com/espana/2024-07-17/la-audiencia-nacional-reprocha-la-deplorable-utilizacion-partidista-de-informacion-que-hizo-la-policia-de-rajoy.html",
+            "label": "El País · crónica de la resolución de junio de 2024"
+          }
+        }
+      ],
+      "cv26-edge-064": [
+        {
+          "range": [
+            1216,
+            1223
+          ],
+          "time": "00:43:03",
+          "spans": [
+            {
+              "index": 1216,
+              "start": 16,
+              "end": 36
+            },
+            {
+              "index": 1219,
+              "start": 13,
+              "end": 21
+            },
+            {
+              "index": 1220,
+              "start": 6,
+              "end": 11
+            }
+          ],
+          "observation": "La conversación que se menciona aquí trata de otro asunto. Ayuda a identificar al secretario de Estado y no prueba una orden en Kitchen.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://elpais.com/espana/2024-07-17/la-audiencia-nacional-reprocha-la-deplorable-utilizacion-partidista-de-informacion-que-hizo-la-policia-de-rajoy.html",
+            "label": "El País · crónica del auto de 28 de junio"
+          }
+        },
+        {
+          "range": [
+            1242,
+            1252
+          ],
+          "time": "00:43:57",
+          "spans": [
+            {
+              "index": 1243,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1251,
+              "start": 22,
+              "end": 30
+            }
+          ],
+          "observation": "El papel de Francisco Martínez en la investigación de Kitchen procede del contexto parlamentario. En este pasaje solo se nombran la operación y la persona investigada.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20220204/congreso-ratifica-rajoy-conocia-espionaje-operacion-kitchen-barcenas-pp/2280700.shtml",
+            "label": "RTVE · conclusiones de la comisión parlamentaria sobre Kitchen"
+          }
+        }
+      ],
+      "cv26-edge-065": [
+        {
+          "range": [
+            3531,
+            3540
+          ],
+          "time": "02:05:36",
+          "spans": [
+            {
+              "index": 3532,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3535,
+              "start": 12,
+              "end": 20
+            },
+            {
+              "index": 3539,
+              "start": 5,
+              "end": 32
+            }
+          ],
+          "observation": "Villarejo vincula la operación con una supuesta presión sobre el PP. Esa interpretación pertenece al entrevistado.",
+          "support": "literal"
+        }
+      ],
+      "cv26-edge-066": [
+        {
+          "range": [
+            3535,
+            3540
+          ],
+          "time": "02:05:46",
+          "spans": [
+            {
+              "index": 3535,
+              "start": 12,
+              "end": 20
+            },
+            {
+              "index": 3539,
+              "start": 17,
+              "end": 32
+            }
+          ],
+          "observation": "Aparecen juntos Bárcenas y el partido. El cargo de extesorero se identifica en la referencia parlamentaria.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20220204/congreso-ratifica-rajoy-conocia-espionaje-operacion-kitchen-barcenas-pp/2280700.shtml",
+            "label": "RTVE · conclusiones de la comisión parlamentaria sobre Kitchen"
+          }
+        }
+      ],
+      "cv26-edge-067": [
+        {
+          "range": [
+            3588,
+            3593
+          ],
+          "time": "02:07:46",
+          "spans": [
+            {
+              "index": 3588,
+              "start": 27,
+              "end": 35
+            },
+            {
+              "index": 3591,
+              "start": 4,
+              "end": 20
+            }
+          ],
+          "observation": "El invitado atribuye a Cospedal unas palabras sobre Mariano. La composición del comité del PP acredita la relación orgánica, sin confirmar esa conversación.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20120218/listado-del-comite-ejecutivo-nacional-del-pp/499157.shtml",
+            "label": "RTVE · comité ejecutivo del PP de 2012"
+          }
+        }
+      ],
+      "cv26-castor": [
+        {
+          "range": [
+            1436,
+            1441
+          ],
+          "time": "00:51:21",
+          "spans": [
+            {
+              "index": 1437,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1437,
+              "start": 30,
+              "end": 40
+            },
+            {
+              "index": 1438,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 1439,
+              "start": 14,
+              "end": 33
+            }
+          ],
+          "observation": "El invitado vincula el proyecto a Florentino Pérez y habla del riesgo de inyección. La concesión documenta la sociedad titular. No prueba responsabilidad personal.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-9760",
+            "label": "BOE · RD 855/2008"
+          }
+        }
+      ],
+      "cv26-edge-068": [
+        {
+          "range": [
+            1436,
+            1441
+          ],
+          "time": "00:51:21",
+          "spans": [
+            {
+              "index": 1437,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1437,
+              "start": 30,
+              "end": 40
+            },
+            {
+              "index": 1438,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "index": 1439,
+              "start": 14,
+              "end": 33
+            }
+          ],
+          "observation": "El invitado vincula el proyecto a Florentino Pérez y habla del riesgo de inyección. La concesión documenta la sociedad titular. No prueba responsabilidad personal.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2008-9760",
+            "label": "BOE · RD 855/2008"
+          }
+        }
+      ],
+      "cv26-edge-069": [
+        {
+          "range": [
+            1437,
+            1448
+          ],
+          "time": "00:51:23",
+          "spans": [
+            {
+              "index": 1437,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1441,
+              "start": 4,
+              "end": 29
+            },
+            {
+              "index": 1443,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "index": 1444,
+              "start": 9,
+              "end": 14
+            }
+          ],
+          "observation": "La forma coloquial del nombre se interpreta como una alusión a José Blanco. La referencia biográfica no confirma la decisión que le imputa el invitado.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20110711/jose-blanco-voz-del-gobierno-zapatero/260676.shtml",
+            "label": "RTVE · perfil de José Blanco"
+          }
+        }
+      ],
+      "cv26-yak": [
+        {
+          "range": [
+            2493,
+            2506
+          ],
+          "time": "01:28:37",
+          "spans": [
+            {
+              "index": 2494,
+              "start": 4,
+              "end": 14
+            },
+            {
+              "index": 2496,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "index": 2500,
+              "start": 4,
+              "end": 12
+            },
+            {
+              "index": 2504,
+              "start": 0,
+              "end": 23
+            }
+          ],
+          "observation": "El entrevistado dice que recibió un encargo y compara costes. La referencia del accidente no acredita la diferencia económica que alega.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.boe.es/buscar/doc.php?id=CE-D-2016-481",
+            "label": "Consejo de Estado · dictamen 481/2016"
+          }
+        }
+      ],
+      "cv26-edge-094": [
+        {
+          "range": [
+            2485,
+            2497
+          ],
+          "time": "01:28:17",
+          "spans": [
+            {
+              "index": 2486,
+              "start": 12,
+              "end": 32
+            },
+            {
+              "index": 2489,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 2492,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "index": 2494,
+              "start": 4,
+              "end": 14
+            },
+            {
+              "index": 2496,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "Villarejo dice que recibió un encargo de una persona a la que describe como ministro de Justicia y cuyo nombre no recuerda. No identifica a Bono como autor del encargo.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=SEC200512210260.CODI.&_publicaciones_legislatura=VIII&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+            "label": "Senado · Comisión de Defensa 21-12-2005"
+          }
+        },
+        {
+          "range": [
+            2521,
+            2530
+          ],
+          "time": "01:29:32",
+          "spans": [
+            {
+              "index": 2521,
+              "start": 22,
+              "end": 34
+            },
+            {
+              "index": 2525,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 2526,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "La mención expresa de Bono se refiere al relato de un libro sobre las facturas. Su intervención sobre el Yak-42 consta también en el Senado.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=SEC200512210260.CODI.&_publicaciones_legislatura=VIII&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+            "label": "Senado · Comisión de Defensa 21-12-2005"
+          }
+        }
+      ],
+      "cv26-edge-095": [
+        {
+          "range": [
+            2495,
+            2505
+          ],
+          "time": "01:28:41",
+          "spans": [
+            {
+              "index": 2496,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "index": 2500,
+              "start": 4,
+              "end": 12
+            },
+            {
+              "index": 2503,
+              "start": 0,
+              "end": 22
+            }
+          ],
+          "observation": "La entrevista discute el coste del vuelo. El dictamen del Consejo de Estado aporta el contexto de la contratación por Defensa. Las cifras citadas son las del invitado.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.boe.es/buscar/doc.php?id=CE-D-2016-481",
+            "label": "Consejo de Estado · dictamen 481/2016"
+          }
+        }
+      ],
+      "cv26-jose-blanco": [
+        {
+          "range": [
+            1443,
+            1444
+          ],
+          "time": "00:51:39",
+          "spans": [
+            {
+              "index": 1443,
+              "start": 9,
+              "end": 23
+            }
+          ],
+          "observation": "La grafía del nombre en el subtítulo se interpreta por el apellido y el contexto político. No es una mención literal del nombre de pila.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20110711/jose-blanco-voz-del-gobierno-zapatero/260676.shtml",
+            "label": "RTVE · perfil de José Blanco"
+          }
+        }
+      ],
+      "cv26-jano": [
+        {
+          "range": [
+            2062,
+            2070
+          ],
+          "time": "01:12:46",
+          "spans": [
+            {
+              "index": 2062,
+              "start": 31,
+              "end": 38
+            },
+            {
+              "index": 2063,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 2067,
+              "start": 9,
+              "end": 35
+            }
+          ],
+          "observation": "El entrevistado nombra el archivo y describe su organización. La comparecencia en el Congreso es otra declaración del mismo testigo.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-14-CI-14.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+            "label": "Congreso · comparecencia Villarejo 27-05-2021"
+          }
+        },
+        {
+          "range": [
+            2097,
+            2108
+          ],
+          "time": "01:14:07",
+          "spans": [
+            {
+              "index": 2097,
+              "start": 5,
+              "end": 16
+            },
+            {
+              "index": 2100,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 2104,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 2105,
+              "start": 17,
+              "end": 27
+            },
+            {
+              "index": 2106,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "El invitado pasa del archivo a una supuesta subcarpeta. Menciona su nombre y sugiere su uso. No exhibe el fichero ni identifica a la Fiscalía Anticorrupción como destinataria.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-14-CI-18.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+            "label": "Congreso · comparecencia Villarejo 20-10-2021"
+          }
+        }
+      ],
+      "cv26-edge-130": [
+        {
+          "range": [
+            2062,
+            2070
+          ],
+          "time": "01:12:46",
+          "spans": [
+            {
+              "index": 2062,
+              "start": 31,
+              "end": 38
+            },
+            {
+              "index": 2063,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 2067,
+              "start": 9,
+              "end": 35
+            }
+          ],
+          "observation": "El entrevistado nombra el archivo y describe su organización. La comparecencia en el Congreso es otra declaración del mismo testigo.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-14-CI-14.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+            "label": "Congreso · comparecencia Villarejo 27-05-2021"
+          }
+        },
+        {
+          "range": [
+            2097,
+            2108
+          ],
+          "time": "01:14:07",
+          "spans": [
+            {
+              "index": 2097,
+              "start": 5,
+              "end": 16
+            },
+            {
+              "index": 2100,
+              "start": 30,
+              "end": 36
+            },
+            {
+              "index": 2104,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 2105,
+              "start": 17,
+              "end": 27
+            },
+            {
+              "index": 2106,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "observation": "El invitado pasa del archivo a una supuesta subcarpeta. Menciona su nombre y sugiere su uso. No exhibe el fichero ni identifica a la Fiscalía Anticorrupción como destinataria.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-14-CI-18.CODI.&_publicaciones_legislatura=XIV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+            "label": "Congreso · comparecencia Villarejo 20-10-2021"
+          }
+        }
+      ],
+      "cv26-edge-092": [
+        {
+          "range": [
+            2071,
+            2080
+          ],
+          "time": "01:13:14",
+          "spans": [
+            {
+              "index": 2071,
+              "start": 27,
+              "end": 39
+            },
+            {
+              "index": 2073,
+              "start": 16,
+              "end": 29
+            },
+            {
+              "index": 2074,
+              "start": 28,
+              "end": 39
+            },
+            {
+              "index": 2075,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Villarejo habla de una evolución de los servicios. El nombre CESID pertenece al contexto institucional. No dice aquí que ese centro creara el archivo.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.cni.es/sobre-el-cni/nuestra-historia",
+            "label": "CNI · historia institucional"
+          }
+        }
+      ],
+      "cv26-edge-093": [
+        {
+          "range": [
+            404,
+            414
+          ],
+          "time": "00:14:24",
+          "spans": [
+            {
+              "index": 405,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 409,
+              "start": 21,
+              "end": 28
+            },
+            {
+              "index": 410,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 412,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "index": 413,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "Villarejo cuestiona la valoración de unos audios por un fiscal. Aquí se identifica a Anticorrupción. El pasaje de «Control de Togas» no establece un vínculo con esa fiscalía.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            414,
+            421
+          ],
+          "time": "00:14:46",
+          "spans": [
+            {
+              "index": 414,
+              "start": 9,
+              "end": 26
+            },
+            {
+              "index": 415,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 417,
+              "start": 11,
+              "end": 31
+            },
+            {
+              "index": 418,
+              "start": 8,
+              "end": 30
+            }
+          ],
+          "observation": "El invitado reconstruye su objeción al fiscal en primera persona. Se documenta su crítica y no el contenido de un acta judicial.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-074": [
+        {
+          "range": [
+            2165,
+            2173
+          ],
+          "time": "01:16:35",
+          "spans": [
+            {
+              "index": 2165,
+              "start": 23,
+              "end": 34
+            },
+            {
+              "index": 2166,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 2167,
+              "start": 3,
+              "end": 6
+            },
+            {
+              "index": 2170,
+              "start": 4,
+              "end": 14
+            }
+          ],
+          "observation": "Villarejo menciona a ETA al narrar su intervención. La reivindicación del atentado está documentada aparte. Su recuerdo personal no sustituye al comunicado.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://dialnet.unirioja.es/descarga/articulo/10260762.pdf#page=7",
+            "label": "Pablo García Varela · reivindicación del atentado"
+          }
+        }
+      ],
+      "cv26-carrero-trama": [
+        {
+          "range": [
+            2176,
+            2180
+          ],
+          "time": "01:17:03",
+          "spans": [
+            {
+              "index": 2177,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 2178,
+              "start": 5,
+              "end": 11
+            },
+            {
+              "index": 2179,
+              "start": 0,
+              "end": 21
+            }
+          ],
+          "observation": "La pregunta identifica el atentado y la respuesta formula la hipótesis del invitado sobre la CIA. Su seguridad al contestar no demuestra esa atribución.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20231220/atentado-carrero-blanco-50-anos-magnicidio-sacudio-franquismo/2467276.shtml",
+            "label": "RTVE · atentado contra Carrero Blanco"
+          }
+        }
+      ],
+      "cv26-edge-070": [
+        {
+          "range": [
+            2176,
+            2180
+          ],
+          "time": "01:17:03",
+          "spans": [
+            {
+              "index": 2177,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 2178,
+              "start": 5,
+              "end": 11
+            },
+            {
+              "index": 2179,
+              "start": 0,
+              "end": 21
+            }
+          ],
+          "observation": "La pregunta identifica el atentado y la respuesta formula la hipótesis del invitado sobre la CIA. Su seguridad al contestar no demuestra esa atribución.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20231220/atentado-carrero-blanco-50-anos-magnicidio-sacudio-franquismo/2467276.shtml",
+            "label": "RTVE · atentado contra Carrero Blanco"
+          }
+        }
+      ],
+      "cv26-edge-077": [
+        {
+          "range": [
+            2182,
+            2184
+          ],
+          "time": "01:17:12",
+          "spans": [
+            {
+              "index": 2182,
+              "start": 0,
+              "end": 39
+            },
+            {
+              "index": 2183,
+              "start": 0,
+              "end": 19
+            }
+          ],
+          "observation": "Baños pregunta por la influencia de la CIA después de hablar de Carrero. El avance inicial yuxtapone esta pregunta y la del 11-M. Son pasajes distintos y no se atribuye el 11-M a la CIA.",
+          "support": "episodio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F01",
+            "url": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+            "contribution": "La ficha identifica a Pedro Baños como presentador y a José Manuel Villarejo como invitado. El tratamiento de comisario sitúa el turno de palabra."
+          }
+        }
+      ],
+      "cv26-edge-072": [
+        {
+          "range": [
+            2258,
+            2266
+          ],
+          "time": "01:19:56",
+          "spans": [
+            {
+              "index": 2258,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 2259,
+              "start": 12,
+              "end": 15
+            },
+            {
+              "index": 2261,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "index": 2263,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "index": 2264,
+              "start": 9,
+              "end": 20
+            },
+            {
+              "index": 2265,
+              "start": 15,
+              "end": 24
+            }
+          ],
+          "observation": "El viaje tiene respaldo diplomático. La lectura de la salida como una señal para el atentado pertenece a Villarejo.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://history.state.gov/historicaldocuments/frus1969-76ve15p2/d195",
+            "label": "FRUS · documento 195, informe diplomático 22-12-1973"
+          }
+        }
+      ],
+      "cv26-veintitres": [
+        {
+          "range": [
+            2324,
+            2330
+          ],
+          "time": "01:22:28",
+          "spans": [
+            {
+              "index": 2324,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 2325,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 2326,
+              "start": 12,
+              "end": 26
+            },
+            {
+              "index": 2329,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "La pregunta fija el asunto y el invitado lo introduce hablando de Saiz. La documentación sobre desclasificación se distingue de lo que él cree que falta.",
+          "support": "literal",
+          "documentEvidence": {
+            "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/240226-rueda-prensa-ministros.aspx",
+            "label": "Moncloa · Consejo de Ministros 24-02-2026"
+          }
+        },
+        {
+          "range": [
+            2408,
+            2418
+          ],
+          "time": "01:25:28",
+          "spans": [
+            {
+              "index": 2408,
+              "start": 6,
+              "end": 24
+            },
+            {
+              "index": 2409,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 2415,
+              "start": 29,
+              "end": 40
+            },
+            {
+              "index": 2416,
+              "start": 10,
+              "end": 33
+            }
+          ],
+          "observation": "Se describe un supuesto régimen de acceso. El pasaje no identifica expedientes concretos conservados por el CNI.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-082": [
+        {
+          "range": [
+            2324,
+            2330
+          ],
+          "time": "01:22:28",
+          "spans": [
+            {
+              "index": 2324,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 2325,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 2326,
+              "start": 12,
+              "end": 26
+            },
+            {
+              "index": 2329,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "La pregunta fija el asunto y el invitado lo introduce hablando de Saiz. La documentación sobre desclasificación se distingue de lo que él cree que falta.",
+          "support": "literal",
+          "documentEvidence": {
+            "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/240226-rueda-prensa-ministros.aspx",
+            "label": "Moncloa · Consejo de Ministros 24-02-2026"
+          }
+        }
+      ],
+      "cv26-edge-084": [
+        {
+          "range": [
+            2342,
+            2347
+          ],
+          "time": "01:23:05",
+          "spans": [
+            {
+              "index": 2342,
+              "start": 9,
+              "end": 21
+            },
+            {
+              "index": 2344,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "index": 2345,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "Villarejo atribuye a Saiz una declaración televisiva. El pasaje no acredita que Saiz destruyera documentos ni que diera la orden.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-calderon": [
+        {
+          "range": [
+            2351,
+            2356
+          ],
+          "time": "01:23:25",
+          "spans": [
+            {
+              "index": 2351,
+              "start": 14,
+              "end": 18
+            },
+            {
+              "index": 2352,
+              "start": 7,
+              "end": 33
+            },
+            {
+              "index": 2353,
+              "start": 22,
+              "end": 30
+            }
+          ],
+          "observation": "Villarejo menciona el apellido al retomar el 23-F. La identificación del general se apoya en su nombramiento como director del CESID.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1996-11892",
+            "label": "BOE · RD 1202/1996"
+          }
+        }
+      ],
+      "cv26-edge-083": [
+        {
+          "range": [
+            2351,
+            2356
+          ],
+          "time": "01:23:25",
+          "spans": [
+            {
+              "index": 2351,
+              "start": 14,
+              "end": 18
+            },
+            {
+              "index": 2352,
+              "start": 7,
+              "end": 33
+            },
+            {
+              "index": 2353,
+              "start": 22,
+              "end": 30
+            }
+          ],
+          "observation": "Villarejo menciona el apellido al retomar el 23-F. La identificación del general se apoya en su nombramiento como director del CESID.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1996-11892",
+            "label": "BOE · RD 1202/1996"
+          }
+        },
+        {
+          "range": [
+            2399,
+            2410
+          ],
+          "time": "01:25:06",
+          "spans": [
+            {
+              "index": 2400,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 2403,
+              "start": 0,
+              "end": 40
+            },
+            {
+              "index": 2408,
+              "start": 6,
+              "end": 24
+            },
+            {
+              "index": 2409,
+              "start": 0,
+              "end": 19
+            }
+          ],
+          "observation": "El entrevistado atribuye al general decisiones sobre personal y pasa a describir archivos. El nombramiento no prueba un expurgo documental.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1996-11892",
+            "label": "BOE · RD 1202/1996"
+          }
+        }
+      ],
+      "cv26-edge-085": [
+        {
+          "range": [
+            2328,
+            2335
+          ],
+          "time": "01:22:35",
+          "spans": [
+            {
+              "index": 2329,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 2331,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 2333,
+              "start": 17,
+              "end": 29
+            },
+            {
+              "index": 2334,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "Se menciona el CESID en una pregunta dentro del intercambio sobre el 23-F. La respuesta no establece que Saiz dirigiese el CESID en esa fecha.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.cni.es/sobre-el-cni/nuestra-historia",
+            "label": "CNI · historia institucional"
+          }
+        }
+      ],
+      "cv26-edge-086": [
+        {
+          "range": [
+            2408,
+            2418
+          ],
+          "time": "01:25:28",
+          "spans": [
+            {
+              "index": 2408,
+              "start": 6,
+              "end": 24
+            },
+            {
+              "index": 2409,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 2415,
+              "start": 29,
+              "end": 40
+            },
+            {
+              "index": 2416,
+              "start": 10,
+              "end": 33
+            }
+          ],
+          "observation": "Se describe un supuesto régimen de acceso. El pasaje no identifica expedientes concretos conservados por el CNI.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-087": [
+        {
+          "range": [
+            3781,
+            3788
+          ],
+          "time": "02:14:29",
+          "spans": [
+            {
+              "index": 3782,
+              "start": 12,
+              "end": 18
+            },
+            {
+              "index": 3783,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 3785,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3786,
+              "start": 28,
+              "end": 38
+            }
+          ],
+          "observation": "Villarejo opina sobre la percepción del papel del rey tras el golpe. La referencia histórica sitúa el episodio y no demuestra esa valoración.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.congreso.es/public_oficiales/L1/CONG/DS/PL/PL_146.PDF",
+            "label": "Congreso de los Diputados · Diario de Sesiones de 23/02/1981"
+          }
+        }
+      ],
+      "cv26-escuchas": [
+        {
+          "range": [
+            3689,
+            3700
+          ],
+          "time": "02:11:18",
+          "spans": [
+            {
+              "index": 3690,
+              "start": 18,
+              "end": 22
+            },
+            {
+              "index": 3691,
+              "start": 27,
+              "end": 35
+            },
+            {
+              "index": 3698,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 3699,
+              "start": 25,
+              "end": 33
+            }
+          ],
+          "observation": "El subtítulo altera el apellido. Se identifica a Emilio Alonso Manglano por la mención posterior y por el decreto de cese.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1995-16535",
+            "label": "BOE · cese 07-07-1995"
+          }
+        },
+        {
+          "range": [
+            3712,
+            3717
+          ],
+          "time": "02:12:08",
+          "spans": [
+            {
+              "index": 3713,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 3714,
+              "start": 15,
+              "end": 34
+            },
+            {
+              "index": 3715,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "Vincula las escuchas a una serie de ceses. La noticia sobre las dimisiones identifica al CESID y completa el contexto.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20090223/dimisiones-politicas-historia-democracia-espanola/235849.shtml",
+            "label": "RTVE · dimisiones 28-06-1995"
+          }
+        }
+      ],
+      "cv26-edge-088": [
+        {
+          "range": [
+            3689,
+            3700
+          ],
+          "time": "02:11:18",
+          "spans": [
+            {
+              "index": 3690,
+              "start": 18,
+              "end": 22
+            },
+            {
+              "index": 3691,
+              "start": 27,
+              "end": 35
+            },
+            {
+              "index": 3698,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 3699,
+              "start": 25,
+              "end": 33
+            }
+          ],
+          "observation": "El subtítulo altera el apellido. Se identifica a Emilio Alonso Manglano por la mención posterior y por el decreto de cese.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1995-16535",
+            "label": "BOE · cese 07-07-1995"
+          }
+        }
+      ],
+      "cv26-edge-089": [
+        {
+          "range": [
+            3704,
+            3710
+          ],
+          "time": "02:11:51",
+          "spans": [
+            {
+              "index": 3705,
+              "start": 6,
+              "end": 11
+            },
+            {
+              "index": 3705,
+              "start": 32,
+              "end": 34
+            },
+            {
+              "index": 3707,
+              "start": 0,
+              "end": 36
+            },
+            {
+              "index": 3708,
+              "start": 21,
+              "end": 28
+            }
+          ],
+          "observation": "El invitado atribuye a una portada de El Mundo la noticia de su informe. La referencia de prensa sobre la nota permite identificar el episodio de las escuchas del CESID.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://elpais.com/diario/1995/06/25/espana/804031205_850215.html",
+            "label": "El País · nota interna 05-12-1994, crónica 25-06-1995"
+          }
+        },
+        {
+          "range": [
+            3712,
+            3717
+          ],
+          "time": "02:12:08",
+          "spans": [
+            {
+              "index": 3713,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 3714,
+              "start": 15,
+              "end": 34
+            },
+            {
+              "index": 3715,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "Vincula las escuchas a una serie de ceses. La noticia sobre las dimisiones identifica al CESID y completa el contexto.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20090223/dimisiones-politicas-historia-democracia-espanola/235849.shtml",
+            "label": "RTVE · dimisiones 28-06-1995"
+          }
+        }
+      ],
+      "cv26-edge-091": [
+        {
+          "range": [
+            3704,
+            3710
+          ],
+          "time": "02:11:51",
+          "spans": [
+            {
+              "index": 3705,
+              "start": 6,
+              "end": 11
+            },
+            {
+              "index": 3705,
+              "start": 32,
+              "end": 34
+            },
+            {
+              "index": 3707,
+              "start": 0,
+              "end": 36
+            },
+            {
+              "index": 3708,
+              "start": 21,
+              "end": 28
+            }
+          ],
+          "observation": "El invitado atribuye a una portada de El Mundo la noticia de su informe. La referencia de prensa sobre la nota permite identificar el episodio de las escuchas del CESID.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://elpais.com/diario/1995/06/25/espana/804031205_850215.html",
+            "label": "El País · nota interna 05-12-1994, crónica 25-06-1995"
+          }
+        },
+        {
+          "range": [
+            3737,
+            3741
+          ],
+          "time": "02:13:02",
+          "spans": [
+            {
+              "index": 3739,
+              "start": 22,
+              "end": 35
+            },
+            {
+              "index": 3740,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "El propio Villarejo se atribuye la denuncia y explica qué le había sorprendido.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-090": [
+        {
+          "range": [
+            3726,
+            3737
+          ],
+          "time": "02:12:42",
+          "spans": [
+            {
+              "index": 3728,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 3730,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 3735,
+              "start": 0,
+              "end": 25
+            }
+          ],
+          "observation": "El entrevistado reinterpreta el motivo de las escuchas. El propósito de protección es su explicación personal.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1995-16535",
+            "label": "BOE · cese 07-07-1995"
+          }
+        }
+      ],
+      "cv26-edge-123": [
+        {
+          "range": [
+            3726,
+            3737
+          ],
+          "time": "02:12:42",
+          "spans": [
+            {
+              "index": 3728,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 3730,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 3735,
+              "start": 0,
+              "end": 25
+            }
+          ],
+          "observation": "El entrevistado reinterpreta el motivo de las escuchas. El propósito de protección es su explicación personal.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1995-16535",
+            "label": "BOE · cese 07-07-1995"
+          }
+        }
+      ],
+      "cv26-once-m": [
+        {
+          "range": [
+            2541,
+            2548
+          ],
+          "time": "01:30:11",
+          "spans": [
+            {
+              "index": 2541,
+              "start": 11,
+              "end": 14
+            },
+            {
+              "index": 2542,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 2543,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 2544,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 2545,
+              "start": 18,
+              "end": 26
+            }
+          ],
+          "observation": "Baños plantea una hipótesis y Villarejo la hace suya. El pasaje no acredita esa explicación de los atentados.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20080717/el-tribunal-supremo-ratifica-la-absolucion-del-el-egipcio-y-exculpa-a-cuatro-condenados/116470.shtml",
+            "label": "RTVE · resolución del Supremo 17-07-2008"
+          }
+        }
+      ],
+      "cv26-edge-080": [
+        {
+          "range": [
+            2541,
+            2548
+          ],
+          "time": "01:30:11",
+          "spans": [
+            {
+              "index": 2541,
+              "start": 11,
+              "end": 14
+            },
+            {
+              "index": 2542,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 2543,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 2544,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "index": 2545,
+              "start": 18,
+              "end": 26
+            }
+          ],
+          "observation": "Baños plantea una hipótesis y Villarejo la hace suya. El pasaje no acredita esa explicación de los atentados.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20080717/el-tribunal-supremo-ratifica-la-absolucion-del-el-egipcio-y-exculpa-a-cuatro-condenados/116470.shtml",
+            "label": "RTVE · resolución del Supremo 17-07-2008"
+          }
+        },
+        {
+          "range": [
+            2463,
+            2474
+          ],
+          "time": "01:27:24",
+          "spans": [
+            {
+              "index": 2464,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "index": 2468,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 2469,
+              "start": 8,
+              "end": 26
+            },
+            {
+              "index": 2472,
+              "start": 18,
+              "end": 28
+            }
+          ],
+          "observation": "El entrevistado atribuye el origen de su versión a conversaciones con terceros. Es un testimonio indirecto.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20080717/el-tribunal-supremo-ratifica-la-absolucion-del-el-egipcio-y-exculpa-a-cuatro-condenados/116470.shtml",
+            "label": "RTVE · resolución del Supremo 17-07-2008"
+          }
+        }
+      ],
+      "cv26-dgse": [
+        {
+          "range": [
+            2553,
+            2561
+          ],
+          "time": "01:30:39",
+          "spans": [
+            {
+              "index": 2554,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 2554,
+              "start": 18,
+              "end": 34
+            },
+            {
+              "index": 2555,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "Villarejo habla de un servicio francés sin dar sus siglas. DGSE es una identificación editorial tentativa. La ficha institucional solo describe sus funciones y no acredita participación en el 11-M.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.dgse.gouv.fr/fr/nous-connaitre/qui-sommes-nous",
+            "label": "DGSE · misión del servicio exterior francés"
+          }
+        }
+      ],
+      "cv26-edge-076": [
+        {
+          "range": [
+            2553,
+            2561
+          ],
+          "time": "01:30:39",
+          "spans": [
+            {
+              "index": 2554,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 2554,
+              "start": 18,
+              "end": 34
+            },
+            {
+              "index": 2555,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "observation": "Villarejo habla de un servicio francés sin dar sus siglas. DGSE es una identificación editorial tentativa. La ficha institucional solo describe sus funciones y no acredita participación en el 11-M.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.dgse.gouv.fr/fr/nous-connaitre/qui-sommes-nous",
+            "label": "DGSE · misión del servicio exterior francés"
+          }
+        }
+      ],
+      "cv26-edge-078": [
+        {
+          "range": [
+            2592,
+            2600
+          ],
+          "time": "01:31:58",
+          "spans": [
+            {
+              "index": 2593,
+              "start": 0,
+              "end": 29
+            },
+            {
+              "index": 2594,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 2595,
+              "start": 26,
+              "end": 29
+            },
+            {
+              "index": 2596,
+              "start": 3,
+              "end": 16
+            }
+          ],
+          "observation": "Villarejo atribuye una entrega a la unidad y añade «en teoría». El testimonio no permite tratar la acusación como un hecho probado.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20080717/el-tribunal-supremo-ratifica-la-absolucion-del-el-egipcio-y-exculpa-a-cuatro-condenados/116470.shtml",
+            "label": "RTVE · resolución del Supremo 17-07-2008"
+          }
+        }
+      ],
+      "cv26-bush": [
+        {
+          "range": [
+            2571,
+            2585
+          ],
+          "time": "01:31:14",
+          "spans": [
+            {
+              "index": 2571,
+              "start": 14,
+              "end": 28
+            },
+            {
+              "index": 2572,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 2574,
+              "start": 13,
+              "end": 18
+            },
+            {
+              "index": 2575,
+              "start": 12,
+              "end": 16
+            },
+            {
+              "index": 2583,
+              "start": 10,
+              "end": 22
+            }
+          ],
+          "observation": "El invitado comenta el acercamiento entre Aznar y Bush y discute su relación con el atentado. La referencia diplomática sitúa el episodio de Perejil.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://elpais.com/elpais/2002/07/20/actualidad/1027153017_850215.html",
+            "label": "El País · acuerdo Perejil 20-07-2002"
+          }
+        }
+      ],
+      "cv26-edge-079": [
+        {
+          "range": [
+            2571,
+            2585
+          ],
+          "time": "01:31:14",
+          "spans": [
+            {
+              "index": 2571,
+              "start": 14,
+              "end": 28
+            },
+            {
+              "index": 2572,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 2574,
+              "start": 13,
+              "end": 18
+            },
+            {
+              "index": 2575,
+              "start": 12,
+              "end": 16
+            },
+            {
+              "index": 2583,
+              "start": 10,
+              "end": 22
+            }
+          ],
+          "observation": "El invitado comenta el acercamiento entre Aznar y Bush y discute su relación con el atentado. La referencia diplomática sitúa el episodio de Perejil.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://elpais.com/elpais/2002/07/20/actualidad/1027153017_850215.html",
+            "label": "El País · acuerdo Perejil 20-07-2002"
+          }
+        }
+      ],
+      "cv26-pegasus": [
+        {
+          "range": [
+            2696,
+            2704
+          ],
+          "time": "01:35:39",
+          "spans": [
+            {
+              "index": 2697,
+              "start": 4,
+              "end": 30
+            },
+            {
+              "index": 2698,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "index": 2700,
+              "start": 25,
+              "end": 32
+            },
+            {
+              "index": 2701,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2701,
+              "start": 22,
+              "end": 29
+            }
+          ],
+          "observation": "Baños pregunta por Marruecos y menciona la información de Ignacio Cembrero. La pregunta no establece quién llevó a cabo el espionaje.",
+          "support": "episodio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F01",
+            "url": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+            "contribution": "La ficha identifica a Pedro Baños como presentador y a José Manuel Villarejo como invitado. El tratamiento de comisario sitúa el turno de palabra."
+          }
+        }
+      ],
+      "cv26-edge-096": [
+        {
+          "range": [
+            2696,
+            2704
+          ],
+          "time": "01:35:39",
+          "spans": [
+            {
+              "index": 2697,
+              "start": 4,
+              "end": 30
+            },
+            {
+              "index": 2698,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "index": 2700,
+              "start": 25,
+              "end": 32
+            },
+            {
+              "index": 2701,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2701,
+              "start": 22,
+              "end": 29
+            }
+          ],
+          "observation": "Baños pregunta por Marruecos y menciona la información de Ignacio Cembrero. La pregunta no establece quién llevó a cabo el espionaje.",
+          "support": "episodio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F01",
+            "url": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+            "contribution": "La ficha identifica a Pedro Baños como presentador y a José Manuel Villarejo como invitado. El tratamiento de comisario sitúa el turno de palabra."
+          }
+        }
+      ],
+      "cv26-edge-133": [
+        {
+          "range": [
+            2696,
+            2704
+          ],
+          "time": "01:35:39",
+          "spans": [
+            {
+              "index": 2697,
+              "start": 4,
+              "end": 30
+            },
+            {
+              "index": 2698,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "index": 2700,
+              "start": 25,
+              "end": 32
+            },
+            {
+              "index": 2701,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 2701,
+              "start": 22,
+              "end": 29
+            }
+          ],
+          "observation": "Baños pregunta por Marruecos y menciona la información de Ignacio Cembrero. La pregunta no establece quién llevó a cabo el espionaje.",
+          "support": "episodio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F01",
+            "url": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+            "contribution": "La ficha identifica a Pedro Baños como presentador y a José Manuel Villarejo como invitado. El tratamiento de comisario sitúa el turno de palabra."
+          }
+        }
+      ],
+      "cv26-edge-097": [
+        {
+          "range": [
+            2935,
+            2940
+          ],
+          "time": "01:44:04",
+          "spans": [
+            {
+              "index": 2935,
+              "start": 27,
+              "end": 34
+            },
+            {
+              "index": 2936,
+              "start": 4,
+              "end": 31
+            },
+            {
+              "index": 2937,
+              "start": 6,
+              "end": 30
+            }
+          ],
+          "observation": "Villarejo critica al responsable de seguridad sin nombrarlo. El análisis técnico del CCN y su adscripción al CNI constan en la documentación. No acredita responsabilidad de ese centro.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20230710/audiencia-nacional-archiva-investigacion-pegasus-falta-cooperacion-israel/2451680.shtml",
+            "label": "RTVE · análisis de los teléfonos por el CCN y el CNI"
+          }
+        }
+      ],
+      "cv26-edge-098": [
+        {
+          "range": [
+            2932,
+            2940
+          ],
+          "time": "01:44:01",
+          "spans": [
+            {
+              "index": 2932,
+              "start": 21,
+              "end": 28
+            },
+            {
+              "index": 2937,
+              "start": 6,
+              "end": 30
+            },
+            {
+              "index": 2938,
+              "start": 14,
+              "end": 25
+            }
+          ],
+          "observation": "El pronombre no basta para identificar al afectado. La identificación de Sánchez se apoya en el tema anterior y en la noticia sobre el análisis de su móvil.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20260122/juez-archiva-caso-pegasus-falta-colaboracion-israel/16905344.shtml",
+            "label": "RTVE · segundo archivo 22-01-2026"
+          }
+        },
+        {
+          "range": [
+            2949,
+            2957
+          ],
+          "time": "01:44:36",
+          "spans": [
+            {
+              "index": 2950,
+              "start": 18,
+              "end": 34
+            },
+            {
+              "index": 2951,
+              "start": 10,
+              "end": 19
+            },
+            {
+              "index": 2953,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 2954,
+              "start": 17,
+              "end": 33
+            }
+          ],
+          "observation": "El invitado propone un mecanismo para la intrusión. La investigación de los dispositivos no acredita el mecanismo concreto que describe ni la autoría.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20260122/juez-archiva-caso-pegasus-falta-colaboracion-israel/16905344.shtml",
+            "label": "RTVE · segundo archivo 22-01-2026"
+          }
+        }
+      ],
+      "cv26-edge-132": [
+        {
+          "range": [
+            2932,
+            2940
+          ],
+          "time": "01:44:01",
+          "spans": [
+            {
+              "index": 2932,
+              "start": 21,
+              "end": 28
+            },
+            {
+              "index": 2935,
+              "start": 27,
+              "end": 34
+            },
+            {
+              "index": 2936,
+              "start": 4,
+              "end": 31
+            },
+            {
+              "index": 2937,
+              "start": 6,
+              "end": 30
+            }
+          ],
+          "observation": "El interlocutor retoma el tema y Villarejo formula una valoración sobre la seguridad.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            2950,
+            2957
+          ],
+          "time": "01:44:38",
+          "spans": [
+            {
+              "index": 2951,
+              "start": 0,
+              "end": 19
+            },
+            {
+              "index": 2953,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 2956,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "observation": "El entrevistado conjetura acerca de cómo se produjo la intrusión. No presenta una pericia del dispositivo.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-100": [
+        {
+          "range": [
+            2959,
+            2962
+          ],
+          "time": "01:45:03",
+          "spans": [
+            {
+              "index": 2959,
+              "start": 18,
+              "end": 26
+            },
+            {
+              "index": 2960,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El invitado pasa a Marlaska en el mismo intercambio. La fuente judicial identifica al ministro entre los afectados por Pegasus. La valoración personal del invitado carece de respaldo aquí.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20260122/juez-archiva-caso-pegasus-falta-colaboracion-israel/16905344.shtml",
+            "label": "RTVE · segundo archivo 22-01-2026"
+          }
+        }
+      ],
+      "cv26-edge-099": [
+        {
+          "range": [
+            2965,
+            2967
+          ],
+          "time": "01:45:14",
+          "spans": [
+            {
+              "index": 2965,
+              "start": 2,
+              "end": 8
+            },
+            {
+              "index": 2965,
+              "start": 9,
+              "end": 16
+            }
+          ],
+          "observation": "El «también» incorpora a Robles a la conversación. La referencia sobre los dispositivos identifica a la ministra. El pasaje no documenta el contenido de su teléfono.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20260122/juez-archiva-caso-pegasus-falta-colaboracion-israel/16905344.shtml",
+            "label": "RTVE · segundo archivo 22-01-2026"
+          }
+        }
+      ],
+      "cv26-marlaska": [
+        {
+          "range": [
+            2959,
+            2960
+          ],
+          "time": "01:45:03",
+          "spans": [
+            {
+              "index": 2959,
+              "start": 18,
+              "end": 26
+            }
+          ],
+          "observation": "Se dice el segundo apellido. La información sobre Pegasus identifica al ministro Fernando Grande-Marlaska.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20260122/juez-archiva-caso-pegasus-falta-colaboracion-israel/16905344.shtml",
+            "label": "RTVE · segundo archivo 22-01-2026"
+          }
+        }
+      ],
+      "cv26-edge-110": [
+        {
+          "range": [
+            2728,
+            2734
+          ],
+          "time": "01:36:47",
+          "spans": [
+            {
+              "index": 2729,
+              "start": 31,
+              "end": 40
+            },
+            {
+              "index": 2730,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 2731,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "index": 2733,
+              "start": 2,
+              "end": 24
+            }
+          ],
+          "observation": "Villarejo recuerda una predicción sobre Maduro y enlaza otra sobre Zapatero. El registro del programa no demuestra sus motivos.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://podcastrex.com/shows/genesis-224-podcast/episodes?page=3",
+            "label": "Podcast Rex · listado de episodios agosto 2025"
+          }
+        }
+      ],
+      "cv26-hsi": [
+        {
+          "range": [
+            2740,
+            2750
+          ],
+          "time": "01:37:07",
+          "spans": [
+            {
+              "index": 2741,
+              "start": 25,
+              "end": 28
+            },
+            {
+              "index": 2742,
+              "start": 9,
+              "end": 33
+            },
+            {
+              "index": 2744,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 2749,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El subtítulo dice «SHI». La alusión a funcionarios fronterizos sugiere HSI como posibilidad. Ni la identificación ni su participación en la operación se pueden confirmar aquí.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.everycrsreport.com/reports/R44269.html",
+            "label": "Congressional Research Service · R44269"
+          }
+        }
+      ],
+      "cv26-edge-111": [
+        {
+          "range": [
+            2740,
+            2750
+          ],
+          "time": "01:37:07",
+          "spans": [
+            {
+              "index": 2741,
+              "start": 25,
+              "end": 28
+            },
+            {
+              "index": 2742,
+              "start": 9,
+              "end": 33
+            },
+            {
+              "index": 2744,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 2749,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El subtítulo dice «SHI». La alusión a funcionarios fronterizos sugiere HSI como posibilidad. Ni la identificación ni su participación en la operación se pueden confirmar aquí.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.everycrsreport.com/reports/R44269.html",
+            "label": "Congressional Research Service · R44269"
+          }
+        }
+      ],
+      "cv26-edge-112": [
+        {
+          "range": [
+            2758,
+            2762
+          ],
+          "time": "01:37:44",
+          "spans": [
+            {
+              "index": 2758,
+              "start": 31,
+              "end": 37
+            },
+            {
+              "index": 2759,
+              "start": 6,
+              "end": 14
+            },
+            {
+              "index": 2760,
+              "start": 11,
+              "end": 19
+            },
+            {
+              "index": 2761,
+              "start": 7,
+              "end": 11
+            }
+          ],
+          "observation": "Villarejo sostiene que se transmitió información a la UDEF. El pasaje no contiene el material, un registro de entrega ni una confirmación del remitente.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-trump": [
+        {
+          "range": [
+            2773,
+            2774
+          ],
+          "time": "01:38:18",
+          "spans": [
+            {
+              "index": 2773,
+              "start": 3,
+              "end": 8
+            }
+          ],
+          "observation": "Se nombra a Trump en una pregunta. El nombre no acredita una comunicación.",
+          "support": "literal"
+        }
+      ],
+      "cv26-edge-113": [
+        {
+          "range": [
+            2779,
+            2785
+          ],
+          "time": "01:38:32",
+          "spans": [
+            {
+              "index": 2780,
+              "start": 25,
+              "end": 32
+            },
+            {
+              "index": 2783,
+              "start": 14,
+              "end": 17
+            },
+            {
+              "index": 2784,
+              "start": 4,
+              "end": 10
+            }
+          ],
+          "observation": "El interlocutor utiliza a Maduro en una comparación con un supuesto hipotético. Este pasaje no acredita una intervención concreta de la agencia.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-sacyr-bbva": [
+        {
+          "range": [
+            3055,
+            3064
+          ],
+          "time": "01:48:28",
+          "spans": [
+            {
+              "index": 3056,
+              "start": 18,
+              "end": 34
+            },
+            {
+              "index": 3057,
+              "start": 34,
+              "end": 38
+            },
+            {
+              "index": 3059,
+              "start": 30,
+              "end": 39
+            },
+            {
+              "index": 3063,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El diálogo identifica el banco y a Rivero. La comunicación de Sacyr documenta su proyecto de entrada en BBVA. La finalidad que se le atribuye es otra cuestión.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.cnmv.es/portal/hr/resultadobusquedahr?desde=01%2F07%2F1988&division=1&hasta=19%2F05%2F2010&ihr=2&lang=es&nif=A-28013811&page=22",
+            "label": "CNMV · hechos relevantes Sacyr 2004–2005"
+          }
+        }
+      ],
+      "cv26-edge-101": [
+        {
+          "range": [
+            3055,
+            3064
+          ],
+          "time": "01:48:28",
+          "spans": [
+            {
+              "index": 3056,
+              "start": 18,
+              "end": 34
+            },
+            {
+              "index": 3057,
+              "start": 34,
+              "end": 38
+            },
+            {
+              "index": 3059,
+              "start": 30,
+              "end": 39
+            },
+            {
+              "index": 3063,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El diálogo identifica el banco y a Rivero. La comunicación de Sacyr documenta su proyecto de entrada en BBVA. La finalidad que se le atribuye es otra cuestión.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.cnmv.es/portal/hr/resultadobusquedahr?desde=01%2F07%2F1988&division=1&hasta=19%2F05%2F2010&ihr=2&lang=es&nif=A-28013811&page=22",
+            "label": "CNMV · hechos relevantes Sacyr 2004–2005"
+          }
+        }
+      ],
+      "cv26-sacyr": [
+        {
+          "range": [
+            3061,
+            3065
+          ],
+          "time": "01:48:44",
+          "spans": [
+            {
+              "index": 3062,
+              "start": 5,
+              "end": 18
+            },
+            {
+              "index": 3063,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 3063,
+              "start": 36,
+              "end": 39
+            }
+          ],
+          "observation": "El apellido del empresario y la operación permiten identificar a Sacyr mediante la comunicación oficial. La expresión «OPA» reproduce la caracterización del invitado.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.cnmv.es/portal/hr/resultadobusquedahr?desde=01%2F07%2F1988&division=1&hasta=19%2F05%2F2010&ihr=2&lang=es&nif=A-28013811&page=22",
+            "label": "CNMV · hechos relevantes Sacyr 2004–2005"
+          }
+        }
+      ],
+      "cv26-edge-102": [
+        {
+          "range": [
+            3061,
+            3065
+          ],
+          "time": "01:48:44",
+          "spans": [
+            {
+              "index": 3062,
+              "start": 5,
+              "end": 18
+            },
+            {
+              "index": 3063,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 3063,
+              "start": 36,
+              "end": 39
+            }
+          ],
+          "observation": "El apellido del empresario y la operación permiten identificar a Sacyr mediante la comunicación oficial. La expresión «OPA» reproduce la caracterización del invitado.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.cnmv.es/portal/hr/resultadobusquedahr?desde=01%2F07%2F1988&division=1&hasta=19%2F05%2F2010&ihr=2&lang=es&nif=A-28013811&page=22",
+            "label": "CNMV · hechos relevantes Sacyr 2004–2005"
+          }
+        }
+      ],
+      "cv26-societe": [
+        {
+          "range": [
+            3067,
+            3075
+          ],
+          "time": "01:48:58",
+          "spans": [
+            {
+              "index": 3068,
+              "start": 14,
+              "end": 32
+            },
+            {
+              "index": 3072,
+              "start": 16,
+              "end": 36
+            },
+            {
+              "index": 3073,
+              "start": 5,
+              "end": 20
+            },
+            {
+              "index": 3073,
+              "start": 32,
+              "end": 36
+            }
+          ],
+          "observation": "El subtítulo dice «siete generales». La entrevista a Del Rivero documenta la intervención de Société Générale en los derivados. No acredita que fuera a quedarse con BBVA.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.publico.es/politica/cloacas-financieras-rivero-admite-societe-generale-articulo-operacion-enriquecio-sacyr-supuesto-asalto-bbva.html",
+            "label": "Público · entrevista a Del Rivero sobre los derivados de Sacyr"
+          }
+        }
+      ],
+      "cv26-edge-103": [
+        {
+          "range": [
+            3067,
+            3075
+          ],
+          "time": "01:48:58",
+          "spans": [
+            {
+              "index": 3068,
+              "start": 14,
+              "end": 32
+            },
+            {
+              "index": 3072,
+              "start": 16,
+              "end": 36
+            },
+            {
+              "index": 3073,
+              "start": 5,
+              "end": 20
+            },
+            {
+              "index": 3073,
+              "start": 32,
+              "end": 36
+            }
+          ],
+          "observation": "El subtítulo dice «siete generales». La entrevista a Del Rivero documenta la intervención de Société Générale en los derivados. No acredita que fuera a quedarse con BBVA.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.publico.es/politica/cloacas-financieras-rivero-admite-societe-generale-articulo-operacion-enriquecio-sacyr-supuesto-asalto-bbva.html",
+            "label": "Público · entrevista a Del Rivero sobre los derivados de Sacyr"
+          }
+        },
+        {
+          "range": [
+            3057,
+            3062
+          ],
+          "time": "01:48:33",
+          "spans": [
+            {
+              "index": 3057,
+              "start": 34,
+              "end": 38
+            },
+            {
+              "index": 3059,
+              "start": 14,
+              "end": 39
+            },
+            {
+              "index": 3060,
+              "start": 23,
+              "end": 38
+            }
+          ],
+          "observation": "La frase sobre una cesión a franceses es parte de la interpretación del episodio. La identificación del banco es contextual y la lectura fonética requiere cotejo.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.publico.es/politica/cloacas-financieras-rivero-admite-societe-generale-articulo-operacion-enriquecio-sacyr-supuesto-asalto-bbva.html",
+            "label": "Público · entrevista a Del Rivero sobre los derivados de Sacyr"
+          }
+        }
+      ],
+      "cv26-edge-105": [
+        {
+          "range": [
+            3075,
+            3082
+          ],
+          "time": "01:49:16",
+          "spans": [
+            {
+              "index": 3075,
+              "start": 20,
+              "end": 29
+            },
+            {
+              "index": 3078,
+              "start": 3,
+              "end": 28
+            },
+            {
+              "index": 3080,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 3081,
+              "start": 3,
+              "end": 11
+            }
+          ],
+          "observation": "El diálogo vincula a Sebastián con Zapatero. La trayectoria institucional permite identificarlo. El grado de confianza es una valoración personal.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.lamoncloa.gob.es/presidente/actividades/paginas/2008/NuevoGobierno.aspx",
+            "label": "Moncloa · nuevo Ejecutivo 12-04-2008"
+          }
+        }
+      ],
+      "cv26-edge-134": [
+        {
+          "range": [
+            3097,
+            3099
+          ],
+          "time": "01:50:08",
+          "spans": [
+            {
+              "index": 3097,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 3097,
+              "start": 27,
+              "end": 36
+            },
+            {
+              "index": 3098,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "El presentador cierra el bloque de BBVA y vuelve a Zapatero. Los subtítulos no permiten atribuirle una pregunta sobre una cesión del banco a Francia.",
+          "support": "episodio",
+          "episodeEvidence": {
+            "label": "Ficha del episodio F01",
+            "url": "https://www.youtube.com/watch?v=cmQVMU80ggk",
+            "contribution": "La ficha identifica a Pedro Baños como presentador y a José Manuel Villarejo como invitado. El tratamiento de comisario sitúa el turno de palabra."
+          }
+        },
+        {
+          "range": [
+            3051,
+            3060
+          ],
+          "time": "01:48:21",
+          "spans": [
+            {
+              "index": 3052,
+              "start": 4,
+              "end": 7
+            },
+            {
+              "index": 3056,
+              "start": 18,
+              "end": 34
+            },
+            {
+              "index": 3057,
+              "start": 34,
+              "end": 38
+            },
+            {
+              "index": 3059,
+              "start": 30,
+              "end": 39
+            }
+          ],
+          "observation": "El asunto cambia del 11-M al banco. La transcripción carece de etiquetas de hablante. No se asigna a Baños la tesis sobre los franceses.",
+          "support": "contexto"
+        }
+      ],
+      "cv26-carvajal-venezuela": [
+        {
+          "range": [
+            3176,
+            3180
+          ],
+          "time": "01:52:51",
+          "spans": [
+            {
+              "index": 3176,
+              "start": 29,
+              "end": 38
+            },
+            {
+              "index": 3177,
+              "start": 17,
+              "end": 28
+            },
+            {
+              "index": 3178,
+              "start": 11,
+              "end": 25
+            },
+            {
+              "index": 3179,
+              "start": 8,
+              "end": 17
+            }
+          ],
+          "observation": "Villarejo afirma que coincidió en Estremera con Carvajal. El relato permite ubicar la conversación, sin dar por comprobada la duración exacta.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20211126/villarejo-intercambio-informacion-pollo-carvajal-podemos-prision/2234363.shtml",
+            "label": "RTVE · coincidencia y abogado 26-11-2021"
+          }
+        }
+      ],
+      "cv26-edge-106": [
+        {
+          "range": [
+            3176,
+            3180
+          ],
+          "time": "01:52:51",
+          "spans": [
+            {
+              "index": 3176,
+              "start": 29,
+              "end": 38
+            },
+            {
+              "index": 3177,
+              "start": 17,
+              "end": 28
+            },
+            {
+              "index": 3178,
+              "start": 11,
+              "end": 25
+            },
+            {
+              "index": 3179,
+              "start": 8,
+              "end": 17
+            }
+          ],
+          "observation": "Villarejo afirma que coincidió en Estremera con Carvajal. El relato permite ubicar la conversación, sin dar por comprobada la duración exacta.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20211126/villarejo-intercambio-informacion-pollo-carvajal-podemos-prision/2234363.shtml",
+            "label": "RTVE · coincidencia y abogado 26-11-2021"
+          }
+        },
+        {
+          "range": [
+            3195,
+            3200
+          ],
+          "time": "01:53:32",
+          "spans": [
+            {
+              "index": 3195,
+              "start": 3,
+              "end": 17
+            },
+            {
+              "index": 3196,
+              "start": 10,
+              "end": 21
+            },
+            {
+              "index": 3197,
+              "start": 9,
+              "end": 25
+            }
+          ],
+          "observation": "El entrevistado atribuye a Carvajal una transmisión de información. En este punto no enseña documentación.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-107": [
+        {
+          "range": [
+            3176,
+            3180
+          ],
+          "time": "01:52:51",
+          "spans": [
+            {
+              "index": 3176,
+              "start": 29,
+              "end": 38
+            },
+            {
+              "index": 3177,
+              "start": 17,
+              "end": 28
+            },
+            {
+              "index": 3178,
+              "start": 11,
+              "end": 25
+            },
+            {
+              "index": 3179,
+              "start": 8,
+              "end": 17
+            }
+          ],
+          "observation": "Villarejo afirma que coincidió en Estremera con Carvajal. El relato permite ubicar la conversación, sin dar por comprobada la duración exacta.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20211126/villarejo-intercambio-informacion-pollo-carvajal-podemos-prision/2234363.shtml",
+            "label": "RTVE · coincidencia y abogado 26-11-2021"
+          }
+        }
+      ],
+      "cv26-pablo-iglesias": [
+        {
+          "range": [
+            3240,
+            3246
+          ],
+          "time": "01:55:09",
+          "spans": [
+            {
+              "index": 3240,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3241,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 3242,
+              "start": 5,
+              "end": 12
+            },
+            {
+              "index": 3244,
+              "start": 31,
+              "end": 38
+            }
+          ],
+          "observation": "El diminutivo y la referencia a Podemos en la coalición apuntan a Pablo Iglesias. La identificación es contextual. El pasaje no acredita un expediente sobre él.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20200110/perfil-pablo-iglesias-vicepresidente-del-gobierno/1995157.shtml",
+            "label": "RTVE · Pablo Iglesias en el Gobierno de coalición"
+          }
+        }
+      ],
+      "cv26-edge-109": [
+        {
+          "range": [
+            3240,
+            3246
+          ],
+          "time": "01:55:09",
+          "spans": [
+            {
+              "index": 3240,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 3241,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 3242,
+              "start": 5,
+              "end": 12
+            },
+            {
+              "index": 3244,
+              "start": 31,
+              "end": 38
+            }
+          ],
+          "observation": "El diminutivo y la referencia a Podemos en la coalición apuntan a Pablo Iglesias. La identificación es contextual. El pasaje no acredita un expediente sobre él.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20200110/perfil-pablo-iglesias-vicepresidente-del-gobierno/1995157.shtml",
+            "label": "RTVE · Pablo Iglesias en el Gobierno de coalición"
+          }
+        },
+        {
+          "range": [
+            3246,
+            3254
+          ],
+          "time": "01:55:24",
+          "spans": [
+            {
+              "index": 3247,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 3248,
+              "start": 3,
+              "end": 10
+            },
+            {
+              "index": 3249,
+              "start": 3,
+              "end": 12
+            },
+            {
+              "index": 3250,
+              "start": 3,
+              "end": 21
+            },
+            {
+              "index": 3253,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El entrevistado habla de informes sobre Podemos y Venezuela. No describe una prueba individual contra Iglesias ni aporta aquí los informes.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20220302/audiencia-nacional-rechaza-policia-investigue-supuestos-pagos-a-podemos/2300513.shtml",
+            "label": "RTVE · recurso Fiscalía 02-03-2022"
+          }
+        }
+      ],
+      "cv26-edge-108": [
+        {
+          "range": [
+            3251,
+            3255
+          ],
+          "time": "01:55:34",
+          "spans": [
+            {
+              "index": 3251,
+              "start": 22,
+              "end": 31
+            },
+            {
+              "index": 3252,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 3253,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El relato identifica a Carvajal como el sujeto de las frases siguientes. No se aporta el material mencionado.",
+          "support": "testimonio"
+        },
+        {
+          "range": [
+            3258,
+            3267
+          ],
+          "time": "01:55:49",
+          "spans": [
+            {
+              "index": 3258,
+              "start": 17,
+              "end": 31
+            },
+            {
+              "index": 3260,
+              "start": 9,
+              "end": 24
+            },
+            {
+              "index": 3264,
+              "start": 2,
+              "end": 31
+            },
+            {
+              "index": 3265,
+              "start": 12,
+              "end": 35
+            }
+          ],
+          "observation": "El invitado pasa a Zapatero y distingue información de desinformación. No muestra los documentos que atribuye a Carvajal.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-114": [
+        {
+          "range": [
+            4069,
+            4078
+          ],
+          "time": "02:24:42",
+          "spans": [
+            {
+              "index": 4069,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 4070,
+              "start": 1,
+              "end": 18
+            },
+            {
+              "index": 4071,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 4076,
+              "start": 25,
+              "end": 33
+            },
+            {
+              "index": 4077,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "La pregunta pide una previsión. Villarejo condiciona su pronóstico sobre Sánchez a lo que cree que hará Zapatero. No describe un pacto ya ocurrido.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-martin-blas": [
+        {
+          "range": [
+            3400,
+            3408
+          ],
+          "time": "02:00:53",
+          "spans": [
+            {
+              "index": 3402,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 3403,
+              "start": 0,
+              "end": 34
+            },
+            {
+              "index": 3406,
+              "start": 0,
+              "end": 36
+            },
+            {
+              "index": 3407,
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "observation": "El cargo y el nombre de pila identifican a Marcelino Martín-Blas. El propio invitado contrapone el conflicto posterior con una buena relación inicial.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-16.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+            "label": "Congreso · Diario de Sesiones CI 16, 19-11-2024"
+          }
+        }
+      ],
+      "cv26-edge-115": [
+        {
+          "range": [
+            3400,
+            3408
+          ],
+          "time": "02:00:53",
+          "spans": [
+            {
+              "index": 3402,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 3403,
+              "start": 0,
+              "end": 34
+            },
+            {
+              "index": 3406,
+              "start": 0,
+              "end": 36
+            },
+            {
+              "index": 3407,
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "observation": "El cargo y el nombre de pila identifican a Marcelino Martín-Blas. El propio invitado contrapone el conflicto posterior con una buena relación inicial.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.congreso.es/es/publicaciones-organo?_publicaciones_id_texto=DSCD-15-CI-16.CODI.&_publicaciones_legislatura=XV&_publicaciones_mode=mostrarTextoIntegro&_publicaciones_texto=&p_p_id=publicaciones&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+            "label": "Congreso · Diario de Sesiones CI 16, 19-11-2024"
+          }
+        }
+      ],
+      "cv26-edge-116": [
+        {
+          "range": [
+            3607,
+            3616
+          ],
+          "time": "02:08:30",
+          "spans": [
+            {
+              "index": 3609,
+              "start": 17,
+              "end": 28
+            },
+            {
+              "index": 3610,
+              "start": 23,
+              "end": 37
+            },
+            {
+              "index": 3611,
+              "start": 26,
+              "end": 37
+            },
+            {
+              "index": 3612,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "index": 3613,
+              "start": 23,
+              "end": 33
+            }
+          ],
+          "observation": "El nombre aparece partido entre dos líneas. Villarejo atribuye la noticia de una reunión a Maza. El nombramiento acredita el cargo, no la conversación.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2016-11134",
+            "label": "BOE · RD 545/2016"
+          }
+        },
+        {
+          "range": [
+            3654,
+            3660
+          ],
+          "time": "02:10:01",
+          "spans": [
+            {
+              "index": 3655,
+              "start": 15,
+              "end": 36
+            },
+            {
+              "index": 3656,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "index": 3657,
+              "start": 0,
+              "end": 18
+            },
+            {
+              "index": 3658,
+              "start": 4,
+              "end": 18
+            }
+          ],
+          "observation": "Este segundo fragmento recoge el contenido que el invitado atribuye a la conversación. La reunión queda sin corroborar.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-117": [
+        {
+          "range": [
+            4016,
+            4022
+          ],
+          "time": "02:22:51",
+          "spans": [
+            {
+              "index": 4017,
+              "start": 23,
+              "end": 35
+            },
+            {
+              "index": 4018,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 4019,
+              "start": 3,
+              "end": 18
+            },
+            {
+              "index": 4020,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 4021,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "Villarejo vincula a Pastor Ridruejo con Fraga y con los orígenes de Alianza Popular. El propio relato distingue esa etapa de la posterior denominación del PP.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20080612/tres-decadas-de-congresos-nacionales-de-alianza-popular-al-partido-popular-de-fraga-a-rajoy/86130.shtml",
+            "label": "RTVE · congresos nacionales AP/PP"
+          }
+        }
+      ],
+      "cv26-edge-118": [
+        {
+          "range": [
+            4016,
+            4022
+          ],
+          "time": "02:22:51",
+          "spans": [
+            {
+              "index": 4017,
+              "start": 23,
+              "end": 35
+            },
+            {
+              "index": 4018,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 4019,
+              "start": 3,
+              "end": 18
+            },
+            {
+              "index": 4020,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "index": 4021,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "Villarejo vincula a Pastor Ridruejo con Fraga y con los orígenes de Alianza Popular. El propio relato distingue esa etapa de la posterior denominación del PP.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.rtve.es/noticias/20080612/tres-decadas-de-congresos-nacionales-de-alianza-popular-al-partido-popular-de-fraga-a-rajoy/86130.shtml",
+            "label": "RTVE · congresos nacionales AP/PP"
+          }
+        },
+        {
+          "range": [
+            4057,
+            4060
+          ],
+          "time": "02:24:20",
+          "spans": [
+            {
+              "index": 4057,
+              "start": 18,
+              "end": 39
+            },
+            {
+              "index": 4058,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 4059,
+              "start": 22,
+              "end": 37
+            }
+          ],
+          "observation": "El invitado atribuye a Pastor un cargo partidario. Su biografía sirve de contexto a la trayectoria y no corrobora los diálogos privados.",
+          "support": "testimonio",
+          "documentEvidence": {
+            "url": "https://historia-hispanica.rah.es/biografias/35944-felix-pastor-ridruejo",
+            "label": "Real Academia de la Historia · Félix Pastor Ridruejo"
+          }
+        }
+      ],
+      "cv26-edge-119": [
+        {
+          "range": [
+            4025,
+            4036
+          ],
+          "time": "02:23:09",
+          "spans": [
+            {
+              "index": 4025,
+              "start": 27,
+              "end": 32
+            },
+            {
+              "index": 4027,
+              "start": 17,
+              "end": 22
+            },
+            {
+              "index": 4029,
+              "start": 0,
+              "end": 8
+            },
+            {
+              "index": 4032,
+              "start": 0,
+              "end": 39
+            },
+            {
+              "index": 4035,
+              "start": 4,
+              "end": 10
+            }
+          ],
+          "observation": "El nombre de Aznar se deduce de la presidencia autonómica y la foto de las Azores. La conversación que Villarejo atribuye a Pastor no aparece documentada aquí.",
+          "support": "contexto",
+          "documentEvidence": {
+            "url": "https://www.lamoncloa.gob.es/presidente/presidentes/paginas/AznarLopez_BIO.aspx",
+            "label": "La Moncloa · trayectoria de José María Aznar"
+          }
+        }
+      ],
+      "cv26-edge-120": [
+        {
+          "range": [
+            3987,
+            3993
+          ],
+          "time": "02:21:50",
+          "spans": [
+            {
+              "index": 3987,
+              "start": 10,
+              "end": 27
+            },
+            {
+              "index": 3990,
+              "start": 5,
+              "end": 24
+            },
+            {
+              "index": 3991,
+              "start": 11,
+              "end": 33
+            },
+            {
+              "index": 3992,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "El entrevistado relata una petición de apoyo a Carrillo y atribuye a este la intervención de Curiel.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-121": [
+        {
+          "range": [
+            3992,
+            3996
+          ],
+          "time": "02:21:59",
+          "spans": [
+            {
+              "index": 3992,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 3994,
+              "start": 3,
+              "end": 26
+            },
+            {
+              "index": 3995,
+              "start": 0,
+              "end": 26
+            }
+          ],
+          "observation": "Villarejo atribuye a Curiel una declaración de apoyo del Partido Comunista a la huelga. El episodio no reproduce el registro original.",
+          "support": "testimonio"
+        }
+      ],
+      "cv26-edge-122": [
+        {
+          "range": [
+            3971,
+            3980
+          ],
+          "time": "02:21:10",
+          "spans": [
+            {
+              "index": 3971,
+              "start": 32,
+              "end": 38
+            },
+            {
+              "index": 3972,
+              "start": 19,
+              "end": 24
+            },
+            {
+              "index": 3979,
+              "start": 9,
+              "end": 30
+            }
+          ],
+          "observation": "El invitado nombra a Rosón al recordar la movilización policial. La fecha y la cartera concreta de Interior constan en su nombramiento.",
+          "support": "mixta",
+          "documentEvidence": {
+            "url": "https://www.congreso.es/es/historico-diputados?_historicodiputados_mvcRenderCommandName=mostrarDetalle&_historicodiputados_nume=66635&p_p_id=historicodiputados&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal",
+            "label": "Congreso · biografía institucional de Juan José Rosón"
+          }
+        }
+      ],
+      "cv26-maduro": [
+        {
+          "range": [
+            2730,
+            2731
+          ],
+          "time": "01:36:51",
+          "spans": [
+            {
+              "index": 2730,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "Se pronuncia el apellido al recordar una predicción sobre su futuro.",
+          "support": "literal"
+        }
+      ],
+      "cv26-pce": [
+        {
+          "range": [
+            3994,
+            3995
+          ],
+          "time": "02:22:04",
+          "spans": [
+            {
+              "index": 3994,
+              "start": 3,
+              "end": 20
+            }
+          ],
+          "observation": "Se nombra al partido al referirse al apoyo a la huelga.",
+          "support": "literal"
+        }
       ]
     },
     "ideas": [
@@ -439,7 +7343,75 @@ const reviews = {
         "disposition": "institución en lugar de persona",
         "occurrences": 1
       }
-    ]
+    ],
+    "revisedRelations": {
+      "cv26-edge-103": {
+        "type": "Intermediación documentada en los derivados",
+        "reason": "La transcripción automática no identifica inequívocamente al banco. La intervención como intermediario se distingue de la hipótesis del invitado sobre el destino final."
+      },
+      "cv26-edge-109": {
+        "type": "Alusión contextual a Podemos",
+        "reason": "La alusión a «Pablito» se interpreta por la coalición. La entrevista no acredita un informe sobre Iglesias a título personal."
+      },
+      "cv26-edge-111": {
+        "type": "Agencia sin identificar con certeza",
+        "reason": "Las siglas del subtítulo son ambiguas. HSI es una posibilidad sin confirmar."
+      },
+      "cv26-edge-134": {
+        "type": "Transición del tema bancario a Zapatero",
+        "reason": "El presentador redirige el diálogo tras el bloque bancario. El texto no permite atribuirle la afirmación sobre una posible cesión a Francia."
+      },
+      "cv26-edge-027": {
+        "type": "Contexto familiar · hijo sin identificar",
+        "reason": "El invitado no individualiza al hijo al que se refiere. El parentesco documentado no autoriza a atribuir la operación a Jordi Pujol Ferrusola."
+      },
+      "cv26-edge-037": {
+        "type": "Reunión según la versión de Pérez Dolset",
+        "reason": "La asistencia se documenta mediante la crónica. El subtítulo asocia unos audios a un apellido transcrito de forma variable."
+      },
+      "cv26-edge-039": {
+        "type": "Asistencia según la crónica de prensa",
+        "reason": "La entrevista nombra a Patricia López al hablar de un programa de televisión y describe la reunión en otro pasaje. La asistencia procede de la fuente periodística."
+      },
+      "cv26-edge-055": {
+        "type": "Hipótesis planteada en la entrevista",
+        "reason": "El paso de una pregunta sobre los fondos a las primarias no acredita un vínculo financiero."
+      },
+      "cv26-edge-063": {
+        "type": "Contexto ministerial documentado",
+        "reason": "El nombre del ministro procede del contraste documental. El pasaje solo identifica la operación."
+      },
+      "cv26-edge-064": {
+        "type": "Cargo documentado en el caso Kitchen",
+        "reason": "Se distingue la conversación sobre los locales del contexto institucional de la operación Kitchen."
+      },
+      "cv26-edge-076": {
+        "type": "Servicio francés sin especificar",
+        "reason": "El invitado no cita las siglas DGSE. La identificación es tentativa y no demuestra participación."
+      },
+      "cv26-edge-077": {
+        "type": "Pregunta de Baños sobre la influencia de la CIA",
+        "reason": "La entrevista separa esta pregunta de la dedicada al 11-M. El montaje inicial las yuxtapone. No hay base para atribuir a la CIA una intervención en el 11-M.",
+        "a": "cv26-pedro-banos"
+      },
+      "cv26-edge-084": {
+        "type": "Declaración que el invitado atribuye a Saiz",
+        "reason": "El invitado no identifica a la persona que habría destruido los archivos."
+      },
+      "cv26-edge-093": {
+        "type": "Crítica de Villarejo a la actuación de Anticorrupción",
+        "reason": "Villarejo critica al fiscal por el tratamiento de los audios. Cuando habla de «Control de Togas» no vincula esa carpeta con la Fiscalía Anticorrupción.",
+        "a": "cv26-villarejo"
+      },
+      "cv26-edge-094": {
+        "type": "Mención de Bono al hablar de las facturas del Yak-42",
+        "reason": "El nombre de Bono aparece en la referencia a un libro. Villarejo no identifica a Bono como autor del encargo de investigación."
+      },
+      "cv26-edge-097": {
+        "type": "Análisis técnico documentado por el CCN",
+        "reason": "El análisis de los teléfonos consta en la documentación judicial. El entrevistado no atribuye explícitamente la responsabilidad al CNI."
+      }
+    }
   },
   "02": {
     "metadata": {
@@ -13939,6 +20911,43 @@ const reviews = {
   }
 };
 global.IDEA_TELARANA_PASSAGE_REVIEWS=reviews;
+// Las notas originales de F01 usaban un minuto orientativo. Sustituimos solo
+// esa nota editorial y conservamos las comprobaciones y documentos posteriores.
+function reconcileF01(study,review){
+ if(!study)return;
+ const records=new Map([...study.nodes,...study.edges].map(record=>[record.id,record]));
+ for(const [id,pins] of Object.entries(review.passages)){
+  if(!pins[0].support)continue;
+  const record=records.get(id),change=review.revisedRelations[id];
+  if(!record)throw new Error("F01 sin ficha para "+id);
+  if(["cv26-hsi","cv26-ariza","cv26-dgse","cv26-pujol-ferrusola"].includes(id)){
+   record.claimStatus="identidad_por_contrastar";
+   record.confidence="indicio";
+  }
+  if(change){
+   record.type=change.type;
+   if(change.a)record.a=change.a;
+   record.claimStatus=change.a?"relato":"identificacion_contextual";
+   record.confidence=change.a?"documentado":"indicio";
+  }
+  const notes=record.podcastNotes||[];
+  const previous=notes.find(n=>n.episodeId===review.metadata.id&&Number.isFinite(n.timeSec));
+  const exact=pins.map(pin=>{
+   const timeSec=pin.time.split(":").reduce((seconds,part)=>seconds*60+Number(part),0);
+   const source=review.metadata.url+"&t="+timeSec+"s";
+   return {episodeId:review.metadata.id,f01Passage:true,title:"F01 · "+pin.time+" · "+(record.type||record.name),
+    publishedAt:review.metadata.publishedAt,sourceOrder:1,timeSec,source,transcriptSource:source,
+    status:record.claimStatus||previous?.status||"relato",text:pin.observation,
+    transcriptVerified:true,audioVerified:false,minuteVerified:false,
+    transcriptLocator:{unit:"caption_segments",segmentIndex:pin.range[0],endSegmentExclusive:pin.range[1],timecode:pin.time,indexBasis:"zero_based"}};
+  });
+  record.podcastNotes=[...exact,...notes.filter(n=>n!==previous&&!n.f01Passage)];
+  record.source=exact[0].source;
+  record.note=change?.reason||exact.map(n=>n.text).join(" ");
+  record.review={...record.review,source:record.source,evidence:record.note,reviewDate:"2026-12-21"};
+ }
+}
+reconcileF01(global.IDEA_TELARANA_PODCAST_CORONEL_VILLAREJO,reviews["01"]);
 for(const [code,review] of Object.entries(reviews)){
  const {metadata,passages}=review;
  // Mantener separada la red conceptual. No añadir sus nodos al grafo de entidades.

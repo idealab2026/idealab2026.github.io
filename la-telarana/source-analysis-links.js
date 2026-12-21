@@ -5,7 +5,7 @@ var privateViews={
   91:"https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKEFvo30D2oDgp1YG/view"
 };
 var publicViews={
-  1:"/la-telarana/analisis-fuente/?f=01&v=colores-por-tipo",
+  1:"/la-telarana/analisis-fuente/?f=01&v=pasajes-01167",
   2:"/la-telarana/analisis-fuente/?f=02&v=evidencia",
   3:"/la-telarana/analisis-fuente/?f=03&v=evidencia",
   4:"/la-telarana/analisis-fuente/?f=04&v=evidencia",

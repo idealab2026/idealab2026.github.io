@@ -103,7 +103,7 @@ async function readEvidenceJSON(url){
 }
 async function renderPublishedEvidence(transcript){
  const embedded=document.getElementById("private-published-analysis");
- const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=pasajes-0202`);
+ const map=embedded?JSON.parse(embedded.textContent):await readEvidenceJSON(`./f${code}-analysis-map.json?v=pasajes-01167`);
  const expected=map.counts;
  const categories=["entidad","relacion","idea","acontecimiento"];
  const ids=type=>new Set(map.entries.filter(item=>item.type===type).map(item=>item.id));
@@ -117,6 +117,12 @@ async function renderPublishedEvidence(transcript){
   if(expected.idea!==graph.nodes.filter(item=>item.evidence?.some(e=>e.sourceId==="F01")).length||expected.acontecimiento!==99)throw Error("Faltan ideas o acontecimientos F01");
  }
  const {references,byIndex,spansByIndex,rangesByIndex}=indexF01Evidence(map.entries,transcript.captions);
+ const related=new Map();
+ for(const ref of references){
+  if(!ref.item.support)continue;
+  if(!related.has(ref.item.id))related.set(ref.item.id,[]);
+  related.get(ref.item.id).push(ref);
+ }
  const lanes=references.reduce((max,reference)=>Math.max(max,reference.lane+1),1);
  document.body.style.setProperty("--f01-gutter",`${Math.max(78,48+lanes*9)}px`);
  const total=Object.values(expected).reduce((a,b)=>a+b,0);
@@ -258,6 +264,17 @@ async function renderPublishedEvidence(transcript){
   const card=inventoryCard(item,reference);
   allCards.push(card);
   if(!reference)return card;
+  const siblings=related.get(item.id);
+  if(siblings?.length>1){
+   const links=node("div","inventory-other-passages");
+   for(const ref of siblings){
+    if(ref===reference)continue;
+    const link=node("a","inventory-field","Ver también · "+ref.time);
+    link.href="#"+evidenceCardId(ref.item);
+    links.append(link);
+   }
+   card.querySelector(".inventory-detail").append(links);
+  }
   card.addEventListener("toggle",()=>{
    if(card.open){
     if(focused&&focused!==reference)focused.card.open=false;
@@ -433,9 +450,12 @@ function fillEvidenceWords(element,text,spans){
  }
  element.replaceChildren(content);
 }
+function evidenceCardId(item){
+ return "evidence-"+item.id+(item.reference>1?"-ref-"+item.reference:"");
+}
 function inventoryCard(item,reference){
  const card=node("details","inventory-card inventory-"+item.type);card.dataset.type=item.type;card.dataset.itemId=item.id;
- card.id="evidence-"+item.id+(item.reference>1?"-ref-"+item.reference:"");
+ card.id=evidenceCardId(item);
  if(reference)card.dataset.evidenceReference=reference.number;
  card.style.setProperty("--connector-color",`var(--analysis-color-${item.type})`);
  const summary=node("summary","");
@@ -446,11 +466,12 @@ function inventoryCard(item,reference){
  const provenance={revisado:"Pasaje revisado",mencion:"Mención literal",temporal:`Localizador editorial · ${item.locatorTime}`,tramo:"Pasaje del análisis",ficha:"Identificación editorial",archivo:item.locatorTime||"Localizador documental","pasaje-privado":item.locatorTime,pendiente:"Pasaje por delimitar",externo:"Referencia externa",documental:"Referencia de la cronología"}[item.mode];
  if(provenance){
   const lineCount=item.range?item.range[1]-item.range[0]:0;
-  const parts=[provenance];
+  const support={contexto:"Mención contextual",literal:"Mención literal",testimonio:"Testimonio",mixta:"Texto y documentación",episodio:"Intervención en el episodio"};
+  const parts=[support[item.support]||provenance];
   if(reference)parts.push(reference.time);
   if(lineCount)parts.push(lineCount===1?"1 línea":`${lineCount} líneas`);
   if(item.episodeEvidence)parts.push("Ficha del episodio");
-  if(item.documentEvidence)parts.push("Contraste externo");
+  if(item.documentEvidence&&item.support!=="mixta")parts.push("Contraste externo");
   summary.append(node("small","inventory-provenance",parts.join(" · ")));
  }
  if(reference&&item.observation)summary.append(node("span","inventory-observation",item.observation));
@@ -480,7 +501,7 @@ function inventoryCard(item,reference){
   body.append(link);
  }
  if(item.detail){
-  if(item.type!=="acontecimiento")body.append(node("b","inventory-field",item.type==="idea"?"Idea formulada en el análisis":"Contexto de la ficha en el grafo"));
+  if(item.type!=="acontecimiento")body.append(node("b","inventory-field",item.type==="idea"?"Idea formulada en el análisis":item.support?"Alcance del vínculo revisado":"Contexto de la ficha en el grafo"));
   body.append(node("p","",item.detail));
  }
  if(item.limits)body.append(node("p","","Límite: "+item.limits));
