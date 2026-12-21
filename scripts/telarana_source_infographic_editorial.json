@@ -642,102 +642,67 @@
   },
   {
     "code": "95",
-    "file": "f95-palantir-promesa-prueba.png",
+    "file": "f95-resumen-karp-palantir-y-las-compras-de-defensa.png",
     "tags": "PÓDCAST  ·  F95",
-    "title": "Palantir, de la\npromesa a la prueba",
-    "credit": "Joe Lonsdale entrevista a Alex Karp",
+    "title": "Palantir, software\ny defensa",
+    "credit": "Alex Karp y Joe Lonsdale\nCofundadores de Palantir",
     "accent": "145956",
     "tint": "E1EFEB",
-    "thesis": "Dos fundadores cuentan cómo nació Palantir y qué atribuyen a su software. La entrevista reúne decisiones, recuerdos e indicadores cuyo respaldo hay que valorar por separado.",
-    "section": "Seis claves sobre Palantir",
+    "thesis": "Alex Karp propone que el Pentágono reserve el 1 % de su presupuesto a programas estadounidenses probados en combate y con una versión que ya tenga clientes civiles.",
+    "section": "Del talento a la compra de tecnología",
     "keys": [
       {
-        "title": "La cultura fundadora",
-        "body": "Karp atribuye parte del desarrollo a equipos poco convencionales y a la perseverancia.",
+        "title": "El riesgo de empezar",
+        "period": "1:42",
+        "body": "Karp destaca tres ventajas de EE. UU. para emprender. Se tolera el fracaso, las universidades forman talento técnico y los inversores comparten el riesgo con los fundadores.",
+        "icon": "lightbulb"
+      },
+      {
+        "title": "Ingenieros atípicos",
+        "period": "18:17",
+        "body": "Karp atribuye parte del éxito de Palantir a contratar y dirigir a ingenieros excepcionales que las grandes organizaciones suelen descartar porque no encajan.",
         "icon": "person.3"
       },
       {
-        "title": "Compras de Defensa",
-        "body": "El litigio contractual permite examinar el acceso de alternativas comerciales a las compras.",
-        "icon": "building.columns"
+        "title": "El primer 1 %",
+        "period": "25:46",
+        "body": "Karp empezaría con una partida pequeña y la ampliaría un punto cada seis o doce meses. Cree que así entrarían proveedores con productos que ya funcionan.",
+        "icon": "banknote"
       },
       {
-        "title": "Software sobre el terreno",
-        "body": "La conversación presenta el trabajo con usuarios como vía para adaptar el software.",
-        "icon": "person.2"
+        "title": "De la prueba al pago",
+        "period": "29:45",
+        "body": "Karp propone identificar las demostraciones grabadas en vídeo. Si el programa funciona con datos reales, el comprador debería financiar su puesta en marcha.",
+        "icon": "play.rectangle"
       },
       {
-        "title": "AIP y controles",
-        "body": "La descripción de modelos y permisos abre preguntas sobre seguridad en cada despliegue.",
-        "icon": "lock.shield"
+        "title": "La IA en la empresa",
+        "period": "32:51",
+        "body": "Palantir convierte las respuestas de un modelo de lenguaje en instrucciones para tareas concretas. Un ejemplo es calcular cuándo pedir piezas para evitar retrasos.",
+        "icon": "gearshape"
       },
       {
         "title": "Camas hospitalarias",
-        "body": "Karp cita un 13–14 %. La unidad, la base y el periodo determinan qué significa.",
-        "icon": "chart.bar"
-      },
-      {
-        "title": "El caso de Ucrania",
-        "body": "La colaboración forense y la ventaja militar son afirmaciones que requieren pruebas distintas.",
-        "icon": "doc.text.magnifyingglass"
+        "period": "35:03",
+        "body": "Karp calcula que Palantir intervenía en el 13–14 % de las asignaciones de camas en EE. UU. Para detectar sesgos pide rastrear qué datos influyen en cada decisión.",
+        "icon": "bed.double"
       }
     ],
-    "topics": [
-      {
-        "title": "Palantir",
-        "body": "",
-        "icon": "network"
-      },
-      {
-        "title": "Cultura fundadora",
-        "body": "",
-        "icon": "person.3"
-      },
-      {
-        "title": "Compras públicas",
-        "body": "",
-        "icon": "building.columns"
-      },
-      {
-        "title": "AIP",
-        "body": "",
-        "icon": "cpu"
-      },
-      {
-        "title": "Control de acceso",
-        "body": "",
-        "icon": "lock.shield"
-      },
-      {
-        "title": "Hospitales",
-        "body": "",
-        "icon": "cross.case"
-      },
-      {
-        "title": "Ucrania",
-        "body": "",
-        "icon": "map"
-      },
-      {
-        "title": "Resultados medidos",
-        "body": "",
-        "icon": "chart.bar"
-      }
-    ],
-    "reading": "Qué permitiría comprobarlo",
+    "topics": [],
+    "reading": "Dos usos en Ucrania",
     "notes": [
       {
-        "title": "Contratos y evaluaciones",
-        "body": "Un expediente prueba decisiones de compra. Para evaluar el rendimiento hacen falta métricas de implantación, coste y resultado.",
+        "title": "La cadena de custodia",
+        "body": "Para documentar posibles crímenes de guerra hay que conservar el origen de cada prueba y registrar quién la ha manejado.",
         "icon": "doc.text"
       },
       {
-        "title": "Series y auditoría",
-        "body": "El dato sanitario necesita un denominador. La seguridad y los usos forenses requieren registros de acceso, configuración y cadena de custodia.",
-        "icon": "checkmark.shield"
+        "title": "Acceso restringido",
+        "body": "Karp explica que cada equipo ve solo los datos que necesita. Una filtración puede poner en peligro a quien los obtuvo.",
+        "icon": "lock"
       }
     ],
-    "footer": "La entrevista muestra la posición de los fundadores. Los resultados se evalúan con datos independientes de cada caso."
+    "footer": "Karp pide a las tecnológicas de EE. UU. que colaboren con su Gobierno. Critica que vendan a países rivales y rechacen trabajar con Washington."
   },
   {
     "code": "96",
