@@ -386,102 +386,67 @@
   },
   {
     "code": "07",
-    "file": "f07-chicote-periodismo-de-investigacion.png",
+    "file": "f07-resumen-chicote-del-indicio-a-la-portada.png",
     "tags": "PÓDCAST  ·  F07",
-    "title": "Chicote, investigar\npara publicar",
-    "credit": "Jordi Wild · The Wild Project #312",
+    "title": "De la pista\na la portada",
+    "credit": "Javier Chicote y Jordi Wild\nThe Wild Project #312",
     "accent": "225C53",
     "tint": "E0ECE5",
-    "thesis": "Javier Chicote explica cómo combina personas y documentos para investigar. Su visita a Guantánamo y sus reportajes sobre corrupción sirven de ejemplos.",
-    "section": "Seis claves del trabajo periodístico",
+    "thesis": "Chicote protege a quien le da una pista. Cuando pide la versión de la persona afectada, guarda constancia de la llamada por si luego niega que pudo responder.",
+    "section": "Seis historias detrás de la noticia",
     "keys": [
       {
-        "title": "Fuentes de una historia",
-        "body": "Chicote distingue las fuentes personales de los documentos y explica cómo se combinan.",
-        "icon": "person.2"
+        "title": "La agenda de Granados",
+        "period": "21:12",
+        "body": "Dos columnas, «In» y «Out», registraban entradas y salidas de dinero en una agenda de Francisco Granados. Una fuente ayudó a Chicote a interpretar las iniciales.",
+        "icon": "book"
       },
       {
-        "title": "Confianza y reserva",
-        "body": "La relación con un confidente facilita información que el periodista debe contrastar.",
-        "icon": "lock.shield"
-      },
-      {
-        "title": "La visita a Guantánamo",
-        "body": "El invitado cuenta cómo llegó al centro y cómo se organizó su visita periodística.",
-        "icon": "map"
-      },
-      {
-        "title": "Investigar Barajas",
-        "body": "El episodio usa la visita de Delcy Rodríguez para hablar del trabajo de reconstrucción.",
+        "title": "El coste de una noticia",
+        "period": "28:24",
+        "body": "Con medio millón de lectores de pago, un diario puede perder un anunciante. Con pocas ventas, dice Chicote, perder 300.000 euros de publicidad puede costar despidos.",
         "icon": "newspaper"
       },
       {
-        "title": "Gürtel y los documentos",
-        "body": "Chicote recuerda cómo la lectura del sumario le dio contexto para entender sus hallazgos.",
-        "icon": "folder"
+        "title": "Quién pagaba primero",
+        "period": "1:49:04",
+        "body": "Chicote destaca la oferta de los proveedores de mascarillas de Transportes. Adelantaban el dinero y cobraban a la llegada del material a España, en plena escasez.",
+        "icon": "shippingbox"
       },
       {
-        "title": "El debate parlamentario",
-        "body": "Gürtel figura en el debate que desembocó en la moción de censura de junio de 2018.",
-        "icon": "building.columns"
-      }
-    ],
-    "topics": [
-      {
-        "title": "Guantánamo",
-        "body": "",
-        "icon": "map"
-      },
-      {
-        "title": "Periodismo",
-        "body": "",
-        "icon": "newspaper"
-      },
-      {
-        "title": "Fuentes confidenciales",
-        "body": "",
-        "icon": "lock.shield"
-      },
-      {
-        "title": "Trabajo de campo",
-        "body": "",
-        "icon": "location"
-      },
-      {
-        "title": "Barajas",
-        "body": "",
+        "title": "La escala de Barajas",
+        "period": "2:08:26",
+        "body": "Según Chicote, el nombre de Delcy Rodríguez en la orden de vuelo activó la alerta policial. Pudo reconstruir la escala, pero desconoce el contenido de las maletas.",
         "icon": "airplane"
       },
       {
-        "title": "Gürtel",
-        "body": "",
-        "icon": "folder"
+        "title": "La tesis de Sánchez",
+        "period": "2:46:00",
+        "body": "La biblioteca exigía consultar la tesis en una mesa vigilada, sin hacer fotos. Chicote cuenta que consiguió el texto y pasó meses comparando párrafos con otras obras.",
+        "icon": "doc.text"
       },
       {
-        "title": "Congreso",
-        "body": "",
-        "icon": "building.columns"
-      },
-      {
-        "title": "Contraste",
-        "body": "",
-        "icon": "checkmark.seal"
+        "title": "El origen de Gürtel",
+        "period": "3:45:13",
+        "body": "Dos concejales de Majadahonda cuestionaron la adjudicación de una parcela. Uno de ellos, José Luis Peñas, grabó a Francisco Correa mientras detallaba los pagos.",
+        "icon": "mic"
       }
     ],
-    "reading": "Dos maneras de comprobar",
+    "topics": [],
+    "reading": "Dos versiones de Guantánamo",
     "notes": [
       {
-        "title": "El relato del reportero",
-        "body": "El episodio recoge el acceso a Guantánamo desde la perspectiva de Chicote. Otras pruebas pueden aclarar el alcance de lo que vio.",
-        "icon": "mic"
+        "title": "El recorrido autorizado",
+        "body": "Chicote vio las celdas, la cocina y la biblioteca. Le prohibieron hablar con los presos y hubo módulos que no pudo visitar.",
+        "icon": "lock"
       },
       {
-        "title": "El registro del Congreso",
-        "body": "El Congreso documenta la moción de 2018. Los hechos probados de Gürtel constan en las resoluciones del caso.",
-        "icon": "doc.text"
+        "title": "La búsqueda en Ceuta",
+        "body": "Al ver las fotos de las camas, un antiguo preso le dijo que él dormía en el suelo. Aceptó hablar fuera de su barrio.",
+        "icon": "map"
       }
     ],
-    "footer": "Distinguir lo que una persona cuenta, lo que un reportaje documenta y lo que una resolución acredita mejora la lectura de cada caso."
+    "footer": "Para Chicote, los partidos controlan a sus diputados a través de las listas. Quien vote por su cuenta arriesga su puesto en las próximas elecciones."
   },
   {
     "code": "08",

@@ -56,7 +56,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
   "07":{
     title:"The Wild Project #312 · Entrevista a Javier Chicote",
     url:"https://www.youtube.com/watch?v=oGIlCmHsc4g",evidence:true,referencesOnly:true,captionCount:8451,
-    infographic:"/la-telarana/infografias/f07-chicote-periodismo-de-investigacion.png"
+    infographic:"/la-telarana/infografias/f07-resumen-chicote-del-indicio-a-la-portada.png"
   },
   "08":{
     title:"Vaquero Podcast #67 · Entrevista a José Manuel Villarejo",
