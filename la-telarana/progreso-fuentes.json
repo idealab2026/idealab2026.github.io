@@ -14766,8 +14766,8 @@
           "confidence": "indice_de_planificacion_no_cobertura_semantica_medida",
           "audioVerified": false,
           "signals": {
-            "entities": 226,
-            "relations": 297,
+            "entities": 231,
+            "relations": 303,
             "biographies": 0,
             "statements": 3,
             "independentChecks": 452,
@@ -17742,6 +17742,23 @@
               "findings": "Leídas las fichas 89 a 131. Se distingue la mención a un cargo o rescate de la situación procesal acreditada. El directorio editorial queda recuperado y leído; el cotejo individual con expedientes judiciales continúa abierto."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-21",
+          "priorCounts": {
+            "entidad": 226,
+            "relacion": 297,
+            "idea": 69,
+            "acontecimiento": 163
+          },
+          "nameCases": 9,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 231,
+            "relacion": 303,
+            "idea": 70,
+            "acontecimiento": 163
+          }
         }
       },
       {
