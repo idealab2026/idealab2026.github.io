@@ -24,7 +24,7 @@ assert(ideas.includes('src="./data.js'),"La vista de ideas debe cargar su propio
 assert(home.includes('src="./biblioteca-capitulos.js')&&ideas.includes('src="../biblioteca-capitulos.js'),"Falta el despliegue de capítulos en una red");
 assert(pages.includes("cp la-telarana/biblioteca-capitulos.js dist/la-telarana/biblioteca-capitulos.js"),"Falta el índice de capítulos en Pages");
 assert(ideas.includes("no su veracidad ni la comprobación del audio"),"Advertencia epistemológica visible requerida");
-assert(ideas.includes('src="../source-catalog-public.js"')&&ideas.includes('id="sources-directory"')&&ideas.includes('src="../source-filter.js?'),"Catálogo y selector común de fuentes requeridos");
+assert(ideas.includes('src="../source-catalog-public.js?v=')&&ideas.includes('id="sources-directory"')&&ideas.includes('src="../source-filter.js?'),"Catálogo y selector común de fuentes requeridos");
 for(const id of ["toggle","panel","search","list","summary","all","none","close"])assert(ideas.includes('id="source-filter-'+id+'"')&&home.includes('id="source-filter-'+id+'"'),"Falta control común de fuentes: "+id);
 assert(!ideas.includes('<select id="source-filter"'),"No regresar a la selección única de fuentes");
 assert(ideas.includes('id="network"')&&ideas.includes('id="inspector"')&&ideas.includes('id="gallery"'),"Faltan interacciones del mapa");
@@ -148,7 +148,7 @@ vm.runInNewContext(fs.readFileSync("la-telarana/source-catalog-public.js","utf8"
 const catalog=context.window.IDEA_TELARANA_PUBLIC_SOURCES;
 const sourceId=s=>"F"+String(s.order).padStart(2,"0");
 const canonical=new Set(catalog.filter(s=>!s.duplicateOf).map(sourceId));
-assert(catalog.length>=82 && canonical.size>=79,"No se puede perder el catálogo de fuentes existente");
+assert(catalog.length>=94 && canonical.size>=91,"No se puede perder el catálogo de fuentes existente");
 for(const id of bookIds)canonical.add(id);
 const progress=graph.sourceProgress||{};
 const monte=books.find(book=>book.slug==="conde-montecristo");

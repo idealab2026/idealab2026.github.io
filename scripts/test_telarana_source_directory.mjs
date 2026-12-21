@@ -25,10 +25,10 @@ vm.runInNewContext(directoryJs,context,{timeout:7000});
 const catalog=context.window.IDEA_TELARANA_PUBLIC_SOURCES;
 const tracker=context.window.IdeaLabSourceFilters.createTracker(catalog);
 const table=context.window.IdeaLabSourceDirectory;
-assert.equal(catalog.length,88,"Hay que conservar las 88 entradas de catálogo");
-assert.equal(new Set(catalog.map(s=>s.order)).size,88);
+assert.equal(catalog.length,94,"Hay que conservar las 94 entradas de catálogo");
+assert.equal(new Set(catalog.map(s=>s.order)).size,catalog.length);
 assert(catalog.every(s=>Number.isInteger(s.percent)&&s.percent>=0&&s.percent<=100),"Porcentaje no válido");
-assert.equal(catalog.filter(s=>!!s.sourceUrl).length,86,"Hay dos entradas sin URL pública verificable");
+assert.equal(catalog.filter(s=>!!s.sourceUrl).length,catalog.length-2,"Hay dos entradas sin URL pública verificable");
 assert(catalog.every(s=>!s.sourceUrl||(/^https?:\/\//i.test(s.sourceUrl)&&!/(docs\.google\.com|drive\.google\.com|notebooklm\.google\.com)/i.test(s.sourceUrl))),"No publicar Docs privados");
 assert.equal(catalog.find(s=>s.order===69).percent,61);
 assert.equal(catalog.find(s=>s.order===69).creator,"Vaquero Podcast");
@@ -111,7 +111,7 @@ dynamic.register("f67","test",{nodes:[n1,n2],edges:[e1]},[],[],[n1,n2],[e1]);
 const dp=dynamic.entries()[0].progress;assert.equal(dp.references,2);assert.equal(dp.claims,1);assert.equal(dp.nodes,2);assert.equal(dp.edges,1);assert(dp.score>0);
 dynamic.register("f67","test",{nodes:[n1,n2],edges:[e1]},["n1","n2"],["e1"],[n1,n2],[e1]);
 assert.equal(dynamic.entries()[0].progress.score,dp.score);
-assert.equal(rows.length,88);
+assert.equal(rows.length,catalog.length);
 vm.runInNewContext(fs.readFileSync(root+"biblioteca-capitulos.js","utf8"),context);
 vm.runInNewContext(fs.readFileSync(root+"fuentes-biblioteca.js","utf8"),context);
 const books=context.window.IdeaLabBibliography;
@@ -215,10 +215,10 @@ assert.equal(f84row.children[2].children[0].textContent,"14.29 % analizado");
 assert(f84row.children[2].children.some(el=>el.textContent.includes("3 / 21 apartados auditados")&&el.textContent.includes("lectura histórica: 100 %")));
 assert.equal(bookDisclosure.children[2].href,sapiens.sourceUrl);
 assert.equal(table.rowsFor(withBooks.entries(),"Biblioteca de Montecristo","Libro","order-asc").length,9);
-assert.equal(table.rowsFor(rows,"","","order-asc").length,88);
+assert.equal(table.rowsFor(rows,"","","order-asc").length,catalog.length);
 assert.equal(table.rowsFor(rows,"Frattini","todas","order-asc").some(s=>s.order===69),true);
 assert(table.rowsFor(rows,"","Podcast / entrevista","order-asc").every(s=>s.type==="Podcast / entrevista"));
-assert.equal(table.rowsFor(rows,"","todas","order-desc")[0].order,97);
+assert.equal(table.rowsFor(rows,"","todas","order-desc")[0].order,103);
 const desc=table.rowsFor(rows,"","todas","percent-desc");
 const visibleScore=s=>s.progress?.analysisCoverage??s.progress?.textCoverage??null;
 assert(desc.filter(s=>visibleScore(s)!==null).every((s,i,arr)=>!i||visibleScore(arr[i-1])>=visibleScore(s)),"Porcentaje descendente");
@@ -229,8 +229,19 @@ const opts={engine:tracker,details:new Elem("details"),body:new Elem("tbody"),se
  type:new Elem("select"),sort:new Elem("select"),count:new Elem("p")};
 opts.type.value="todas";opts.sort.value="order-asc";
 const ui=table.mount(opts);
-assert.equal(opts.body.children.length,88);
-assert(opts.count.textContent.includes("88 de 88 entradas"));
+assert.equal(opts.body.children.length,catalog.length);
+assert(opts.count.textContent.includes(catalog.length+" de "+catalog.length+" entradas"));
+for(const item of catalog.filter(s=>s.order>=98&&s.order<=103)){
+ const code="F"+item.order;
+ const matches=table.rowsFor(rows,code,"todas","order-asc");
+ assert.equal(matches.length,1,code+" debe ser localizable por número");
+ const row=opts.body.children.find(r=>r.children[0].textContent===code);
+ assert.equal(row.children[7].children[0].href,item.sourceUrl);
+ if(item.progressV2.textCoverage===null&&item.percent===0){
+  assert(row.children[2].children.some(e=>e.textContent==="Pendiente de transcripción"),code);
+  assert.equal(matches[0].available,false);
+ }
+}
 const f75Row=opts.body.children.find(row=>row.children[0].textContent==="F75");
 assert(f75Row.children[2].children.some(element=>element.textContent==="100 % analizado"));
 assert(f75Row.children[2].children.some(element=>element.textContent.includes("1362/1362 segmentos")));
@@ -346,7 +357,7 @@ for(const token of [
 ])assert(html.includes(token),"Falta integración de "+token);
 assert(html.includes("scrollbar-width:thin"),"La barra se debe desplazar en horizontal sin crear segunda línea");
 assert(html.indexOf('id="sources-directory"')<html.indexOf('id="graph-panel"'),"Apartado Fuentes debe ser accesible antes del mapa");
-console.log("OK: 88 fuentes, 86 URLs públicas, 3 duplicados trazados, porcentajes, participantes, tabla y toolbar de una fila.");
+console.log("OK: "+catalog.length+" fuentes, "+catalog.filter(s=>s.sourceUrl).length+" URLs públicas, 3 duplicados trazados, porcentajes, participantes, tabla y toolbar de una fila.");
 
 const f76Module="fuente-76-mario-opazo.js";
 assert(html.includes(f76Module)&&html.includes('"key":"IDEA_TELARANA_F76_REVIEW"'));

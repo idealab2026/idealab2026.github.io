@@ -730,7 +730,7 @@ body.graph-expanded{overflow:hidden}
 </main>
 <script src="../graph-3d.js?v=20261213-temas1"></script>
 <script src="../local-relations-2d.js?v=20261208-ideas-local"></script>
-<script src="../source-catalog-public.js"></script>
+<script src="../source-catalog-public.js?v=20261222-f103"></script>
 <script src="../source-infographics.js?v=resumen-f97"></script>
 <script src="../source-analysis-links.js?v=f91-c03-web"></script>
 <script src="../source-filter.js?v=f91-c03"></script>
@@ -1038,6 +1038,7 @@ function drawSources(){
   if(chapters?.editorialAudit)cell.appendChild(dom("small",null,chapters.editorialAudit.completed+" / "+chapters.editorialAudit.total+" apartados auditados · lectura histórica: "+chapters.textCoverage+" %"));
   else if(chapters)cell.appendChild(dom("small",null,chapters.reviewedUnits+" / "+chapters.totalUnits+" caracteres del texto disponible"));
   else if(progress[id])cell.appendChild(dom("small",null,progress[id].batches.at(-1).end+" / "+progress[id].totalUnits+" unidades"));
+  else if(s.type==="Podcast / entrevista"&&s.percent===0&&s.progressV2?.textCoverage===null&&!s.progressV2.originalUnavailable)cell.appendChild(dom("small",null,"Pendiente de transcripción"));
   tr.appendChild(cell);
   tr.appendChild(dom("td","sources-type",s.type||"—"));tr.appendChild(dom("td","sources-creator",s.creator||"—"));tr.appendChild(dom("td",null,(s.participants||[]).join(", ")||"—"));
   var ideaCell=dom("td","sources-entities"),total=dom("strong",null,ideas.length);

@@ -1,4 +1,4 @@
-/* Catálogo público F01–F82 y F92–F97: enlaces, participantes y cobertura textual auditada cuando existe; F83–F91 son libros. Sin transcripciones ni documentos privados. */
+/* Catálogo público F01–F82 y F92–F103: enlaces, participantes y cobertura textual auditada cuando existe; F83–F91 son libros. Sin transcripciones ni documentos privados. */
 window.IDEA_TELARANA_PUBLIC_SOURCES = [
   {
     "order": 1,
@@ -2622,6 +2622,173 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
         "totalSegments": 1296,
         "complete": false
       }
+    }
+  },
+  {
+    "order": 98,
+    "title": "Desvelando los secretos más inconfesables",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "El Canal del Coronel",
+    "participants": [
+      "Pedro Baños",
+      "Javier Bleda"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 12,
+      "targetStatements": 20,
+      "targetReferences": 7,
+      "textCoverage": null,
+      "textBasis": null,
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false
+    }
+  },
+  {
+    "order": 99,
+    "title": "Mario Conde: La verdad oculta sobre el sistema de poder en la sociedad #LFDE",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "Uri Sabat",
+    "participants": [
+      "Uri Sabat",
+      "Mario Conde"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 12,
+      "targetStatements": 20,
+      "targetReferences": 7,
+      "textCoverage": null,
+      "textBasis": null,
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false
+    }
+  },
+  {
+    "order": 100,
+    "title": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "Aladetres",
+    "participants": [
+      "María Elvira Roca Barea"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 12,
+      "targetStatements": 20,
+      "targetReferences": 7,
+      "textCoverage": null,
+      "textBasis": null,
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false
+    }
+  },
+  {
+    "order": 101,
+    "title": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "MDMEETS - Essential Talks with Mathias Döpfner",
+    "participants": [
+      "Mathias Döpfner",
+      "Peter Thiel"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 12,
+      "targetStatements": 20,
+      "targetReferences": 7,
+      "textCoverage": null,
+      "textBasis": null,
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false
+    }
+  },
+  {
+    "order": 102,
+    "title": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "Alex Fidalgo",
+    "participants": [
+      "Álex Fidalgo",
+      "Javier Sierra"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 12,
+      "targetStatements": 20,
+      "targetReferences": 7,
+      "textCoverage": null,
+      "textBasis": null,
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false
+    }
+  },
+  {
+    "order": 103,
+    "title": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "Problemas del primer mundo",
+    "participants": [
+      "Carlos Herrera",
+      "Mario Conde"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 12,
+      "targetStatements": 20,
+      "targetReferences": 7,
+      "textCoverage": null,
+      "textBasis": null,
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false
     }
   }
 ];

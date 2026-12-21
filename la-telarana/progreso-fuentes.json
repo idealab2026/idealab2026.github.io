@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21",
-  "scope": "88 entradas audiovisuales y documentales; 85 fuentes distintas y tres referencias duplicadas. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96: 530/530 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F97: 1.296/1.296 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. La transcripción de F95 se muestra públicamente por instrucción expresa del propietario; los libros y demás datos privados permanecen fuera de la web.",
-  "total": 88,
+  "updatedAt": "2026-12-22",
+  "scope": "94 entradas audiovisuales y documentales, con 91 fuentes distintas y tres referencias duplicadas. F98–F103 pendientes de transcripción y análisis la semana del 28/12/2026. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96: 530/530 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F97: 1.296/1.296 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. La transcripción de F95 se muestra públicamente por instrucción expresa del propietario; los libros y demás datos privados permanecen fuera de la web.",
+  "total": 94,
   "counts": {
     "reviewedPublished": 3,
     "inReview": 82,
-    "notStarted": 3,
-    "pending": 85,
+    "notStarted": 9,
+    "pending": 91,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
-    "uniqueSources": 85
+    "uniqueSources": 91
   },
   "reviewed": [
     {
@@ -13811,7 +13811,74 @@
     "expandedNotebookEntryTotal": 67
   },
   "originalCatalogTotal": 33,
-  "pendingSources": [],
+  "pendingSources": [
+    {
+      "order": 98,
+      "videoId": "pJ9MGbOUY4M",
+      "title": "Desvelando los secretos más inconfesables",
+      "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": false,
+      "transcriptDocHasFullText": false,
+      "lastUpdated": "2026-12-22"
+    },
+    {
+      "order": 99,
+      "videoId": "g-6OuKIq36Q",
+      "title": "Mario Conde: La verdad oculta sobre el sistema de poder en la sociedad #LFDE",
+      "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": false,
+      "transcriptDocHasFullText": false,
+      "lastUpdated": "2026-12-22"
+    },
+    {
+      "order": 100,
+      "videoId": "GvoE0215Lr4",
+      "title": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+      "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": false,
+      "transcriptDocHasFullText": false,
+      "lastUpdated": "2026-12-22"
+    },
+    {
+      "order": 101,
+      "videoId": "B7yl7fEHeKM",
+      "title": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+      "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": false,
+      "transcriptDocHasFullText": false,
+      "lastUpdated": "2026-12-22"
+    },
+    {
+      "order": 102,
+      "videoId": "PsRqc0LqGXY",
+      "title": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+      "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": false,
+      "transcriptDocHasFullText": false,
+      "lastUpdated": "2026-12-22"
+    },
+    {
+      "order": 103,
+      "videoId": "bcXWez_dYMc",
+      "title": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
+      "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": false,
+      "transcriptDocHasFullText": false,
+      "lastUpdated": "2026-12-22"
+    }
+  ],
   "inventory": {
     "identifiedOn": "2026-11-09",
     "source": "Inventario exportado desde NotebookLM, respaldado por CSV local en Descargas del Mac",
@@ -13896,7 +13963,7 @@
   },
   "sourceCatalog": {
     "provenance": "TSV NotebookLM del 09/11/2026 + fuentes remitidas por el usuario, cinco nuevas el 13/11/2026; títulos de estas cinco por verificar.",
-    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026. F80–F82: tres entrevistas electorales The Wild Project de Feijóo, Sánchez y Colau, con transcripción íntegra aportada en Drive y lectura textual 08/12/2026. F83–F91: libros de la Biblioteca de Montecristo, numeración compartida. F92: entrevista Vaquero Podcast #169 con César Vidal, incorporada el 13/12/2026. F93: entrevista Aladetres 213 con Iván Espinosa de los Monteros, incorporada el 13/12/2026. F94: The Ezra Klein Show, entrevista a Barack Obama, incorporada el 14/12/2026.",
+    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026. F80–F82: tres entrevistas electorales The Wild Project de Feijóo, Sánchez y Colau, con transcripción íntegra aportada en Drive y lectura textual 08/12/2026. F83–F91: libros de la Biblioteca de Montecristo, numeración compartida. F92: entrevista Vaquero Podcast #169 con César Vidal, incorporada el 13/12/2026. F93: entrevista Aladetres 213 con Iván Espinosa de los Monteros, incorporada el 13/12/2026. F94: The Ezra Klein Show, entrevista a Barack Obama, incorporada el 14/12/2026. F98–F103 corresponden a seis vídeos nuevos del 22/12/2026, en orden de recepción. El cuarto enlace (ZNk047sMs04, t=2s) corresponde a F97 y conserva su número y su cobertura.",
     "entries": [
       {
         "order": 1,
@@ -35520,6 +35587,258 @@
             "result": "Transcripción original en inglés guardada y verificada; análisis por lotes, audio y QA editorial pendientes."
           }
         }
+      },
+      {
+        "order": 98,
+        "notebook": null,
+        "title": "Desvelando los secretos más inconfesables",
+        "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+        "originalUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+        "videoId": "pJ9MGbOUY4M",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": false,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": false,
+          "transcriptContentImported": false,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-22",
+          "driveReadbackVerified": false,
+          "timecodedTranscriptReadbackVerified": false,
+          "timecodedTranscriptAudioVerified": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_transcripcion_manual",
+          "readyForDeepReview": false,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 0
+          },
+          "nextAction": "Semana del 28/12/2026 al 03/01/2027. Recopilar la transcripción completa desde el inicio del vídeo, guardarla en Drive institucional y verificar el texto y su huella antes del análisis."
+        }
+      },
+      {
+        "order": 99,
+        "notebook": null,
+        "title": "Mario Conde: La verdad oculta sobre el sistema de poder en la sociedad #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
+        "originalUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
+        "videoId": "g-6OuKIq36Q",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": false,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": false,
+          "transcriptContentImported": false,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-22",
+          "driveReadbackVerified": false,
+          "timecodedTranscriptReadbackVerified": false,
+          "timecodedTranscriptAudioVerified": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_transcripcion_manual",
+          "readyForDeepReview": false,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 0
+          },
+          "nextAction": "Semana del 28/12/2026 al 03/01/2027. Recopilar la transcripción completa desde el inicio del vídeo, guardarla en Drive institucional y verificar el texto y su huella antes del análisis."
+        }
+      },
+      {
+        "order": 100,
+        "notebook": null,
+        "title": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+        "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+        "originalUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+        "videoId": "GvoE0215Lr4",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": false,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": false,
+          "transcriptContentImported": false,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-22",
+          "driveReadbackVerified": false,
+          "timecodedTranscriptReadbackVerified": false,
+          "timecodedTranscriptAudioVerified": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_transcripcion_manual",
+          "readyForDeepReview": false,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 0
+          },
+          "nextAction": "Semana del 28/12/2026 al 03/01/2027. Recopilar la transcripción completa desde el inicio del vídeo, guardarla en Drive institucional y verificar el texto y su huella antes del análisis."
+        }
+      },
+      {
+        "order": 101,
+        "notebook": null,
+        "title": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+        "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+        "originalUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+        "videoId": "B7yl7fEHeKM",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": false,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": false,
+          "transcriptContentImported": false,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-22",
+          "driveReadbackVerified": false,
+          "timecodedTranscriptReadbackVerified": false,
+          "timecodedTranscriptAudioVerified": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_transcripcion_manual",
+          "readyForDeepReview": false,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 0
+          },
+          "nextAction": "Semana del 28/12/2026 al 03/01/2027. Recopilar la transcripción completa desde el inicio del vídeo, guardarla en Drive institucional y verificar el texto y su huella antes del análisis."
+        }
+      },
+      {
+        "order": 102,
+        "notebook": null,
+        "title": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+        "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "originalUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "videoId": "PsRqc0LqGXY",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": false,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": false,
+          "transcriptContentImported": false,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-22",
+          "driveReadbackVerified": false,
+          "timecodedTranscriptReadbackVerified": false,
+          "timecodedTranscriptAudioVerified": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_transcripcion_manual",
+          "readyForDeepReview": false,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 0
+          },
+          "nextAction": "Semana del 28/12/2026 al 03/01/2027. Recopilar la transcripción completa desde el inicio del vídeo, guardarla en Drive institucional y verificar el texto y su huella antes del análisis."
+        }
+      },
+      {
+        "order": 103,
+        "notebook": null,
+        "title": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
+        "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+        "originalUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+        "videoId": "bcXWez_dYMc",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": false,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": false,
+          "transcriptContentImported": false,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-22",
+          "driveReadbackVerified": false,
+          "timecodedTranscriptReadbackVerified": false,
+          "timecodedTranscriptAudioVerified": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_transcripcion_manual",
+          "readyForDeepReview": false,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 0
+          },
+          "nextAction": "Semana del 28/12/2026 al 03/01/2027. Recopilar la transcripción completa desde el inicio del vídeo, guardarla en Drive institucional y verificar el texto y su huella antes del análisis."
+        }
       }
     ]
   },
@@ -36086,7 +36405,7 @@
   },
   "analysisProgress": {
     "method": "proxy_v1_2026-11-12",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-22",
     "description": "Índice heurístico orientado a decidir la siguiente fuente, no medición de porcentaje real de audio o texto revisado. La mera disponibilidad de una transcripción no suma puntos al análisis.",
     "weights": {
       "inicio": 5,
@@ -36642,6 +36961,60 @@
         "needsAudioVerification": true,
         "manualTextCharacters": 42314,
         "manualTimeMarkers": 1296
+      },
+      {
+        "sourceOrder": 98,
+        "videoId": "pJ9MGbOUY4M",
+        "document": null,
+        "state": "awaiting_manual_transcription",
+        "plannedWeekStart": "2026-12-28",
+        "titleVerified": true,
+        "needsAudioVerification": true
+      },
+      {
+        "sourceOrder": 99,
+        "videoId": "g-6OuKIq36Q",
+        "document": null,
+        "state": "awaiting_manual_transcription",
+        "plannedWeekStart": "2026-12-28",
+        "titleVerified": true,
+        "needsAudioVerification": true
+      },
+      {
+        "sourceOrder": 100,
+        "videoId": "GvoE0215Lr4",
+        "document": null,
+        "state": "awaiting_manual_transcription",
+        "plannedWeekStart": "2026-12-28",
+        "titleVerified": true,
+        "needsAudioVerification": true
+      },
+      {
+        "sourceOrder": 101,
+        "videoId": "B7yl7fEHeKM",
+        "document": null,
+        "state": "awaiting_manual_transcription",
+        "plannedWeekStart": "2026-12-28",
+        "titleVerified": true,
+        "needsAudioVerification": true
+      },
+      {
+        "sourceOrder": 102,
+        "videoId": "PsRqc0LqGXY",
+        "document": null,
+        "state": "awaiting_manual_transcription",
+        "plannedWeekStart": "2026-12-28",
+        "titleVerified": true,
+        "needsAudioVerification": true
+      },
+      {
+        "sourceOrder": 103,
+        "videoId": "bcXWez_dYMc",
+        "document": null,
+        "state": "awaiting_manual_transcription",
+        "plannedWeekStart": "2026-12-28",
+        "titleVerified": true,
+        "needsAudioVerification": true
       }
     ]
   }
