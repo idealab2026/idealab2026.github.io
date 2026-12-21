@@ -7,7 +7,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
   "05": "/la-telarana/infografias/f05-resumen-mapa-del-pp-en-cifras.png",
   "06": "/la-telarana/infografias/f06-resumen-villarejo-encargos-y-archivos.png",
   "07": "/la-telarana/infografias/f07-resumen-chicote-del-indicio-a-la-portada.png",
-  "08": "/la-telarana/infografias/f08-venezuela-villarejo-documentos.png",
+  "08": "/la-telarana/infografias/f08-resumen-carvajal-y-villarejo.png",
   "09": "/la-telarana/infografias/f09-inteligencia-archivos-y-adamuz.png",
   "10": "/la-telarana/infografias/f10-de-prada-novela-e-historia.png",
   "94": "/la-telarana/infografias/f94-obama-ia-confianza-democratica.png",

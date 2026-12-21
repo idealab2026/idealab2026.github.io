@@ -61,7 +61,7 @@ window.IDEA_TELARANA_SOURCE_VISUALS={
   "08":{
     title:"Vaquero Podcast #67 · Entrevista a José Manuel Villarejo",
     url:"https://www.youtube.com/watch?v=i4aTDf0yBac",evidence:true,referencesOnly:true,captionCount:2926,
-    infographic:"/la-telarana/infografias/f08-venezuela-villarejo-documentos.png"
+    infographic:"/la-telarana/infografias/f08-resumen-carvajal-y-villarejo.png"
   },
   "09":{
     title:"Vaquero Podcast · Villarejo sobre inteligencia y archivos",
