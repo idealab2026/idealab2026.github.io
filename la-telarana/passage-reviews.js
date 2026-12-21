@@ -777,6 +777,1145 @@ const reviews = {
           ],
           "observation": "El entrevistado identifica un cambio del régimen de alquileres con Boyer. El número de la norma procede del documento."
         }
+      ],
+      "ce26-hassan-ii": [
+        {
+          "range": [
+            1025,
+            1028
+          ],
+          "time": "00:40:29",
+          "spans": [
+            {
+              "index": 1025,
+              "start": 5,
+              "end": 15
+            },
+            {
+              "index": 1027,
+              "start": 6,
+              "end": 24
+            }
+          ],
+          "observation": "El nombre del padre aparece con otra grafía junto al de Mohamed VI."
+        }
+      ],
+      "ce26-audit1-edge-39": [
+        {
+          "range": [
+            237,
+            245
+          ],
+          "time": "00:09:33",
+          "spans": [
+            {
+              "index": 239,
+              "start": 3,
+              "end": 19
+            },
+            {
+              "index": 242,
+              "start": 3,
+              "end": 9
+            },
+            {
+              "index": 243,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El invitado rectifica el topónimo y dice Tánger. La especificación Med corresponde a la ficha documental y no figura en las palabras citadas."
+        }
+      ],
+      "ce26-tanger-med": [
+        {
+          "range": [
+            237,
+            245
+          ],
+          "time": "00:09:33",
+          "spans": [
+            {
+              "index": 239,
+              "start": 3,
+              "end": 19
+            },
+            {
+              "index": 242,
+              "start": 3,
+              "end": 9
+            },
+            {
+              "index": 243,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "El invitado rectifica el topónimo y dice Tánger. La especificación Med corresponde a la ficha documental y no figura en las palabras citadas."
+        }
+      ],
+      "ce26-cannabis-marruecos": [
+        {
+          "range": [
+            231,
+            237
+          ],
+          "time": "00:09:18",
+          "spans": [
+            {
+              "index": 232,
+              "start": 3,
+              "end": 9
+            },
+            {
+              "index": 233,
+              "start": 6,
+              "end": 12
+            },
+            {
+              "index": 235,
+              "start": 19,
+              "end": 27
+            }
+          ],
+          "observation": "El invitado sitúa la actividad de cultivo en una zona concreta. Su valoración sobre el producto se mantiene atribuida."
+        }
+      ],
+      "ce26-full-a16": [
+        {
+          "range": [
+            316,
+            323
+          ],
+          "time": "00:12:45",
+          "spans": [
+            {
+              "index": 316,
+              "start": 4,
+              "end": 17
+            },
+            {
+              "index": 319,
+              "start": 8,
+              "end": 21
+            },
+            {
+              "index": 320,
+              "start": 10,
+              "end": 33
+            },
+            {
+              "index": 322,
+              "start": 4,
+              "end": 20
+            }
+          ],
+          "observation": "El propio invitado encuadra la explicación de la convocatoria como su convicción. La fecha es de la documentación electoral."
+        }
+      ],
+      "ce26-full-a23": [
+        {
+          "range": [
+            326,
+            334
+          ],
+          "time": "00:13:12",
+          "spans": [
+            {
+              "index": 327,
+              "start": 30,
+              "end": 38
+            },
+            {
+              "index": 330,
+              "start": 0,
+              "end": 9
+            },
+            {
+              "index": 333,
+              "start": 3,
+              "end": 9
+            }
+          ],
+          "observation": "Zapatero aparece en una enumeración antes del cambio de asunto a Tetuán. Esa proximidad no acredita intervención en negocios ni contratos."
+        }
+      ],
+      "ce26-full-a10": [
+        {
+          "range": [
+            352,
+            365
+          ],
+          "time": "00:14:22",
+          "spans": [
+            {
+              "index": 354,
+              "start": 3,
+              "end": 9
+            },
+            {
+              "index": 359,
+              "start": 6,
+              "end": 10
+            },
+            {
+              "index": 361,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 363,
+              "start": 3,
+              "end": 8
+            }
+          ],
+          "observation": "Se menciona a Bono y se atribuye a terceros una versión sobre compras. El pasaje carece de respaldo contractual."
+        }
+      ],
+      "ce26-alegacion-bono-tetuan": [
+        {
+          "range": [
+            352,
+            365
+          ],
+          "time": "00:14:22",
+          "spans": [
+            {
+              "index": 354,
+              "start": 3,
+              "end": 9
+            },
+            {
+              "index": 359,
+              "start": 6,
+              "end": 10
+            },
+            {
+              "index": 361,
+              "start": 0,
+              "end": 13
+            },
+            {
+              "index": 363,
+              "start": 3,
+              "end": 8
+            }
+          ],
+          "observation": "Se menciona a Bono y se atribuye a terceros una versión sobre compras. El pasaje carece de respaldo contractual."
+        },
+        {
+          "range": [
+            372,
+            378
+          ],
+          "time": "00:15:09",
+          "spans": [
+            {
+              "index": 373,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 374,
+              "start": 16,
+              "end": 34
+            },
+            {
+              "index": 376,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "El relato pasa a una agrupación de empresas y a supuestos suministros. Aquí no se nombra a Bono como parte del contrato."
+        }
+      ],
+      "ce26-alegacion-fuga-bolanos": [
+        {
+          "range": [
+            397,
+            411
+          ],
+          "time": "00:16:11",
+          "spans": [
+            {
+              "index": 400,
+              "start": 15,
+              "end": 34
+            },
+            {
+              "index": 403,
+              "start": 18,
+              "end": 25
+            },
+            {
+              "index": 407,
+              "start": 29,
+              "end": 32
+            },
+            {
+              "index": 410,
+              "start": 13,
+              "end": 31
+            }
+          ],
+          "observation": "Se atribuye al CNI una sospecha que afecta al entorno del ministro. El invitado no exhibe el supuesto informe ni demuestra responsabilidad personal."
+        },
+        {
+          "range": [
+            474,
+            480
+          ],
+          "time": "00:19:06",
+          "spans": [
+            {
+              "index": 475,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 477,
+              "start": 0,
+              "end": 23
+            }
+          ],
+          "observation": "Se expone una acusación sobre el destino de la información. No queda acreditada en la entrevista."
+        }
+      ],
+      "ce26-full-a04": [
+        {
+          "range": [
+            397,
+            411
+          ],
+          "time": "00:16:11",
+          "spans": [
+            {
+              "index": 400,
+              "start": 15,
+              "end": 34
+            },
+            {
+              "index": 403,
+              "start": 18,
+              "end": 25
+            },
+            {
+              "index": 407,
+              "start": 29,
+              "end": 32
+            },
+            {
+              "index": 410,
+              "start": 13,
+              "end": 31
+            }
+          ],
+          "observation": "Se atribuye al CNI una sospecha que afecta al entorno del ministro. El invitado no exhibe el supuesto informe ni demuestra responsabilidad personal."
+        }
+      ],
+      "ce26-full-a05": [
+        {
+          "range": [
+            397,
+            411
+          ],
+          "time": "00:16:11",
+          "spans": [
+            {
+              "index": 400,
+              "start": 15,
+              "end": 34
+            },
+            {
+              "index": 403,
+              "start": 18,
+              "end": 25
+            },
+            {
+              "index": 407,
+              "start": 29,
+              "end": 32
+            },
+            {
+              "index": 410,
+              "start": 13,
+              "end": 31
+            }
+          ],
+          "observation": "Se atribuye al CNI una sospecha que afecta al entorno del ministro. El invitado no exhibe el supuesto informe ni demuestra responsabilidad personal."
+        }
+      ],
+      "ce26-alegacion-grabaciones": [
+        {
+          "range": [
+            592,
+            607
+          ],
+          "time": "00:23:41",
+          "spans": [
+            {
+              "index": 592,
+              "start": 3,
+              "end": 11
+            },
+            {
+              "index": 597,
+              "start": 14,
+              "end": 28
+            },
+            {
+              "index": 599,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 602,
+              "start": 5,
+              "end": 16
+            }
+          ],
+          "observation": "El entrevistado mezcla una sospecha y comentarios de terceros. La ficha identifica Pegasus. Aquí faltan las pruebas técnicas del contenido extraído."
+        }
+      ],
+      "ce26-full-a12": [
+        {
+          "range": [
+            592,
+            607
+          ],
+          "time": "00:23:41",
+          "spans": [
+            {
+              "index": 592,
+              "start": 3,
+              "end": 11
+            },
+            {
+              "index": 597,
+              "start": 14,
+              "end": 28
+            },
+            {
+              "index": 599,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 602,
+              "start": 5,
+              "end": 16
+            }
+          ],
+          "observation": "El entrevistado mezcla una sospecha y comentarios de terceros. La ficha identifica Pegasus. Aquí faltan las pruebas técnicas del contenido extraído."
+        }
+      ],
+      "ce26-full-a11": [
+        {
+          "range": [
+            615,
+            619
+          ],
+          "time": "00:24:42",
+          "spans": [
+            {
+              "index": 616,
+              "start": 18,
+              "end": 25
+            },
+            {
+              "index": 617,
+              "start": 33,
+              "end": 39
+            },
+            {
+              "index": 618,
+              "start": 16,
+              "end": 21
+            }
+          ],
+          "observation": "Se reformula una acusación en la conversación. La comparación con el bloque de vivienda se limita a cómo se plantea una sospecha. No se aporta el material mencionado."
+        }
+      ],
+      "ce26-full-a27": [
+        {
+          "range": [
+            615,
+            619
+          ],
+          "time": "00:24:42",
+          "spans": [
+            {
+              "index": 616,
+              "start": 18,
+              "end": 25
+            },
+            {
+              "index": 617,
+              "start": 33,
+              "end": 39
+            },
+            {
+              "index": 618,
+              "start": 16,
+              "end": 21
+            }
+          ],
+          "observation": "Se reformula una acusación en la conversación. La comparación con el bloque de vivienda se limita a cómo se plantea una sospecha. No se aporta el material mencionado."
+        },
+        {
+          "range": [
+            1919,
+            1935
+          ],
+          "time": "01:13:34",
+          "spans": [
+            {
+              "index": 1919,
+              "start": 24,
+              "end": 32
+            },
+            {
+              "index": 1920,
+              "start": 22,
+              "end": 32
+            },
+            {
+              "index": 1923,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 1933,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "Se pregunta por planificación y se comenta un fallecimiento. La secuencia no demuestra causalidad. La comparación con la sospecha sobre vídeos es editorial."
+        }
+      ],
+      "ce26-full-a24": [
+        {
+          "range": [
+            616,
+            631
+          ],
+          "time": "00:24:44",
+          "spans": [
+            {
+              "index": 616,
+              "start": 18,
+              "end": 25
+            },
+            {
+              "index": 621,
+              "start": 25,
+              "end": 35
+            },
+            {
+              "index": 624,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "index": 626,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 629,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "El invitado describe una cercanía política y alterna el nombre y el apodo. Su explicación sobre los motivos del ascenso es una interpretación."
+        }
+      ],
+      "ce26-sucesion-marruecos": [
+        {
+          "range": [
+            969,
+            976
+          ],
+          "time": "00:38:09",
+          "spans": [
+            {
+              "index": 969,
+              "start": 14,
+              "end": 31
+            },
+            {
+              "index": 970,
+              "start": 24,
+              "end": 34
+            },
+            {
+              "index": 972,
+              "start": 25,
+              "end": 28
+            }
+          ],
+          "observation": "La conversación se refiere al rey y al heredero mediante su título. La identidad completa del heredero procede de la documentación institucional. Las especulaciones carecen de prueba aquí."
+        },
+        {
+          "range": [
+            1112,
+            1118
+          ],
+          "time": "00:43:41",
+          "spans": [
+            {
+              "index": 1112,
+              "start": 26,
+              "end": 33
+            },
+            {
+              "index": 1113,
+              "start": 19,
+              "end": 27
+            },
+            {
+              "index": 1116,
+              "start": 23,
+              "end": 27
+            }
+          ],
+          "observation": "El invitado formula una expectativa sobre la sucesión. Se conserva su carácter hipotético."
+        }
+      ],
+      "ce26-full-a20": [
+        {
+          "range": [
+            969,
+            976
+          ],
+          "time": "00:38:09",
+          "spans": [
+            {
+              "index": 969,
+              "start": 14,
+              "end": 31
+            },
+            {
+              "index": 970,
+              "start": 24,
+              "end": 34
+            },
+            {
+              "index": 972,
+              "start": 25,
+              "end": 28
+            }
+          ],
+          "observation": "La conversación se refiere al rey y al heredero mediante su título. La identidad completa del heredero procede de la documentación institucional. Las especulaciones carecen de prueba aquí."
+        }
+      ],
+      "ce26-full-a21": [
+        {
+          "range": [
+            969,
+            976
+          ],
+          "time": "00:38:09",
+          "spans": [
+            {
+              "index": 969,
+              "start": 14,
+              "end": 31
+            },
+            {
+              "index": 970,
+              "start": 24,
+              "end": 34
+            },
+            {
+              "index": 972,
+              "start": 25,
+              "end": 28
+            }
+          ],
+          "observation": "La conversación se refiere al rey y al heredero mediante su título. La identidad completa del heredero procede de la documentación institucional. Las especulaciones carecen de prueba aquí."
+        }
+      ],
+      "ce26-full-a22": [
+        {
+          "range": [
+            1216,
+            1234
+          ],
+          "time": "00:47:38",
+          "spans": [
+            {
+              "index": 1218,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "index": 1220,
+              "start": 16,
+              "end": 32
+            },
+            {
+              "index": 1228,
+              "start": 23,
+              "end": 28
+            },
+            {
+              "index": 1231,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "observation": "El invitado relaciona una pugna entre servicios con beneficios del tráfico de drogas. Ese relato no demuestra la causa de la crisis fronteriza."
+        }
+      ],
+      "ce26-alegacion-reunion-marzo": [
+        {
+          "range": [
+            1247,
+            1270
+          ],
+          "time": "00:48:51",
+          "spans": [
+            {
+              "index": 1248,
+              "start": 3,
+              "end": 6
+            },
+            {
+              "index": 1253,
+              "start": 16,
+              "end": 31
+            },
+            {
+              "index": 1260,
+              "start": 14,
+              "end": 34
+            },
+            {
+              "index": 1262,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 1269,
+              "start": 9,
+              "end": 12
+            }
+          ],
+          "observation": "El invitado atribuye al CNI información sobre una reunión previa. Aporta una fecha, pero el supuesto encuentro y su relación con Ceuta quedan sin corroborar."
+        }
+      ],
+      "ce26-full-a06": [
+        {
+          "range": [
+            1247,
+            1270
+          ],
+          "time": "00:48:51",
+          "spans": [
+            {
+              "index": 1248,
+              "start": 3,
+              "end": 6
+            },
+            {
+              "index": 1253,
+              "start": 16,
+              "end": 31
+            },
+            {
+              "index": 1260,
+              "start": 14,
+              "end": 34
+            },
+            {
+              "index": 1262,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 1269,
+              "start": 9,
+              "end": 12
+            }
+          ],
+          "observation": "El invitado atribuye al CNI información sobre una reunión previa. Aporta una fecha, pero el supuesto encuentro y su relación con Ceuta quedan sin corroborar."
+        }
+      ],
+      "ce26-full-a07": [
+        {
+          "range": [
+            1247,
+            1270
+          ],
+          "time": "00:48:51",
+          "spans": [
+            {
+              "index": 1248,
+              "start": 3,
+              "end": 6
+            },
+            {
+              "index": 1253,
+              "start": 16,
+              "end": 31
+            },
+            {
+              "index": 1260,
+              "start": 14,
+              "end": 34
+            },
+            {
+              "index": 1262,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "index": 1269,
+              "start": 9,
+              "end": 12
+            }
+          ],
+          "observation": "El invitado atribuye al CNI información sobre una reunión previa. Aporta una fecha, pero el supuesto encuentro y su relación con Ceuta quedan sin corroborar."
+        }
+      ],
+      "ce26-propuesta-barcos": [
+        {
+          "range": [
+            1273,
+            1287
+          ],
+          "time": "00:49:43",
+          "spans": [
+            {
+              "index": 1274,
+              "start": 7,
+              "end": 27
+            },
+            {
+              "index": 1276,
+              "start": 8,
+              "end": 13
+            },
+            {
+              "index": 1280,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1284,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1285,
+              "start": 29,
+              "end": 38
+            }
+          ],
+          "observation": "Villarejo describe una medida que atribuye a terceros. La intervención permite atribuirle el relato de la propuesta. Su adopción oficial y su ejecución quedan sin verificar."
+        }
+      ],
+      "ce26-extra-barcos-propuesta": [
+        {
+          "range": [
+            1273,
+            1287
+          ],
+          "time": "00:49:43",
+          "spans": [
+            {
+              "index": 1274,
+              "start": 7,
+              "end": 27
+            },
+            {
+              "index": 1276,
+              "start": 8,
+              "end": 13
+            },
+            {
+              "index": 1280,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1284,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1285,
+              "start": 29,
+              "end": 38
+            }
+          ],
+          "observation": "Villarejo describe una medida que atribuye a terceros. La intervención permite atribuirle el relato de la propuesta. Su adopción oficial y su ejecución quedan sin verificar."
+        }
+      ],
+      "ce26-extra-barcos-ceuta": [
+        {
+          "range": [
+            1273,
+            1287
+          ],
+          "time": "00:49:43",
+          "spans": [
+            {
+              "index": 1274,
+              "start": 7,
+              "end": 27
+            },
+            {
+              "index": 1276,
+              "start": 8,
+              "end": 13
+            },
+            {
+              "index": 1280,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "index": 1284,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "index": 1285,
+              "start": 29,
+              "end": 38
+            }
+          ],
+          "observation": "Villarejo describe una medida que atribuye a terceros. La intervención permite atribuirle el relato de la propuesta. Su adopción oficial y su ejecución quedan sin verificar."
+        }
+      ],
+      "ce26-opinion-historia": [
+        {
+          "range": [
+            1505,
+            1519
+          ],
+          "time": "00:58:06",
+          "spans": [
+            {
+              "index": 1508,
+              "start": 4,
+              "end": 10
+            },
+            {
+              "index": 1511,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 1515,
+              "start": 9,
+              "end": 22
+            },
+            {
+              "index": 1517,
+              "start": 14,
+              "end": 20
+            }
+          ],
+          "observation": "La comparación política con Sánchez se formula aquí. La alusión a la Guerra Civil corresponde a otro tramo del relato."
+        },
+        {
+          "range": [
+            1582,
+            1590
+          ],
+          "time": "01:00:59",
+          "spans": [
+            {
+              "index": 1583,
+              "start": 21,
+              "end": 31
+            },
+            {
+              "index": 1586,
+              "start": 20,
+              "end": 32
+            },
+            {
+              "index": 1589,
+              "start": 5,
+              "end": 29
+            }
+          ],
+          "observation": "El entrevistado expresa una interpretación causal de la Guerra Civil. Su lectura es una opinión histórica."
+        }
+      ],
+      "ce26-full-a26": [
+        {
+          "range": [
+            1505,
+            1519
+          ],
+          "time": "00:58:06",
+          "spans": [
+            {
+              "index": 1508,
+              "start": 4,
+              "end": 10
+            },
+            {
+              "index": 1511,
+              "start": 0,
+              "end": 12
+            },
+            {
+              "index": 1515,
+              "start": 9,
+              "end": 22
+            },
+            {
+              "index": 1517,
+              "start": 14,
+              "end": 20
+            }
+          ],
+          "observation": "La comparación política con Sánchez se formula aquí. La alusión a la Guerra Civil corresponde a otro tramo del relato."
+        }
+      ],
+      "ce26-conspiracion-vivienda": [
+        {
+          "range": [
+            1919,
+            1935
+          ],
+          "time": "01:13:34",
+          "spans": [
+            {
+              "index": 1919,
+              "start": 24,
+              "end": 32
+            },
+            {
+              "index": 1920,
+              "start": 22,
+              "end": 32
+            },
+            {
+              "index": 1923,
+              "start": 0,
+              "end": 11
+            },
+            {
+              "index": 1933,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "Se pregunta por planificación y se comenta un fallecimiento. La secuencia no demuestra causalidad. La comparación con la sospecha sobre vídeos es editorial."
+        }
+      ],
+      "ce26-alegacion-operacion-marruecos": [
+        {
+          "range": [
+            2419,
+            2429
+          ],
+          "time": "01:31:35",
+          "spans": [
+            {
+              "index": 2421,
+              "start": 9,
+              "end": 34
+            },
+            {
+              "index": 2425,
+              "start": 17,
+              "end": 26
+            },
+            {
+              "index": 2427,
+              "start": 16,
+              "end": 25
+            }
+          ],
+          "observation": "El entrevistado expone la tesis de su libro sobre la crisis de Ceuta. Habla de servicios de inteligencia y en el otro pasaje menciona al CNI. La entrevista no aporta esos documentos."
+        }
+      ],
+      "ce26-full-a08": [
+        {
+          "range": [
+            2419,
+            2429
+          ],
+          "time": "01:31:35",
+          "spans": [
+            {
+              "index": 2421,
+              "start": 9,
+              "end": 34
+            },
+            {
+              "index": 2425,
+              "start": 17,
+              "end": 26
+            },
+            {
+              "index": 2427,
+              "start": 16,
+              "end": 25
+            }
+          ],
+          "observation": "El entrevistado expone la tesis de su libro sobre la crisis de Ceuta. Habla de servicios de inteligencia y en el otro pasaje menciona al CNI. La entrevista no aporta esos documentos."
+        }
+      ],
+      "ce26-full-a09": [
+        {
+          "range": [
+            2419,
+            2429
+          ],
+          "time": "01:31:35",
+          "spans": [
+            {
+              "index": 2421,
+              "start": 9,
+              "end": 34
+            },
+            {
+              "index": 2425,
+              "start": 17,
+              "end": 26
+            },
+            {
+              "index": 2427,
+              "start": 16,
+              "end": 25
+            }
+          ],
+          "observation": "El entrevistado expone la tesis de su libro sobre la crisis de Ceuta. Habla de servicios de inteligencia y en el otro pasaje menciona al CNI. La entrevista no aporta esos documentos."
+        },
+        {
+          "range": [
+            1243,
+            1249
+          ],
+          "time": "00:48:42",
+          "spans": [
+            {
+              "index": 1245,
+              "start": 13,
+              "end": 30
+            },
+            {
+              "index": 1247,
+              "start": 18,
+              "end": 29
+            },
+            {
+              "index": 1248,
+              "start": 3,
+              "end": 6
+            }
+          ],
+          "observation": "El invitado nombra al CNI como supuesto conocedor de una reunión. Esta declaración no acredita el contenido de un informe."
+        }
       ]
     },
     "ideas": [
