@@ -1705,5 +1705,352 @@
         ]
       }
     ]
+  },
+  {
+    "code": "99",
+    "file": "f99-resumen-mario-conde.png",
+    "tags": "PÓDCAST  ·  F99",
+    "title": "Mario Conde,\nel poder y la caída",
+    "credit": "Uri Sabat y Mario Conde\n#LFDE",
+    "accent": "234853",
+    "tint": "E1EDE9",
+    "thesis": "Conde sitúa el poder en el cruce entre crédito, prensa y política. Tras perder Banesto, pasó a medir su éxito por lo que pudo sostener en la cárcel y por el uso de su tiempo.",
+    "outline": [
+      {
+        "heading": "El balance desde el hospital",
+        "icon": "heart",
+        "blocks": [
+          {
+            "start": "0:00",
+            "end": "2:44",
+            "title": "Una llamada del rey",
+            "body": "Conde adelanta que Juan Carlos I lo llamó el día en que perdió el banco. Asegura que la cárcel, donde pasó miedo, acabó por salvarle la vida.",
+            "icon": "phone"
+          },
+          {
+            "start": "2:44",
+            "end": "6:39",
+            "title": "Diez minutos de margen",
+            "body": "Una isquemia intestinal llevó a Conde al quirófano. Cree que un atasco habría impedido que llegase vivo. Se pregunta si llama azar a lo que no sabe explicar.",
+            "icon": "clock"
+          },
+          {
+            "start": "6:39",
+            "end": "9:26",
+            "title": "El balance en el hospital",
+            "body": "Sabat enumera la oposición y el banco que dirigía con 39 años. Conde recuerda qué se preguntó entre sondas y cables. ¿Había hipotecado su dignidad?",
+            "icon": "person"
+          },
+          {
+            "start": "9:26",
+            "end": "10:35",
+            "title": "Del proyecto a la tienda",
+            "body": "En la pausa comercial, Sabat propone a quien quiere emprender que reúna la tienda, las redes sociales y las ventas en persona con Shopify.",
+            "icon": "cart"
+          }
+        ]
+      },
+      {
+        "heading": "Quién concede crédito y quién habla",
+        "icon": "newspaper",
+        "blocks": [
+          {
+            "start": "10:35",
+            "end": "12:43",
+            "title": "Tres centros de poder",
+            "body": "En los años ochenta, dice Conde, se podía influir en España desde la banca, la prensa y los partidos. Se atribuye una posición en los tres.",
+            "icon": "building.columns"
+          },
+          {
+            "start": "12:43",
+            "end": "14:06",
+            "title": "El aviso de Polanco",
+            "body": "En 1993 Conde criticó que el Estado decidiera por el ciudadano. Recuerda que Polanco le preguntó si era consciente de lo que acababa de hacer.",
+            "icon": "mic"
+          },
+          {
+            "start": "14:06",
+            "end": "16:13",
+            "title": "Cinco bancos y un diario",
+            "body": "Conde recuerda que un ministro habló de Pedro J. Ramírez en una comida de banqueros. Interpretó aquella conversación como una presión sobre Diario 16.",
+            "icon": "newspaper"
+          },
+          {
+            "start": "16:13",
+            "end": "20:11",
+            "title": "¿Quién decide ahora?",
+            "body": "Conde contrapone a los banqueros conocidos con los gestores de capital mundial. También cuestiona cuánto margen deja el euro a cada país.",
+            "icon": "globe"
+          },
+          {
+            "start": "20:11",
+            "end": "22:45",
+            "title": "Las redes se concentran",
+            "body": "Un pódcast puede competir con un gran diario. A la vez, Facebook incorporó Instagram y Musk compró Twitter. Pocos dueños pueden distribuir muchas voces.",
+            "icon": "network"
+          },
+          {
+            "start": "22:45",
+            "end": "25:19",
+            "title": "Los espacios perdidos",
+            "body": "Conde echa de menos ateneos y asociaciones donde deliberar. Sin ellos, dice, al ciudadano aislado le queda aplaudir o enfadarse.",
+            "icon": "person.3"
+          }
+        ]
+      },
+      {
+        "heading": "La intervención de Banesto",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "start": "25:19",
+            "end": "28:15",
+            "title": "Una cámara de oficios",
+            "body": "Para reducir la obediencia a los partidos, propone una segunda cámara con médicos, sindicalistas y empresarios elegidos por su trayectoria.",
+            "icon": "building.columns"
+          },
+          {
+            "start": "28:15",
+            "end": "30:51",
+            "title": "El día de Banesto",
+            "body": "El 28 de diciembre de 1993 el Banco de España sustituyó al consejo. Conde atribuye la decisión a Aznar y González. La llamada que relata no lo demuestra.",
+            "icon": "phone"
+          },
+          {
+            "start": "30:51",
+            "end": "32:40",
+            "title": "La oferta de irse",
+            "body": "Conde dice que un banco acababa de invertir en la entidad y que un emisario le aconsejó apartarse cinco años. Rechazó irse y cuestiona la razón financiera.",
+            "icon": "banknote"
+          },
+          {
+            "start": "32:40",
+            "end": "34:55",
+            "title": "La autoridad del rey",
+            "body": "Conde distingue las facultades legales del cargo y la autoridad personal de Juan Carlos I. Recuerda también su trato con el padre del rey, don Juan.",
+            "icon": "crown"
+          }
+        ]
+      },
+      {
+        "heading": "Tribunales, cárcel y tiempo",
+        "icon": "clock",
+        "blocks": [
+          {
+            "start": "34:55",
+            "end": "36:58",
+            "title": "Una llamada y un diario",
+            "body": "Conde recuerda que Polanco rechazó en privado la intervención. A la mañana siguiente encontró en El País una posición que entendió como favorable.",
+            "icon": "newspaper"
+          },
+          {
+            "start": "36:58",
+            "end": "40:40",
+            "title": "Una foto en prisión",
+            "body": "Al fotografiar a un recluso, Conde dice que este le confesó que ETA planeaba atacarlo. De ahí que crea que la cárcel pudo salvarle la vida.",
+            "icon": "camera"
+          },
+          {
+            "start": "40:40",
+            "end": "43:05",
+            "title": "El precio de salir",
+            "body": "Su hija le llevó una supuesta oferta de libertad si avalaba la intervención. Según Conde, su mujer sabía que no la aceptaría. Él evita generalizar su caso.",
+            "icon": "person.2"
+          },
+          {
+            "start": "43:05",
+            "end": "45:09",
+            "title": "El miedo en la celda",
+            "body": "El Supremo elevó de diez a veinte años la pena por Banesto. Conde distingue la condena del tiempo cumplido y cuenta que estudió derecho penitenciario.",
+            "icon": "book"
+          },
+          {
+            "start": "45:09",
+            "end": "46:46",
+            "title": "Dejar sitio para vivir",
+            "body": "En Galicia oyó a un cura decir que el odio no deja sitio a Dios. Conde aplica la imagen a su encierro. La venganza consumiría más años de su vida.",
+            "icon": "heart"
+          },
+          {
+            "start": "46:46",
+            "end": "50:13",
+            "title": "¿Marte o treinta años?",
+            "body": "Sabat cuenta que Branson habría cambiado sus islas y un viaje a Marte por recuperar la juventud. Conde mide el tiempo por el carácter que ha ido formando.",
+            "icon": "hourglass"
+          }
+        ]
+      },
+      {
+        "heading": "La fortuna y el prestigio",
+        "icon": "banknote",
+        "blocks": [
+          {
+            "start": "50:13",
+            "end": "52:00",
+            "title": "El diseño de la venta",
+            "body": "De los 125 millones de dólares que dice haber cobrado, Conde recuerda sobre todo el campo que compró. Le satisfizo más idear la operación.",
+            "icon": "banknote"
+          },
+          {
+            "start": "52:00",
+            "end": "55:43",
+            "title": "La puerta de acero",
+            "body": "Conde apenas recuerda el día en que lo nombraron presidente. De su primera celda recuerda el frío, el olor y el golpe de la puerta. Allí puso a prueba sus convicciones.",
+            "icon": "lock"
+          },
+          {
+            "start": "55:43",
+            "end": "57:32",
+            "title": "Lo que vieron sus hijos",
+            "body": "Conde cree que sus hijos valoran su resistencia más que su fortuna. Para él, conservar una posición de poder suele exigir concesiones difíciles de aceptar.",
+            "icon": "person.2"
+          },
+          {
+            "start": "57:32",
+            "end": "1:01:46",
+            "title": "La cifra del vecino",
+            "body": "¿Qué permiten cinco mil millones que no permita uno? Para Conde, el premio es superar al vecino. Las grandes fortunas le recuerdan a los títulos nobiliarios.",
+            "icon": "chart.bar"
+          }
+        ]
+      },
+      {
+        "heading": "La conciencia ante las máquinas",
+        "icon": "sparkles",
+        "blocks": [
+          {
+            "start": "1:01:46",
+            "end": "1:04:20",
+            "title": "Dudas en Deusto",
+            "body": "Conde cree en una causa creadora. Recuerda que a los dieciocho años, mientras iba a misa, sintió que perdía la fe. El nihilismo tampoco le convenció.",
+            "icon": "flame"
+          },
+          {
+            "start": "1:04:20",
+            "end": "1:08:15",
+            "title": "El yo y la conciencia",
+            "body": "¿La mente produce la conciencia o participa en una conciencia universal? Conde deja abierta la cuestión y dice que prefiere sentir esa vida interior a definirla.",
+            "icon": "eye"
+          },
+          {
+            "start": "1:08:15",
+            "end": "1:09:24",
+            "title": "Un oficio sin tarea",
+            "body": "Sabat imagina que una IA prepare mejor un programa o una operación financiera. Si lo que daba sentido al trabajo era hacerlo, ¿bastaría con cobrar una renta?",
+            "icon": "mic"
+          },
+          {
+            "start": "1:09:24",
+            "end": "1:12:39",
+            "title": "¿Evitar el apagado?",
+            "body": "Conde interpreta la resistencia al apagado como indicio de conciencia. Los ensayos de Anthropic simulan conflictos de objetivos. No prueban que la máquina sienta.",
+            "icon": "bolt"
+          },
+          {
+            "start": "1:12:39",
+            "end": "1:15:09",
+            "title": "Roma y Europa",
+            "body": "Sabat imagina una humanidad tan pasajera como los dinosaurios. Conde distingue esa posibilidad del declive que atribuye a Europa y lo compara con la caída de Roma.",
+            "icon": "globe"
+          },
+          {
+            "start": "1:15:09",
+            "end": "1:18:44",
+            "title": "Tiempo cósmico",
+            "body": "Isabel la Católica y Jesús parecen cercanos frente a los miles de millones de años del universo. Conde usa esa escala para imaginar una humanidad aún en evolución.",
+            "icon": "sparkles"
+          }
+        ]
+      },
+      {
+        "heading": "Del patrón oro a los pagos digitales",
+        "icon": "creditcard",
+        "blocks": [
+          {
+            "start": "1:18:44",
+            "end": "1:20:51",
+            "title": "Del trueque al dólar",
+            "body": "Dos ovejas por un burro ilustran para Conde qué aporta una medida común del valor. En 1971 Nixon suspendió el canje oficial de dólares por oro.",
+            "icon": "banknote"
+          },
+          {
+            "start": "1:20:51",
+            "end": "1:22:06",
+            "title": "Dinero bancario",
+            "body": "En el ejemplo de Conde, un cliente conserva 50.000 euros y otro recibe un crédito de 25.000. El préstamo crea un depósito y también una deuda.",
+            "icon": "building.columns"
+          },
+          {
+            "start": "1:22:06",
+            "end": "1:23:37",
+            "title": "El límite de Bitcoin",
+            "body": "Conde compara la emisión monetaria con los 21 millones de bitcoins previstos. Su pronóstico de subida supone que la demanda siga creciendo.",
+            "icon": "chart.line.uptrend.xyaxis"
+          },
+          {
+            "start": "1:23:37",
+            "end": "1:25:59",
+            "title": "El patrón vuelve",
+            "body": "Frente a la volatilidad, Conde describe fichas digitales que toman como referencia el dólar o el oro. La referencia elegida vuelve a importar.",
+            "icon": "arrow.left.arrow.right"
+          },
+          {
+            "start": "1:25:59",
+            "end": "1:29:21",
+            "title": "Confiar en una red",
+            "body": "La pantalla del móvil muestra un saldo. El registro depende de una red y la cartera permite operar con él. Conde compara esa confianza con la de una sucursal.",
+            "icon": "network"
+          },
+          {
+            "start": "1:29:21",
+            "end": "1:33:02",
+            "title": "El rastro de un pago",
+            "body": "Conde teme que el euro digital permita rastrear compras hoy anónimas. Presenta 3.000 euros como posible límite. El proyecto citado no fija esa cifra.",
+            "icon": "lock"
+          },
+          {
+            "start": "1:33:02",
+            "end": "1:35:34",
+            "title": "¿Quién acepta el pago?",
+            "body": "Un acreedor puede rechazar unas gafas. Conde usa el ejemplo para explicar el curso legal y anticipa que los bancos querrán intervenir en el cobro digital.",
+            "icon": "creditcard"
+          }
+        ]
+      },
+      {
+        "heading": "La prueba de lo aprendido",
+        "icon": "book",
+        "blocks": [
+          {
+            "start": "1:35:34",
+            "end": "1:38:44",
+            "title": "Primero entender",
+            "body": "Ante un temario de 550 temas, Conde avanzó muy despacio hasta poder enlazar las categorías. Cuenta que pasó de llevar tres temas a preparar todo Derecho Civil.",
+            "icon": "book"
+          },
+          {
+            "start": "1:38:44",
+            "end": "1:39:53",
+            "title": "Recitar sin resolver",
+            "body": "Un opositor sabía repetir el artículo, pero no supo aplicarlo cuando murió el dueño de la finca. Para Conde, resolver el caso es la verdadera prueba.",
+            "icon": "doc"
+          },
+          {
+            "start": "1:39:53",
+            "end": "1:43:43",
+            "title": "El turno de examen",
+            "body": "Conde iba a irse cuando le insistieron en que esperara. Diez minutos después lo llamaron a examen. Atribuye la nota a años de trabajo y sigue estudiando.",
+            "icon": "clock"
+          },
+          {
+            "start": "1:43:43",
+            "end": "1:46:02",
+            "title": "La cata de vino",
+            "body": "Un invitado creyó reconocer un vino israelí. Conde le reveló que era de Ciudad Real y dice que nunca más le habló. Él mismo admite que apenas distingue sabores.",
+            "icon": "wineglass"
+          }
+        ]
+      }
+    ]
   }
 ]

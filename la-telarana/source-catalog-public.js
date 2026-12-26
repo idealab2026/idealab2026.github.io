@@ -2664,7 +2664,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     "duplicateOf": null,
     "type": "Podcast / entrevista",
     "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
-    "percent": 0,
+    "percent": 100,
     "percentInherited": false,
     "creator": "Uri Sabat",
     "participants": [
@@ -2676,17 +2676,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 15,
       "targetStatements": 25,
       "targetReferences": 9,
-      "textCoverage": 0,
+      "textCoverage": 100,
       "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 0,
+      "recordedStatements": 45,
+      "recordedChecks": 12,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 0,
+        "reviewedSegments": 866,
         "totalSegments": 866,
         "complete": false
       }

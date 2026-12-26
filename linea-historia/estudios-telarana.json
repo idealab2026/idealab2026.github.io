@@ -27452,6 +27452,298 @@
           "limits": "El documento pontificio contiene la intervención completa. El relato de Garín la parafrasea y añade su interpretación del estilo jesuita."
         }
       }
+    },
+    {
+      "id": "study-f99-honor",
+      "y": 1993.4356164383562,
+      "t": "Mario Conde recibe el doctorado honoris causa de la Complutense",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 99 · contraste documental",
+      "d": "Conde pronunció Sociedad civil y poder político en la investidura. La universidad revocó posteriormente la distinción. En ese momento presidía Banesto.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1993-06-09",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 99,
+        "sourceTitle": "Mario Conde: La verdad oculta sobre el sistema de poder en la sociedad #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
+        "confirmedBy": {
+          "label": "Universidad Complutense de Madrid · Investidura de Mario Conde y posterior retirada del título",
+          "url": "https://www.ucm.es/la-universidad-complutense-retira-su-doctorado-honoris-causa-a-mario-conde-26-de-abril/"
+        },
+        "relatedTelarana": [
+          "twp312-ucm",
+          "f78-mario-conde",
+          "f99-disc"
+        ],
+        "methodologicalLimits": "La universidad aporta la fecha y el título. La interpretación de las reacciones es de Conde.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:12:43",
+          "seconds": 763,
+          "videoUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q&t=763s",
+          "sourceOrder": 99,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La universidad aporta la fecha y el título. La interpretación de las reacciones es de Conde."
+        }
+      }
+    },
+    {
+      "id": "study-f99-euro",
+      "y": 1999,
+      "t": "El BCE asume la política monetaria de la zona del euro",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 99 · contraste documental",
+      "d": "Comienza la política monetaria única para los once países iniciales, entre ellos España. La ejecución de las operaciones se articula a través del Eurosistema.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1999-01-01",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 99,
+        "sourceTitle": "Mario Conde: La verdad oculta sobre el sistema de poder en la sociedad #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
+        "confirmedBy": {
+          "label": "BCE · La política monetaria del BCE, capítulo 1",
+          "url": "https://www.ecb.europa.eu/pub/pdf/other/monetarypolicy2004es.pdf#page=10"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c05-banco-de-espana",
+          "f21-ecb",
+          "f17-espana"
+        ],
+        "methodologicalLimits": "La transferencia de competencias no supuso la desaparición del Banco de España.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:17:50",
+          "seconds": 1070,
+          "videoUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q&t=1070s",
+          "sourceOrder": 99,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La transferencia de competencias no supuso la desaparición del Banco de España."
+        }
+      }
+    },
+    {
+      "id": "study-f99-instagram",
+      "y": 2012.6803278688524,
+      "t": "Facebook da la bienvenida a Instagram",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 99 · contraste documental",
+      "d": "El comunicado de Facebook anuncia la incorporación del equipo de Instagram a la empresa. El acuerdo se había anunciado el 9 de abril de aquel mismo año.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "2012-09-06",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 99,
+        "sourceTitle": "Mario Conde: La verdad oculta sobre el sistema de poder en la sociedad #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
+        "confirmedBy": {
+          "label": "Facebook · Incorporación de Instagram",
+          "url": "https://about.fb.com/news/2012/09/welcoming-instagram-to-facebook/"
+        },
+        "relatedTelarana": [
+          "f99-fb",
+          "f99-ig"
+        ],
+        "methodologicalLimits": "Se fecha la comunicación de la incorporación. El acuerdo se había anunciado en abril.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:20:53",
+          "seconds": 1253,
+          "videoUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q&t=1253s",
+          "sourceOrder": 99,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se fecha la comunicación de la incorporación. El acuerdo se había anunciado en abril."
+        }
+      }
+    },
+    {
+      "id": "study-f99-twitter",
+      "y": 2022.8191780821917,
+      "t": "Se cierra la compra de Twitter por Elon Musk",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 99 · contraste documental",
+      "d": "La fusión descrita en la comunicación a la SEC sitúa a Twitter bajo el control de Musk. El grupo comprador integró la plataforma y la compañía dejó de cotizar en bolsa.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "2022-10-27",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 99,
+        "sourceTitle": "Mario Conde: La verdad oculta sobre el sistema de poder en la sociedad #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
+        "confirmedBy": {
+          "label": "Twitter · Comunicación de cierre de la fusión a la SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1418091/000119312522272772/d411753d8k.htm"
+        },
+        "relatedTelarana": [
+          "on-elon-musk",
+          "f98-tw"
+        ],
+        "methodologicalLimits": "El registro documenta el cierre de la operación. No informa de la motivación que le atribuye el entrevistado.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:20:58",
+          "seconds": 1258,
+          "videoUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q&t=1258s",
+          "sourceOrder": 99,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El registro documenta el cierre de la operación. No informa de la motivación que le atribuye el entrevistado."
+        }
+      }
+    },
+    {
+      "id": "study-f99-banesto",
+      "y": 1993.9890410958903,
+      "t": "El Banco de España sustituye al consejo de Banesto",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 99 · contraste documental",
+      "d": "El supervisor sustituyó al consejo de administración del Banco Español de Crédito. Mario Conde dejó la presidencia. La decisión marcó el inicio de una operación de saneamiento de la entidad.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1993-12-28",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 99,
+        "sourceTitle": "Mario Conde: La verdad oculta sobre el sistema de poder en la sociedad #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
+        "confirmedBy": {
+          "label": "Banco de España · El Fondo de Garantía de Depósitos y el saneamiento bancario",
+          "url": "https://www.bde.es/f/webbde/Secciones/Publicaciones/InformesBoletinesRevistas/RevistaEstabilidadFinanciera/02/Fic/estfin03.pdf#page=176"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c05-banco-de-espana",
+          "f99-ban",
+          "f78-mario-conde"
+        ],
+        "methodologicalLimits": "El cambio de administración está documentado. La supuesta llamada del rey y el motivo político pertenecen al testimonio.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:28:50",
+          "seconds": 1730,
+          "videoUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q&t=1730s",
+          "sourceOrder": 99,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El cambio de administración está documentado. La supuesta llamada del rey y el motivo político pertenecen al testimonio."
+        }
+      }
+    },
+    {
+      "id": "study-f99-recurso",
+      "y": 2002.572602739726,
+      "t": "Se conoce el fallo del Supremo que eleva la pena de Conde por Banesto",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 99 · contraste documental",
+      "d": "El Tribunal Supremo elevó de diez a veinte años la condena impuesta a Mario Conde en la causa de Banesto. Se modificaba así el fallo de la Audiencia Nacional.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2002-07-29",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 99,
+        "sourceTitle": "Mario Conde: La verdad oculta sobre el sistema de poder en la sociedad #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
+        "confirmedBy": {
+          "label": "Europa Press · Decisión del Supremo en el caso Banesto, 29 de julio de 2002",
+          "url": "https://www.europapress.es/economia/noticia-supremo-eleva-10-20-anos-carcel-condena-mario-conde-20020729124141.html"
+        },
+        "relatedTelarana": [
+          "f75-supremo",
+          "f99-ban",
+          "f78-mario-conde"
+        ],
+        "methodologicalLimits": "Se fecha la comunicación pública del fallo. La pena impuesta difiere del tiempo de reclusión y de la causa Argentia Trust.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:44:03",
+          "seconds": 2643,
+          "videoUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q&t=2643s",
+          "sourceOrder": 99,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se fecha la comunicación pública del fallo. La pena impuesta difiere del tiempo de reclusión y de la causa Argentia Trust."
+        }
+      }
+    },
+    {
+      "id": "study-f99-dolar",
+      "y": 1971.6191780821919,
+      "t": "Nixon anuncia la suspensión del canje oficial de dólares por oro",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 99 · contraste documental",
+      "d": "La nueva política estadounidense suspendió la conversión en oro para autoridades monetarias extranjeras. La decisión alteró uno de los pilares del sistema de Bretton Woods.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1971-08-15",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 99,
+        "sourceTitle": "Mario Conde: La verdad oculta sobre el sistema de poder en la sociedad #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
+        "confirmedBy": {
+          "label": "Federal Reserve History · Fin de la conversión del dólar en oro",
+          "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends"
+        },
+        "relatedTelarana": [
+          "sf1821-richard-nixon",
+          "f15-united-states"
+        ],
+        "methodologicalLimits": "Se fecha el anuncio de la suspensión. La transición a tipos flotantes fue más larga.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:20:20",
+          "seconds": 4820,
+          "videoUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q&t=4820s",
+          "sourceOrder": 99,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se fecha el anuncio de la suspensión. La transición a tipos flotantes fue más larga."
+        }
+      }
+    },
+    {
+      "id": "study-f99-eurodigital",
+      "y": 2023.7945205479452,
+      "t": "El BCE anuncia la preparación del euro digital",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 99 · contraste documental",
+      "d": "El Consejo de Gobierno acordó pasar a la fase preparatoria del proyecto, con inicio en noviembre. El trabajo incluía preparar las reglas y seleccionar posibles proveedores.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2023-10-18",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 99,
+        "sourceTitle": "Mario Conde: La verdad oculta sobre el sistema de poder en la sociedad #LFDE",
+        "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
+        "confirmedBy": {
+          "label": "BCE · Decisión de pasar a la fase de preparación del euro digital",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2023/html/ecb.pr231018~111a014ae7.es.html"
+        },
+        "relatedTelarana": [
+          "f21-ecb",
+          "f21-digital-euro"
+        ],
+        "methodologicalLimits": "El acuerdo de preparación no equivale a emitir la moneda ni respalda el límite y la fecha que aventura Conde.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:29:21",
+          "seconds": 5361,
+          "videoUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q&t=5361s",
+          "sourceOrder": 99,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El acuerdo de preparación no equivale a emitir la moneda ni respalda el límite y la fecha que aventura Conde."
+        }
+      }
     }
   ]
 }
