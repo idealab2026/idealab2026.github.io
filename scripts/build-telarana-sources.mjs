@@ -70,7 +70,11 @@ export function buildSources(base, graph) {
   assert(/^https?:\/\//i.test(url));
   return {label,url,level};
  });
- const data = JSON.stringify({sources,references}).replaceAll("<","\\u003c");
+ // Una retirada del listado conserva la numeración y las citas de la investigación.
+ const listed = sources.filter(s=>!s.sourceUrl || new URL(s.sourceUrl).searchParams.get("v")!=="7er-QZfaHB0");
+ assert(!listed.some(s=>s.order===108),"La fuente retirada no debe volver al listado");
+ assert(listed.some(s=>s.order===109),"Conservar la numeración posterior a F108");
+ const data = JSON.stringify({sources:listed,references}).replaceAll("<","\\u003c");
  assert(!/drive\.google\.com|docs\.google\.com|file:\/\/|\/Users\//i.test(data));
  const template = read("fuentes/index.html");
  const placeholder = '<script id="catalogue" type="application/json"></script>';

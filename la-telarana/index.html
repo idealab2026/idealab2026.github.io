@@ -759,11 +759,11 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-101-revision.js?v=lectura-f101"></script>
 <script src="./fuente-100-revision.js?v=lectura-f100"></script>
 <script src="./fuente-99-revision.js?v=lectura-f99"></script>
-<script src="./fuente-107-revision.js?v=lectura-f107"></script>
-<script src="./fuente-108-revision.js?v=lectura-f108"></script>
-<script src="./fuente-106-revision.js?v=lectura-f106"></script>
+<script src="./fuente-107-revision.js?v=pertenencia-sj1"></script>
+<script src="./fuente-108-revision.js?v=pertenencia-sj1"></script>
+<script src="./fuente-106-revision.js?v=pertenencia-sj1"></script>
 <script src="./fuente-98-revision.js?v=pasajes-y-busqueda1"></script>
-<script src="./fuente-105-revision.js?v=pasajes-y-busqueda1"></script>
+<script src="./fuente-105-revision.js?v=pertenencia-sj1"></script>
 <script src="./source-catalog-public.js?v=lectura-f102"></script>
 <script src="./passage-reviews.js?v=pasajes-f10"></script>
 <script src="./biblioteca-capitulos.js?v=f91-c04-c05"></script>
@@ -1210,6 +1210,18 @@ function load(){
  (window.IdeaLabBibliography||[]).forEach(function(book){
   var graph=book.entityGraph;
   auditLoadStep(book.title,function(){mergeNewEpisode(graph)},true,book.id,graph);
+ });
+ // La crónica de Etiopía y el misionero de F106 son la misma persona.
+ rememberEpisodeId("f106-paez","f53-pedro-paez");
+ // La afiliación de Molina procede de su biografía. No se atribuye al texto del libro.
+ mergeNewEpisode({
+  metadata:{id:"comillas-luis-de-molina",title:"Universidad Pontificia Comillas · Luis de Molina"},
+  nodes:[],edges:[{
+   id:"biografia-molina-sj",a:"libro-espana-solucion-c03-molina",b:"f105-jesuitas",type:"Pertenencia",
+   confidence:"documentado",claimStatus:"documentado",
+   note:"La Universidad Pontificia Comillas identifica al teólogo Luis de Molina como miembro de la Compañía de Jesús.",
+   source:"https://www.comillas.edu/tradicion-de-excelencia/luis-de-molina/"
+  }]
  });
  // Cargar las menciones revisadas después de las fichas que originaron cada identidad.
  for(const [code,doc] of Object.entries(window.IDEA_TELARANA_PASSAGE_REVIEWS||{})){

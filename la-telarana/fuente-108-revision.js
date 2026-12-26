@@ -992,7 +992,8 @@ window.IDEA_TELARANA_F108_REVIEW = {
           "label": "Compañía de Jesús · Bula de aprobación de 1540",
           "url": "https://www.jesuits.global/es/2021/09/26/el-27-de-septiembre-de-1540-la-compania-de-jesus-recibio-la-aprobacion-papal/"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "libro-libertad-igualdad-japon",
@@ -1549,7 +1550,8 @@ window.IDEA_TELARANA_F108_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=7er-QZfaHB0"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f42-pablo",
@@ -1699,7 +1701,8 @@ window.IDEA_TELARANA_F108_REVIEW = {
           "label": "Santa Sede · Elección y biografía de Jorge Mario Bergoglio",
           "url": "https://www.vatican.va/content/vatican/es/special/sede-vacante/sede-vacante-2025/20250425-rogito-pio-transito.html"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "libro-espana-solucion-c03-dominicos",
@@ -5306,8 +5309,8 @@ window.IDEA_TELARANA_F108_REVIEW = {
       "id": "f108-rel-loy-sj-8",
       "a": "libro-espana-solucion-c04-ignacio-de-loyola",
       "b": "f105-jesuitas",
-      "type": "Fundación y aprobación",
-      "note": "El episodio asocia a Ignacio con la aprobación de la Compañía en 1540.",
+      "type": "Pertenencia · fundación y aprobación",
+      "note": "Ignacio de Loyola fue uno de los primeros jesuitas. El episodio asocia a Ignacio con la aprobación de la Compañía en 1540.",
       "source": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=86s",
       "episodeId": "idealab-f108-revision",
       "confidence": "declaracion",
@@ -5320,7 +5323,7 @@ window.IDEA_TELARANA_F108_REVIEW = {
           "timeSec": 86,
           "source": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=86s",
           "status": "relato",
-          "text": "El episodio asocia a Ignacio con la aprobación de la Compañía en 1540.",
+          "text": "Ignacio de Loyola fue uno de los primeros jesuitas. El episodio asocia a Ignacio con la aprobación de la Compañía en 1540.",
           "speaker": "Entiende La Fe",
           "audioVerified": false,
           "minuteVerified": false,

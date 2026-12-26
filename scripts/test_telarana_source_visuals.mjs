@@ -302,6 +302,27 @@ for(const [code,modules] of Object.entries(newModules)){
 // Compare against the graph after all modules and aliases have loaded, including
 // profiles that were absent from the source's original standalone script.
 const joined=loadTelaranaGraph();
+// Una pertenencia es una relación de la persona con la orden, aunque haya otros vínculos.
+const society="f105-jesuitas",founder="libro-espana-solucion-c04-ignacio-de-loyola";
+const membersBySource={
+ 105:[founder,"f105-acosta","f105-belarmino"],
+ 106:[founder,"f105-acosta","f53-pedro-paez",..."fab jav lai sal bob rod ric pan rug bar kino kir cla poz her and".split(" ").map(p=>"f106-"+p)],
+ 107:[founder,"f106-jav","f106-lai","f107-ell","f107-sob","libro-espana-solucion-c03-mariana","f107-sua","f34-francisco"],
+ 108:[founder,"f106-jav","f34-francisco"]
+};
+const jesuits=new Set([...Object.values(membersBySource).flat(),"libro-espana-solucion-c03-molina"]);
+const affiliations=(edges,id)=>edges.filter(e=>e.a===id&&e.b===society&&/^Pertenencia\b/.test(e.type));
+assert.equal(joined.aliases["f106-paez"],"f53-pedro-paez");
+assert.equal(joined.nodes.filter(n=>/^Pedro Páez\b/.test(n.name)).length,1);
+for(const person of joined.nodes.filter(n=>n.kind==="Persona")){
+ // Las menciones dudosas requieren revisión. Nunca crear aristas por coincidencia de texto.
+ const profile=[person.subtitle,person.note,person.verifiedBiography?.text,...(person.podcastNotes||[]).map(o=>o.text)].join(" ");
+ if(/\bjesuita\b|\bS\.\s*J\./i.test(profile)&&!person.nonMemberReason)jesuits.add(person.id);
+}
+for(const id of jesuits)assert.equal(affiliations(joined.edges,id).length,1,"Revisar pertenencia jesuita de "+id);
+for(const id of ["f105-kepler","libro-sapiens-galileo-galilei","f106-pau","f107-cat2","f42-jesus"])
+ assert.equal(affiliations(joined.edges,id).length,0,"La mera relación con los jesuitas no indica pertenencia");
+assert(!html.includes('data-source="108"'),"Conservar fuera del listado la fuente retirada");
 // Lote de nombres detectados en F01–F10. Una fila puede contener varias menciones.
 const nameBatch=["01","02","03","04","05","06","07","08","09","10"].map(code=>{
  const decisions=additions[code].decisions;
@@ -373,6 +394,21 @@ for(const item of publicReadings){
  const source=w["IDEA_TELARANA_"+F+"_REVIEW"];
  const data=suffix=>JSON.parse(fs.readFileSync(root+"analisis-fuente/"+f+suffix+".json","utf8"));
  const text=data("-transcript"),map=data("-analysis-map"),audit=item.canonicalDriveReview;
+ const required=new Set(membersBySource[item.order]||[]);
+ for(const node of source.nodes)if(node.religiousOrder===society||jesuits.has(joined.aliases[node.id]||node.id))required.add(node.id);
+ const scope=joined.tracker.filter(joined.nodes,joined.edges,new Set([f]));
+ for(const id of required){
+  assert.equal(source.nodes.find(n=>n.id===id)?.kind,"Persona",F+" identidad de "+id);
+  assert.equal(source.nodes.find(n=>n.id===society)?.name,"Compañía de Jesús");
+  const matches=affiliations(source.edges,id);
+  assert.equal(matches.length,1,F+" pertenencia jesuita de "+id);
+  assert(matches[0].podcastNotes.length>0);
+  assert.equal(affiliations(scope.edges,joined.aliases[id]||id).length,1,F+" pertenencia ausente al filtrar "+id);
+  for(const entry of map.entries.filter(e=>e.id===matches[0].id)){
+   assert.equal(entry.subtitle,matches[0].type);
+   if(item.order===105)assert(entry.support==="mixta"&&entry.documentEvidence?.url.startsWith("https://"));
+  }
+ }
  assert(source.metadata.transcriptInventory);
  assert.equal(config[code].url,item.sourceUrl);
  assert.equal(source.metadata.sourceOrder,item.order);

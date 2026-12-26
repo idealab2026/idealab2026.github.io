@@ -497,7 +497,6 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   "f106-mont": ["historia","contexto_historico"],
   "f106-nilo": ["sociedad","contexto_regional"],
   "f106-ola": ["historia","contexto_historico"],
-  "f106-paez": ["iglesia","actividad"],
   "f106-pan": ["iglesia","actividad"],
   "f106-parro": ["iglesia","instituciones_eclesiasticas"],
   "f106-pau": ["iglesia","actividad"],
