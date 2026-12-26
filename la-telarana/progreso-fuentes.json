@@ -5,8 +5,8 @@
   "total": 99,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 92,
-    "notStarted": 4,
+    "inReview": 93,
+    "notStarted": 3,
     "pending": 96,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -14043,15 +14043,242 @@
         "fullEditorialQA": false,
         "strictComplete": false
       }
+    },
+    {
+      "order": 104,
+      "videoId": "JpBwx8Leijo",
+      "title": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+      "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26",
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Pedro Buerbaum",
+        "Oliver Ibáñez",
+        "Husse Habbouti"
+      ],
+      "qualityNotes": "1427/1427 segmentos leídos en 12 lotes. Verificación documental selectiva. Audio y revisión editorial integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "05972ebbb6f3943488c4816f2100b0dc6cacb2d390845509c71e8e3cbfbee741",
+        "unit": "caption_segments",
+        "totalUnits": 1427,
+        "readbackVerified": true,
+        "lastRead": "2026-12-26",
+        "batches": [
+          {
+            "start": 0,
+            "end": 112,
+            "sha256": "7764ba04cb1840bcbd37c5d75602be120fecfb1f37c3f975de52abd83e64c6f1",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Avance, promoción y entrevista de Ibáñez. Se distinguen trayectorias espaciales, variantes del canon, personajes de los relatos de Enoc e hipótesis físicas. Se cotejan misiones, canon etíope, Génesis y geofísica.",
+            "startSec": 0,
+            "endSec": 830
+          },
+          {
+            "start": 112,
+            "end": 224,
+            "sha256": "5965c7343bbbfced42209a534d1e3395591ef9a3bf4e356b9cbe422030336fb4",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "La cosmología del invitado, el canon, Qumrán, los mapas y las tradiciones antiguas. Se separan las hipótesis sobre poderes contemporáneos de las referencias documentales a textos y mapas.",
+            "startSec": 830,
+            "endSec": 1704
+          },
+          {
+            "start": 224,
+            "end": 336,
+            "sha256": "befd416bbdcbd2c652eaf5a651e2be146258fb86c21004068757f105c9b2a4fe",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Lectura de los linajes supuestos, transformaciones, supervivencia de gigantes, ascensos y mundos previos. Se distinguen interpretaciones modernas, recursos literarios y tradiciones.",
+            "startSec": 1704,
+            "endSec": 2520
+          },
+          {
+            "start": 336,
+            "end": 472,
+            "sha256": "98cc52512c719848051b63bb49eeb22dea10de90c61c72d5f08468ad9a0b5f3c",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Hipótesis de geografía oculta, Byrd, la imagen terrestre, la observación antártica, el alma, los tres viajes literarios y las luces. Se identifican por separado la foto del Apolo 17 y los mosaicos y se localiza el contraejemplo de un meteorito filmado.",
+            "startSec": 2520,
+            "endSec": 3532
+          },
+          {
+            "start": 472,
+            "end": 608,
+            "sha256": "e3755e2d4b0d10c3ddbddaf8ed5f7dcfdb4911c089686520219689998a66bb96",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Panteón, hipótesis sobre pirámides, Génesis, proyecto Blue Beam, libro de los gigantes, Tartaria, esoterismo y luz primordial. El cierre y el anuncio del enlace al libro delimitan la entrevista de Ibáñez.",
+            "startSec": 3532,
+            "endSec": 4551
+          },
+          {
+            "start": 608,
+            "end": 753,
+            "sha256": "962f9dba2940a1c7d403c24275a9b0da50f26bf2e6231ab5c7c035d49333cba9",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Comienza la segunda entrevista. Se delimitan el testimonio de retorno, la anécdota, las afirmaciones electorales y los estereotipos sobre migración y creencia. Los porcentajes no tienen una encuesta identificada.",
+            "startSec": 4551,
+            "endSec": 5577
+          },
+          {
+            "start": 753,
+            "end": 864,
+            "sha256": "b3eb17f200cde11d43d156a612c2f41e62c15e7f5ce95a6737ffef26fb0f8ecd",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "El acceso al trabajo y las comparaciones de seguridad se contrastan con la normativa de la época. Se distingue la fe como apoyo personal de afirmaciones clínicas sobre el sufrimiento.",
+            "startSec": 5577,
+            "endSec": 6351
+          },
+          {
+            "start": 864,
+            "end": 970,
+            "sha256": "ac9017543a186f793e37f2a7eddba423034f6d956a8ecda5a0510938e415204c",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "La infancia y el trabajo preceden a la lectura de Covey. La recitación y la comparación de traducciones permiten separar el contexto de lectura de la datación de un pergamino concreto.",
+            "startSec": 6351,
+            "endSec": 7149
+          },
+          {
+            "start": 970,
+            "end": 1096,
+            "sha256": "4aaad639121a524a91268216d22aec261f5dbf8ecfca059207149083b9b15aab",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Se distinguen la anécdota del aeropuerto y los ejemplos sobre indumentaria, familia y creencia. La objeción sobre la cuna y el juicio por las obras se conserva junto a la respuesta del invitado.",
+            "startSec": 7149,
+            "endSec": 8084
+          },
+          {
+            "start": 1096,
+            "end": 1239,
+            "sha256": "c05486b3899765e1babb6261402b21b08d336c3d4696c9fcf69dac9773bd3d4c",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "El obsequio se vincula al índice y a la traducción. Se mantienen atribuidas las valoraciones de género y seguridad y se separan dos incidentes de la interpretación del voto y del origen de una persona.",
+            "startSec": 8084,
+            "endSec": 9134
+          },
+          {
+            "start": 1239,
+            "end": 1329,
+            "sha256": "d5abbc3acbd8d3e6e7d2677fd7c0098595ba1d385fdc4a44a9cb8726e9b60d29",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Función del rey, declaraciones de Rabat, fechas de la crisis fronteriza, turismo y expectativas sobre el Mundial. La afirmación inicial sobre un socio local se enlaza con la rectificación del final.",
+            "startSec": 9134,
+            "endSec": 9815
+          },
+          {
+            "start": 1329,
+            "end": 1427,
+            "sha256": "d6bcc2629704404e44fd474277aba6f09aa54aa897e8a747bd7224e1c127c831",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Lenguas, alimentación, administración, cautela al criticar al poder, conjetura sobre Pegasus, recuerdos de infancia y vinculación con España. Se comprueba el alcance de la regla escolar francesa y se mantiene abierta la elección de ciudad.",
+            "startSec": 9815,
+            "endSec": 10466
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "aa47418581c27e7bab2d8360167be9559d3e9cf2808ab4609a8a86ed967d3810",
+          "checkedAt": "2026-12-26",
+          "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+          "result": "1427 segmentos verificados, desde 0:00 hasta 2:54:26. Pendientes el análisis y el cotejo del audio."
+        }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-104-revision.js",
+      "sourceNodesDocumented": 319,
+      "sourceRelationsDocumented": 360,
+      "documentaryChecks": 47,
+      "sourceTimelineVerifiedEventsCommitted": 17,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "05972ebbb6f3943488c4816f2100b0dc6cacb2d390845509c71e8e3cbfbee741",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 1427,
+        "reviewedRanges": [
+          [
+            0,
+            112
+          ],
+          [
+            112,
+            224
+          ],
+          [
+            224,
+            336
+          ],
+          [
+            336,
+            472
+          ],
+          [
+            472,
+            608
+          ],
+          [
+            608,
+            753
+          ],
+          [
+            753,
+            864
+          ],
+          [
+            864,
+            970
+          ],
+          [
+            970,
+            1096
+          ],
+          [
+            1096,
+            1239
+          ],
+          [
+            1239,
+            1329
+          ],
+          [
+            1329,
+            1427
+          ]
+        ],
+        "reviewedSegments": 1427,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-26",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 1427,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 971,
+    "committedVerifiedEvents": 988,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 638,
+    "fromSourceInReview": 655,
     "fromBibliography": 188,
     "publishedInPages": false,
     "eventsBySource": {
@@ -14939,6 +15166,31 @@
         "study-f103-ministro",
         "study-f103-crillon"
       ],
+      "104": [
+        "study-f104-mision",
+        "study-f104-ns30",
+        "study-f104-ns31",
+        "study-f104-oliver",
+        "study-f104-husse",
+        "study-f104-monte",
+        "study-f104-qumran",
+        "study-f104-byrd",
+        "study-f104-marble",
+        "study-f104-met",
+        "study-f78-constitucion-vigencia-1978",
+        "study-f104-ddk",
+        "study-f104-velo",
+        "study-f76-constitucion-marruecos-2011",
+        "study-f104-hurt",
+        "study-f104-qu",
+        "study-f104-estado",
+        "study-f73-israel-marruecos-declaracion-2020",
+        "study-f01-ceuta-resolucion-pe-2021",
+        "study-f17-espana-marruecos-declaracion-2022",
+        "study-v2-pegasus-revelacion-2022",
+        "study-f104-arra",
+        "study-f104-fut"
+      ],
       "105": [
         "study-f105-galileo-1633",
         "study-f105-pascal-1654",
@@ -15260,19 +15512,7 @@
     "expandedNotebookEntryTotal": 67
   },
   "originalCatalogTotal": 33,
-  "pendingSources": [
-    {
-      "order": 104,
-      "videoId": "JpBwx8Leijo",
-      "title": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
-      "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": true,
-      "transcriptDocHasFullText": true,
-      "lastUpdated": "2026-12-26"
-    }
-  ],
+  "pendingSources": [],
   "inventory": {
     "identifiedOn": "2026-11-09",
     "source": "Inventario exportado desde NotebookLM, respaldado por CSV local en Descargas del Mac",
@@ -37909,16 +38149,16 @@
         "videoId": "JpBwx8Leijo",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
         "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
           "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
           "lastUpdated": "2026-12-26",
           "driveReadbackVerified": true,
@@ -37932,32 +38172,81 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "pendiente_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 319,
+            "relations": 360,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "statements": 119,
+            "independentChecks": 47,
+            "verifiedTimelineEvents": 17,
             "captionSegments": 1427
           },
-          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "nextAction": "Cotejar el audio, las identificaciones inciertas y las afirmaciones que requieren contraste adicional.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
             "sha256": "05972ebbb6f3943488c4816f2100b0dc6cacb2d390845509c71e8e3cbfbee741",
             "hashBasis": "texto_UTF8_devuelto_por_Drive",
             "totalSegments": 1427,
-            "reviewedRanges": [],
-            "reviewedSegments": 0,
-            "textCoverage": 0,
-            "lastReviewed": null,
+            "reviewedRanges": [
+              [
+                0,
+                112
+              ],
+              [
+                112,
+                224
+              ],
+              [
+                224,
+                336
+              ],
+              [
+                336,
+                472
+              ],
+              [
+                472,
+                608
+              ],
+              [
+                608,
+                753
+              ],
+              [
+                753,
+                864
+              ],
+              [
+                864,
+                970
+              ],
+              [
+                970,
+                1096
+              ],
+              [
+                1096,
+                1239
+              ],
+              [
+                1239,
+                1329
+              ],
+              [
+                1329,
+                1427
+              ]
+            ],
+            "reviewedSegments": 1427,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-26",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 0,
+            "nextSegment": 1427,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false
@@ -37972,7 +38261,128 @@
           "totalUnits": 1427,
           "readbackVerified": true,
           "lastRead": "2026-12-26",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 112,
+              "sha256": "7764ba04cb1840bcbd37c5d75602be120fecfb1f37c3f975de52abd83e64c6f1",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Avance, promoción y entrevista de Ibáñez. Se distinguen trayectorias espaciales, variantes del canon, personajes de los relatos de Enoc e hipótesis físicas. Se cotejan misiones, canon etíope, Génesis y geofísica.",
+              "startSec": 0,
+              "endSec": 830
+            },
+            {
+              "start": 112,
+              "end": 224,
+              "sha256": "5965c7343bbbfced42209a534d1e3395591ef9a3bf4e356b9cbe422030336fb4",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "La cosmología del invitado, el canon, Qumrán, los mapas y las tradiciones antiguas. Se separan las hipótesis sobre poderes contemporáneos de las referencias documentales a textos y mapas.",
+              "startSec": 830,
+              "endSec": 1704
+            },
+            {
+              "start": 224,
+              "end": 336,
+              "sha256": "befd416bbdcbd2c652eaf5a651e2be146258fb86c21004068757f105c9b2a4fe",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Lectura de los linajes supuestos, transformaciones, supervivencia de gigantes, ascensos y mundos previos. Se distinguen interpretaciones modernas, recursos literarios y tradiciones.",
+              "startSec": 1704,
+              "endSec": 2520
+            },
+            {
+              "start": 336,
+              "end": 472,
+              "sha256": "98cc52512c719848051b63bb49eeb22dea10de90c61c72d5f08468ad9a0b5f3c",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Hipótesis de geografía oculta, Byrd, la imagen terrestre, la observación antártica, el alma, los tres viajes literarios y las luces. Se identifican por separado la foto del Apolo 17 y los mosaicos y se localiza el contraejemplo de un meteorito filmado.",
+              "startSec": 2520,
+              "endSec": 3532
+            },
+            {
+              "start": 472,
+              "end": 608,
+              "sha256": "e3755e2d4b0d10c3ddbddaf8ed5f7dcfdb4911c089686520219689998a66bb96",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Panteón, hipótesis sobre pirámides, Génesis, proyecto Blue Beam, libro de los gigantes, Tartaria, esoterismo y luz primordial. El cierre y el anuncio del enlace al libro delimitan la entrevista de Ibáñez.",
+              "startSec": 3532,
+              "endSec": 4551
+            },
+            {
+              "start": 608,
+              "end": 753,
+              "sha256": "962f9dba2940a1c7d403c24275a9b0da50f26bf2e6231ab5c7c035d49333cba9",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Comienza la segunda entrevista. Se delimitan el testimonio de retorno, la anécdota, las afirmaciones electorales y los estereotipos sobre migración y creencia. Los porcentajes no tienen una encuesta identificada.",
+              "startSec": 4551,
+              "endSec": 5577
+            },
+            {
+              "start": 753,
+              "end": 864,
+              "sha256": "b3eb17f200cde11d43d156a612c2f41e62c15e7f5ce95a6737ffef26fb0f8ecd",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "El acceso al trabajo y las comparaciones de seguridad se contrastan con la normativa de la época. Se distingue la fe como apoyo personal de afirmaciones clínicas sobre el sufrimiento.",
+              "startSec": 5577,
+              "endSec": 6351
+            },
+            {
+              "start": 864,
+              "end": 970,
+              "sha256": "ac9017543a186f793e37f2a7eddba423034f6d956a8ecda5a0510938e415204c",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "La infancia y el trabajo preceden a la lectura de Covey. La recitación y la comparación de traducciones permiten separar el contexto de lectura de la datación de un pergamino concreto.",
+              "startSec": 6351,
+              "endSec": 7149
+            },
+            {
+              "start": 970,
+              "end": 1096,
+              "sha256": "4aaad639121a524a91268216d22aec261f5dbf8ecfca059207149083b9b15aab",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Se distinguen la anécdota del aeropuerto y los ejemplos sobre indumentaria, familia y creencia. La objeción sobre la cuna y el juicio por las obras se conserva junto a la respuesta del invitado.",
+              "startSec": 7149,
+              "endSec": 8084
+            },
+            {
+              "start": 1096,
+              "end": 1239,
+              "sha256": "c05486b3899765e1babb6261402b21b08d336c3d4696c9fcf69dac9773bd3d4c",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "El obsequio se vincula al índice y a la traducción. Se mantienen atribuidas las valoraciones de género y seguridad y se separan dos incidentes de la interpretación del voto y del origen de una persona.",
+              "startSec": 8084,
+              "endSec": 9134
+            },
+            {
+              "start": 1239,
+              "end": 1329,
+              "sha256": "d5abbc3acbd8d3e6e7d2677fd7c0098595ba1d385fdc4a44a9cb8726e9b60d29",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Función del rey, declaraciones de Rabat, fechas de la crisis fronteriza, turismo y expectativas sobre el Mundial. La afirmación inicial sobre un socio local se enlaza con la rectificación del final.",
+              "startSec": 9134,
+              "endSec": 9815
+            },
+            {
+              "start": 1329,
+              "end": 1427,
+              "sha256": "d6bcc2629704404e44fd474277aba6f09aa54aa897e8a747bd7224e1c127c831",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Lenguas, alimentación, administración, cautela al criticar al poder, conjetura sobre Pegasus, recuerdos de infancia y vinculación con España. Se comprueba el alcance de la regla escolar francesa y se mantiene abierta la elección de ciudad.",
+              "startSec": 9815,
+              "endSec": 10466
+            }
+          ],
           "ingestionCheck": {
             "sha256": "aa47418581c27e7bab2d8360167be9559d3e9cf2808ab4609a8a86ed967d3810",
             "checkedAt": "2026-12-26",

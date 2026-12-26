@@ -2833,10 +2833,11 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     "duplicateOf": null,
     "type": "Podcast / entrevista",
     "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
-    "percent": 0,
+    "percent": 100,
     "percentInherited": false,
     "creator": "LATITUD_X",
     "participants": [
+      "Pedro Buerbaum",
       "Oliver Ibáñez",
       "Husse Habbouti"
     ],
@@ -2845,17 +2846,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 33,
       "targetStatements": 57,
       "targetReferences": 19,
-      "textCoverage": 0,
+      "textCoverage": 100,
       "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 0,
+      "recordedStatements": 119,
+      "recordedChecks": 47,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 0,
+        "reviewedSegments": 1427,
         "totalSegments": 1427,
         "complete": false
       }
