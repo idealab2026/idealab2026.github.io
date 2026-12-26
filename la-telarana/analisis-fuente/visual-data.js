@@ -1,5 +1,6 @@
 /* Localizadores de las notas editoriales públicas y elementos ya publicados en los grafos. */
 window.IDEA_TELARANA_SOURCE_VISUALS={
+  "105":{"title":"Jesús, la fe y los límites de la prueba","url":"https://www.youtube.com/watch?v=H9tDcRuhR5Q","evidence":true,"captionCount":976,"method":"Transcripción automática de YouTube en español. Se conserva el texto original. Las notas distinguen menciones, interpretaciones y comprobaciones documentales. Audio pendiente de cotejo.","example":"f105-rel-sola-hurtado-1","infographic":"/la-telarana/infografias/f105-resumen-jesus-la-fe-y-la-prueba.png"},
   "01":{
     title:"El Sistema al desnudo: Las revelaciones que sacuden España",
     method:"Subtítulos automáticos originales en español, sin corregir. Las acusaciones y versiones personales se atribuyen a quienes las formulan; el audio y el contraste documental integral siguen pendientes.",

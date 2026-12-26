@@ -211,7 +211,9 @@ for(const row of booksBody.children.slice(0,-1)){
  assert(row.children[9].children[0].textContent.includes("no público por derechos de autor"));
 }
 for(const file of ["index.html","ideas/index.html"]){
- assert(fs.readFileSync(root+file,"utf8").includes("source-analysis-links.js?v=f91-c04-c05"));
+ const htmlText=fs.readFileSync(root+file,"utf8");
+ const revision=htmlText.match(/source-analysis-links\.js\?v=(lectura-f\d+)/)?.[1];
+ assert(revision && ["source-filter","source-catalog-public","source-infographics"].every(key=>htmlText.includes(key+".js?v="+revision)));
 }
 assert.equal(table.rowsFor(withBooks.entries(),"F84","todas","order-asc")[0].id,sapiens.id);
 const bookDisclosure=booksBody.children.find(row=>row.children[0].textContent==="F84").children[1].children[0];
@@ -289,6 +291,12 @@ for(const code of ["02","03","04","05"]){
  const map=JSON.parse(fs.readFileSync("la-telarana/analisis-fuente/f"+code+"-analysis-map.json","utf8"));
  assert.equal(row.children[9].children[0].href,"/la-telarana/analisis-fuente/?f="+code+"&v="+(map.passageAudit?"pasajes-f"+code:"evidencia"));
 }
+ for(const item of catalog.filter(s=>s.order>=98&&s.order<=109&&s.progressV2.textCoverage===100)){
+  const order=String(item.order);
+  const row=opts.body.children.find(e=>e.children[0].textContent==="F"+order);
+  assert.equal(row.children[9].children[0].href,"/la-telarana/analisis-fuente/?f="+order+"&v=lectura-f"+order);
+  assert.equal(row.children[8].children[0].href,context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[order]);
+ }
 for(const code of [95,96,97]){
  const row=opts.body.children.find(item=>item.children[0].textContent==="F"+code);
  const analysis=row.children[9];

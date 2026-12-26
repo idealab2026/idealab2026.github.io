@@ -2867,7 +2867,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     "duplicateOf": null,
     "type": "Podcast / entrevista",
     "sourceUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q",
-    "percent": 0,
+    "percent": 100,
     "percentInherited": false,
     "creator": "Adrià Solà Pastor",
     "participants": [
@@ -2879,17 +2879,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 20,
       "targetStatements": 34,
       "targetReferences": 12,
-      "textCoverage": 0,
+      "textCoverage": 100,
       "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 0,
+      "recordedStatements": 38,
+      "recordedChecks": 8,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 0,
+        "reviewedSegments": 976,
         "totalSegments": 976,
         "complete": false
       }

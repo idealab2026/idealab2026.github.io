@@ -1,12 +1,12 @@
 {
   "version": 2,
   "updatedAt": "2026-12-26",
-  "scope": "100 entradas audiovisuales y documentales, con 97 fuentes distintas y tres referencias duplicadas. F98–F109 con transcripciones de YouTube verificadas en Drive y análisis pendiente. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96: 530/530 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F97: 1.296/1.296 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. La transcripción de F95 se muestra públicamente por instrucción expresa del propietario; los libros y demás datos privados permanecen fuera de la web.",
+  "scope": "100 entradas audiovisuales y documentales, con 97 fuentes distintas y tres referencias duplicadas. F98–F109 con transcripciones de YouTube verificadas en Drive. Cada ficha registra por separado lectura, contraste y cotejo de audio. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96: 530/530 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F97: 1.296/1.296 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. La transcripción de F95 se muestra públicamente por instrucción expresa del propietario; los libros y demás datos privados permanecen fuera de la web.",
   "total": 100,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 82,
-    "notStarted": 15,
+    "inReview": 83,
+    "notStarted": 14,
     "pending": 97,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -12741,15 +12741,157 @@
         "strictComplete": false,
         "unresolved": "1.296/1.296 segmentos leídos en nueve lotes. Cotejo de audio y turnos pendiente. Las intenciones atribuidas a Israel y Netanyahu, cifras de víctimas, autoría de la violencia y estado nuclear no se adoptan como hechos por la sola entrevista."
       }
+    },
+    {
+      "order": 105,
+      "videoId": "H9tDcRuhR5Q",
+      "title": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
+      "sourceUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26",
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Adrià Solà Pastor",
+        "José Carlos González-Hurtado"
+      ],
+      "qualityNotes": "976/976 segmentos leídos en 6 lotes. Verificación documental selectiva. Audio y revisión editorial integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "5fb204fe5c27e11033ba003bf8dd61cd58221b432924dd7c320d335d7a9b02c9",
+        "unit": "caption_segments",
+        "totalUnits": 976,
+        "readbackVerified": true,
+        "lastRead": "2026-12-26",
+        "batches": [
+          {
+            "start": 0,
+            "end": 158,
+            "sha256": "a3d04716ca91f4a77a4c6148c797c48e2c5760ec5d48702aadfcfa30e7d9ae83",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Definición de Jesús, hipótesis rivales, sinceridad de los testigos y datación de los Evangelios a partir de Hechos y Juan.",
+            "startSec": 0,
+            "endSec": 1173
+          },
+          {
+            "start": 158,
+            "end": 307,
+            "sha256": "be9d7ac630f6c1683e6164b01117a4059cc2338f3588fdde607b8af05980b3a5",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Papiros, variantes, publicidad editorial, omisiones, parábola de los talentos y cooperación entre gracia y obras.",
+            "startSec": 1173,
+            "endSec": 2288
+          },
+          {
+            "start": 307,
+            "end": 482,
+            "sha256": "f94efe16185dbf9710c7fabec674f9633ca8fcd85906187a9a0ee35323d79818",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Discernimiento, Bartimeo, intercesión, magos, infancia, textos apócrifos, Caná y dogma mariano.",
+            "startSec": 2288,
+            "endSec": 3592
+          },
+          {
+            "start": 482,
+            "end": 646,
+            "sha256": "ffedf1d8b41f904efc1472c224671551f2d218ec2d1e47c36aca1c9aa25f9ad4",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Pecado original, bautismo, milagros y diferencia entre pedir, desear, aceptar y actuar.",
+            "startSec": 3592,
+            "endSec": 4814
+          },
+          {
+            "start": 646,
+            "end": 816,
+            "sha256": "d0e71a9dd772b712304c5a00ba429117c79b7b3a6b1ebe5709706a537e94b23c",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Riqueza y apego, ejemplos de científicos, límites de la probabilidad, experiencias cercanas a la muerte y Memorial de Pascal.",
+            "startSec": 4814,
+            "endSec": 6132
+          },
+          {
+            "start": 816,
+            "end": 976,
+            "sha256": "a7d5714156b69f00ca876815fbd29288bd5b5300cb831240001e9bee8388867b",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Esperanza, contingencia, infinito, límites formales, libertad, condena de Galileo, lectura bíblica y perdón.",
+            "startSec": 6132,
+            "endSec": 7358
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "1d8564ba814f7e1eb9db3e03bfdb43128b4d9d26c9c17156b5135b428093d450",
+          "checkedAt": "2026-12-26",
+          "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+          "result": "976 segmentos verificados, desde 0:00 hasta 2:02:38. Pendientes el análisis y el cotejo del audio."
+        }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-105-revision.js",
+      "sourceNodesDocumented": 129,
+      "sourceRelationsDocumented": 66,
+      "documentaryChecks": 8,
+      "sourceTimelineVerifiedEventsCommitted": 4,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "5fb204fe5c27e11033ba003bf8dd61cd58221b432924dd7c320d335d7a9b02c9",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 976,
+        "reviewedRanges": [
+          [
+            0,
+            158
+          ],
+          [
+            158,
+            307
+          ],
+          [
+            307,
+            482
+          ],
+          [
+            482,
+            646
+          ],
+          [
+            646,
+            816
+          ],
+          [
+            816,
+            976
+          ]
+        ],
+        "reviewedSegments": 976,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-26",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 976,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 867,
+    "committedVerifiedEvents": 871,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 546,
+    "fromSourceInReview": 550,
     "fromBibliography": 188,
     "publishedInPages": false,
     "eventsBySource": {
@@ -13563,6 +13705,12 @@
         "study-f94-telecommunications-act-1996",
         "study-f94-warren-pulitzer-1947"
       ],
+      "105": [
+        "study-f105-galileo-1633",
+        "study-f105-pascal-1654",
+        "study-f105-inmaculada-1854",
+        "study-f105-penrose-2020"
+      ],
       "libro-sapiens": [
         "study-libro-sapiens-genoma-neandertal",
         "study-libro-sapiens-genoma-denisova",
@@ -13890,17 +14038,6 @@
       "videoId": "JpBwx8Leijo",
       "title": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
       "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": true,
-      "transcriptDocHasFullText": true,
-      "lastUpdated": "2026-12-26"
-    },
-    {
-      "order": 105,
-      "videoId": "H9tDcRuhR5Q",
-      "title": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
-      "sourceUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q",
       "status": "pendiente_revision",
       "reviewComplete": false,
       "rawTranscriptAvailable": true,
@@ -36237,16 +36374,16 @@
         "videoId": "H9tDcRuhR5Q",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
         "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
           "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
           "lastUpdated": "2026-12-26",
           "driveReadbackVerified": true,
@@ -36260,32 +36397,57 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "pendiente_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 129,
+            "relations": 66,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "statements": 38,
+            "independentChecks": 8,
+            "verifiedTimelineEvents": 4,
             "captionSegments": 976
           },
-          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "nextAction": "Cotejar el audio, las identificaciones inciertas y las afirmaciones que requieren contraste adicional.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
             "sha256": "5fb204fe5c27e11033ba003bf8dd61cd58221b432924dd7c320d335d7a9b02c9",
             "hashBasis": "texto_UTF8_devuelto_por_Drive",
             "totalSegments": 976,
-            "reviewedRanges": [],
-            "reviewedSegments": 0,
-            "textCoverage": 0,
-            "lastReviewed": null,
+            "reviewedRanges": [
+              [
+                0,
+                158
+              ],
+              [
+                158,
+                307
+              ],
+              [
+                307,
+                482
+              ],
+              [
+                482,
+                646
+              ],
+              [
+                646,
+                816
+              ],
+              [
+                816,
+                976
+              ]
+            ],
+            "reviewedSegments": 976,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-26",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 0,
+            "nextSegment": 976,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false
@@ -36300,7 +36462,68 @@
           "totalUnits": 976,
           "readbackVerified": true,
           "lastRead": "2026-12-26",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 158,
+              "sha256": "a3d04716ca91f4a77a4c6148c797c48e2c5760ec5d48702aadfcfa30e7d9ae83",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Definición de Jesús, hipótesis rivales, sinceridad de los testigos y datación de los Evangelios a partir de Hechos y Juan.",
+              "startSec": 0,
+              "endSec": 1173
+            },
+            {
+              "start": 158,
+              "end": 307,
+              "sha256": "be9d7ac630f6c1683e6164b01117a4059cc2338f3588fdde607b8af05980b3a5",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Papiros, variantes, publicidad editorial, omisiones, parábola de los talentos y cooperación entre gracia y obras.",
+              "startSec": 1173,
+              "endSec": 2288
+            },
+            {
+              "start": 307,
+              "end": 482,
+              "sha256": "f94efe16185dbf9710c7fabec674f9633ca8fcd85906187a9a0ee35323d79818",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Discernimiento, Bartimeo, intercesión, magos, infancia, textos apócrifos, Caná y dogma mariano.",
+              "startSec": 2288,
+              "endSec": 3592
+            },
+            {
+              "start": 482,
+              "end": 646,
+              "sha256": "ffedf1d8b41f904efc1472c224671551f2d218ec2d1e47c36aca1c9aa25f9ad4",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Pecado original, bautismo, milagros y diferencia entre pedir, desear, aceptar y actuar.",
+              "startSec": 3592,
+              "endSec": 4814
+            },
+            {
+              "start": 646,
+              "end": 816,
+              "sha256": "d0e71a9dd772b712304c5a00ba429117c79b7b3a6b1ebe5709706a537e94b23c",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Riqueza y apego, ejemplos de científicos, límites de la probabilidad, experiencias cercanas a la muerte y Memorial de Pascal.",
+              "startSec": 4814,
+              "endSec": 6132
+            },
+            {
+              "start": 816,
+              "end": 976,
+              "sha256": "a7d5714156b69f00ca876815fbd29288bd5b5300cb831240001e9bee8388867b",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Esperanza, contingencia, infinito, límites formales, libertad, condena de Galileo, lectura bíblica y perdón.",
+              "startSec": 6132,
+              "endSec": 7358
+            }
+          ],
           "ingestionCheck": {
             "sha256": "1d8564ba814f7e1eb9db3e03bfdb43128b4d9d26c9c17156b5135b428093d450",
             "checkedAt": "2026-12-26",

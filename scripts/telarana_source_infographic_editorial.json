@@ -831,5 +831,69 @@
       }
     ],
     "footer": "Araghchi ve la negociación en un punto incierto. Advierte de que un incidente aislado en el Golfo podría reanudar los combates."
+  },
+  {
+    "code": "105",
+    "file": "f105-resumen-jesus-la-fe-y-la-prueba.png",
+    "tags": "PÓDCAST  ·  F105",
+    "title": "Jesús, la fe y los\nlímites de la prueba",
+    "credit": "José Carlos González-Hurtado\ncon Adrià Solà Pastor",
+    "accent": "214E60",
+    "tint": "E0ECEB",
+    "thesis": "González-Hurtado compara a Dios con un rey que sale en persona a buscar a su hijo perdido. Para él, la fe se reconoce también en lo que hacemos con los talentos, el dinero y el daño que causamos.",
+    "section": "De la fe a los actos",
+    "keys": [
+      {
+        "title": "Cuatro alternativas",
+        "period": "4:09",
+        "body": "El invitado descarta que Jesús mintiera, delirara, fuera malinterpretado o fuera un mito. Por descarte, concluye que Jesús es Dios.",
+        "icon": "person.crop.circle"
+      },
+      {
+        "title": "Los manuscritos",
+        "period": "18:50",
+        "body": "Frente a las escasas copias de Tácito, cita miles de copias de los Evangelios. Compararlas ayuda a detectar variantes. Su número por sí solo no prueba los milagros.",
+        "icon": "doc.text"
+      },
+      {
+        "title": "El talento enterrado",
+        "period": "30:05",
+        "body": "El siervo devuelve intacto lo que recibió. Su falta fue dejarlo sin usar. Para el invitado, también se falla cuando se omite el bien que se podía hacer.",
+        "icon": "hourglass"
+      },
+      {
+        "title": "Poner voz al deseo",
+        "period": "41:16",
+        "body": "Jesús pregunta a Bartimeo qué quiere, aunque su ceguera sea visible. En Caná, María advierte que falta vino. Pedir empieza por nombrar una necesidad concreta.",
+        "icon": "bubble.left.and.bubble.right"
+      },
+      {
+        "title": "Pedir y actuar",
+        "period": "1:07:13",
+        "body": "Imaginar que el programa será el más escuchado no crea oyentes. González-Hurtado propone pedir ayuda, trabajar por esa meta y admitir un desenlace distinto.",
+        "icon": "mic"
+      },
+      {
+        "title": "El joven rico",
+        "period": "1:25:04",
+        "body": "El joven se marcha triste cuando Jesús le propone vender sus bienes. El invitado sitúa el peligro en el apego al dinero y propone compartir lo ganado honradamente.",
+        "icon": "banknote"
+      }
+    ],
+    "topics": [],
+    "reading": "Dos vidas entre la ciencia y la fe",
+    "notes": [
+      {
+        "title": "Pascal y el recuerdo cosido",
+        "body": "El 23 de noviembre de 1654 Pascal vivió una experiencia religiosa. Guardó el relato cosido en su ropa para llevar siempre consigo el recuerdo.",
+        "icon": "book"
+      },
+      {
+        "title": "La condena de Galileo",
+        "body": "El invitado minimiza la pena que recibió Galileo. El tribunal lo condenó en 1633 y el astrónomo pasó sus últimos años bajo arresto domiciliario.",
+        "icon": "moon.stars"
+      }
+    ],
+    "footer": "Pedir perdón está en manos de quien causó el daño. La respuesta depende del otro. Perdonar también permite guardar distancia de quien puede volver a herir."
   }
 ]

@@ -26015,6 +26015,150 @@
         ],
         "methodologicalLimits": "El plazo afecta a la organización temporal. La orden no verifica los importes de ahorro que menciona el ensayo."
       }
+    },
+    {
+      "id": "study-f105-galileo-1633",
+      "y": 1633.4712328767123,
+      "t": "El Santo Oficio condena a Galileo en Roma",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 105 · contraste documental",
+      "d": "El tribunal declaró a Galileo vehementemente sospechoso de herejía por su defensa del movimiento de la Tierra y de la posición central del Sol. La sentencia impuso prisión y exigió la abjuración.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1633-06-22",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 105,
+        "sourceTitle": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
+        "sourceUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q",
+        "confirmedBy": {
+          "label": "Museo Galileo · Sentencia del Santo Oficio",
+          "url": "https://catalogue.museogalileo.it/indepth/SentenceCondemnationGalileo.html"
+        },
+        "relatedTelarana": [
+          "libro-sapiens-galileo-galilei",
+          "libro-espana-solucion-c03-copernico"
+        ],
+        "methodologicalLimits": "El invitado minimiza la pena. La sentencia acredita el fallo y la cronología de Rice distingue el posterior arresto domiciliario.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:53:17",
+          "seconds": 6797,
+          "videoUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q&t=6797s",
+          "sourceOrder": 105,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El invitado minimiza la pena. La sentencia acredita el fallo y la cronología de Rice distingue el posterior arresto domiciliario."
+        }
+      }
+    },
+    {
+      "id": "study-f105-pascal-1654",
+      "y": 1654.8931506849315,
+      "t": "Pascal registra la vivencia que conserva en el Memorial",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 105 · contraste documental",
+      "d": "Blaise Pascal describió una experiencia religiosa vivida la noche del 23 de noviembre de 1654. Copió su testimonio en un pergamino que conservó cosido al forro de su ropa para llevarlo siempre consigo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1654-11-23",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 105,
+        "sourceTitle": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
+        "sourceUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q",
+        "confirmedBy": {
+          "label": "Bibliothèque nationale de France · Le Mémorial",
+          "url": "https://www.bnf.fr/sites/default/files/2019-02/dp_pascal.pdf#page=13"
+        },
+        "relatedTelarana": [
+          "f105-pascal",
+          "f105-memorial"
+        ],
+        "methodologicalLimits": "El manuscrito acredita lo que Pascal escribió sobre su experiencia. La interpretación sobrenatural corresponde al testimonio.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:39:53",
+          "seconds": 5993,
+          "videoUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q&t=5993s",
+          "sourceOrder": 105,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El manuscrito acredita lo que Pascal escribió sobre su experiencia. La interpretación sobrenatural corresponde al testimonio."
+        }
+      }
+    },
+    {
+      "id": "study-f105-inmaculada-1854",
+      "y": 1854.9342465753425,
+      "t": "Pío IX proclama el dogma de la Inmaculada Concepción",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 105 · contraste documental",
+      "d": "Pío IX proclamó que María fue preservada del pecado original desde su concepción. Se trata de una definición de la doctrina católica.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1854-12-08",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 105,
+        "sourceTitle": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
+        "sourceUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q",
+        "confirmedBy": {
+          "label": "Santa Sede · Promulgación del dogma",
+          "url": "https://www.vatican.va/content/john-paul-ii/es/angelus/2004/documents/hf_jp-ii_ang_20041208_immaculate.html"
+        },
+        "relatedTelarana": [
+          "f58-maria",
+          "f12-iglesia",
+          "f105-inmaculada"
+        ],
+        "methodologicalLimits": "La conversación sitúa el dogma en el siglo XIX. La Santa Sede documenta el día de la proclamación.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:58:49",
+          "seconds": 3529,
+          "videoUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q&t=3529s",
+          "sourceOrder": 105,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La conversación sitúa el dogma en el siglo XIX. La Santa Sede documenta el día de la proclamación."
+        }
+      }
+    },
+    {
+      "id": "study-f105-penrose-2020",
+      "y": 2020.7622950819673,
+      "t": "Anuncio del Nobel de Física para Penrose, Genzel y Ghez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 105 · contraste documental",
+      "d": "Roger Penrose compartió el premio por sus investigaciones sobre los agujeros negros. Su contribución mostró que su formación es una predicción robusta de la relatividad general.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2020-10-06",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 105,
+        "sourceTitle": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
+        "sourceUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q",
+        "confirmedBy": {
+          "label": "Universidad de Oxford · Premio Nobel de Física de 2020",
+          "url": "https://www.ox.ac.uk/news/2020-10-06-oxford-mathematician-roger-penrose-jointly-wins-nobel-prize-physics"
+        },
+        "relatedTelarana": [
+          "f105-penrose"
+        ],
+        "methodologicalLimits": "El año y el premio permiten identificar a Penrose. El galardón no certifica el cálculo sobre la probabilidad de vida citado por el invitado.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:34:46",
+          "seconds": 5686,
+          "videoUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q&t=5686s",
+          "sourceOrder": 105,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El año y el premio permiten identificar a Penrose. El galardón no certifica el cálculo sobre la probabilidad de vida citado por el invitado."
+        }
+      }
     }
   ]
 }
