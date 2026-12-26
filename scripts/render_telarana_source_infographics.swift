@@ -1,4 +1,6 @@
 import AppKit
+import ImageIO
+import UniformTypeIdentifiers
 
 // swift scripts/render_telarana_source_infographics.swift <editorial.json> <ilustraciones> <salida> [Fxx]
 // Las ilustraciones se pasan como F01.png, F02.png, etc.
@@ -31,6 +33,8 @@ struct Poster: Decodable {
     let accent: String
     let tint: String
     let thesis: String
+    let orientation: String?
+    let locatorLabel: String?
     let outline: [Chapter]?
     let section: String?
     let keys: [Tile]?
@@ -119,6 +123,16 @@ func heading(_ name: String, _ y: CGFloat, _ icon: String, _ accent: NSColor) {
     panel(rect(labelWidth, y + 29, 1390 - labelWidth, 2), accent.withAlphaComponent(0.55))
 }
 
+// La firma va sobre el dibujo y queda en los píxeles del PNG descargado.
+let handle = "@IdeaLabES"
+
+func watermark(_ width: CGFloat) {
+    let frame = rect(width - 248, 24, 224, 56)
+    panel(frame, ink.withAlphaComponent(0.66), radius: 14)
+    type(handle, frame, 32, white.withAlphaComponent(0.88), face: "Arial Bold",
+         align: .center, spacing: 0, centerVertically: true)
+}
+
 func header(_ item: Poster, _ illustration: NSImage, _ accent: NSColor) {
     let artFrame = rect(0, 0, page.width, 426)
     NSGraphicsContext.saveGraphicsState()
@@ -144,6 +158,7 @@ func header(_ item: Poster, _ illustration: NSImage, _ accent: NSColor) {
     type(item.credit, rect(403, 319, 634, 69), 27, accent, face: "Georgia Italic",
          align: .center, spacing: 2, centerVertically: true)
     panel(rect(0, 423, page.width, 3), accent)
+    watermark(page.width)
 }
 
 func keyGrid(_ keys: [Tile], _ topics: [Tile], _ accent: NSColor, _ tint: NSColor) {
@@ -191,6 +206,85 @@ func chronology(_ keys: [Tile], _ accent: NSColor, _ tint: NSColor) {
     }
 }
 
+// Mismos capítulos y localizadores en una composición apaisada.
+// El número de columnas responde al contenido de cada fila.
+func widePoster(_ item: Poster, _ groups: [Chapter], _ art: NSImage) -> NSImage {
+    let accent = pigment(item.accent)
+    let tint = pigment(item.tint)
+    let width: CGFloat = 2560
+    let rowCount = groups.reduce(0) { $0 + ($1.blocks.count + 4) / 5 }
+    let h = max(1600, 544 + 96 * groups.count + 432 * rowCount)
+    precondition(h < Int(width), "Demasiados tramos para una sola lámina apaisada. Usar la versión vertical.")
+    let cellHeight = (CGFloat(h - 544 - 96 * groups.count) / CGFloat(rowCount)) - 16
+    return NSImage(size: NSSize(width: width, height: CGFloat(h)), flipped: true) { canvas in
+        panel(canvas, paper)
+        for right in [false, true] {
+            let frame = rect(right ? width-386 : 0, 0, 386, 426)
+            let src = rect(right ? art.size.width-386 : 0, 0, 386, 426)
+            art.draw(in: frame, from: src, operation: .sourceOver, fraction: 1, respectFlipped: true, hints: nil)
+            NSGradient(starting: paper.withAlphaComponent(0), ending: paper)!
+                .draw(in: rect(right ? frame.minX : frame.maxX-55, 0, 55, 426), angle: right ? 180 : 0)
+        }
+        watermark(width)
+        let first = groups.first!.blocks.first!.start
+        let last = groups.last!.blocks.last!.end
+        let tag = item.tags + "    ·    " + first + " – " + last
+        panel(rect(1000, 32, 560, 56), accent, radius: 28)
+        type(tag, rect(1004, 33, 552, 53), 25, white, face: "Arial Bold", align: .center, centerVertically: true)
+        type(item.title.replacingOccurrences(of: "\n", with: " "), rect(395, 100, 1770, 110), 78,
+             ink, face: "Georgia Bold", align: .center, spacing: 0, centerVertically: true)
+        type(item.credit.replacingOccurrences(of: "\n", with: "  ·  "), rect(405, 208, 1750, 52), 35,
+             accent, face: "Georgia Italic", align: .center, centerVertically: true)
+        panel(rect(1100, 277, 360, 2), accent.withAlphaComponent(0.45))
+        type(item.thesis, rect(457, 291, 1646, 112), 33, ink, align: .center, spacing: 2, centerVertically: true)
+        panel(rect(0, 422, width, 4), accent)
+        var y: CGFloat = 442
+        var position = 1
+        for group in groups {
+            panel(rect(54, y+13, 60, 60), accent, radius: 30)
+            symbol(group.icon, rect(68, y+27, 32, 32), white)
+            type(group.heading, rect(134, y+9, 1880, 65), 46, ink, face: "Georgia Bold", centerVertically: true)
+            let span = group.blocks.first!.start + " – " + group.blocks.last!.end
+            type(span, rect(2115, y+16, 390, 52), 32, accent, face: "Arial Bold",
+                 align: .right, centerVertically: true)
+            y += 96
+            var start = 0
+            while start < group.blocks.count {
+                let left = group.blocks.count - start
+                let cols = (left + (left+4)/5 - 1) / ((left+4)/5)
+                let w = (width - 108 - CGFloat(cols - 1) * 20) / CGFloat(cols)
+                for j in 0..<cols {
+                    let x = 54 + CGFloat(j) * (w + 20)
+                    let block = group.blocks[start+j]
+                    panel(rect(x, y, w, cellHeight), j % 2 == 0 ? white : cream, radius: 23, stroke: lightRule)
+                    panel(rect(x+24, y+22, 56, 56), accent, radius: 28)
+                    type(String(format: "%02d", position), rect(x+24, y+22, 56, 56), 25, white,
+                         face: "Arial Bold", align: .center, centerVertically: true)
+                    symbol(block.icon, rect(x+97, y+28, 44, 44), accent)
+                    panel(rect(x+w-275, y+25, 250, 50), tint, radius: 12)
+                    type(block.start + " – " + block.end, rect(x+w-273, y+25, 246, 50), 27, accent,
+                         face: "Arial Bold", align: .center, spacing: 0, centerVertically: true)
+                    type(block.title, rect(x+25, y+99, w-50, 55), 34, ink, face: "Georgia Bold", spacing: 0)
+                    panel(rect(x+25, y+162, w-50, 2), accent.withAlphaComponent(0.30))
+                    type(block.body, rect(x+25, y+185, w-50, cellHeight-203), 28, ink, spacing: 3)
+                    position += 1
+                }
+                start += cols
+                y += cellHeight + 16
+            }
+        }
+        panel(rect(54, y+16, width-108, 2), accent.withAlphaComponent(0.42))
+        type(locatorCredit(item), rect(54, y+28, 1740, 46), 25, accent, face: "Arial", centerVertically: true)
+        type("IDEA LAB  ·  LA TELARAÑA", rect(1820, y+28, 686, 46), 26, accent,
+             face: "Arial Bold", align: .right, centerVertically: true)
+        return true
+    }
+}
+
+func locatorCredit(_ item: Poster) -> String {
+    item.locatorLabel ?? "Tiempos de la transcripción hasta la última marca registrada"
+}
+
 // Todos los intervalos, incluido el último, llevan el mismo tratamiento.
 // Los límites son marcas de subtítulos. La última no mide la duración del vídeo.
 func timedPoster(_ item: Poster, _ groups: [Chapter], _ art: NSImage) -> NSImage {
@@ -199,6 +293,7 @@ func timedPoster(_ item: Poster, _ groups: [Chapter], _ art: NSImage) -> NSImage
     let all = groups.flatMap(\.blocks)
     precondition(!all.isEmpty && groups.allSatisfy { !$0.blocks.isEmpty })
     precondition(zip(all, all.dropFirst()).allSatisfy { $0.end == $1.start })
+    if item.orientation == "horizontal" { return widePoster(item, groups, art) }
     let last = all.last!.end
     let rows = groups.reduce(0) { $0 + ($1.blocks.count + 1) / 2 }
     let strideY = max(228, ceil((2016 - 764 - CGFloat(groups.count) * 86) / CGFloat(rows)))
@@ -240,7 +335,7 @@ func timedPoster(_ item: Poster, _ groups: [Chapter], _ art: NSImage) -> NSImage
                 if i % 2 == 1 || single { y += strideY }
             }
         }
-        let line = "Tiempos de la transcripción hasta la última marca registrada"
+        let line = locatorCredit(item)
         type(line, rect(50, y + 5, 1340, 33), 22, accent, face: "Arial", align: .center)
         panel(rect(50, y + 66, 420, 1.5), accent.withAlphaComponent(0.55))
         panel(rect(970, y + 66, 420, 1.5), accent.withAlphaComponent(0.55))
@@ -321,10 +416,15 @@ for poster in posters {
         fatalError("Ilustración ausente para F" + poster.code)
     }
     let image = compose(poster, art)
+    let png = NSMutableData()
     guard let tiff = image.tiffRepresentation, let bitmap = NSBitmapImageRep(data: tiff),
-          let png = bitmap.representation(using: .png, properties: [:]) else {
+          let pixels = bitmap.cgImage,
+          let dest = CGImageDestinationCreateWithData(png, UTType.png.identifier as CFString, 1, nil) else {
         fatalError("No se pudo renderizar " + poster.file)
     }
+    let metadata = [kCGImagePropertyPNGDictionary: [kCGImagePropertyPNGAuthor: handle]]
+    CGImageDestinationAddImage(dest, pixels, metadata as CFDictionary)
+    precondition(CGImageDestinationFinalize(dest), "Error al exportar " + poster.file)
     try png.write(to: output.appendingPathComponent(poster.file), options: .atomic)
     print("F\(poster.code) \(bitmap.pixelsWide) × \(bitmap.pixelsHigh) \(poster.file)")
 }
