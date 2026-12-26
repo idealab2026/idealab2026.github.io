@@ -297,7 +297,26 @@ func timedPoster(_ item: Poster, _ groups: [Chapter], _ art: NSImage) -> NSImage
     let last = all.last!.end
     let rows = groups.reduce(0) { $0 + ($1.blocks.count + 1) / 2 }
     let strideY = max(228, ceil((2016 - 764 - CGFloat(groups.count) * 86) / CGFloat(rows)))
-    let height = 764 + CGFloat(groups.count) * 86 + CGFloat(rows) * strideY
+    // Medir ambas tarjetas de cada fila antes de dibujar. El argumento y el
+    // ejemplo pueden necesitar más espacio que una enumeración de datos.
+    let rowHeights: [[CGFloat]] = groups.map { group in
+        stride(from: 0, to: group.blocks.count, by: 2).map { first in
+            let single = first + 1 == group.blocks.count
+            let width: CGFloat = single ? 1294 : 616
+            let paragraph = NSMutableParagraphStyle()
+            paragraph.lineSpacing = 2
+            let font = NSFont(name: "Georgia", size: single ? 30 : 26)!
+            let needed = group.blocks[first..<min(first + 2, group.blocks.count)].map { block in
+                let str = NSAttributedString(string: block.body, attributes: [
+                    .font: font, .paragraphStyle: paragraph
+                ])
+                return ceil(str.boundingRect(with: NSSize(width: width, height: 10000),
+                    options: [.usesLineFragmentOrigin, .usesFontLeading]).height)
+            }.max() ?? 0
+            return max(strideY, needed + 103)
+        }
+    }
+    let height = 764 + CGFloat(groups.count) * 86 + rowHeights.flatMap { $0 }.reduce(0, +)
     return NSImage(size: NSSize(width: page.width, height: height), flipped: true) { canvas in
         panel(canvas, paper)
         header(item, art, accent)
@@ -310,14 +329,15 @@ func timedPoster(_ item: Poster, _ groups: [Chapter], _ art: NSImage) -> NSImage
         type(item.thesis, rect(332, 465, 1026, 142), 33, centerVertically: true)
 
         var y: CGFloat = 640
-        for group in groups {
+        for (groupIndex, group) in groups.enumerated() {
             heading(group.heading, y + 6, group.icon, accent)
             y += 86
             for (i, block) in group.blocks.enumerated() {
                 let single = i % 2 == 0 && i == group.blocks.count - 1
                 let x: CGFloat = i % 2 == 0 ? 50 : 728
                 let w: CGFloat = single ? 1340 : 662
-                let h = strideY - 14
+                let rowHeight = rowHeights[groupIndex][i / 2]
+                let h = rowHeight - 14
                 let fill = single ? tint : ((i / 2 + i) % 2 == 0 ? white : cream)
                 panel(rect(x, y, w, h), fill, radius: 18, stroke: lightRule)
                 symbol(block.icon, rect(x + 21, y + 21, 33, 33), accent)
@@ -332,7 +352,7 @@ func timedPoster(_ item: Poster, _ groups: [Chapter], _ art: NSImage) -> NSImage
                      single ? white : accent, face: "Arial Bold", align: .center, spacing: 0, centerVertically: true)
                 type(block.body, rect(x + 23, y + 68, w - 46, h - 81), single ? 30 : 26,
                      ink, spacing: 2, centerVertically: single)
-                if i % 2 == 1 || single { y += strideY }
+                if i % 2 == 1 || single { y += rowHeight }
             }
         }
         let line = locatorCredit(item)

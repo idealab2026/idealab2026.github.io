@@ -117,7 +117,29 @@ function locators(poster) {
     return {marks: locators.map((_, i) => i), position: value => locators.indexOf(value)};
 }
 
-function verifyOutline(poster) {
+
+// El reloj prueba dónde está el pasaje. La revisión de contenido comprueba
+// qué se sostiene y qué razonamiento, hecho o ejemplo lo explica.
+function verifyArgument(block, context) {
+    const {code, valid, position, start, end, last, required} = context;
+    const label = `F${code} · ${block.title}`;
+    const {body, evidence} = block;
+    assert.doesNotMatch(body, /^(?:el invitado|la invitada|el autor|la autora|el entrevistado|el ponente) (?:resta importancia a|hace un repaso de|aborda el tema de|habla de|reflexiona sobre|expone su visi[oó]n de)|^(?:este bloque|el bloque|este tramo|el pasaje) (?:aborda|describe|muestra|explica|recoge|re[uú]ne|trata)/iu,
+        `${label}: escribir la postura o el hecho concreto y su fundamento`);
+    if (!required && evidence === undefined) return;
+    const clauses = body.split(/(?:[.!?;:]\s+|\s+(?:porque|por eso|de modo que|por ejemplo|para que|así que|lo que permiti[oó])\s+)/iu);
+    assert(clauses.filter(str => (str.match(/[\p{L}\p{N}]+/gu) || []).length >= 3).length >= 2,
+        `${label}: desarrollar la idea con una razón, ejemplo o consecuencia del pasaje`);
+    assert(hasText(evidence?.idea) && hasText(evidence?.support),
+        `${label}: documentar en evidence.idea y evidence.support las dos referencias del bloque`);
+    for (const role of ["idea", "support"]) {
+        const point = position(evidence[role]);
+        assert(valid.has(point) && point >= start && (point < end || (end === last && point === last)),
+            `${label}: evidence.${role} debe existir dentro de este bloque`);
+    }
+}
+
+function verifyOutline(poster, changed) {
     const {code, outline} = poster;
     assert(Array.isArray(outline) && outline.length > 0, `F${code}: falta el resumen por bloques`);
     for (const key of ["section", "reading", "keys", "topics", "notes", "footer", "quoteCredit"]) {
@@ -125,7 +147,8 @@ function verifyOutline(poster) {
     }
     const {marks, position} = locators(poster);
     const valid = new Set(marks);
-    const titles = new Set();
+    const titles = new Set(), bodies = new Set();
+    const reviewed = code === "105" || changed || previous.get(code)?.outline?.some(g => g.blocks.some(b => b.evidence));
     let next = marks[0];
     const copy = [poster.title, poster.thesis];
     for (const {heading, icon, blocks} of outline) {
@@ -141,12 +164,24 @@ function verifyOutline(poster) {
             assert.equal(position(block.start), next, `F${code}: salto o solapamiento en ${block.title}`);
             const end = position(block.end);
             assert(end > next && valid.has(end), `F${code}: fin sin pasaje en ${block.title}`);
+            const body = block.body.normalize("NFC").toLocaleLowerCase("es").replace(/\s+/gu, " ").trim();
+            assert(!bodies.has(body), `F${code}: texto repetido en ${block.title}`);
+            bodies.add(body);
+            verifyArgument(block, {code, valid, position, start: next, end, last: marks.at(-1), required: reviewed});
             next = end;
             copy.push(block.title, block.body);
         }
     }
     assert(titles.size >= 2, `F${code}: desglosar los temas en bloques`);
     assert.equal(next, marks.at(-1), `F${code}: falta el final de la fuente`);
+    if (code === "105") {
+        const text = [...bodies];
+        const together = (...terms) => text.some(body => terms.every(re => re.test(body)));
+        assert(together(/galileo/, /teolog|biblia/, /reforma|ilustraci[oó]n/), "F105: recuperar la interpretación del conflicto con Galileo");
+        assert(together(/kepler/, /jesuitas/, /literal|letra/), "F105: explicar el contraste con Kepler");
+        assert(together(/reyes/, /cr[oó]nicas/, /edad/, /doctrina/), "F105: recuperar el ejemplo bíblico y su consecuencia");
+        assert(together(/perdon|perdón/, /distancia|alejar|proteger/), "F105: distinguir perdón y exposición al daño");
+    }
     return copy;
 }
 
@@ -168,7 +203,7 @@ for (const poster of posters) {
         assert(paths.length, `F${code}: falta regenerar la imagen tras cambiar el guion`);
     }
     if (poster.outline || !archived[code] || changed) {
-        verifySummary(verifyOutline(poster), code);
+        verifySummary(verifyOutline(poster, changed), code);
         continue;
     }
     assert([section, reading, footer].every(hasText), `F${code}: falta un bloque editorial`);
