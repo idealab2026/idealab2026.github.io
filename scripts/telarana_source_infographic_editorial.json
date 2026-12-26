@@ -959,5 +959,69 @@
       }
     ],
     "footer": "Bleda cuenta que Antena 3 pagó por ver el vídeo de Pedro J. Ramírez y se quedó con una copia. A partir de ahí, el dueño de la cinta ya no controlaba su difusión."
+  },
+  {
+    "code": "106",
+    "file": "f106-resumen-ignacio-y-los-jesuitas.png",
+    "tags": "VÍDEO  ·  F106",
+    "title": "De Loyola al mundo\npor carta y a pie",
+    "credit": "Ignacio y la Compañía de Jesús\nAcademia Play",
+    "accent": "773C30",
+    "tint": "F1E2D9",
+    "thesis": "Íñigo dejó las armas y quiso vivir en Jerusalén. Al tener que regresar, buscó otra forma de servir. En París, seis compañeros se sumaron a su proyecto.",
+    "section": "De la corte a las misiones",
+    "keys": [
+      {
+        "title": "La casa de Loyola",
+        "period": "0:24",
+        "body": "Íñigo nació en 1491 cerca de Azpeitia. El menor de trece hermanos creció entre historias de soldados y devociones familiares. A los quince años se fue a Arévalo.",
+        "icon": "house"
+      },
+      {
+        "title": "La herida",
+        "period": "1:39",
+        "body": "En la corte aprendió retórica, armas y trabajo de despacho. En 1521, la defensa de Pamplona lo devolvió a casa con una pierna herida y sin carrera militar.",
+        "icon": "shield"
+      },
+      {
+        "title": "Veinte días",
+        "period": "2:42",
+        "body": "En cama leyó vidas de santos y soñó con vivir en Tierra Santa. En 1523, tras unos veinte días allí, tuvo que regresar por orden de los franciscanos.",
+        "icon": "book"
+      },
+      {
+        "title": "Siete amigos",
+        "period": "3:57",
+        "body": "En París, el estudio y los ejercicios espirituales unieron a Ignacio, Francisco Javier, Pedro Fabro y otros cuatro compañeros. Hicieron votos en 1534.",
+        "icon": "person.3"
+      },
+      {
+        "title": "Cartas desde Roma",
+        "period": "5:02",
+        "body": "Paulo III aprobó la Compañía en 1540. Ignacio la dirigió desde Roma por medio de miles de cartas. Cuando murió en 1556, ya eran cerca de mil jesuitas.",
+        "icon": "envelope"
+      },
+      {
+        "title": "Otras lenguas",
+        "period": "6:02",
+        "body": "Javier predicó en la India. En el virreinato del Perú, Bárzana aprendió hasta nueve lenguas indígenas. Acosta escribió sobre la naturaleza de las Indias.",
+        "icon": "globe"
+      }
+    ],
+    "topics": [],
+    "reading": "La ciencia y las aulas",
+    "notes": [
+      {
+        "title": "6:47 · Mirar a Venus",
+        "body": "Clavio contrastó observaciones de Galileo. Las fases de Venus admitían más de una explicación sobre el movimiento de los planetas.",
+        "icon": "moon.stars"
+      },
+      {
+        "title": "7:10 · La red de colegios",
+        "body": "La enseñanza llegó después. Academia Play cifra en 621 los centros educativos cuando Clemente XIV suprimió la orden en 1773.",
+        "icon": "graduationcap"
+      }
+    ],
+    "footer": "Ignacio buscaba a Dios en la vida cotidiana. Para sus compañeros, aprender una lengua, estudiar el cielo y enseñar también podían ser formas de servicio."
   }
 ]
