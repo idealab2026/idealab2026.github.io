@@ -1440,5 +1440,270 @@
         ]
       }
     ]
+  },
+  {
+    "code": "107",
+    "file": "f107-resumen-jesuitas-y-expulsiones.png",
+    "tags": "PÓDCAST  ·  F107",
+    "title": "Los jesuitas, del\naula al destierro",
+    "credit": "Alberto Garín · ViOne\nPedazos de historia",
+    "accent": "25584E",
+    "tint": "DFEAE2",
+    "thesis": "Ignacio quería peregrinar a Jerusalén. Sus compañeros abrieron colegios en varios continentes. Para Garín, esa influencia y su vínculo con Roma inquietaron a los reyes.",
+    "outline": [
+      {
+        "heading": "Del palacio al camino de Jerusalén",
+        "icon": "map",
+        "blocks": [
+          {
+            "start": "0:00",
+            "end": "2:33",
+            "title": "¿Por qué salieron?",
+            "body": "Celia pregunta por las causas de la expulsión. Garín distingue la vida del fundador, la salida de los jesuitas de las misiones y las leyendas de conspiración.",
+            "icon": "person.3"
+          },
+          {
+            "start": "2:33",
+            "end": "3:38",
+            "title": "Antes de Lutero",
+            "body": "El Cisma de Occidente había dividido la autoridad de la Iglesia. Cuando Lutero difundió sus tesis en 1517 ya existían distintos proyectos de reforma.",
+            "icon": "building.columns"
+          },
+          {
+            "start": "3:38",
+            "end": "5:42",
+            "title": "Un joven de corte",
+            "body": "En Arévalo, el joven Ignacio se aficionó a las armas y a las novelas de caballería. Su protector perdió influencia y él pasó al servicio del virrey de Navarra.",
+            "icon": "shield"
+          },
+          {
+            "start": "5:42",
+            "end": "7:01",
+            "title": "Una pierna herida",
+            "body": "En 1521, durante la revuelta de los comuneros, las tropas francesas sitiaron Pamplona. Herido en la defensa, Ignacio volvió a casa para recuperarse.",
+            "icon": "cross.case"
+          },
+          {
+            "start": "7:01",
+            "end": "8:22",
+            "title": "Otros héroes",
+            "body": "A falta de libros de caballería, Ignacio leyó vidas de santos y una vida de Cristo. Dejó las armas, repartió sus bienes y se retiró a Manresa.",
+            "icon": "book"
+          },
+          {
+            "start": "8:22",
+            "end": "10:43",
+            "title": "La fe personal",
+            "body": "La Imitación de Cristo invitaba a empezar por la propia conducta. Garín explica por qué, tras la Reforma, algunos recelaban de esa devoción personal.",
+            "icon": "person"
+          }
+        ]
+      },
+      {
+        "heading": "Compañeros, ejercicios y misiones",
+        "icon": "figure.walk",
+        "blocks": [
+          {
+            "start": "10:43",
+            "end": "12:19",
+            "title": "El regreso",
+            "body": "Ignacio llegó a Jerusalén en 1523, pero tuvo que volver a Europa. Decidió estudiar latín para entender mejor las lecturas sobre las que predicaba.",
+            "icon": "globe"
+          },
+          {
+            "start": "12:19",
+            "end": "14:20",
+            "title": "Un grupo en París",
+            "body": "Tras los exámenes de sus prácticas en Alcalá y Salamanca, Ignacio estudió en París. Allí conoció a Javier y Laínez. En 1534 el grupo hizo votos en Montmartre.",
+            "icon": "graduationcap"
+          },
+          {
+            "start": "14:20",
+            "end": "16:31",
+            "title": "Treinta días",
+            "body": "Los ejercicios proponen meditar por etapas sobre la vida de Jesús. Cada participante debe descubrir qué le enseña la escena que acaba de leer.",
+            "icon": "book"
+          },
+          {
+            "start": "16:31",
+            "end": "19:26",
+            "title": "Pensar y actuar",
+            "body": "Ignacio animaba a formar un juicio propio dentro de la Iglesia. Una lectura que dejaba intacta la conducta se quedaba, a su entender, a medio camino.",
+            "icon": "lightbulb"
+          },
+          {
+            "start": "19:26",
+            "end": "20:45",
+            "title": "El viaje frustrado",
+            "body": "La guerra entre Venecia y los otomanos cerró el paso a Tierra Santa. El grupo se instaló en Roma y obtuvo en 1540 la aprobación de Paulo III.",
+            "icon": "sailboat"
+          },
+          {
+            "start": "20:45",
+            "end": "22:34",
+            "title": "De Roma al mundo",
+            "body": "En Roma atendían a conversos y niñas sin apoyo. Pronto salieron hacia otras tierras. Francisco Javier llegó a la India y murió cuando intentaba entrar en China.",
+            "icon": "globe"
+          }
+        ]
+      },
+      {
+        "heading": "La influencia de los colegios",
+        "icon": "graduationcap",
+        "blocks": [
+          {
+            "start": "22:34",
+            "end": "24:29",
+            "title": "Llegar a los jóvenes",
+            "body": "Los misioneros buscaban convencer a dirigentes locales. Abrir colegios les permitió formar a los jóvenes mucho antes de que ocuparan esos puestos.",
+            "icon": "person.2"
+          },
+          {
+            "start": "24:29",
+            "end": "25:50",
+            "title": "Dos caminos",
+            "body": "Garín contrasta la violencia de las guerras de religión en Francia con la labor paciente de los colegios, a los que atribuye influencia en Baviera.",
+            "icon": "building.columns"
+          },
+          {
+            "start": "25:50",
+            "end": "27:12",
+            "title": "La rivalidad",
+            "body": "Garín cree que los avances jesuitas provocaron hostilidad entre sus rivales protestantes. Es su interpretación de una de las tensiones de la época.",
+            "icon": "bubble.left.and.bubble.right"
+          },
+          {
+            "start": "27:12",
+            "end": "29:48",
+            "title": "¿Para qué un rey?",
+            "body": "En la lectura de Hobbes que ofrece Garín, el miedo lleva a los individuos a buscar un soberano. Locke y Rousseau parten de otras ideas sobre la libertad.",
+            "icon": "crown"
+          },
+          {
+            "start": "29:48",
+            "end": "31:08",
+            "title": "La vida en común",
+            "body": "Para Suárez, según Garín, somos sociales desde el principio. Convivir limita lo que hacemos. Hasta un preso conserva la libertad de pensar.",
+            "icon": "person.3"
+          },
+          {
+            "start": "31:08",
+            "end": "31:49",
+            "title": "El dinero del rey",
+            "body": "Juan de Mariana cuestionó al monarca que rebajaba el metal de las monedas. Garín conecta esa crítica al abuso de poder con el encarcelamiento del jesuita.",
+            "icon": "banknote"
+          }
+        ]
+      },
+      {
+        "heading": "Quién decide lo que se enseña",
+        "icon": "books.vertical",
+        "blocks": [
+          {
+            "start": "31:49",
+            "end": "33:45",
+            "title": "Una firma dudosa",
+            "body": "Garín duda de que Mariana escribiera una crítica a los jesuitas. Cita el estilo y la edición póstuma. No haber localizado el manuscrito deja abierta la cuestión.",
+            "icon": "doc.text"
+          },
+          {
+            "start": "33:45",
+            "end": "35:27",
+            "title": "Competir por aulas",
+            "body": "El éxito que Garín atribuye a los colegios también les ganó rivales católicos. Así explica el escaso apoyo de otras órdenes cuando empezaron las expulsiones.",
+            "icon": "building.2"
+          },
+          {
+            "start": "35:27",
+            "end": "38:05",
+            "title": "La autoridad real",
+            "body": "Si el rey dirige también la Iglesia, ¿quién puede ponerle límites? Garín compara la monarquía inglesa con los intentos de los reyes ilustrados de legitimar su poder.",
+            "icon": "crown"
+          },
+          {
+            "start": "38:05",
+            "end": "40:19",
+            "title": "El cuarto voto",
+            "body": "Los jesuitas profesos se comprometían a ir a las misiones que les encomendara el papa. A algunos reyes les inquietaba que los maestros respondieran a Roma.",
+            "icon": "globe"
+          }
+        ]
+      },
+      {
+        "heading": "De las misiones al destierro",
+        "icon": "map",
+        "blocks": [
+          {
+            "start": "40:19",
+            "end": "41:48",
+            "title": "Pueblos guaraníes",
+            "body": "La película La misión acerca al público a los pueblos de los ríos Paraguay y Uruguay. Allí se organizaron cultivos, ganadería y enseñanza musical.",
+            "icon": "music.note"
+          },
+          {
+            "start": "41:48",
+            "end": "43:34",
+            "title": "Una frontera nueva",
+            "body": "El Tratado de Madrid de 1750 dejó varias misiones del lado portugués. Los guaraníes resistieron el traslado y algunos jesuitas los apoyaron.",
+            "icon": "map"
+          },
+          {
+            "start": "43:34",
+            "end": "45:01",
+            "title": "Las expulsiones",
+            "body": "Portugal expulsó a la orden en 1759 y España en 1767. En 1773, el papa Clemente XIV dispuso su supresión general.",
+            "icon": "doc.text"
+          },
+          {
+            "start": "45:01",
+            "end": "46:22",
+            "title": "La vuelta",
+            "body": "En Rusia sobrevivieron comunidades jesuitas. El papa restauró la orden en 1814. Más de un siglo después, en 1932, España volvió a disolverla en su territorio.",
+            "icon": "clock"
+          }
+        ]
+      },
+      {
+        "heading": "Los edificios y las personas",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "start": "46:22",
+            "end": "47:57",
+            "title": "Escuelas vacías",
+            "body": "Los gobiernos se quedaron con los colegios y expulsaron a sus docentes. Garín atribuye el fracaso de parte de los nuevos centros a la falta de maestros preparados.",
+            "icon": "building.columns"
+          },
+          {
+            "start": "47:57",
+            "end": "49:15",
+            "title": "¿Quién cuida?",
+            "body": "Garín ve el mismo problema en los hospitales. Tras expulsar a las comunidades que atendían a los enfermos, hubo que pedir a algunas de ellas que volvieran.",
+            "icon": "cross.case"
+          },
+          {
+            "start": "49:15",
+            "end": "50:50",
+            "title": "Un buen maestro",
+            "body": "Al defender la enseñanza jesuita, Garín recuerda a don Julián, el profesor que lo marcó en la escuela pública. Después evoca a Ellacuría y Sobrino en El Salvador.",
+            "icon": "graduationcap"
+          },
+          {
+            "start": "50:50",
+            "end": "52:35",
+            "title": "La pregunta del papa",
+            "body": "En un vuelo, Francisco preguntó quién era él para juzgar a una persona gay que buscaba a Dios de buena voluntad. Garín ve ahí una invitación a pensar.",
+            "icon": "airplane"
+          },
+          {
+            "start": "52:35",
+            "end": "56:00",
+            "title": "Pensar y decidir",
+            "body": "El debate sobre Mariana vuelve a los precios y al poder del rey. Garín rescata el hábito de examinar las ideas, discutirlas y actuar en consecuencia.",
+            "icon": "lightbulb"
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -5,8 +5,8 @@
   "total": 100,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 86,
-    "notStarted": 11,
+    "inReview": 87,
+    "notStarted": 10,
     "pending": 97,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -13275,15 +13275,142 @@
         "fullEditorialQA": false,
         "strictComplete": false
       }
+    },
+    {
+      "order": 107,
+      "videoId": "VZpTQjwNWjg",
+      "title": "Breve historia de los jesuitas",
+      "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26",
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Alberto Garín"
+      ],
+      "qualityNotes": "419/419 segmentos leídos en 5 lotes. Verificación documental selectiva. Audio y revisión editorial integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "c6c76e1cf259955ff9dec8a337bbf57e0d0d1230e84540ae0c4096b06de18e4c",
+        "unit": "caption_segments",
+        "totalUnits": 419,
+        "readbackVerified": true,
+        "lastRead": "2026-12-26",
+        "batches": [
+          {
+            "start": 0,
+            "end": 84,
+            "sha256": "2a0895350fc12a71251309f6a1d4767a13ad2feb9b22d44272c3b0f72f19a532",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Pregunta de la audiencia, conflictos por Navarra, lecturas de Loyola y viaje a Jerusalén. Se reconstruyen las formas de los nombres deteriorados por la transcripción sin alterar el original.",
+            "startSec": 0,
+            "endSec": 692
+          },
+          {
+            "start": 84,
+            "end": 165,
+            "sha256": "3589f04f6b65d146d087082bb75e8655de6a3e962c1133486e92ae911aa88947",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Estudios, procesos, compañeros, ejercicios, aprobación y caridad en Roma. La bula identifica a Paulo III, frente al numeral de la transcripción.",
+            "startSec": 692,
+            "endSec": 1324
+          },
+          {
+            "start": 165,
+            "end": 259,
+            "sha256": "44e78a751bd3438e03fa7aa6b43d755e8c8feb0031c2e57d93776aaf1dc5f970",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Misiones, pedagogía, conflictos religiosos y filosofía política. La lectura de Garín no prueba que Suárez respondiera al Leviatán ni zanja la autoría del texto atribuido a Mariana.",
+            "startSec": 1324,
+            "endSec": 2081
+          },
+          {
+            "start": 259,
+            "end": 344,
+            "sha256": "84a8d5766185445b2154db48da215a93aaff0c71e2b3969696eb49b9e9900e4d",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Tensiones entre órdenes, cuarto voto, misiones guaraníes, tratado, expulsiones, supresión y restablecimiento. Se distinguen las decisiones nacionales de las pontificias.",
+            "startSec": 2081,
+            "endSec": 2782
+          },
+          {
+            "start": 344,
+            "end": 419,
+            "sha256": "40d46eb482b0ae5e3a430becff8f1073843675abb3a9ff45ff186881eeb5e405",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Destino de los bienes, enseñanza, El Salvador, Francisco y moneda. Se distinguen las generalizaciones del entrevistado, las cifras no documentadas y el contexto de la rueda de prensa. Despedida incluida.",
+            "startSec": 2782,
+            "endSec": 3360
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "8c2ec4a67dbc513628bf42a8e8edc74c6ee13b14cbd19f06328f4668ff3bb1fd",
+          "checkedAt": "2026-12-26",
+          "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+          "result": "419 segmentos verificados, desde 0:00 hasta 56:00. Pendientes el análisis y el cotejo del audio."
+        }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-107-revision.js",
+      "sourceNodesDocumented": 161,
+      "sourceRelationsDocumented": 188,
+      "documentaryChecks": 25,
+      "sourceTimelineVerifiedEventsCommitted": 9,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "c6c76e1cf259955ff9dec8a337bbf57e0d0d1230e84540ae0c4096b06de18e4c",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 419,
+        "reviewedRanges": [
+          [
+            0,
+            84
+          ],
+          [
+            84,
+            165
+          ],
+          [
+            165,
+            259
+          ],
+          [
+            259,
+            344
+          ],
+          [
+            344,
+            419
+          ]
+        ],
+        "reviewedSegments": 419,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-26",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 419,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 897,
+    "committedVerifiedEvents": 906,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 576,
+    "fromSourceInReview": 585,
     "fromBibliography": 188,
     "publishedInPages": false,
     "eventsBySource": {
@@ -14125,6 +14252,23 @@
         "study-f106-venus",
         "study-f106-supresion"
       ],
+      "107": [
+        "study-f107-tesis",
+        "study-f106-pamplona",
+        "study-f106-regreso",
+        "study-f106-montmartre",
+        "study-f106-bula",
+        "study-f107-trento",
+        "study-f106-muerte",
+        "study-f107-tratado",
+        "study-f107-portugal",
+        "study-f107-expulsion",
+        "study-f106-supresion",
+        "study-f107-restauracion",
+        "study-f107-decreto",
+        "study-f107-uca",
+        "study-f107-vuelo"
+      ],
       "108": [
         "study-f108-predicadores",
         "study-f108-custodia",
@@ -14456,17 +14600,6 @@
       "videoId": "JpBwx8Leijo",
       "title": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
       "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": true,
-      "transcriptDocHasFullText": true,
-      "lastUpdated": "2026-12-26"
-    },
-    {
-      "order": 107,
-      "videoId": "VZpTQjwNWjg",
-      "title": "Breve historia de los jesuitas",
-      "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
       "status": "pendiente_revision",
       "reviewComplete": false,
       "rawTranscriptAvailable": true,
@@ -37190,16 +37323,16 @@
         "videoId": "VZpTQjwNWjg",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
         "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
           "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
           "lastUpdated": "2026-12-26",
           "driveReadbackVerified": true,
@@ -37213,32 +37346,53 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "pendiente_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 161,
+            "relations": 188,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "statements": 42,
+            "independentChecks": 25,
+            "verifiedTimelineEvents": 9,
             "captionSegments": 419
           },
-          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "nextAction": "Cotejar el audio, las identificaciones inciertas y las afirmaciones que requieren contraste adicional.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
             "sha256": "c6c76e1cf259955ff9dec8a337bbf57e0d0d1230e84540ae0c4096b06de18e4c",
             "hashBasis": "texto_UTF8_devuelto_por_Drive",
             "totalSegments": 419,
-            "reviewedRanges": [],
-            "reviewedSegments": 0,
-            "textCoverage": 0,
-            "lastReviewed": null,
+            "reviewedRanges": [
+              [
+                0,
+                84
+              ],
+              [
+                84,
+                165
+              ],
+              [
+                165,
+                259
+              ],
+              [
+                259,
+                344
+              ],
+              [
+                344,
+                419
+              ]
+            ],
+            "reviewedSegments": 419,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-26",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 0,
+            "nextSegment": 419,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false
@@ -37253,7 +37407,58 @@
           "totalUnits": 419,
           "readbackVerified": true,
           "lastRead": "2026-12-26",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 84,
+              "sha256": "2a0895350fc12a71251309f6a1d4767a13ad2feb9b22d44272c3b0f72f19a532",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Pregunta de la audiencia, conflictos por Navarra, lecturas de Loyola y viaje a Jerusalén. Se reconstruyen las formas de los nombres deteriorados por la transcripción sin alterar el original.",
+              "startSec": 0,
+              "endSec": 692
+            },
+            {
+              "start": 84,
+              "end": 165,
+              "sha256": "3589f04f6b65d146d087082bb75e8655de6a3e962c1133486e92ae911aa88947",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Estudios, procesos, compañeros, ejercicios, aprobación y caridad en Roma. La bula identifica a Paulo III, frente al numeral de la transcripción.",
+              "startSec": 692,
+              "endSec": 1324
+            },
+            {
+              "start": 165,
+              "end": 259,
+              "sha256": "44e78a751bd3438e03fa7aa6b43d755e8c8feb0031c2e57d93776aaf1dc5f970",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Misiones, pedagogía, conflictos religiosos y filosofía política. La lectura de Garín no prueba que Suárez respondiera al Leviatán ni zanja la autoría del texto atribuido a Mariana.",
+              "startSec": 1324,
+              "endSec": 2081
+            },
+            {
+              "start": 259,
+              "end": 344,
+              "sha256": "84a8d5766185445b2154db48da215a93aaff0c71e2b3969696eb49b9e9900e4d",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Tensiones entre órdenes, cuarto voto, misiones guaraníes, tratado, expulsiones, supresión y restablecimiento. Se distinguen las decisiones nacionales de las pontificias.",
+              "startSec": 2081,
+              "endSec": 2782
+            },
+            {
+              "start": 344,
+              "end": 419,
+              "sha256": "40d46eb482b0ae5e3a430becff8f1073843675abb3a9ff45ff186881eeb5e405",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Destino de los bienes, enseñanza, El Salvador, Francisco y moneda. Se distinguen las generalizaciones del entrevistado, las cifras no documentadas y el contexto de la rueda de prensa. Despedida incluida.",
+              "startSec": 2782,
+              "endSec": 3360
+            }
+          ],
           "ingestionCheck": {
             "sha256": "8c2ec4a67dbc513628bf42a8e8edc74c6ee13b14cbd19f06328f4668ff3bb1fd",
             "checkedAt": "2026-12-26",
