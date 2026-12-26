@@ -836,186 +836,713 @@
     "code": "105",
     "file": "f105-resumen-jesus-la-fe-y-la-prueba.png",
     "tags": "PÓDCAST  ·  F105",
-    "title": "Jesús, la fe y los\nlímites de la prueba",
+    "title": "Jesús, la fe y la\nvida cotidiana",
     "credit": "José Carlos González-Hurtado\ncon Adrià Solà Pastor",
     "accent": "214E60",
     "tint": "E0ECEB",
-    "thesis": "González-Hurtado defiende que Jesús es Dios hecho hombre. A su juicio, creer cambia lo que hacemos con los talentos, el dinero y el daño que causamos.",
+    "thesis": "Para González-Hurtado, Dios se hace hombre como un rey que sale a buscar a su hijo perdido. Creer en ese amor obliga a usar los talentos, compartir los bienes y perdonar.",
     "outline": [
       {
-        "heading": "¿Qué razones hay para creer en Jesús?",
-        "icon": "book",
+        "heading": "¿Cómo puede Dios hacerse hombre?",
+        "icon": "person",
         "blocks": [
           {
             "start": "0:00",
-            "end": "8:41",
-            "title": "La identidad de Jesús",
-            "body": "González-Hurtado sostiene que Jesús es humano y divino. Llega a esa conclusión tras descartar que mintiera, delirara, fuera malinterpretado o fuera un mito.",
-            "icon": "person.crop.circle"
+            "end": "2:50",
+            "title": "Creer cambia la vida",
+            "body": "Para González-Hurtado, quien se sabe hijo de Dios vive con esperanza. Esa confianza se refleja en lo que pide, cómo usa el dinero y qué hace por los demás.",
+            "icon": "sparkles",
+            "evidence": {
+              "idea": "0:48",
+              "support": "1:11"
+            }
           },
           {
-            "start": "8:41",
+            "start": "2:50",
+            "end": "4:09",
+            "title": "¿Quién es Jesús?",
+            "body": "González-Hurtado identifica a Jesús con el Dios que creó el universo. Le atribuye a la vez una vida humana plena y el poder de perdonar y dar vida eterna.",
+            "icon": "cross",
+            "evidence": {
+              "idea": "3:15",
+              "support": "3:28"
+            }
+          },
+          {
+            "start": "4:09",
+            "end": "5:51",
+            "title": "Cuatro alternativas",
+            "body": "El invitado cree que Jesús decía la verdad al presentarse como Dios. Llega a esa conclusión tras descartar que mintiera, delirara, fuera un mito o se alterase su mensaje.",
+            "icon": "questionmark.circle",
+            "evidence": {
+              "idea": "4:46",
+              "support": "5:19"
+            }
+          },
+          {
+            "start": "5:51",
+            "end": "8:37",
+            "title": "Dos naturalezas",
+            "body": "¿Cómo puede ser mortal quien es eterno? Según el invitado, ambas cosas se contradirían si se dijeran en el mismo sentido. Jesús es mortal como hombre y eterno como Dios.",
+            "icon": "circle.grid.2x2",
+            "evidence": {
+              "idea": "8:00",
+              "support": "7:21"
+            }
+          },
+          {
+            "start": "8:37",
             "end": "10:21",
-            "title": "El rey y su hijo",
-            "body": "Los enviados del rey no logran que su hijo vuelva al castillo. El rey atraviesa el bosque para buscarlo él mismo. Así explica el invitado por qué Dios se haría hombre.",
-            "icon": "crown"
+            "title": "El rey sale a buscar",
+            "body": "El hijo se pierde en el bosque. Cuando los enviados fracasan, el rey sale en persona a buscarlo. Así explica por qué, a su juicio, Dios se hace hombre para salvar a sus hijos.",
+            "icon": "crown",
+            "evidence": {
+              "idea": "10:03",
+              "support": "9:30"
+            }
           },
           {
             "start": "10:21",
+            "end": "12:53",
+            "title": "Morir por una idea",
+            "body": "Quien acepta morir por su fe puede estar equivocado y ser sincero. El invitado ve en el sacrificio de los discípulos un indicio de que creían lo que predicaban.",
+            "icon": "heart",
+            "evidence": {
+              "idea": "12:36",
+              "support": "11:57"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "¿Qué valor tienen los testimonios?",
+        "icon": "book",
+        "blocks": [
+          {
+            "start": "12:53",
+            "end": "13:59",
+            "title": "Fuentes hostiles",
+            "body": "Para defender que Jesús existió, cita a autores ajenos al cristianismo. Destaca que incluso sus adversarios recogen la crucifixión y la fe de sus seguidores en la resurrección.",
+            "icon": "doc.text",
+            "evidence": {
+              "idea": "13:24",
+              "support": "13:37"
+            }
+          },
+          {
+            "start": "13:59",
             "end": "16:53",
-            "title": "Los testigos",
-            "body": "El invitado ve en el riesgo que asumieron los discípulos un signo de sinceridad. Creer de buena fe en un hecho y acertar sobre lo ocurrido son cuestiones distintas.",
-            "icon": "person.3"
+            "title": "La tesis del delirio",
+            "body": "Diagnosticar a Jesús por llamarse Dios presupone, según el invitado, que Dios no existe. Él propone juzgar la coherencia entre sus palabras y sus actos.",
+            "icon": "brain",
+            "evidence": {
+              "idea": "15:26",
+              "support": "16:28"
+            }
           },
           {
             "start": "16:53",
+            "end": "18:50",
+            "title": "¿Cuándo se escribió?",
+            "body": "González-Hurtado sitúa los Evangelios cerca de los hechos. Se apoya en que Pablo sigue vivo al final de Hechos y en que Juan describe la piscina de Betesda en presente.",
+            "icon": "clock",
+            "evidence": {
+              "idea": "17:31",
+              "support": "18:35"
+            }
+          },
+          {
+            "start": "18:50",
+            "end": "21:42",
+            "title": "Cotejar las copias",
+            "body": "El invitado contrapone las miles de copias de los Evangelios a las escasas de Tácito. Según él, los fragmentos conservados coinciden en el relato de la muerte y resurrección.",
+            "icon": "doc.on.doc",
+            "evidence": {
+              "idea": "20:27",
+              "support": "19:17"
+            }
+          },
+          {
+            "start": "21:42",
+            "end": "23:51",
+            "title": "¿Cambió el mensaje?",
+            "body": "Cuantas más copias sobreviven, más diferencias se pueden detectar. Según sus cálculos, predominan las variantes ortográficas y las demás dejan intacta la doctrina.",
+            "icon": "magnifyingglass",
+            "evidence": {
+              "idea": "22:53",
+              "support": "22:17"
+            }
+          },
+          {
+            "start": "23:51",
             "end": "25:49",
-            "title": "Los manuscritos",
-            "body": "El invitado compara las escasas copias de Tácito con los miles de manuscritos de los Evangelios. Al cotejarlos se pueden detectar cambios entre versiones.",
-            "icon": "doc.text"
+            "title": "Elegir una Biblia",
+            "body": "Adrià plantea cómo elegir entre tantas ediciones de la Biblia para regalar en Navidad. En la pausa patrocinada recomienda pedir consejo en las librerías San Pablo.",
+            "icon": "books.vertical",
+            "evidence": {
+              "idea": "24:34",
+              "support": "25:37"
+            }
           }
         ]
       },
       {
-        "heading": "De las parábolas a la vida cotidiana",
-        "icon": "person.2",
-        "blocks": [
-          {
-            "start": "25:49",
-            "end": "29:54",
-            "title": "El llanto de Jesús",
-            "body": "Ante la muerte de Lázaro, Jesús llora. El invitado señala ese dolor como rasgo de humanidad y propone al lector reconocerse en algún personaje de cada parábola.",
-            "icon": "drop"
-          },
-          {
-            "start": "29:54",
-            "end": "32:05",
-            "title": "El talento enterrado",
-            "body": "El siervo devuelve intacto lo que recibió. Su falta fue dejarlo sin usar. González-Hurtado ve en ello una advertencia sobre el bien que dejamos de hacer.",
-            "icon": "hourglass"
-          },
-          {
-            "start": "32:05",
-            "end": "39:56",
-            "title": "El reloj roto",
-            "body": "Si rompes un reloj y no puedes pagarlo, alguien puede saldar tu deuda. Para el invitado, Jesús hace eso por cada persona y le pide que también haga su parte.",
-            "icon": "clock"
-          },
-          {
-            "start": "39:56",
-            "end": "46:49",
-            "title": "La voz de Bartimeo",
-            "body": "Jesús pregunta al ciego qué desea. Bartimeo pide recuperar la vista. Para el invitado, decir en voz alta lo que uno necesita ayuda a entenderlo y a perseverar.",
-            "icon": "bubble.left.and.bubble.right"
-          },
-          {
-            "start": "46:49",
-            "end": "54:41",
-            "title": "José y la infancia",
-            "body": "José apenas habla, pero asume el cuidado de Jesús. En el templo, el niño llama Padre a Dios. Para el invitado, esa respuesta muestra que ya conocía su misión.",
-            "icon": "house"
-          },
-          {
-            "start": "54:41",
-            "end": "58:18",
-            "title": "Las bodas de Caná",
-            "body": "María advierte que se ha acabado el vino y pide a los sirvientes que sigan las indicaciones de Jesús. Ella comunica la necesidad y él da la respuesta.",
-            "icon": "wineglass"
-          }
-        ]
-      },
-      {
-        "heading": "Pedir, actuar y compartir",
+        "heading": "Lo que dejamos de hacer",
         "icon": "heart",
         "blocks": [
           {
-            "start": "58:18",
-            "end": "1:05:01",
-            "title": "La Inmaculada",
-            "body": "Según la doctrina católica, María estuvo libre del pecado original desde su concepción. Para los demás, explica el invitado, el bautismo borra ese pecado.",
-            "icon": "sparkles"
+            "start": "25:49",
+            "end": "26:58",
+            "title": "Un Jesús exigente",
+            "body": "Jesús llora por Lázaro y también se enfada. González-Hurtado imagina que, si entrara en el estudio, contaría una parábola capaz de hacerle ver qué debe cambiar.",
+            "icon": "person",
+            "evidence": {
+              "idea": "26:47",
+              "support": "26:30"
+            }
           },
           {
-            "start": "1:05:01",
-            "end": "1:07:13",
-            "title": "Dios hecho niño",
-            "body": "Al elegir el milagro que más le asombra, el invitado piensa primero en la resurrección y después en el nacimiento. Le sorprende que Dios acepte depender de otros.",
-            "icon": "star"
+            "start": "26:58",
+            "end": "30:05",
+            "title": "El fin de predicar",
+            "body": "Para el invitado, el éxito de un libro o un pódcast se mide en las personas a las que ayuda a salvarse. Cree que cada parábola interpela también a quien la lee hoy.",
+            "icon": "mic",
+            "evidence": {
+              "idea": "27:38",
+              "support": "29:23"
+            }
           },
           {
-            "start": "1:07:13",
-            "end": "1:21:19",
-            "title": "Pedir y actuar",
-            "body": "Imaginar que un programa será el más escuchado no atrae oyentes. Su propuesta es pedir ayuda, trabajar por esa meta y aceptar que el resultado pueda ser otro.",
-            "icon": "mic"
+            "start": "30:05",
+            "end": "32:13",
+            "title": "El talento enterrado",
+            "body": "El siervo devuelve intacto el talento, pero lo deja sin usar. Al invitado le inquieta el bien que pudo omitir, como dejar de decir la palabra que alguien necesitaba oír.",
+            "icon": "hourglass",
+            "evidence": {
+              "idea": "30:16",
+              "support": "31:41"
+            }
           },
           {
-            "start": "1:21:19",
-            "end": "1:28:39",
-            "title": "El joven rico",
-            "body": "El joven se marcha triste al oír que debe vender sus bienes. José de Arimatea pone los suyos al servicio de Jesús. Para el invitado, el peligro es el apego al dinero.",
-            "icon": "banknote"
+            "start": "32:13",
+            "end": "34:41",
+            "title": "¿Basta la fe?",
+            "body": "Nadie puede estar seguro de haber hecho suficiente. Frente a la salvación por la sola fe que atribuye a Lutero, el invitado invoca la carta de Santiago para unir fe y obras.",
+            "icon": "book.closed",
+            "evidence": {
+              "idea": "33:57",
+              "support": "34:16"
+            }
+          },
+          {
+            "start": "34:41",
+            "end": "35:51",
+            "title": "¿Quién paga la deuda?",
+            "body": "Si rompo un reloj y no puedo pagarlo, otro puede saldar la deuda. Para González-Hurtado, así actúa Jesús. La salvación se recibe como un regalo y exige una respuesta.",
+            "icon": "gift",
+            "evidence": {
+              "idea": "34:57",
+              "support": "35:12"
+            }
+          },
+          {
+            "start": "35:51",
+            "end": "39:45",
+            "title": "El esfuerzo justo",
+            "body": "El invitado pide sabiduría para distinguir un límite real de una excusa. Propone hacer cuanto uno puede y confiar el resultado a Dios, sin exigirse lo imposible.",
+            "icon": "scale.3d",
+            "evidence": {
+              "idea": "37:17",
+              "support": "38:37"
+            }
           }
         ]
       },
       {
-        "heading": "La ciencia y los límites de la prueba",
-        "icon": "moon.stars",
+        "heading": "Pedir ayuda y dejarse ayudar",
+        "icon": "bubble.left.and.bubble.right",
+        "blocks": [
+          {
+            "start": "39:45",
+            "end": "42:00",
+            "title": "Decirlo en voz alta",
+            "body": "Jesús pregunta al ciego Bartimeo qué quiere de él. Para Adrià, también en una relación conviene preguntar. Suponer lo que el otro necesita le quita la oportunidad de decirlo.",
+            "icon": "eye",
+            "evidence": {
+              "idea": "41:26",
+              "support": "41:16"
+            }
+          },
+          {
+            "start": "42:00",
+            "end": "43:39",
+            "title": "Seguir llamando",
+            "body": "Jesús oye los primeros gritos de Bartimeo y sigue caminando. Para González-Hurtado, insistir aclara cuánto importa lo que pedimos y fortalece la fe mientras esperamos.",
+            "icon": "ear",
+            "evidence": {
+              "idea": "42:43",
+              "support": "42:23"
+            }
+          },
+          {
+            "start": "43:39",
+            "end": "44:42",
+            "title": "Pedir por otro",
+            "body": "Los apóstoles llevan la petición de Bartimeo a Jesús. Así entiende el invitado la intercesión de los santos. Ellos presentan la petición y Cristo concede la ayuda.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "43:57",
+              "support": "44:24"
+            }
+          },
+          {
+            "start": "44:42",
+            "end": "46:57",
+            "title": "María como abogada",
+            "body": "González-Hurtado confía a María su defensa en el juicio final porque cree que Jesús escucha a su madre. Por eso la devoción a María le acerca a Cristo.",
+            "icon": "shield",
+            "evidence": {
+              "idea": "46:40",
+              "support": "45:40"
+            }
+          },
+          {
+            "start": "46:57",
+            "end": "49:03",
+            "title": "José en silencio",
+            "body": "José apenas habla en los Evangelios y, sin embargo, cambia el rumbo de la familia. Al saber del embarazo de María piensa dejarla. Tras el sueño decide quedarse.",
+            "icon": "house",
+            "evidence": {
+              "idea": "48:15",
+              "support": "48:40"
+            }
+          },
+          {
+            "start": "49:03",
+            "end": "51:23",
+            "title": "Los apócrifos",
+            "body": "El invitado distingue entre relatos que imaginan la infancia de Jesús y escritos que difunden el gnosticismo. Le inspiran confianza los evangelistas que admiten su propia cobardía.",
+            "icon": "book",
+            "evidence": {
+              "idea": "50:09",
+              "support": "51:08"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "La familia de Jesús y el origen de la fe",
+        "icon": "house",
+        "blocks": [
+          {
+            "start": "51:23",
+            "end": "54:34",
+            "title": "El niño en el templo",
+            "body": "Los Evangelios dejan abierta la pregunta de cuándo supo Jesús que era el Mesías. El invitado ve una pista en el templo. Delante de José, el niño llama Padre a Dios.",
+            "icon": "building.columns",
+            "evidence": {
+              "idea": "52:18",
+              "support": "53:54"
+            }
+          },
+          {
+            "start": "54:34",
+            "end": "56:20",
+            "title": "La boda de Caná",
+            "body": "Al faltar el vino, María avisa a Jesús y pide a los criados que hagan lo que él diga. El invitado destaca que sus últimas palabras en los Evangelios remiten a su hijo.",
+            "icon": "drop",
+            "evidence": {
+              "idea": "55:08",
+              "support": "55:58"
+            }
+          },
+          {
+            "start": "56:20",
+            "end": "58:09",
+            "title": "El ruego de María",
+            "body": "Jesús dice que aún no ha llegado su hora, pero convierte el agua en vino. González-Hurtado ve en el gesto de un hijo hacia su madre una razón para pedirle a María que interceda.",
+            "icon": "heart",
+            "evidence": {
+              "idea": "57:06",
+              "support": "57:52"
+            }
+          },
+          {
+            "start": "58:09",
+            "end": "1:00:17",
+            "title": "La Inmaculada",
+            "body": "Para el invitado, el saludo de Gabriel indica que María fue concebida sin pecado original. Destaca los siglos de insistencia en España antes de la proclamación del dogma.",
+            "icon": "sparkles",
+            "evidence": {
+              "idea": "58:41",
+              "support": "59:44"
+            }
+          },
+          {
+            "start": "1:00:17",
+            "end": "1:02:56",
+            "title": "Salir del jardín",
+            "body": "El invitado vuelve al jardín del rey para explicar el pecado original. La humanidad hereda el alejamiento de sus padres. Según su fe, el bautismo restablece el vínculo con Dios.",
+            "icon": "leaf",
+            "evidence": {
+              "idea": "1:01:54",
+              "support": "1:02:10"
+            }
+          },
+          {
+            "start": "1:02:56",
+            "end": "1:07:13",
+            "title": "¿Solo un maestro?",
+            "body": "González-Hurtado considera un error reducir a Jesús a un maestro del amor. Defiende que resucitó. Aduce el sepulcro vacío, los testimonios y la reacción de sus seguidores.",
+            "icon": "sunrise",
+            "evidence": {
+              "idea": "1:05:56",
+              "support": "1:06:18"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De desear algo a trabajar por ello",
+        "icon": "hand.raised",
+        "blocks": [
+          {
+            "start": "1:07:13",
+            "end": "1:09:44",
+            "title": "Desear y pedir",
+            "body": "Adrià defiende que imaginar la vida que desea es compatible con rezar. Puede pedir e insistir sin dar por hecho que Dios le concederá exactamente lo que quiere.",
+            "icon": "bubble.left",
+            "evidence": {
+              "idea": "1:08:53",
+              "support": "1:09:11"
+            }
+          },
+          {
+            "start": "1:09:44",
+            "end": "1:11:28",
+            "title": "Libertad y felicidad",
+            "body": "González-Hurtado cree que Dios quiere la felicidad de cada persona y tiene un plan para ella. La libertad permite apartarse de ese plan y también volver a él.",
+            "icon": "arrow.triangle.branch",
+            "evidence": {
+              "idea": "1:10:35",
+              "support": "1:10:55"
+            }
+          },
+          {
+            "start": "1:11:28",
+            "end": "1:13:36",
+            "title": "Pedir lo pequeño",
+            "body": "¿Cabe pedir que el pódcast sea el más escuchado? El invitado aplica la invitación de Jesús a pedir tanto a esa ambición como a aprobar un examen o a que un amigo se cure.",
+            "icon": "mic",
+            "evidence": {
+              "idea": "1:12:18",
+              "support": "1:12:34"
+            }
+          },
+          {
+            "start": "1:13:36",
+            "end": "1:16:26",
+            "title": "Dos formas de fallar",
+            "body": "Esperar que Dios lo haga todo paraliza. Atribuirse todo el mérito también engaña. El invitado propone trabajar con plena responsabilidad y confiar el desenlace a Dios.",
+            "icon": "figure.walk",
+            "evidence": {
+              "idea": "1:14:17",
+              "support": "1:15:47"
+            }
+          },
+          {
+            "start": "1:16:26",
+            "end": "1:17:58",
+            "title": "La medalla",
+            "body": "El invitado cuenta que los rayos de la Medalla Milagrosa representan las gracias que Jesús concede por medio de María. La imagen le recuerda la ayuda que se pierde por no pedirla.",
+            "icon": "rays",
+            "evidence": {
+              "idea": "1:17:29",
+              "support": "1:17:40"
+            }
+          },
+          {
+            "start": "1:17:58",
+            "end": "1:21:19",
+            "title": "El uso de los dones",
+            "body": "¿Pedir más inteligencia o dinero es avaricia? González-Hurtado distingue el deseo del uso que se hace del don. Él pide elocuencia para persuadir y reza a diario por su familia.",
+            "icon": "lightbulb",
+            "evidence": {
+              "idea": "1:19:09",
+              "support": "1:20:08"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Ganar dinero sin depender de él",
+        "icon": "banknote",
+        "blocks": [
+          {
+            "start": "1:21:19",
+            "end": "1:23:02",
+            "title": "Los amigos de Jesús",
+            "body": "González-Hurtado cuestiona que ser cristiano obligue a ser pobre. Recuerda que José de Arimatea puso su sepulcro a disposición de Jesús y que Nicodemo tenía bienes.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "1:22:14",
+              "support": "1:22:22"
+            }
+          },
+          {
+            "start": "1:23:02",
+            "end": "1:24:17",
+            "title": "Perfume y coronas",
+            "body": "Judas protesta por el coste del perfume con que ungen a Jesús. El invitado cita también a Fernando III, rey y santo, para defender que la riqueza es compatible con la santidad.",
+            "icon": "crown",
+            "evidence": {
+              "idea": "1:24:02",
+              "support": "1:23:46"
+            }
+          },
+          {
+            "start": "1:24:17",
+            "end": "1:26:14",
+            "title": "El joven rico",
+            "body": "El joven cumple los mandamientos, pero se aleja cuando Jesús le pide dejar sus bienes. El invitado ve el peligro en el apego y recuerda que, para Jesús, la salvación depende de Dios.",
+            "icon": "figure.walk",
+            "evidence": {
+              "idea": "1:25:34",
+              "support": "1:24:53"
+            }
+          },
+          {
+            "start": "1:26:14",
+            "end": "1:28:39",
+            "title": "El dinero como ídolo",
+            "body": "Para el invitado, el dinero se vuelve un ídolo cuando uno mide por él su propio valor. Propone ganarlo sin engañar y compartirlo. Él dona los derechos de autor de su libro.",
+            "icon": "banknote",
+            "evidence": {
+              "idea": "1:26:28",
+              "support": "1:26:56"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Distintos caminos para creer",
+        "icon": "globe",
         "blocks": [
           {
             "start": "1:28:39",
-            "end": "1:33:28",
-            "title": "Científicos creyentes",
-            "body": "El invitado vincula la fe de Francis Collins con la genética y cuenta que Alexis Carrel tardó años en convertirse, pese a las curaciones que atribuye a Lourdes.",
-            "icon": "magnifyingglass"
+            "end": "1:30:14",
+            "title": "Carrel en Lourdes",
+            "body": "Cada científico se acerca a la fe por un camino distinto, sostiene el invitado. Según su relato, Alexis Carrel tardó en creer aun después de presenciar dos curaciones en Lourdes.",
+            "icon": "cross.case",
+            "evidence": {
+              "idea": "1:29:04",
+              "support": "1:29:52"
+            }
           },
           {
-            "start": "1:33:28",
-            "end": "1:39:53",
-            "title": "¿Qué es un milagro?",
-            "body": "Para González-Hurtado, una experiencia cercana a la muerte es el recuerdo de lo vivido. Calificar la recuperación de milagro exige explicar por qué la atribuye a Dios.",
-            "icon": "cross.case"
+            "start": "1:30:14",
+            "end": "1:30:59",
+            "title": "Vivir como si creyera",
+            "body": "Según González-Hurtado, el cosmos convenció a Allan Sandage de que Dios existía. Para salvar la distancia entre entenderlo y sentirlo, decidió vivir como si creyera.",
+            "icon": "star",
+            "evidence": {
+              "idea": "1:30:31",
+              "support": "1:30:47"
+            }
           },
           {
-            "start": "1:39:53",
-            "end": "1:45:14",
-            "title": "El recuerdo de Pascal",
-            "body": "El 23 de noviembre de 1654, Pascal vivió una experiencia que interpretó como un encuentro con Dios. La dejó por escrito y llevó el relato cosido a su ropa.",
-            "icon": "book.closed"
+            "start": "1:30:59",
+            "end": "1:33:32",
+            "title": "Ciencia y vocación",
+            "body": "El invitado reconoce maneras diversas de entender a Dios, desde Einstein hasta los religiosos que hicieron ciencia. Cita al monje Mendel por su trabajo sobre la herencia y al sacerdote Lemaître por el Big Bang.",
+            "icon": "atom",
+            "evidence": {
+              "idea": "1:32:46",
+              "support": "1:32:37"
+            }
           },
           {
-            "start": "1:45:14",
-            "end": "1:53:17",
-            "title": "Origen y libertad",
-            "body": "Para el invitado, el orden del universo apunta a un creador. También ve en la incertidumbre de la física cuántica un espacio para la libertad de elegir.",
-            "icon": "globe"
+            "start": "1:33:32",
+            "end": "1:34:37",
+            "title": "Cerca de la muerte",
+            "body": "Al invitado le impresionan las semejanzas entre lo que cuentan quienes estuvieron al borde de la muerte. Ve en sus recuerdos indicios de una vida posterior.",
+            "icon": "waveform.path.ecg",
+            "evidence": {
+              "idea": "1:34:10",
+              "support": "1:34:24"
+            }
+          },
+          {
+            "start": "1:34:37",
+            "end": "1:36:08",
+            "title": "¿Otros mundos?",
+            "body": "El invitado cree improbable que se repitan las condiciones para la vida. Admite otros mundos habitados e imagina que sus habitantes podrían no necesitar redención si nunca pecaron.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "1:35:51",
+              "support": "1:35:33"
+            }
+          },
+          {
+            "start": "1:36:08",
+            "end": "1:38:50",
+            "title": "¿Fue un milagro?",
+            "body": "El invitado distingue lo que recuerda el paciente de su recuperación. Solo hablaría de milagro si la curación requiriera una intervención de Dios. Que sea infrecuente le parece insuficiente.",
+            "icon": "sparkles",
+            "evidence": {
+              "idea": "1:37:12",
+              "support": "1:38:27"
+            }
           }
         ]
       },
       {
-        "heading": "Galileo, la Biblia y el perdón",
-        "icon": "text.book.closed",
+        "heading": "¿Qué puede explicar la ciencia?",
+        "icon": "magnifyingglass",
         "blocks": [
           {
-            "start": "1:53:17",
-            "end": "1:57:24",
-            "title": "La pena de Galileo",
-            "body": "El invitado resta importancia a la pena. En 1633 el tribunal condenó a Galileo, que pasó sus últimos años bajo arresto domiciliario en Arcetri.",
-            "icon": "moon.stars"
+            "start": "1:38:50",
+            "end": "1:42:29",
+            "title": "La alegría de Pascal",
+            "body": "El invitado contrapone la austeridad del jansenismo a la alegría de Pascal tras su experiencia de 1654. El matemático cosió el relato a su abrigo para conservar vivo el recuerdo.",
+            "icon": "book.closed",
+            "evidence": {
+              "idea": "1:42:12",
+              "support": "1:40:44"
+            }
           },
           {
-            "start": "1:57:24",
-            "end": "1:59:25",
-            "title": "Dos relatos bíblicos",
-            "body": "Los libros de Reyes y de Crónicas cuentan de modos distintos algunos hechos. Para González-Hurtado, la inspiración divina es compatible con esas diferencias.",
-            "icon": "books.vertical"
+            "start": "1:42:29",
+            "end": "1:45:14",
+            "title": "Fe y esperanza",
+            "body": "Al que desea creer, González-Hurtado le propone probar a vivir como Sandage. Atribuye la felicidad del creyente a una esperanza que, por la promesa de vida eterna, sobrevive a la muerte.",
+            "icon": "sunrise",
+            "evidence": {
+              "idea": "1:43:23",
+              "support": "1:44:45"
+            }
           },
+          {
+            "start": "1:45:14",
+            "end": "1:47:38",
+            "title": "¿Tuvo un comienzo?",
+            "body": "¿Recurrir a Dios encubre lo que todavía ignoramos? El invitado apela al Big Bang y a los argumentos de Hilbert y Vilenkin para defender que el universo tuvo un comienzo.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "1:45:14",
+              "support": "1:46:57"
+            }
+          },
+          {
+            "start": "1:47:38",
+            "end": "1:48:30",
+            "title": "Límites de la razón",
+            "body": "González-Hurtado enfrenta la confianza de Hilbert en resolver todo problema con la incompletitud de Gödel. Ve en los límites de la demostración matemática una invitación a la humildad.",
+            "icon": "function",
+            "evidence": {
+              "idea": "1:48:03",
+              "support": "1:47:53"
+            }
+          },
+          {
+            "start": "1:48:30",
+            "end": "1:50:20",
+            "title": "La firma de Dios",
+            "body": "Para el invitado, elegir entre ciencia y fe plantea un falso dilema. Así como un autor firma su libro, Dios habría dejado en la naturaleza huellas que la investigación permite descubrir.",
+            "icon": "pencil",
+            "evidence": {
+              "idea": "1:49:12",
+              "support": "1:49:53"
+            }
+          },
+          {
+            "start": "1:50:20",
+            "end": "1:52:08",
+            "title": "Azar y libertad",
+            "body": "El invitado asocia la incertidumbre cuántica de Heisenberg con la idea que atribuye a Tomás de Aquino. Si elegir implica incertidumbre, ve en la indeterminación un lugar para la libertad.",
+            "icon": "atom",
+            "evidence": {
+              "idea": "1:51:32",
+              "support": "1:50:56"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Galileo, Kepler y la lectura de la Biblia",
+        "icon": "books.vertical",
+        "blocks": [
+          {
+            "start": "1:52:08",
+            "end": "1:53:17",
+            "title": "Acosta y Soto",
+            "body": "El invitado reivindica a dos religiosos españoles como precursores. Atribuye a José de Acosta ideas sobre la evolución y a Domingo de Soto estudios del movimiento acelerado.",
+            "icon": "clock",
+            "evidence": {
+              "idea": "1:52:16",
+              "support": "1:53:03"
+            }
+          },
+          {
+            "start": "1:53:17",
+            "end": "1:56:46",
+            "title": "El caso Galileo",
+            "body": "González-Hurtado sostiene que a Galileo se le reprochó hacer teología al defender el heliocentrismo. Atribuye la imagen de Galileo como mártir de la ciencia a la propaganda anticatólica de la Reforma y la Ilustración.",
+            "icon": "moon.stars",
+            "evidence": {
+              "idea": "1:54:08",
+              "support": "1:55:13"
+            }
+          },
+          {
+            "start": "1:56:46",
+            "end": "1:58:24",
+            "title": "Kepler y los jesuitas",
+            "body": "Según el invitado, algunos protestantes persiguieron a Kepler porque leían al pie de la letra pasajes que sitúan la Tierra en el centro del universo. Afirma que los jesuitas acogieron al astrónomo protestante.",
+            "icon": "star",
+            "evidence": {
+              "idea": "1:58:08",
+              "support": "1:57:03"
+            }
+          },
+          {
+            "start": "1:58:24",
+            "end": "1:59:25",
+            "title": "¿Lectura literal?",
+            "body": "Para González-Hurtado, Dios inspira la Biblia y sus autores pueden discrepar en detalles históricos. Dice que Reyes y Crónicas dan edades distintas al mismo rey sin que cambie la doctrina.",
+            "icon": "text.book.closed",
+            "evidence": {
+              "idea": "1:58:33",
+              "support": "1:58:50"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Perdonar y protegerse del daño",
+        "icon": "heart",
+        "blocks": [
           {
             "start": "1:59:25",
+            "end": "2:01:17",
+            "title": "La otra mejilla",
+            "body": "A González-Hurtado le cuesta ver a un hijo de Dios en quien quiere hacerle daño. Para él, poner la otra mejilla permite perdonar y a la vez alejarse de quien puede volver a herir.",
+            "icon": "shield",
+            "evidence": {
+              "idea": "1:59:47",
+              "support": "2:00:35"
+            }
+          },
+          {
+            "start": "2:01:17",
             "end": "2:02:38",
-            "title": "Pedir perdón y poner límites",
-            "body": "Quien causó el daño puede pedir perdón, pero la respuesta depende de la otra persona. A su vez, quien perdona puede guardar distancia si teme que vuelvan a hacerle daño.",
-            "icon": "heart"
+            "title": "Pedir perdón",
+            "body": "Quien hizo daño puede pedir perdón, pero la respuesta le corresponde al otro. El invitado aconseja hacer las paces con el pasado porque guardar rencor sigue haciendo daño a quien lo siente.",
+            "icon": "heart",
+            "evidence": {
+              "idea": "2:01:34",
+              "support": "2:01:50"
+            }
           }
         ]
       }
