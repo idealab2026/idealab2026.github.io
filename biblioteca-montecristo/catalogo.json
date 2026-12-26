@@ -4,7 +4,7 @@
   "channelId": "UC_Z6Sw20aaDQYg49671pzzg",
   "channelUrl": "https://www.youtube.com/channel/UC_Z6Sw20aaDQYg49671pzzg",
   "source": "YouTube public playlists; supplemented by initially verified vidIQ catalog",
-  "lastSynced": "2026-12-21",
+  "lastSynced": "2026-12-26",
   "books": [
     {
       "slug": "conde-montecristo",
@@ -1676,6 +1676,15 @@
           "date": "2026-12-21T15:44:58Z",
           "duration": "PT6M54S",
           "url": "https://www.youtube.com/watch?v=rhNsuZzm_Fg"
+        },
+        {
+          "id": "jExmFz65flQ",
+          "number": 5,
+          "title": "España tiene solución — Capítulo 5: La necesidad de reconstruir nuestra nación",
+          "description": "📚 La Biblioteca de Montecristo es un proyecto de IDEA LAB.\nExplora la estantería y sus infografías → https://idealab2026.github.io/biblioteca-montecristo/\nDescubre más proyectos de IDEA LAB → https://idealab2026.github.io/\n\n¿Qué tendría que cambiar para que una familia viviera mejor de su trabajo? Iván Espinosa de los Monteros parte de lo que considera dos décadas perdidas para la clase media española. Explica por qué vincula la productividad al tamaño de las empresas, la formación y el coste de la energía. Propone que el ahorro laboral acompañe al trabajador cuando cambie de empleo y relaciona la bajada de impuestos con el control del gasto público. Al abordar la jubilación, distingue entre reparto y capitalización. El capítulo termina con su visión de la inmigración, las necesidades del mercado laboral y la integración.\n\nFrases representativas\n\n• \"sin crecimiento económico no hay bienestar posible\".\n• \"La productividad se resiente con la falta de unidad de mercado\".\n• \"La formación es el verdadero ascensor social\".\n• \"la mochila siempre le acompaña\".\n• \"el exceso de gasto genera déficit\".\n• \"incrementar la pensión a través del ahorro individual\".\n\nFicha del capítulo e infografía → https://idealab2026.github.io/biblioteca-montecristo/?libro=espana-solucion&video=jExmFz65flQ\nLista de reproducción del libro → https://www.youtube.com/playlist?list=PLJlSbG96gCR0\nCapítulo anterior → https://www.youtube.com/watch?v=rhNsuZzm_Fg\n\n#EspañaTieneSolución #EspinosaDeLosMonteros #ClaseMedia #Productividad #Empleo #Pensiones #EconomíaEspañola #BibliotecaDeMontecristo",
+          "date": "2026-12-26T16:02:29Z",
+          "duration": "PT6M6S",
+          "url": "https://www.youtube.com/watch?v=jExmFz65flQ"
         }
       ],
       "amazonUrl": "https://www.amazon.es/s?i=stripbooks&k=Espa%C3%B1a%20tiene%20soluci%C3%B3n%20Iv%C3%A1n%20Espinosa%20de%20los%20Monteros"
