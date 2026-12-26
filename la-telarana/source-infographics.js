@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; solo rutas públicas propias, sin enlaces privados ni cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "108": "/la-telarana/infografias/f108-resumen-diez-ordenes-catolicas.png",
   "106": "/la-telarana/infografias/f106-resumen-ignacio-y-los-jesuitas.png",
   "98": "/la-telarana/infografias/f98-resumen-la-cinta-y-el-poder.png",
   "105": "/la-telarana/infografias/f105-resumen-jesus-la-fe-y-la-prueba.png",

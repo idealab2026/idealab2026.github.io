@@ -26677,6 +26677,449 @@
           "limits": "Se fecha el acto pontificio, no su comunicación posterior al superior general. La cifra de instituciones educativas se atribuye al vídeo."
         }
       }
+    },
+    {
+      "id": "study-f108-predicadores",
+      "y": 1216.9726775956285,
+      "t": "Honorio III confirma la comunidad de predicadores de Domingo de Guzmán",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "La bula Religiosam vitam dio respaldo pontificio a la comunidad reunida por Domingo de Guzmán. Su labor vinculaba el estudio y la predicación.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1216-12-22",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
+        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "confirmedBy": {
+          "label": "Orden de Predicadores · Honorio III y la confirmación de 1216",
+          "url": "https://es.op.org/nuestra-historia/"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c03-dominicos",
+          "f108-dom"
+        ],
+        "methodologicalLimits": "La orden conserva el texto de la bula y distingue este acto de las iniciativas previas de Domingo.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:02:50",
+          "seconds": 170,
+          "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=170s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La orden conserva el texto de la bula y distingue este acto de las iniciativas previas de Domingo."
+        }
+      }
+    },
+    {
+      "id": "study-f108-custodia",
+      "y": 1342.8876712328768,
+      "t": "Dos bulas reconocen la custodia franciscana en Tierra Santa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "Clemente VI reconoció mediante las bulas Gratias agimus y Nuper carissimae el servicio de los franciscanos en los santuarios de Tierra Santa, entre ellos el Santo Sepulcro.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1342-11-21",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
+        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "confirmedBy": {
+          "label": "Custodia de Tierra Santa · Las bulas de 1342",
+          "url": "https://www.custodia.org/es/la-custodia-y-su-historia/"
+        },
+        "relatedTelarana": [
+          "f106-francis",
+          "f108-cust",
+          "f42-sepulcro",
+          "f60-ciudad-jerusalen"
+        ],
+        "methodologicalLimits": "Se fecha la decisión pontificia. El siglo XI de la transcripción es anterior al nacimiento de Francisco de Asís.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:01:00",
+          "seconds": 60,
+          "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=60s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se fecha la decisión pontificia. El siglo XI de la transcripción es anterior al nacimiento de Francisco de Asís."
+        }
+      }
+    },
+    {
+      "id": "study-f108-retorno",
+      "y": 1377.0438356164384,
+      "t": "Gregorio XI regresa a Roma desde Aviñón",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "El regreso de Gregorio XI puso fin a la residencia de los papas en Aviñón. Catalina de Siena había escrito e insistido para que el pontífice regresase a Roma.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1377-01-17",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
+        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "confirmedBy": {
+          "label": "Juan Pablo II · El regreso de Gregorio XI a Roma",
+          "url": "https://www.vatican.va/content/john-paul-ii/es/homilies/1980/documents/hf_jp-ii_hom_19800914_siena.pdf#page=3"
+        },
+        "relatedTelarana": [
+          "f108-siena",
+          "f108-gxi",
+          "f108-avi",
+          "libro-espana-solucion-c05-roma"
+        ],
+        "methodologicalLimits": "La homilía identifica a Gregorio XI y aporta la fecha. Gregorio X es el nombre que figura en la transcripción.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:03:35",
+          "seconds": 215,
+          "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=215s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La homilía identifica a Gregorio XI y aporta la fecha. Gregorio X es el nombre que figura en la transcripción."
+        }
+      }
+    },
+    {
+      "id": "study-f108-capuchinos",
+      "y": 1528.5027322404371,
+      "t": "Clemente VII autoriza la reforma capuchina",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "La bula Religionis zelus dio respaldo pontificio a la iniciativa de los frailes que querían recuperar formas de vida austera e itinerante inspiradas en Francisco de Asís.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1528-07-03",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
+        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "confirmedBy": {
+          "label": "Capuchinos · Aprobación de la reforma",
+          "url": "https://www.ofmcap.org/the-zeal-for-religion/"
+        },
+        "relatedTelarana": [
+          "f108-cap",
+          "f106-francis",
+          "f108-asis"
+        ],
+        "methodologicalLimits": "El año 1525 citado en el vídeo corresponde al impulso inicial de la reforma. La fecha documental señala la aprobación.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:10:40",
+          "seconds": 640,
+          "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=640s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El año 1525 citado en el vídeo corresponde al impulso inicial de la reforma. La fecha documental señala la aprobación."
+        }
+      }
+    },
+    {
+      "id": "study-f108-avila",
+      "y": 1562.6438356164383,
+      "t": "Teresa de Jesús funda San José de Ávila",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "La apertura del convento de San José de Ávila dio inicio a la reforma de Teresa de Jesús. La comunidad buscaba una vida más austera centrada en la oración.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1562-08-24",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
+        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "confirmedBy": {
+          "label": "Benedicto XVI · Fundación de San José de Ávila",
+          "url": "https://www.vatican.va/content/benedict-xvi/es/messages/pont-messages/2012/documents/hf_ben-xvi_mes_20120716_avila.html"
+        },
+        "relatedTelarana": [
+          "f76-teresa-jesus",
+          "f108-des",
+          "f108-car"
+        ],
+        "methodologicalLimits": "La conmemoración pontificia documenta el 24 de agosto de 1562 y permite corregir el siglo X que aparece en el texto automático.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:05:32",
+          "seconds": 332,
+          "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=332s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La conmemoración pontificia documenta el 24 de agosto de 1562 y permite corregir el siglo X que aparece en el texto automático."
+        }
+      }
+    },
+    {
+      "id": "study-f108-ligorio",
+      "y": 1732.8551912568305,
+      "t": "Alfonso María de Ligorio funda la Congregación del Santísimo Redentor",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "Ligorio fundó la congregación en el sur de Italia para llevar las misiones a poblaciones rurales pobres con poca atención pastoral estable.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1732-11-09",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
+        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "confirmedBy": {
+          "label": "Redentoristas · Fundación de la congregación",
+          "url": "https://www.cssr.news/spanish/2023/11/descubra-mas-sobre-la-vocacion-misionera-redentorista/"
+        },
+        "relatedTelarana": [
+          "f108-lig",
+          "f108-re",
+          "libro-espana-solucion-c04-italia"
+        ],
+        "methodologicalLimits": "La memoria de la propia congregación precisa la fecha. La descripción de las creencias de los campesinos se atribuye al canal.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:09:38",
+          "seconds": 578,
+          "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=578s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La memoria de la propia congregación precisa la fecha. La descripción de las creencias de los campesinos se atribuye al canal."
+        }
+      }
+    },
+    {
+      "id": "study-f108-mayela",
+      "y": 1755.7890410958903,
+      "t": "Muere el hermano redentorista Gerardo Mayela",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "Gerardo Mayela murió con 29 años. La cronología biográfica del hermano redentorista lo sitúa en el siglo XVIII, antes de la expansión posterior de su culto.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1755-10-16",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
+        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "confirmedBy": {
+          "label": "Diccionario de espiritualidad redentorista · Gerardo Mayela",
+          "url": "https://www.cssr.news/formation/wp-content/uploads/2020/07/Diccionario-Espiritualidad-2012-Espa%C3%B1ol.pdf#page=198"
+        },
+        "relatedTelarana": [
+          "f108-may",
+          "f108-re"
+        ],
+        "methodologicalLimits": "El diccionario redentorista fecha la muerte. Los milagros atribuidos a Mayela forman parte de la tradición religiosa.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:10:24",
+          "seconds": 624,
+          "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=624s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El diccionario redentorista fecha la muerte. Los milagros atribuidos a Mayela forman parte de la tradición religiosa."
+        }
+      }
+    },
+    {
+      "id": "study-f108-salesianos",
+      "y": 1859.9616438356165,
+      "t": "Don Bosco reúne a los fundadores de la congregación salesiana en Turín",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "En el oratorio de Turín, un grupo de jóvenes se reunió con Juan Bosco para constituir la sociedad dedicada a la educación y acogida de la juventud.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1859-12-18",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
+        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "confirmedBy": {
+          "label": "Salesianos de Don Bosco · Fundación de la congregación en Turín",
+          "url": "https://www.sdb.org/es/RM_Recursos/BS_Messaggi/Don_Ch%C3%A1vez/Mensaje_del_RM_150_aniversario_SDB"
+        },
+        "relatedTelarana": [
+          "f108-sal",
+          "f108-bos",
+          "f67x-turin"
+        ],
+        "methodologicalLimits": "La congregación sitúa la reunión constitutiva en esta fecha. Los primeros oratorios ya existían.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:08:36",
+          "seconds": 516,
+          "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=516s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La congregación sitúa la reunión constitutiva en esta fecha. Los primeros oratorios ya existían."
+        }
+      }
+    },
+    {
+      "id": "study-f108-bosco",
+      "y": 1934.2465753424658,
+      "t": "Pío XI canoniza a Juan Bosco",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "Pío XI presidió el rito de canonización del fundador de la congregación salesiana el domingo de Pascua de 1934. La ceremonia reconoció oficialmente su culto en la Iglesia católica.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1934-04-01",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
+        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "confirmedBy": {
+          "label": "Pío XI · Canonización de Juan Bosco",
+          "url": "https://www.vatican.va/content/pius-xi/it/letters/documents/hf_p-xi_lett_19340401_geminata-laetitia.pdf#page=10"
+        },
+        "relatedTelarana": [
+          "f108-bos",
+          "f108-xi",
+          "f108-sal"
+        ],
+        "methodologicalLimits": "El documento pontificio precisa el día y el celebrante. Es una ceremonia distinta a la posterior canonización de su alumno Domingo Savio.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:08:36",
+          "seconds": 516,
+          "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=516s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El documento pontificio precisa el día y el celebrante. Es una ceremonia distinta a la posterior canonización de su alumno Domingo Savio."
+        }
+      }
+    },
+    {
+      "id": "study-f108-savio",
+      "y": 1954.4438356164383,
+      "t": "Pío XII canoniza a Domingo Savio",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "Domingo Savio, alumno del oratorio de Juan Bosco, fue canonizado por Pío XII en la plaza de San Pedro. Había muerto a los catorce años.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1954-06-12",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
+        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "confirmedBy": {
+          "label": "Pío XII · Canonización de Domingo Savio",
+          "url": "https://www.vatican.va/content/pius-xii/it/speeches/1954/documents/hf_p-xii_spe_19540612_canonizzazione.html"
+        },
+        "relatedTelarana": [
+          "f108-sav",
+          "f70-pio-xii",
+          "f108-bos"
+        ],
+        "methodologicalLimits": "La transcripción identifica por error al celebrante como Pío XI. La alocución de Pío XII acredita su intervención y la fecha.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:09:14",
+          "seconds": 554,
+          "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=554s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La transcripción identifica por error al celebrante como Pío XI. La alocución de Pío XII acredita su intervención y la fecha."
+        }
+      }
+    },
+    {
+      "id": "study-f108-pio",
+      "y": 2002.454794520548,
+      "t": "Juan Pablo II canoniza a Pío de Pietrelcina",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "Juan Pablo II canonizó en Roma al capuchino conocido como Padre Pío. La ceremonia incorporó al religioso al catálogo de santos de la Iglesia católica.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2002-06-16",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
+        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "confirmedBy": {
+          "label": "Santa Sede · Canonización de Pío de Pietrelcina",
+          "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020616_index_padre-pio_sp.html"
+        },
+        "relatedTelarana": [
+          "f108-pio",
+          "f70-juan-pablo-ii",
+          "f108-cap"
+        ],
+        "methodologicalLimits": "La documentación de la celebración acredita su fecha. Las cifras de asistentes y las horas diarias en el confesionario son afirmaciones del canal.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:11:09",
+          "seconds": 669,
+          "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=669s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La documentación de la celebración acredita su fecha. Las cifras de asistentes y las horas diarias en el confesionario son afirmaciones del canal."
+        }
+      }
+    },
+    {
+      "id": "study-f108-bergoglio",
+      "y": 2013.194520547945,
+      "t": "Jorge Mario Bergoglio es elegido papa y toma el nombre de Francisco",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "El entonces arzobispo de Buenos Aires, miembro de la Compañía de Jesús, fue elegido pontífice. Fue el primer jesuita en ocupar la sede romana.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2013-03-13",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
+        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "confirmedBy": {
+          "label": "Santa Sede · Elección y biografía de Jorge Mario Bergoglio",
+          "url": "https://www.vatican.va/content/vatican/es/special/sede-vacante/sede-vacante-2025/20250425-rogito-pio-transito.html"
+        },
+        "relatedTelarana": [
+          "f34-francisco",
+          "f105-jesuitas"
+        ],
+        "methodologicalLimits": "El vídeo identifica su pertenencia religiosa y la biografía pontificia precisa el día de la elección.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:02:31",
+          "seconds": 151,
+          "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=151s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El vídeo identifica su pertenencia religiosa y la biografía pontificia precisa el día de la elección."
+        }
+      }
     }
   ]
 }

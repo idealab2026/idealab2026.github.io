@@ -5,8 +5,8 @@
   "total": 100,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 85,
-    "notStarted": 12,
+    "inReview": 86,
+    "notStarted": 11,
     "pending": 97,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -13164,15 +13164,126 @@
         "fullEditorialQA": false,
         "strictComplete": false
       }
+    },
+    {
+      "order": 108,
+      "videoId": "7er-QZfaHB0",
+      "title": "10 Órdenes Católicas Explicadas en 12 Minutos",
+      "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26",
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [],
+      "qualityNotes": "91/91 segmentos leídos en 4 lotes. Verificación documental selectiva. Audio y revisión editorial integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "e6bc29d22c5703c340e449c702d73f1c618128fbe03910c0675f63615d8ee33f",
+        "unit": "caption_segments",
+        "totalUnits": 91,
+        "readbackVerified": true,
+        "lastRead": "2026-12-26",
+        "batches": [
+          {
+            "start": 0,
+            "end": 22,
+            "sha256": "8f9ff42f7f801ea64b770aff21053ec58bab43a460679711afa6fc3ea7ad79e2",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Franciscanos y jesuitas. El texto automático confunde la fecha de la custodia de Tierra Santa y presenta una cifra de bautismos ilegible.",
+            "startSec": 0,
+            "endSec": 170
+          },
+          {
+            "start": 22,
+            "end": 40,
+            "sha256": "db183840396d331a0ee35ecff21f4ce5b837bc75d7e76c03ab1d1ec1d3dc73b1",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Dominicos y benedictinos. Se contrasta la identidad del papa que regresó de Aviñón y se separa la labor monástica de la conjetura sobre el Renacimiento.",
+            "startSec": 170,
+            "endSec": 314
+          },
+          {
+            "start": 40,
+            "end": 65,
+            "sha256": "82681d9523359e359f8d1b499a27b06e948b73403a437ce34a31796d7a558877",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Carmelitas, agustinos y trapenses. Se cotejan la reforma de Ávila, el siglo de la estricta observancia y la atribución de un lema cartujo.",
+            "startSec": 314,
+            "endSec": 516
+          },
+          {
+            "start": 65,
+            "end": 91,
+            "sha256": "ab2f337e06190cdff83a4f0c1681141daedfefb9c0072a7c76e2528ac489d892",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Salesianos, redentoristas y capuchinos. Se identifica al papa de la canonización de Savio y se distingue la reforma capuchina de su aprobación. Se incluye el cierre del canal.",
+            "startSec": 516,
+            "endSec": 711
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "13222e294d931eb5599a1b0fa1c108703f2d02675c1e1f7d6465a391775f54c8",
+          "checkedAt": "2026-12-26",
+          "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+          "result": "91 segmentos verificados, desde 0:00 hasta 11:51. Pendientes el análisis y el cotejo del audio."
+        }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-108-revision.js",
+      "sourceNodesDocumented": 93,
+      "sourceRelationsDocumented": 91,
+      "documentaryChecks": 19,
+      "sourceTimelineVerifiedEventsCommitted": 12,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "e6bc29d22c5703c340e449c702d73f1c618128fbe03910c0675f63615d8ee33f",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 91,
+        "reviewedRanges": [
+          [
+            0,
+            22
+          ],
+          [
+            22,
+            40
+          ],
+          [
+            40,
+            65
+          ],
+          [
+            65,
+            91
+          ]
+        ],
+        "reviewedSegments": 91,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-26",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 91,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 885,
+    "committedVerifiedEvents": 897,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 564,
+    "fromSourceInReview": 576,
     "fromBibliography": 188,
     "publishedInPages": false,
     "eventsBySource": {
@@ -14014,6 +14125,21 @@
         "study-f106-venus",
         "study-f106-supresion"
       ],
+      "108": [
+        "study-f108-predicadores",
+        "study-f108-custodia",
+        "study-f108-retorno",
+        "study-f108-capuchinos",
+        "study-f106-bula",
+        "study-f108-avila",
+        "study-f108-ligorio",
+        "study-f108-mayela",
+        "study-f108-salesianos",
+        "study-f108-bosco",
+        "study-f108-savio",
+        "study-f108-pio",
+        "study-f108-bergoglio"
+      ],
       "libro-sapiens": [
         "study-libro-sapiens-genoma-neandertal",
         "study-libro-sapiens-genoma-denisova",
@@ -14341,17 +14467,6 @@
       "videoId": "VZpTQjwNWjg",
       "title": "Breve historia de los jesuitas",
       "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": true,
-      "transcriptDocHasFullText": true,
-      "lastUpdated": "2026-12-26"
-    },
-    {
-      "order": 108,
-      "videoId": "7er-QZfaHB0",
-      "title": "10 Órdenes Católicas Explicadas en 12 Minutos",
-      "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
       "status": "pendiente_revision",
       "reviewComplete": false,
       "rawTranscriptAvailable": true,
@@ -37156,16 +37271,16 @@
         "videoId": "7er-QZfaHB0",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
         "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
           "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
           "lastUpdated": "2026-12-26",
           "driveReadbackVerified": true,
@@ -37179,32 +37294,49 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "pendiente_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 93,
+            "relations": 91,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "statements": 29,
+            "independentChecks": 19,
+            "verifiedTimelineEvents": 12,
             "captionSegments": 91
           },
-          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "nextAction": "Cotejar el audio, las identificaciones inciertas y las afirmaciones que requieren contraste adicional.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
             "sha256": "e6bc29d22c5703c340e449c702d73f1c618128fbe03910c0675f63615d8ee33f",
             "hashBasis": "texto_UTF8_devuelto_por_Drive",
             "totalSegments": 91,
-            "reviewedRanges": [],
-            "reviewedSegments": 0,
-            "textCoverage": 0,
-            "lastReviewed": null,
+            "reviewedRanges": [
+              [
+                0,
+                22
+              ],
+              [
+                22,
+                40
+              ],
+              [
+                40,
+                65
+              ],
+              [
+                65,
+                91
+              ]
+            ],
+            "reviewedSegments": 91,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-26",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 0,
+            "nextSegment": 91,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false
@@ -37219,7 +37351,48 @@
           "totalUnits": 91,
           "readbackVerified": true,
           "lastRead": "2026-12-26",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 22,
+              "sha256": "8f9ff42f7f801ea64b770aff21053ec58bab43a460679711afa6fc3ea7ad79e2",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Franciscanos y jesuitas. El texto automático confunde la fecha de la custodia de Tierra Santa y presenta una cifra de bautismos ilegible.",
+              "startSec": 0,
+              "endSec": 170
+            },
+            {
+              "start": 22,
+              "end": 40,
+              "sha256": "db183840396d331a0ee35ecff21f4ce5b837bc75d7e76c03ab1d1ec1d3dc73b1",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Dominicos y benedictinos. Se contrasta la identidad del papa que regresó de Aviñón y se separa la labor monástica de la conjetura sobre el Renacimiento.",
+              "startSec": 170,
+              "endSec": 314
+            },
+            {
+              "start": 40,
+              "end": 65,
+              "sha256": "82681d9523359e359f8d1b499a27b06e948b73403a437ce34a31796d7a558877",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Carmelitas, agustinos y trapenses. Se cotejan la reforma de Ávila, el siglo de la estricta observancia y la atribución de un lema cartujo.",
+              "startSec": 314,
+              "endSec": 516
+            },
+            {
+              "start": 65,
+              "end": 91,
+              "sha256": "ab2f337e06190cdff83a4f0c1681141daedfefb9c0072a7c76e2528ac489d892",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Salesianos, redentoristas y capuchinos. Se identifica al papa de la canonización de Savio y se distingue la reforma capuchina de su aprobación. Se incluye el cierre del canal.",
+              "startSec": 516,
+              "endSec": 711
+            }
+          ],
           "ingestionCheck": {
             "sha256": "13222e294d931eb5599a1b0fa1c108703f2d02675c1e1f7d6465a391775f54c8",
             "checkedAt": "2026-12-26",

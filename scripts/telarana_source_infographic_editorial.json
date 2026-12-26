@@ -1023,5 +1023,69 @@
       }
     ],
     "footer": "Ignacio buscaba a Dios en la vida cotidiana. Para sus compañeros, aprender una lengua, estudiar el cielo y enseñar también podían ser formas de servicio."
+  },
+  {
+    "code": "108",
+    "file": "f108-resumen-diez-ordenes-catolicas.png",
+    "tags": "VÍDEO  ·  F108",
+    "title": "Diez formas de\nvivir la fe",
+    "credit": "Órdenes y congregaciones católicas\nEntiende La Fe",
+    "accent": "573B67",
+    "tint": "ECE3F1",
+    "thesis": "Francisco de Asís dejó el negocio familiar para vivir de limosnas. Los benedictinos sostuvieron escuelas y copiaron libros. Don Bosco abrió talleres para que los jóvenes de Turín aprendieran un oficio.",
+    "section": "Del camino al monasterio",
+    "keys": [
+      {
+        "title": "Franciscanos",
+        "period": "0:00",
+        "body": "Los frailes recorrían los caminos y atendían a los pobres. En 1342, dos bulas reconocieron su labor de custodia de los santuarios de Tierra Santa.",
+        "icon": "figure.walk"
+      },
+      {
+        "title": "Jesuitas",
+        "period": "1:26",
+        "body": "En China aprendieron la lengua de la corte. En Paraguay organizaron con los guaraníes poblados con escuelas, hospitales, teatros y orquestas.",
+        "icon": "globe"
+      },
+      {
+        "title": "Dominicos",
+        "period": "2:50",
+        "body": "Domingo de Guzmán respondió al catarismo con estudio y predicación. Tomás de Aquino incorporó ideas de filósofos griegos y árabes a la teología cristiana.",
+        "icon": "books.vertical"
+      },
+      {
+        "title": "Benedictinos",
+        "period": "4:05",
+        "body": "La regla de Benito combinó oración y trabajo. En los monasterios, los monjes copiaban manuscritos clásicos, cultivaban la tierra y preparaban remedios.",
+        "icon": "book"
+      },
+      {
+        "title": "Carmelitas",
+        "period": "5:14",
+        "body": "Teresa de Jesús fundó San José de Ávila en 1562. Con Juan de la Cruz impulsó una vida de oración más austera y plasmó esa experiencia en sus escritos.",
+        "icon": "flame"
+      },
+      {
+        "title": "Agustinos",
+        "period": "6:16",
+        "body": "Los unía la regla de Agustín de Hipona. Lutero inició la Reforma y, siglos después, Mendel cruzó guisantes en Brno para estudiar la herencia.",
+        "icon": "leaf"
+      }
+    ],
+    "topics": [],
+    "reading": "El trabajo y la educación",
+    "notes": [
+      {
+        "title": "7:28 · Trapenses",
+        "body": "En Chimay y Orval, la venta de cerveza ayuda a sostener a las comunidades que alternan silencio, lectura y trabajo.",
+        "icon": "mug"
+      },
+      {
+        "title": "8:36 · Salesianos",
+        "body": "Don Bosco acompañaba a los jóvenes en su día a día. Con el trato cercano y el diálogo buscaba prevenir las faltas.",
+        "icon": "graduationcap"
+      }
+    ],
+    "footer": "9:38 · Los redentoristas llegaban a aldeas sin sacerdote. 10:40 · Los capuchinos cuidaron a los enfermos durante la peste de Milán de 1630."
   }
 ]
