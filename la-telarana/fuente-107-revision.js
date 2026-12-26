@@ -3935,7 +3935,8 @@ window.IDEA_TELARANA_F107_REVIEW = {
           "label": "Compañía de Jesús · Vida de Ignacio de Loyola",
           "url": "https://www.jesuits.global/es/saint-blessed/saint-ignatius-of-loyola/"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f107-film",
@@ -9042,7 +9043,8 @@ window.IDEA_TELARANA_F107_REVIEW = {
           "label": "Compañía de Jesús · Votos de Francisco Javier en Montmartre",
           "url": "https://www.jesuits.global/es/saint-blessed/san-francisco-javier/"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f93-india",
@@ -9189,7 +9191,8 @@ window.IDEA_TELARANA_F107_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=VZpTQjwNWjg"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-mont",
@@ -9385,7 +9388,8 @@ window.IDEA_TELARANA_F107_REVIEW = {
           "label": "Universidad Centroamericana · Asesinatos en el campus de El Salvador",
           "url": "https://noticias.uca.edu.sv/articulos/dias-de-dolor-y-compromiso"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f107-sob",
@@ -9446,7 +9450,8 @@ window.IDEA_TELARANA_F107_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=VZpTQjwNWjg"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f93-el-salvador",
@@ -11351,7 +11356,8 @@ window.IDEA_TELARANA_F107_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=VZpTQjwNWjg"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f107-sua",
@@ -11672,7 +11678,8 @@ window.IDEA_TELARANA_F107_REVIEW = {
           "label": "Stanford Encyclopedia of Philosophy · Suárez y la comunidad política",
           "url": "https://plato.stanford.edu/entries/suarez/"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "libro-espana-solucion-escuela-salamanca",
@@ -16074,7 +16081,8 @@ window.IDEA_TELARANA_F107_REVIEW = {
           "label": "Santa Sede · Elección y biografía de Jorge Mario Bergoglio",
           "url": "https://www.vatican.va/content/vatican/es/special/sede-vacante/sede-vacante-2025/20250425-rogito-pio-transito.html"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f107-edu",
@@ -16572,8 +16580,8 @@ window.IDEA_TELARANA_F107_REVIEW = {
       "id": "f107-rel-loy-sj-7",
       "a": "libro-espana-solucion-c04-ignacio-de-loyola",
       "b": "f105-jesuitas",
-      "type": "Fundación y gobierno",
-      "note": "Garín presenta a Ignacio como fundador. Más adelante cuenta que sus compañeros lo eligieron primer superior general pese a su resistencia inicial.",
+      "type": "Pertenencia · fundación y gobierno",
+      "note": "Ignacio de Loyola perteneció a la Compañía de Jesús desde su fundación. Garín presenta a Ignacio como fundador. Más adelante cuenta que sus compañeros lo eligieron primer superior general pese a su resistencia inicial.",
       "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=93s",
       "episodeId": "idealab-f107-revision",
       "confidence": "declaracion",
@@ -16586,7 +16594,7 @@ window.IDEA_TELARANA_F107_REVIEW = {
           "timeSec": 93,
           "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=93s",
           "status": "relato",
-          "text": "Garín presenta a Ignacio como fundador. Más adelante cuenta que sus compañeros lo eligieron primer superior general pese a su resistencia inicial.",
+          "text": "Ignacio de Loyola perteneció a la Compañía de Jesús desde su fundación. Garín presenta a Ignacio como fundador. Más adelante cuenta que sus compañeros lo eligieron primer superior general pese a su resistencia inicial.",
           "speaker": "Alberto Garín y el presentador de Pedazos de historia",
           "audioVerified": false,
           "minuteVerified": false,
@@ -16611,7 +16619,7 @@ window.IDEA_TELARANA_F107_REVIEW = {
           "timeSec": 138,
           "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=138s",
           "status": "relato",
-          "text": "Garín presenta a Ignacio como fundador. Más adelante cuenta que sus compañeros lo eligieron primer superior general pese a su resistencia inicial.",
+          "text": "Ignacio de Loyola perteneció a la Compañía de Jesús desde su fundación. Garín presenta a Ignacio como fundador. Más adelante cuenta que sus compañeros lo eligieron primer superior general pese a su resistencia inicial.",
           "speaker": "Alberto Garín y el presentador de Pedazos de historia",
           "audioVerified": false,
           "minuteVerified": false,
@@ -16636,7 +16644,7 @@ window.IDEA_TELARANA_F107_REVIEW = {
           "timeSec": 494,
           "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=494s",
           "status": "relato",
-          "text": "Garín presenta a Ignacio como fundador. Más adelante cuenta que sus compañeros lo eligieron primer superior general pese a su resistencia inicial.",
+          "text": "Ignacio de Loyola perteneció a la Compañía de Jesús desde su fundación. Garín presenta a Ignacio como fundador. Más adelante cuenta que sus compañeros lo eligieron primer superior general pese a su resistencia inicial.",
           "speaker": "Alberto Garín y el presentador de Pedazos de historia",
           "audioVerified": false,
           "minuteVerified": false,
@@ -16661,7 +16669,7 @@ window.IDEA_TELARANA_F107_REVIEW = {
           "timeSec": 1286,
           "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=1286s",
           "status": "relato",
-          "text": "Garín presenta a Ignacio como fundador. Más adelante cuenta que sus compañeros lo eligieron primer superior general pese a su resistencia inicial.",
+          "text": "Ignacio de Loyola perteneció a la Compañía de Jesús desde su fundación. Garín presenta a Ignacio como fundador. Más adelante cuenta que sus compañeros lo eligieron primer superior general pese a su resistencia inicial.",
           "speaker": "Alberto Garín y el presentador de Pedazos de historia",
           "audioVerified": false,
           "minuteVerified": false,
@@ -24631,6 +24639,183 @@ window.IDEA_TELARANA_F107_REVIEW = {
               401
             ],
             "timecode": "00:52:35",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=VZpTQjwNWjg"
+        }
+      ]
+    },
+    {
+      "id": "f107-sj-f106-jav",
+      "a": "f106-jav",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "Francisco Javier aparece entre los compañeros de Ignacio en París que decidieron fundar la Compañía de Jesús.",
+      "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=794s",
+      "episodeId": "idealab-f107-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f107-revision",
+          "sourceOrder": 107,
+          "title": "Breve historia de los jesuitas",
+          "timeSec": 794,
+          "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=794s",
+          "status": "relato",
+          "text": "Francisco Javier aparece entre los compañeros de Ignacio en París que decidieron fundar la Compañía de Jesús.",
+          "speaker": "Alberto Garín y el presentador de Pedazos de historia",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 97,
+            "segmentRange": [
+              97,
+              102
+            ],
+            "timecode": "00:13:14",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=VZpTQjwNWjg"
+        }
+      ]
+    },
+    {
+      "id": "f107-sj-f106-lai",
+      "a": "f106-lai",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "Diego Laínez perteneció al grupo fundador de la Compañía de Jesús y sucedió a Ignacio como superior general.",
+      "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=794s",
+      "episodeId": "idealab-f107-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f107-revision",
+          "sourceOrder": 107,
+          "title": "Breve historia de los jesuitas",
+          "timeSec": 794,
+          "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=794s",
+          "status": "relato",
+          "text": "Diego Laínez perteneció al grupo fundador de la Compañía de Jesús y sucedió a Ignacio como superior general.",
+          "speaker": "Alberto Garín y el presentador de Pedazos de historia",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 97,
+            "segmentRange": [
+              97,
+              102
+            ],
+            "timecode": "00:13:14",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=VZpTQjwNWjg"
+        }
+      ]
+    },
+    {
+      "id": "f107-sj-f107-ell",
+      "a": "f107-ell",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "Garín identifica a Ignacio Ellacuría entre los jesuitas vinculados a la teología de la liberación en El Salvador.",
+      "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=3027s",
+      "episodeId": "idealab-f107-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f107-revision",
+          "sourceOrder": 107,
+          "title": "Breve historia de los jesuitas",
+          "timeSec": 3027,
+          "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=3027s",
+          "status": "relato",
+          "text": "Garín identifica a Ignacio Ellacuría entre los jesuitas vinculados a la teología de la liberación en El Salvador.",
+          "speaker": "Alberto Garín y el presentador de Pedazos de historia",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 375,
+            "segmentRange": [
+              375,
+              378
+            ],
+            "timecode": "00:50:27",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=VZpTQjwNWjg"
+        }
+      ]
+    },
+    {
+      "id": "f107-sj-f107-sob",
+      "a": "f107-sob",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "Garín identifica a Jon Sobrino como jesuita vinculado a la teología de la liberación en El Salvador.",
+      "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=1006s",
+      "episodeId": "idealab-f107-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f107-revision",
+          "sourceOrder": 107,
+          "title": "Breve historia de los jesuitas",
+          "timeSec": 1006,
+          "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=1006s",
+          "status": "relato",
+          "text": "Garín identifica a Jon Sobrino como jesuita vinculado a la teología de la liberación en El Salvador.",
+          "speaker": "Alberto Garín y el presentador de Pedazos de historia",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 125,
+            "segmentRange": [
+              125,
+              128
+            ],
+            "timecode": "00:16:46",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=VZpTQjwNWjg"
+        },
+        {
+          "episodeId": "idealab-f107-revision",
+          "sourceOrder": 107,
+          "title": "Breve historia de los jesuitas",
+          "timeSec": 3027,
+          "source": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=3027s",
+          "status": "relato",
+          "text": "Garín identifica a Jon Sobrino como jesuita vinculado a la teología de la liberación en El Salvador.",
+          "speaker": "Alberto Garín y el presentador de Pedazos de historia",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 375,
+            "segmentRange": [
+              375,
+              378
+            ],
+            "timecode": "00:50:27",
             "indexBasis": "zero_based"
           },
           "transcriptSource": "https://www.youtube.com/watch?v=VZpTQjwNWjg"

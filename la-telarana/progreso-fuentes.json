@@ -12839,8 +12839,8 @@
       },
       "sourcePrimaryModule": "la-telarana/fuente-105-revision.js",
       "sourceNodesDocumented": 129,
-      "sourceRelationsDocumented": 66,
-      "documentaryChecks": 8,
+      "sourceRelationsDocumented": 69,
+      "documentaryChecks": 11,
       "sourceTimelineVerifiedEventsCommitted": 4,
       "strictAudit": {
         "version": 1,
@@ -13128,7 +13128,7 @@
       },
       "sourcePrimaryModule": "la-telarana/fuente-106-revision.js",
       "sourceNodesDocumented": 67,
-      "sourceRelationsDocumented": 52,
+      "sourceRelationsDocumented": 63,
       "documentaryChecks": 9,
       "sourceTimelineVerifiedEventsCommitted": 7,
       "strictAudit": {
@@ -13362,7 +13362,7 @@
       },
       "sourcePrimaryModule": "la-telarana/fuente-107-revision.js",
       "sourceNodesDocumented": 161,
-      "sourceRelationsDocumented": 188,
+      "sourceRelationsDocumented": 192,
       "documentaryChecks": 25,
       "sourceTimelineVerifiedEventsCommitted": 9,
       "strictAudit": {
@@ -37766,10 +37766,10 @@
           "audioVerified": false,
           "signals": {
             "entities": 129,
-            "relations": 66,
+            "relations": 69,
             "biographies": 0,
             "statements": 38,
-            "independentChecks": 8,
+            "independentChecks": 11,
             "verifiedTimelineEvents": 4,
             "captionSegments": 976
           },
@@ -37933,7 +37933,7 @@
           "audioVerified": false,
           "signals": {
             "entities": 67,
-            "relations": 52,
+            "relations": 63,
             "biographies": 0,
             "statements": 17,
             "independentChecks": 9,
@@ -38072,7 +38072,7 @@
           "audioVerified": false,
           "signals": {
             "entities": 161,
-            "relations": 188,
+            "relations": 192,
             "biographies": 0,
             "statements": 42,
             "independentChecks": 25,

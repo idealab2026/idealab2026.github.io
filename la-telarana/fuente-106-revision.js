@@ -416,7 +416,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "label": "Compañía de Jesús · Vida de Ignacio de Loyola",
           "url": "https://www.jesuits.global/es/saint-blessed/saint-ignatius-of-loyola/"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-casa",
@@ -1648,7 +1649,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "label": "Jesuitas de España · El grupo de París y su compromiso",
           "url": "https://jesuitas.es/ca/documents/send/7-educaciaon-educsi/24-caracterii-sticas-de-la-educacioi-n-de-la-compani-ii-a-de-jesui-s#page=66"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-jav",
@@ -1715,7 +1717,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "label": "Compañía de Jesús · Votos de Francisco Javier en Montmartre",
           "url": "https://www.jesuits.global/es/saint-blessed/san-francisco-javier/"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-lai",
@@ -1751,7 +1754,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-sal",
@@ -1787,7 +1791,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-bob",
@@ -1823,7 +1828,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-rod",
@@ -1859,7 +1865,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-ej",
@@ -2423,7 +2430,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-pan",
@@ -2459,7 +2467,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-rug",
@@ -2495,7 +2504,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f105-acosta",
@@ -2531,7 +2541,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-hist",
@@ -2603,7 +2614,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-peru",
@@ -2642,8 +2654,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
       ]
     },
     {
-      "id": "f106-paez",
-      "name": "Pedro Páez",
+      "id": "f53-pedro-paez",
+      "name": "Pedro Páez Xaramillo",
       "kind": "Persona",
       "topic3d": "iglesia",
       "subtitle": "Misionero relacionado con las fuentes del río en Etiopía. La atribución de descubrimiento refleja una perspectiva europea.",
@@ -2675,7 +2687,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f47-etiopia",
@@ -2789,7 +2802,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "label": "Arquitecto del Capitolio de Estados Unidos · Estatua de Eusebio Kino",
           "url": "https://www.aoc.gov/explore-capitol-campus/art/eusebio-kino-statue"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-cap",
@@ -2975,7 +2989,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-cla",
@@ -3017,7 +3032,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "label": "P. Palmieri · Galileo, Clavius y las fases de Venus",
           "url": "https://sites.pitt.edu/~pap7/galileo%20and%20the%20discovery%20of%20the%20phases%20of%20Venus.pdf#page=1"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "libro-sapiens-galileo-galilei",
@@ -3095,7 +3111,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-her",
@@ -3131,7 +3148,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-and",
@@ -3167,7 +3185,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f106-cle",
@@ -4574,8 +4593,8 @@ window.IDEA_TELARANA_F106_REVIEW = {
       "id": "f106-rel-loy-sj-34",
       "a": "libro-espana-solucion-c04-ignacio-de-loyola",
       "b": "f105-jesuitas",
-      "type": "Gobierno",
-      "note": "Ignacio dedicó los últimos años a organizar la Compañía y mantuvo por carta el contacto con sus integrantes.",
+      "type": "Pertenencia · gobierno",
+      "note": "Ignacio de Loyola fue fundador y primer superior general de los jesuitas. Ignacio dedicó los últimos años a organizar la Compañía y mantuvo por carta el contacto con sus integrantes.",
       "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=308s",
       "episodeId": "idealab-f106-revision",
       "confidence": "declaracion",
@@ -4588,7 +4607,7 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "timeSec": 308,
           "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=308s",
           "status": "relato",
-          "text": "Ignacio dedicó los últimos años a organizar la Compañía y mantuvo por carta el contacto con sus integrantes.",
+          "text": "Ignacio de Loyola fue fundador y primer superior general de los jesuitas. Ignacio dedicó los últimos años a organizar la Compañía y mantuvo por carta el contacto con sus integrantes.",
           "speaker": "Academia Play",
           "audioVerified": false,
           "minuteVerified": false,
@@ -4648,11 +4667,11 @@ window.IDEA_TELARANA_F106_REVIEW = {
     },
     {
       "id": "f106-rel-sj-ric-36",
-      "a": "f105-jesuitas",
-      "b": "f106-ric",
-      "type": "Adaptación cultural",
-      "note": "La narración identifica a Ricci con el esfuerzo por comunicar el cristianismo en otros contextos culturales.",
-      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=362s",
+      "a": "f106-ric",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia · adaptación cultural",
+      "note": "Matteo Ricci fue uno de los misioneros jesuitas en Asia. La narración identifica a Ricci con el esfuerzo por comunicar el cristianismo en otros contextos culturales.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=348s",
       "episodeId": "idealab-f106-revision",
       "confidence": "declaracion",
       "claimStatus": "relato",
@@ -4661,10 +4680,10 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "episodeId": "idealab-f106-revision",
           "sourceOrder": 106,
           "title": "Ignacio de Loyola y el impacto de los jesuitas",
-          "timeSec": 362,
-          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=362s",
+          "timeSec": 348,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=348s",
           "status": "relato",
-          "text": "La narración identifica a Ricci con el esfuerzo por comunicar el cristianismo en otros contextos culturales.",
+          "text": "Matteo Ricci fue uno de los misioneros jesuitas en Asia. La narración identifica a Ricci con el esfuerzo por comunicar el cristianismo en otros contextos culturales.",
           "speaker": "Academia Play",
           "audioVerified": false,
           "minuteVerified": false,
@@ -4672,12 +4691,12 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
           "transcriptLocator": {
             "unit": "caption_segments",
-            "segmentIndex": 45,
+            "segmentIndex": 43,
             "segmentRange": [
-              45,
+              43,
               48
             ],
-            "timecode": "00:06:02",
+            "timecode": "00:05:48",
             "indexBasis": "zero_based"
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
@@ -4686,11 +4705,11 @@ window.IDEA_TELARANA_F106_REVIEW = {
     },
     {
       "id": "f106-rel-sj-pan-37",
-      "a": "f105-jesuitas",
-      "b": "f106-pan",
-      "type": "Adaptación cultural",
-      "note": "Pantoja aparece junto a Ricci en la segunda generación de misiones asiáticas.",
-      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=362s",
+      "a": "f106-pan",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia · adaptación cultural",
+      "note": "Diego de Pantoja fue uno de los misioneros jesuitas en Asia. Pantoja aparece junto a Ricci en la segunda generación de misiones asiáticas.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=348s",
       "episodeId": "idealab-f106-revision",
       "confidence": "declaracion",
       "claimStatus": "relato",
@@ -4699,10 +4718,10 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "episodeId": "idealab-f106-revision",
           "sourceOrder": 106,
           "title": "Ignacio de Loyola y el impacto de los jesuitas",
-          "timeSec": 362,
-          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=362s",
+          "timeSec": 348,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=348s",
           "status": "relato",
-          "text": "Pantoja aparece junto a Ricci en la segunda generación de misiones asiáticas.",
+          "text": "Diego de Pantoja fue uno de los misioneros jesuitas en Asia. Pantoja aparece junto a Ricci en la segunda generación de misiones asiáticas.",
           "speaker": "Academia Play",
           "audioVerified": false,
           "minuteVerified": false,
@@ -4710,12 +4729,12 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
           "transcriptLocator": {
             "unit": "caption_segments",
-            "segmentIndex": 45,
+            "segmentIndex": 43,
             "segmentRange": [
-              45,
+              43,
               48
             ],
-            "timecode": "00:06:02",
+            "timecode": "00:05:48",
             "indexBasis": "zero_based"
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
@@ -4724,11 +4743,11 @@ window.IDEA_TELARANA_F106_REVIEW = {
     },
     {
       "id": "f106-rel-sj-rug-38",
-      "a": "f105-jesuitas",
-      "b": "f106-rug",
-      "type": "Adaptación cultural",
-      "note": "Ruggieri completa la enumeración de misiones que requerían adaptar el lenguaje a otro entorno.",
-      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=362s",
+      "a": "f106-rug",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia · adaptación cultural",
+      "note": "Michele Ruggieri fue uno de los misioneros jesuitas en Asia. Ruggieri completa la enumeración de misiones que requerían adaptar el lenguaje a otro entorno.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=348s",
       "episodeId": "idealab-f106-revision",
       "confidence": "declaracion",
       "claimStatus": "relato",
@@ -4737,10 +4756,10 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "episodeId": "idealab-f106-revision",
           "sourceOrder": 106,
           "title": "Ignacio de Loyola y el impacto de los jesuitas",
-          "timeSec": 362,
-          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=362s",
+          "timeSec": 348,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=348s",
           "status": "relato",
-          "text": "Ruggieri completa la enumeración de misiones que requerían adaptar el lenguaje a otro entorno.",
+          "text": "Michele Ruggieri fue uno de los misioneros jesuitas en Asia. Ruggieri completa la enumeración de misiones que requerían adaptar el lenguaje a otro entorno.",
           "speaker": "Academia Play",
           "audioVerified": false,
           "minuteVerified": false,
@@ -4748,12 +4767,12 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
           "transcriptLocator": {
             "unit": "caption_segments",
-            "segmentIndex": 45,
+            "segmentIndex": 43,
             "segmentRange": [
-              45,
+              43,
               48
             ],
-            "timecode": "00:06:02",
+            "timecode": "00:05:48",
             "indexBasis": "zero_based"
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
@@ -4838,7 +4857,7 @@ window.IDEA_TELARANA_F106_REVIEW = {
     },
     {
       "id": "f106-rel-paez-eti-41",
-      "a": "f106-paez",
+      "a": "f53-pedro-paez",
       "b": "f47-etiopia",
       "type": "Misión",
       "note": "Desde Etiopía se introduce el ejemplo geográfico de Pedro Páez.",
@@ -4876,7 +4895,7 @@ window.IDEA_TELARANA_F106_REVIEW = {
     },
     {
       "id": "f106-rel-paez-nilo-42",
-      "a": "f106-paez",
+      "a": "f53-pedro-paez",
       "b": "f106-nilo",
       "type": "Referencia geográfica",
       "note": "El vídeo atribuye al jesuita un descubrimiento. El término no acredita que fuese la primera persona en conocer el lugar.",
@@ -5034,10 +5053,10 @@ window.IDEA_TELARANA_F106_REVIEW = {
     },
     {
       "id": "f106-rel-sj-kir-46",
-      "a": "f105-jesuitas",
-      "b": "f106-kir",
-      "type": "Trabajo científico",
-      "note": "Kircher aparece entre los jesuitas que abordaron problemas de matemáticas y astronomía.",
+      "a": "f106-kir",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia · trabajo científico",
+      "note": "Athanasius Kircher fue miembro de la Compañía de Jesús. Kircher aparece entre los jesuitas que abordaron problemas de matemáticas y astronomía.",
       "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=399s",
       "episodeId": "idealab-f106-revision",
       "confidence": "declaracion",
@@ -5050,7 +5069,7 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "timeSec": 399,
           "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=399s",
           "status": "relato",
-          "text": "Kircher aparece entre los jesuitas que abordaron problemas de matemáticas y astronomía.",
+          "text": "Athanasius Kircher fue miembro de la Compañía de Jesús. Kircher aparece entre los jesuitas que abordaron problemas de matemáticas y astronomía.",
           "speaker": "Academia Play",
           "audioVerified": false,
           "minuteVerified": false,
@@ -5116,10 +5135,10 @@ window.IDEA_TELARANA_F106_REVIEW = {
     },
     {
       "id": "f106-rel-sj-poz-48",
-      "a": "f105-jesuitas",
-      "b": "f106-poz",
-      "type": "Creación artística",
-      "note": "Pozzo representa en el relato la incorporación de artistas y arquitectos a la actividad de la Compañía.",
+      "a": "f106-poz",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia · creación artística",
+      "note": "Andrea Pozzo fue miembro de la Compañía de Jesús. Pozzo representa en el relato la incorporación de artistas y arquitectos a la actividad de la Compañía.",
       "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=399s",
       "episodeId": "idealab-f106-revision",
       "confidence": "declaracion",
@@ -5132,7 +5151,7 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "timeSec": 399,
           "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=399s",
           "status": "relato",
-          "text": "Pozzo representa en el relato la incorporación de artistas y arquitectos a la actividad de la Compañía.",
+          "text": "Andrea Pozzo fue miembro de la Compañía de Jesús. Pozzo representa en el relato la incorporación de artistas y arquitectos a la actividad de la Compañía.",
           "speaker": "Academia Play",
           "audioVerified": false,
           "minuteVerified": false,
@@ -5154,10 +5173,10 @@ window.IDEA_TELARANA_F106_REVIEW = {
     },
     {
       "id": "f106-rel-sj-her-49",
-      "a": "f105-jesuitas",
-      "b": "f106-her",
-      "type": "Investigación lingüística",
-      "note": "La narración presenta el trabajo gramatical de Hervás como ejemplo de la amplitud disciplinar de la orden.",
+      "a": "f106-her",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia · investigación lingüística",
+      "note": "Lorenzo Hervás y Panduro fue miembro de la Compañía de Jesús. La narración presenta el trabajo gramatical de Hervás como ejemplo de la amplitud disciplinar de la orden.",
       "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=399s",
       "episodeId": "idealab-f106-revision",
       "confidence": "declaracion",
@@ -5170,7 +5189,7 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "timeSec": 399,
           "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=399s",
           "status": "relato",
-          "text": "La narración presenta el trabajo gramatical de Hervás como ejemplo de la amplitud disciplinar de la orden.",
+          "text": "Lorenzo Hervás y Panduro fue miembro de la Compañía de Jesús. La narración presenta el trabajo gramatical de Hervás como ejemplo de la amplitud disciplinar de la orden.",
           "speaker": "Academia Play",
           "audioVerified": false,
           "minuteVerified": false,
@@ -5192,11 +5211,11 @@ window.IDEA_TELARANA_F106_REVIEW = {
     },
     {
       "id": "f106-rel-sj-and-50",
-      "a": "f105-jesuitas",
-      "b": "f106-and",
-      "type": "Estudios literarios",
-      "note": "Juan Andrés ejemplifica la actividad humanística de la Compañía anterior a la referencia a sus colegios.",
-      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=414s",
+      "a": "f106-and",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia · estudios literarios",
+      "note": "Juan Andrés y Morell fue miembro de la Compañía de Jesús. Juan Andrés ejemplifica la actividad humanística de la Compañía anterior a la referencia a sus colegios.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=399s",
       "episodeId": "idealab-f106-revision",
       "confidence": "declaracion",
       "claimStatus": "relato",
@@ -5205,10 +5224,10 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "episodeId": "idealab-f106-revision",
           "sourceOrder": 106,
           "title": "Ignacio de Loyola y el impacto de los jesuitas",
-          "timeSec": 414,
-          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=414s",
+          "timeSec": 399,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=399s",
           "status": "relato",
-          "text": "Juan Andrés ejemplifica la actividad humanística de la Compañía anterior a la referencia a sus colegios.",
+          "text": "Juan Andrés y Morell fue miembro de la Compañía de Jesús. Juan Andrés ejemplifica la actividad humanística de la Compañía anterior a la referencia a sus colegios.",
           "speaker": "Academia Play",
           "audioVerified": false,
           "minuteVerified": false,
@@ -5216,12 +5235,12 @@ window.IDEA_TELARANA_F106_REVIEW = {
           "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
           "transcriptLocator": {
             "unit": "caption_segments",
-            "segmentIndex": 52,
+            "segmentIndex": 50,
             "segmentRange": [
-              52,
+              50,
               55
             ],
-            "timecode": "00:06:54",
+            "timecode": "00:06:39",
             "indexBasis": "zero_based"
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
@@ -5304,6 +5323,424 @@ window.IDEA_TELARANA_F106_REVIEW = {
               59
             ],
             "timecode": "00:07:27",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
+        }
+      ]
+    },
+    {
+      "id": "f106-sj-f106-fab",
+      "a": "f106-fab",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "Pedro Fabro fue uno de los compañeros de Ignacio que hicieron los votos de París en 1534. El grupo dio origen a la Compañía de Jesús, aprobada en 1540.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=268s",
+      "episodeId": "idealab-f106-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f106-revision",
+          "sourceOrder": 106,
+          "title": "Ignacio de Loyola y el impacto de los jesuitas",
+          "timeSec": 268,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=268s",
+          "status": "relato",
+          "text": "Pedro Fabro fue uno de los compañeros de Ignacio que hicieron los votos de París en 1534. El grupo dio origen a la Compañía de Jesús, aprobada en 1540.",
+          "speaker": "Academia Play",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 33,
+            "segmentRange": [
+              33,
+              40
+            ],
+            "timecode": "00:04:28",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
+        }
+      ]
+    },
+    {
+      "id": "f106-sj-f106-jav",
+      "a": "f106-jav",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "Francisco Javier fue uno de los compañeros de Ignacio que hicieron los votos de París en 1534. El grupo dio origen a la Compañía de Jesús, aprobada en 1540.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=268s",
+      "episodeId": "idealab-f106-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f106-revision",
+          "sourceOrder": 106,
+          "title": "Ignacio de Loyola y el impacto de los jesuitas",
+          "timeSec": 268,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=268s",
+          "status": "relato",
+          "text": "Francisco Javier fue uno de los compañeros de Ignacio que hicieron los votos de París en 1534. El grupo dio origen a la Compañía de Jesús, aprobada en 1540.",
+          "speaker": "Academia Play",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 33,
+            "segmentRange": [
+              33,
+              40
+            ],
+            "timecode": "00:04:28",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
+        }
+      ]
+    },
+    {
+      "id": "f106-sj-f106-lai",
+      "a": "f106-lai",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "Diego Laínez fue uno de los compañeros de Ignacio que hicieron los votos de París en 1534. El grupo dio origen a la Compañía de Jesús, aprobada en 1540.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=268s",
+      "episodeId": "idealab-f106-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f106-revision",
+          "sourceOrder": 106,
+          "title": "Ignacio de Loyola y el impacto de los jesuitas",
+          "timeSec": 268,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=268s",
+          "status": "relato",
+          "text": "Diego Laínez fue uno de los compañeros de Ignacio que hicieron los votos de París en 1534. El grupo dio origen a la Compañía de Jesús, aprobada en 1540.",
+          "speaker": "Academia Play",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 33,
+            "segmentRange": [
+              33,
+              40
+            ],
+            "timecode": "00:04:28",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
+        }
+      ]
+    },
+    {
+      "id": "f106-sj-f106-sal",
+      "a": "f106-sal",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "Alfonso Salmerón fue uno de los compañeros de Ignacio que hicieron los votos de París en 1534. El grupo dio origen a la Compañía de Jesús, aprobada en 1540.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=268s",
+      "episodeId": "idealab-f106-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f106-revision",
+          "sourceOrder": 106,
+          "title": "Ignacio de Loyola y el impacto de los jesuitas",
+          "timeSec": 268,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=268s",
+          "status": "relato",
+          "text": "Alfonso Salmerón fue uno de los compañeros de Ignacio que hicieron los votos de París en 1534. El grupo dio origen a la Compañía de Jesús, aprobada en 1540.",
+          "speaker": "Academia Play",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 33,
+            "segmentRange": [
+              33,
+              40
+            ],
+            "timecode": "00:04:28",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
+        }
+      ]
+    },
+    {
+      "id": "f106-sj-f106-bob",
+      "a": "f106-bob",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "Nicolás de Bobadilla fue uno de los compañeros de Ignacio que hicieron los votos de París en 1534. El grupo dio origen a la Compañía de Jesús, aprobada en 1540.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=268s",
+      "episodeId": "idealab-f106-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f106-revision",
+          "sourceOrder": 106,
+          "title": "Ignacio de Loyola y el impacto de los jesuitas",
+          "timeSec": 268,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=268s",
+          "status": "relato",
+          "text": "Nicolás de Bobadilla fue uno de los compañeros de Ignacio que hicieron los votos de París en 1534. El grupo dio origen a la Compañía de Jesús, aprobada en 1540.",
+          "speaker": "Academia Play",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 33,
+            "segmentRange": [
+              33,
+              40
+            ],
+            "timecode": "00:04:28",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
+        }
+      ]
+    },
+    {
+      "id": "f106-sj-f106-rod",
+      "a": "f106-rod",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "Simão Rodrigues fue uno de los compañeros de Ignacio que hicieron los votos de París en 1534. El grupo dio origen a la Compañía de Jesús, aprobada en 1540.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=268s",
+      "episodeId": "idealab-f106-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f106-revision",
+          "sourceOrder": 106,
+          "title": "Ignacio de Loyola y el impacto de los jesuitas",
+          "timeSec": 268,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=268s",
+          "status": "relato",
+          "text": "Simão Rodrigues fue uno de los compañeros de Ignacio que hicieron los votos de París en 1534. El grupo dio origen a la Compañía de Jesús, aprobada en 1540.",
+          "speaker": "Academia Play",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 33,
+            "segmentRange": [
+              33,
+              40
+            ],
+            "timecode": "00:04:28",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
+        }
+      ]
+    },
+    {
+      "id": "f106-sj-f105-acosta",
+      "a": "f105-acosta",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "José de Acosta figura entre los jesuitas que trabajaron en América. La narración destaca su obra sobre la naturaleza de las Indias.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=376s",
+      "episodeId": "idealab-f106-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f106-revision",
+          "sourceOrder": 106,
+          "title": "Ignacio de Loyola y el impacto de los jesuitas",
+          "timeSec": 376,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=376s",
+          "status": "relato",
+          "text": "José de Acosta figura entre los jesuitas que trabajaron en América. La narración destaca su obra sobre la naturaleza de las Indias.",
+          "speaker": "Academia Play",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 47,
+            "segmentRange": [
+              47,
+              51
+            ],
+            "timecode": "00:06:16",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
+        }
+      ]
+    },
+    {
+      "id": "f106-sj-f106-bar",
+      "a": "f106-bar",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "El jesuita Alonso de Barzana aprendió lenguas indígenas en el virreinato del Perú como parte de su labor misionera.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=376s",
+      "episodeId": "idealab-f106-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f106-revision",
+          "sourceOrder": 106,
+          "title": "Ignacio de Loyola y el impacto de los jesuitas",
+          "timeSec": 376,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=376s",
+          "status": "relato",
+          "text": "El jesuita Alonso de Barzana aprendió lenguas indígenas en el virreinato del Perú como parte de su labor misionera.",
+          "speaker": "Academia Play",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 47,
+            "segmentRange": [
+              47,
+              51
+            ],
+            "timecode": "00:06:16",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
+        }
+      ]
+    },
+    {
+      "id": "f106-sj-f53-pedro-paez",
+      "a": "f53-pedro-paez",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "Pedro Páez Xaramillo formó parte de la misión jesuita en Etiopía. Describió los manantiales del Nilo Azul, que ya conocía la población local.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=385s",
+      "episodeId": "idealab-f106-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f106-revision",
+          "sourceOrder": 106,
+          "title": "Ignacio de Loyola y el impacto de los jesuitas",
+          "timeSec": 385,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=385s",
+          "status": "relato",
+          "text": "Pedro Páez Xaramillo formó parte de la misión jesuita en Etiopía. Describió los manantiales del Nilo Azul, que ya conocía la población local.",
+          "speaker": "Academia Play",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 48,
+            "segmentRange": [
+              48,
+              51
+            ],
+            "timecode": "00:06:25",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
+        }
+      ]
+    },
+    {
+      "id": "f106-sj-f106-kino",
+      "a": "f106-kino",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "Eusebio Kino figura entre los misioneros jesuitas por su actividad en California y el norte de México.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=391s",
+      "episodeId": "idealab-f106-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f106-revision",
+          "sourceOrder": 106,
+          "title": "Ignacio de Loyola y el impacto de los jesuitas",
+          "timeSec": 391,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=391s",
+          "status": "relato",
+          "text": "Eusebio Kino figura entre los misioneros jesuitas por su actividad en California y el norte de México.",
+          "speaker": "Academia Play",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 49,
+            "segmentRange": [
+              49,
+              51
+            ],
+            "timecode": "00:06:31",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"
+        }
+      ]
+    },
+    {
+      "id": "f106-sj-f106-cla",
+      "a": "f106-cla",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "La narración incluye a Cristóbal Clavio entre los astrónomos y matemáticos de la Compañía de Jesús.",
+      "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=399s",
+      "episodeId": "idealab-f106-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f106-revision",
+          "sourceOrder": 106,
+          "title": "Ignacio de Loyola y el impacto de los jesuitas",
+          "timeSec": 399,
+          "source": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=399s",
+          "status": "relato",
+          "text": "La narración incluye a Cristóbal Clavio entre los astrónomos y matemáticos de la Compañía de Jesús.",
+          "speaker": "Academia Play",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 50,
+            "segmentRange": [
+              50,
+              53
+            ],
+            "timecode": "00:06:39",
             "indexBasis": "zero_based"
           },
           "transcriptSource": "https://www.youtube.com/watch?v=5olNQgL1h0Q"

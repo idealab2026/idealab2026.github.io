@@ -46,6 +46,18 @@ window.IDEA_TELARANA_F105_REVIEW = {
       {
         "label": "Universidad de Oxford · Premio Nobel de Física de 2020",
         "url": "https://www.ox.ac.uk/news/2020-10-06-oxford-mathematician-roger-penrose-jointly-wins-nobel-prize-physics"
+      },
+      {
+        "label": "Compañía de Jesús · Fundación de la orden",
+        "url": "https://www.jesuits.global/es/quienes-somos/los-jesuitas/"
+      },
+      {
+        "label": "Biblioteca Virtual Miguel de Cervantes · Portada de la Historia natural y moral de las Indias",
+        "url": "https://www.cervantesvirtual.com/portales/santa_teresa_de_jesus/obra/historia-natural-y-moral-de-las-indias-en-que-se-tratan-las-cosas-notables-del-cielo-y-elementos-metales-plantas-y-animales-dellas/"
+      },
+      {
+        "label": "Compañía de Jesús · Roberto Belarmino",
+        "url": "https://www.jesuits.global/es/saint-blessed/san-roberto-bellarmino/"
       }
     ]
   },
@@ -10733,7 +10745,8 @@ window.IDEA_TELARANA_F105_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=H9tDcRuhR5Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f64-david",
@@ -16065,7 +16078,8 @@ window.IDEA_TELARANA_F105_REVIEW = {
           },
           "transcriptSource": "https://www.youtube.com/watch?v=H9tDcRuhR5Q"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "libro-sapiens-charles-darwin",
@@ -16388,7 +16402,8 @@ window.IDEA_TELARANA_F105_REVIEW = {
           "label": "Universidad Rice · Cronología de Galileo",
           "url": "https://galileo.library.rice.edu/chron/galileo.html"
         }
-      ]
+      ],
+      "religiousOrder": "f105-jesuitas"
     },
     {
       "id": "f105-kepler",
@@ -19660,6 +19675,188 @@ window.IDEA_TELARANA_F105_REVIEW = {
             "indexBasis": "zero_based"
           },
           "transcriptSource": "https://www.youtube.com/watch?v=H9tDcRuhR5Q"
+        }
+      ]
+    },
+    {
+      "id": "f105-sj-libro-espana-solucion-c04-ignacio-de-loyola",
+      "a": "libro-espana-solucion-c04-ignacio-de-loyola",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "El invitado atribuye a Ignacio la máxima sobre el trabajo y la confianza en Dios. La propia Compañía de Jesús lo identifica como su fundador.",
+      "source": "https://www.youtube.com/watch?v=H9tDcRuhR5Q&t=2167s",
+      "episodeId": "idealab-f105-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f105-revision",
+          "sourceOrder": 105,
+          "title": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
+          "timeSec": 2167,
+          "source": "https://www.youtube.com/watch?v=H9tDcRuhR5Q&t=2167s",
+          "status": "relato",
+          "text": "El invitado atribuye a Ignacio la máxima sobre el trabajo y la confianza en Dios. La propia Compañía de Jesús lo identifica como su fundador.",
+          "speaker": "José Carlos González-Hurtado",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 291,
+            "segmentRange": [
+              291,
+              293
+            ],
+            "timecode": "00:36:07",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=H9tDcRuhR5Q"
+        },
+        {
+          "episodeId": "idealab-f105-revision",
+          "sourceOrder": 105,
+          "title": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
+          "timeSec": 4547,
+          "source": "https://www.youtube.com/watch?v=H9tDcRuhR5Q&t=4547s",
+          "status": "relato",
+          "text": "El invitado atribuye a Ignacio la máxima sobre el trabajo y la confianza en Dios. La propia Compañía de Jesús lo identifica como su fundador.",
+          "speaker": "José Carlos González-Hurtado",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 613,
+            "segmentRange": [
+              613,
+              615
+            ],
+            "timecode": "01:15:47",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=H9tDcRuhR5Q"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Compañía de Jesús · Fundación de la orden",
+          "url": "https://www.jesuits.global/es/quienes-somos/los-jesuitas/"
+        }
+      ]
+    },
+    {
+      "id": "f105-sj-f105-acosta",
+      "a": "f105-acosta",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "La conversación identifica al sacerdote José de Acosta por sus escritos. La portada de su Historia natural y moral de las Indias lo identifica como religioso de la Compañía de Jesús.",
+      "source": "https://www.youtube.com/watch?v=H9tDcRuhR5Q&t=6736s",
+      "episodeId": "idealab-f105-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f105-revision",
+          "sourceOrder": 105,
+          "title": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
+          "timeSec": 6736,
+          "source": "https://www.youtube.com/watch?v=H9tDcRuhR5Q&t=6736s",
+          "status": "relato",
+          "text": "La conversación identifica al sacerdote José de Acosta por sus escritos. La portada de su Historia natural y moral de las Indias lo identifica como religioso de la Compañía de Jesús.",
+          "speaker": "José Carlos González-Hurtado",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 894,
+            "segmentRange": [
+              894,
+              897
+            ],
+            "timecode": "01:52:16",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=H9tDcRuhR5Q"
+        },
+        {
+          "episodeId": "idealab-f105-revision",
+          "sourceOrder": 105,
+          "title": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
+          "timeSec": 6776,
+          "source": "https://www.youtube.com/watch?v=H9tDcRuhR5Q&t=6776s",
+          "status": "relato",
+          "text": "La conversación identifica al sacerdote José de Acosta por sus escritos. La portada de su Historia natural y moral de las Indias lo identifica como religioso de la Compañía de Jesús.",
+          "speaker": "José Carlos González-Hurtado",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 900,
+            "segmentRange": [
+              900,
+              901
+            ],
+            "timecode": "01:52:56",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=H9tDcRuhR5Q"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Biblioteca Virtual Miguel de Cervantes · Portada de la Historia natural y moral de las Indias",
+          "url": "https://www.cervantesvirtual.com/portales/santa_teresa_de_jesus/obra/historia-natural-y-moral-de-las-indias-en-que-se-tratan-las-cosas-notables-del-cielo-y-elementos-metales-plantas-y-animales-dellas/"
+        }
+      ]
+    },
+    {
+      "id": "f105-sj-f105-belarmino",
+      "a": "f105-belarmino",
+      "b": "f105-jesuitas",
+      "type": "Pertenencia",
+      "note": "El invitado nombra al cardenal Roberto Belarmino al hablar de Galileo. La biografía de la Compañía de Jesús documenta su ingreso en la orden.",
+      "source": "https://www.youtube.com/watch?v=H9tDcRuhR5Q&t=6943s",
+      "episodeId": "idealab-f105-revision",
+      "confidence": "declaracion",
+      "claimStatus": "relato",
+      "podcastNotes": [
+        {
+          "episodeId": "idealab-f105-revision",
+          "sourceOrder": 105,
+          "title": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
+          "timeSec": 6943,
+          "source": "https://www.youtube.com/watch?v=H9tDcRuhR5Q&t=6943s",
+          "status": "relato",
+          "text": "El invitado nombra al cardenal Roberto Belarmino al hablar de Galileo. La biografía de la Compañía de Jesús documenta su ingreso en la orden.",
+          "speaker": "José Carlos González-Hurtado",
+          "audioVerified": false,
+          "minuteVerified": false,
+          "transcriptVerified": true,
+          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "transcriptLocator": {
+            "unit": "caption_segments",
+            "segmentIndex": 922,
+            "segmentRange": [
+              922,
+              925
+            ],
+            "timecode": "01:55:43",
+            "indexBasis": "zero_based"
+          },
+          "transcriptSource": "https://www.youtube.com/watch?v=H9tDcRuhR5Q"
+        }
+      ],
+      "documentaryReferences": [
+        {
+          "label": "Compañía de Jesús · Roberto Belarmino",
+          "url": "https://www.jesuits.global/es/saint-blessed/san-roberto-bellarmino/"
         }
       ]
     }
