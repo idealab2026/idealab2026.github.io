@@ -4,7 +4,7 @@ import fs from "node:fs";
 import vm from "node:vm";
 const html=fs.readFileSync("la-telarana/index.html","utf8");
 const script=fs.readFileSync("la-telarana/local-relations-2d.js","utf8");
-const window={};
+const window={ResizeObserver:class {constructor(fn){this.fn=fn}observe(el){el.resize=this.fn}}};
 class FakeElement{
  constructor(tag="div"){this.tagName=tag;this.children=[];this.attrs={};this.listeners={};this.classNames=new Set();this.hidden=false;this.textContent="";this.checked=false;this.disabled=false;this.classList={
   add:(x)=>this.classNames.add(x),
@@ -22,7 +22,8 @@ const document={createElementNS:(ns,tag)=>{assert.equal(ns,"http://www.w3.org/20
 vm.runInNewContext(fs.readFileSync("la-telarana/source-filter.js","utf8"),{window,document,Map,Set,Array,String,Math},{timeout:10000});
 vm.runInNewContext(script,{window,document,Map,Set,Array,String,Math}, {timeout:10000});
 const service=window.IdeaLabLocalRelations;
-assert(service?.buildNeighborhood&&service?.create&&service.PAGE_SIZE===12);
+assert(service?.buildNeighborhood&&service?.create);
+assert(!/id="local-(prev|next|page)"|local-pager/.test(html));
 const nodes=[{id:"a",name:"Centro",kind:"Persona"},{id:"b",name:"Vecino B",kind:"Persona"},{id:"c",name:"Segundo salto",kind:"Organización"},{id:"d",name:"Vecino D",kind:"Organización"},{id:"f",name:"Podcast 1",kind:"Fuente"}];
 const edges=[
  {id:"ab1",a:"a",b:"b",type:"Trabajo",confidence:"documentado",claimStatus:"hecho_verificado_independiente"},
@@ -49,14 +50,15 @@ assert.equal(service.groupTier([edges[0],edges[1]]),"mixed");
 const original=JSON.stringify({nodes,edges});
 const $=()=>new FakeElement();
 let clickedNode=null,clickedEdge=null;
-const params={panel:$(),svg:$(),heading:$(),summary:$(),pageLabel:$(),prev:$(),next:$(),mentions:$(),minimize:$(),isSourceMention:mention,
+const params={panel:$(),svg:$(),heading:$(),summary:$(),count:$(),mentions:$(),minimize:$(),isSourceMention:mention,
  onSelectNode:id=>{clickedNode=id},onSelectEdge:id=>{clickedEdge=id}};
+params.svg.parentElement={clientWidth:960};
 const panel=service.create(params);
 panel.update(nodes,edges,{kind:"node",id:"a"});
 assert.equal(params.panel.hidden,false);
 assert.equal(params.heading.textContent,"Centro");
 assert(params.summary.textContent.includes("2 vecinos directos"));
-assert.equal(params.next.disabled,true);
+assert.equal(params.count.textContent,"Entidades vecinas: 2");
 assert.equal(params.svg.attrs["aria-label"].includes("2 entidades vecinas"),true);
 const cards=params.svg.children.filter(x=>x.attrs.class?.startsWith("local-node"));
 assert.equal(cards.length,3,"Centro más dos vecinos directos");
@@ -86,7 +88,7 @@ const mentionOnlyEdges=[1,2,3].map((n)=>({id:"mention"+n,a:"gisbert",b:"source"+
 const mentionEvidence=(edge)=>edge.type==="Mención en fuente";
 const emptySubstantive=service.buildNeighborhood(mentionOnlyNodes,mentionOnlyEdges,"gisbert",false,mentionEvidence);
 assert.equal(emptySubstantive.totalEdges,0,"El estado probatorio sigue sin incluir enlaces de mera mención");
-const autoOpts={...params,mentions:new FakeElement(),minimize:new FakeElement(),panel:new FakeElement(),svg:new FakeElement(),heading:new FakeElement(),summary:new FakeElement(),pageLabel:new FakeElement(),prev:new FakeElement(),next:new FakeElement(),isSourceMention:mentionEvidence};
+const autoOpts={...params,mentions:new FakeElement(),minimize:new FakeElement(),panel:new FakeElement(),svg:new FakeElement(),heading:new FakeElement(),summary:new FakeElement(),count:new FakeElement(),isSourceMention:mentionEvidence};
 const autoPanel=service.create(autoOpts);
 autoPanel.update(mentionOnlyNodes,mentionOnlyEdges,{kind:"node",id:"gisbert"});
 assert.equal(autoOpts.mentions.checked,true,"La vista debe activar menciones automáticamente si no hay vínculos sustantivos");
@@ -199,20 +201,32 @@ const fragments=unbroken.children.filter(c=>c.attrs.class==="local-name").map(c=
 assert.equal(fragments.join(""),veryLongName,"Tampoco cortar palabras largas sin espacios");
 assert(fragments.every(line=>!line.includes("…")),"No sustituir el final de una palabra larga por elipsis");
 
-// La anchura y altura del mapa responden a páginas con más filas; no quedan vacíos gigantes.
+// El mapa crece hasta la última fila en las tres anchuras, sin saltarse ningún vecino.
 const many=[{id:"a",name:"Centro"}],manyEdges=[];
 for(let i=0;i<29;i++){many.push({id:"node-"+i,name:"Vecino "+String(i).padStart(2,"0")});manyEdges.push({id:"e-"+i,a:"a",b:"node-"+i,type:"Vínculo"})}
 params.mentions.checked=false;params.mentions.dispatch("change");
 panel.update(many,manyEdges,{kind:"node",id:"a"});
-assert.equal(params.svg.children.filter(x=>x.attrs.class?.startsWith("local-node")).length,13,"Página limitada a 12 vecinos + centro");
-assert.equal(params.next.disabled,false);
-params.next.dispatch("click");
-assert(params.pageLabel.textContent.includes("13–24"),"Paginación no pierde la segunda docena");
-params.next.dispatch("click");
-assert(params.pageLabel.textContent.includes("25–29"),"Se debe poder visitar todos los vecinos");
-assert.equal(params.next.disabled,true);
-params.prev.dispatch("click");
-assert.equal(params.next.disabled,false);
+for(const [width,rows] of [[960,10],[640,15],[320,29],[960,10]]){
+ params.svg.parentElement.clientWidth=width;
+ params.svg.parentElement.resize();
+ const allCards=params.svg.children.filter(g=>g.attrs.class==="local-node");
+ const labels=params.svg.children.filter(g=>g.attrs.class?.startsWith("local-edge-pill"));
+ assert.equal(allCards.length,29);
+ assert.equal(labels.length,29);
+ assert.equal(params.count.textContent,"Entidades vecinas: 29");
+ const rects=allCards.map(g=>g.children.find(c=>c.tagName==="rect").attrs);
+ assert.equal(new Set(rects.map(r=>r.y)).size,rows);
+ const bottom=Math.max(...rects.map(r=>Number(r.y)+Number(r.height)));
+ assert.equal(params.svg.attrs.viewBox,"0 0 "+width+" "+(bottom+35));
+ assert.equal(Number(params.svg.attrs.height),bottom+35);
+ assert(rects.every(r=>Number(r.x)>=0&&Number(r.x)+Number(r.width)<=width));
+ allCards.at(-1).dispatch("click");
+ labels.at(-1).dispatch("click");
+ assert.equal(clickedNode,"node-28");
+ assert.equal(clickedEdge,"e-28");
+}
+panel.update(many,manyEdges,{kind:"edge",id:"e-28"});
+assert(params.svg.children.filter(g=>g.attrs.class?.startsWith("local-edge-pill")).at(-1).attrs.class.includes("is-selected"));
 assert.equal(JSON.stringify({nodes,edges}),original,"Vista de solo lectura: no debe mutar el grafo");
 // Multiselección de tipos sobre los vecinos directos, independiente del orbe 3D.
 const typeNodes=[
@@ -229,8 +243,7 @@ const typeEdges=typeNodes.slice(1).map((node,i)=>({
 }));
 const typeOptions={
  panel:new FakeElement(),svg:new FakeElement(),heading:new FakeElement(),
- summary:new FakeElement(),pageLabel:new FakeElement(),prev:new FakeElement(),
- next:new FakeElement(),mentions:new FakeElement(),minimize:new FakeElement(),
+ summary:new FakeElement(),count:new FakeElement(),mentions:new FakeElement(),minimize:new FakeElement(),
  typeSummary:new FakeElement(),typeOptions:new FakeElement(),
  typeAll:new FakeElement(),typeNone:new FakeElement(),
  isSourceMention:mention
@@ -252,7 +265,7 @@ assert.equal(visibleTypeCards().length,5,"Centro más vecinos sustantivos; menci
 typeOptions.typeNone.dispatch("click");
 assert.equal(visibleTypeCards().length,1,"Ninguna categoría: mantener solo el nodo central");
 assert(typeOptions.summary.textContent.includes("selecciona al menos un tipo"));
-assert.equal(typeOptions.next.disabled,true);
+assert.equal(typeOptions.count.textContent,"Sin relaciones inmediatas visibles");
 assert(typeOptions.typeOptions.children.every(label=>!label.children[0].checked));
 checkOf("Persona").checked=true;checkOf("Persona").dispatch("change");
 assert.equal(visibleTypeCards().length,2,"Seleccionar una categoría deja solo la persona y el centro");
@@ -300,7 +313,7 @@ assert(html.includes("Esquema 2D · un salto desde la selección"));
  assert.equal(sources.length,1);assert.equal(sources[0].passages,155);assert.equal(sources[0].occurrences,189);
  const href="/la-telarana/analisis-fuente/?f=105#evidence-f105-dios";
  let opened=null;
- const opts=Object.fromEntries(["panel","svg","heading","summary","pageLabel","prev","next","mentions","minimize","typeSummary","typeOptions","typeAll","typeNone"].map(k=>[k,new FakeElement()]));
+ const opts=Object.fromEntries(["panel","svg","heading","summary","count","mentions","minimize","typeSummary","typeOptions","typeAll","typeNone"].map(k=>[k,new FakeElement()]));
  Object.assign(opts,{isSourceMention:e=>e.claimStatus==="mencion_en_fuente",sourceMentions:k=>tr.transcriptSources(k,null).map(s=>({...s,href})),onOpenSource:url=>{opened=url}});
  const diagram=service.create(opts),before=JSON.stringify(episode);
  diagram.update(episode.nodes,episode.edges,{kind:"node",id});
@@ -310,4 +323,4 @@ assert(html.includes("Esquema 2D · un salto desde la selección"));
  opts.mentions.checked=false;opts.mentions.dispatch("change");assert(!sourceCard());
  assert.equal(JSON.stringify(episode),before);
 }
-console.log("OK: relaciones completas multilínea sin elipsis, plurivínculos seleccionables, filas variables, 12 vecinos por página, fullscreen y ficha derecha.");
+console.log("OK: relaciones completas multilínea sin elipsis, plurivínculos seleccionables, filas variables, todos los vecinos en un esquema continuo, fullscreen y ficha derecha.");

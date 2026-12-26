@@ -343,11 +343,11 @@ body.graph-expanded{overflow:hidden}
 .local-types-options input{flex:none;accent-color:#e3aa69}
 .local-types-count{color:#9fb8ca;margin-left:auto;font-size:.69rem}
 
-.local-mini,.local-pager button{border:1px solid #526b81;background:#253748;color:#f0f5f9;font-size:.72rem;border-radius:8px;padding:7px 9px}
-.local-mini:hover,.local-pager button:not(:disabled):hover{border-color:#e3aa69}
-.local-pager button:disabled{opacity:.33;cursor:default}
+.local-mini{border:1px solid #526b81;background:#253748;color:#f0f5f9;font-size:.72rem;border-radius:8px;padding:7px 9px}
+.local-mini:hover{border-color:#e3aa69}
 .local-scroll{border:1px solid #33495c;border-radius:11px;background:radial-gradient(circle at 50% 30%,#22354a,#14212f 85%);overflow-x:auto;overflow-y:hidden;height:auto;max-height:none;overscroll-behavior-x:contain;margin:10px 0}
-.local-svg{display:block;width:100%;height:auto;min-width:760px;user-select:none}
+.local-svg{display:block;width:100%;height:auto;user-select:none}
+.local-branch{fill:none;stroke:#67849a;stroke-width:1.6;stroke-linejoin:round}
 .local-link{fill:none;stroke:#95bad2;stroke-width:2;opacity:.67}
 .local-link.verified{stroke:#79c9c0;stroke-width:3}
 .local-link.indication{stroke:#c1b0d5;stroke-dasharray:3 7}
@@ -381,7 +381,6 @@ body.graph-expanded{overflow:hidden}
 .local-edge-pill[role="button"]{outline:none}
 .local-empty{fill:#b4c3cf;font-size:15px}
 .local-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.71rem;color:#b9c9d7}
-.local-pager{display:flex;align-items:center;gap:8px}
 .local-legend{display:flex;flex-wrap:wrap;gap:10px;color:#a8bac8;font-size:.66rem;margin-top:10px}
 .local-legend b{display:inline-block;width:13px;height:3px;vertical-align:middle;margin-right:4px;background:#79c9c0}
 .local-legend .source b{background:#95bad2}
@@ -394,7 +393,7 @@ body.graph-expanded{overflow:hidden}
 .graph-panel:fullscreen>.local-panel,.graph-panel:-webkit-full-screen>.local-panel,.graph-panel.is-fullscreen>.local-panel{
  position:absolute;z-index:15;bottom:64px;left:15px;
  width:min(770px,calc(100vw - min(445px,42vw) - 36px));
- max-width:calc(100vw - 30px);max-height:56vh;overflow:hidden;
+ max-width:calc(100vw - 30px);max-height:56vh;overflow-y:auto;
  box-shadow:0 14px 38px #050b13b8;border-radius:12px
 }
 .graph-panel:fullscreen>.local-panel .local-scroll,.graph-panel:-webkit-full-screen>.local-panel .local-scroll,.graph-panel.is-fullscreen>.local-panel .local-scroll{max-height:29vh;overflow-y:auto;overscroll-behavior-y:contain}
@@ -617,7 +616,6 @@ body.graph-expanded{overflow:hidden}
 #local-relations .local-legend .concept-objection b{border-top-style:dashed}
 #local-relations .local-legend .concept-prerequisite b{border-top-style:dotted}
 #local-relations .local-legend .concept-mixed b{border-top:2px dashed #b5c0cf}
-#local-relations .local-pager[hidden]{display:none!important}
 .graph-stack>#local-relations{height:auto;max-height:none;overflow:visible}
 .graph-stack>#local-relations .local-scroll{height:auto;max-height:none;overflow-y:hidden}
 
@@ -663,12 +661,12 @@ body.graph-expanded{overflow:hidden}
 <div id="zoom" class="zoom"><button id="zoom-in" type="button" title="Ampliar">+</button><button id="zoom-out" type="button" title="Reducir">−</button><button id="zoom-reset" type="button" title="Ajustar el grafo al panel">Ajustar</button><button id="layout-graph" type="button" title="Reorganizar la representación">Organizar</button><button id="focus" type="button" aria-pressed="false">Conexiones: todas</button><button id="reset" type="button">Restablecer</button><button id="local-jump" type="button" class="hidden" title="Ver el esquema de relaciones directas">↓ Esquema 2D</button><button id="fullscreen" type="button" aria-pressed="false">⛶ Pantalla completa</button></div>
 <div id="legend" class="legend" aria-label="Tipos de vínculos conceptuales"><span class="concept-legend">Relación conceptual</span><span class="objection-legend">Cuestiona o matiza</span><span class="prerequisite-legend">Exige contraste</span></div>
 </section><p id="graph-count" class="minor" aria-live="polite"></p>
-<section class="panel local-panel" id="local-relations" aria-label="Esquema 2D de relaciones directas" hidden><div class="local-head"><div><span class="local-kicker">Esquema 2D · un salto desde la selección</span><h2 id="local-heading"></h2><p id="local-summary"></p></div><div class="local-controls"><details id="local-types" class="local-types"><summary id="local-types-summary" aria-label="Filtrar vecinos por tipo de idea">Tipos de idea: todos</summary><div class="local-types-menu"><div class="local-types-actions"><button type="button" id="local-types-all">Todos</button><button type="button" id="local-types-none">Ninguno</button></div><div id="local-types-options" class="local-types-options" role="group" aria-label="Seleccionar uno o varios tipos de idea"></div></div></details><button type="button" class="local-mini" id="local-minimize" aria-expanded="true">− Contraer</button></div></div><div class="local-scroll" id="local-scroll" role="region" aria-label="Mapa de ideas relacionadas directamente" tabindex="0"><svg xmlns="http://www.w3.org/2000/svg" id="local-svg" class="local-svg" width="960" height="640" role="group"></svg></div><div class="local-footer"><span id="local-page"></span><div class="local-pager" hidden><button type="button" id="local-prev" aria-label="Página anterior de relaciones">← Anterior</button><button type="button" id="local-next" aria-label="Página siguiente de relaciones">Siguiente →</button></div></div><div class="local-legend" aria-label="Tipos de vínculos conceptuales"><span class="concept"><b></b>Relación conceptual</span><span class="concept-objection"><b></b>Cuestiona o matiza</span><span class="concept-prerequisite"><b></b>Exige contraste</span><span class="concept-mixed"><b></b>Vínculos de varios tipos</span></div></section></div>
+<section class="panel local-panel" id="local-relations" aria-label="Esquema 2D de relaciones directas" hidden><div class="local-head"><div><span class="local-kicker">Esquema 2D · un salto desde la selección</span><h2 id="local-heading"></h2><p id="local-summary"></p></div><div class="local-controls"><details id="local-types" class="local-types"><summary id="local-types-summary" aria-label="Filtrar vecinos por tipo de idea">Tipos de idea: todos</summary><div class="local-types-menu"><div class="local-types-actions"><button type="button" id="local-types-all">Todos</button><button type="button" id="local-types-none">Ninguno</button></div><div id="local-types-options" class="local-types-options" role="group" aria-label="Seleccionar uno o varios tipos de idea"></div></div></details><button type="button" class="local-mini" id="local-minimize" aria-expanded="true">− Contraer</button></div></div><div class="local-scroll" id="local-scroll" role="region" aria-label="Mapa de ideas relacionadas directamente" tabindex="0"><svg xmlns="http://www.w3.org/2000/svg" id="local-svg" class="local-svg" width="960" height="640" role="group"></svg></div><div class="local-footer"><span id="local-count"></span></div><div class="local-legend" aria-label="Tipos de vínculos conceptuales"><span class="concept"><b></b>Relación conceptual</span><span class="concept-objection"><b></b>Cuestiona o matiza</span><span class="concept-prerequisite"><b></b>Exige contraste</span><span class="concept-mixed"><b></b>Vínculos de varios tipos</span></div></section></div>
 <aside class="panel inspector" id="inspector" aria-label="Información de la idea seleccionada"><button type="button" id="inspector-drawer-close" class="inspector-drawer-close" aria-label="Deseleccionar idea o relación" title="Cerrar ficha" hidden>×</button><span class="sectionlabel">Cuaderno de investigación</span><div class="overview"><div class="metric"><b id="stat-ideas">0</b><span>Ideas</span></div><div class="metric"><b id="stat-links">0</b><span>Enlaces totales</span></div><div class="metric"><b id="stat-evidence">0</b><span>Con referencias</span></div></div><div id="details" aria-live="polite"></div></aside></div>
 <p class="privacy"><strong>Privacidad:</strong> La Telaraña es una consulta pública de solo lectura. Las ideas, sus relaciones y el progreso de análisis conceptual se cargan desde archivos de IDEA LAB, independientemente de los datos de entidades. Las referencias a fuentes documentan argumentos y testimonios, no hechos corroborados. La nota de lectura inicial sigue pendiente de identificación bibliográfica.</p>
 </main>
 <script src="../graph-3d.js?v=solo-titulos1"></script>
-<script src="../local-relations-2d.js?v=pasajes-y-busqueda1"></script>
+<script src="../local-relations-2d.js?v=relaciones-continuas"></script>
 <script src="../source-catalog-public.js?v=lectura-f104"></script>
 <script src="../source-infographics.js?v=lectura-f104"></script>
 <script src="../source-analysis-links.js?v=lectura-f104"></script>
@@ -847,9 +845,9 @@ function initLocal(){
  if(!window.IdeaLabLocalRelations)return;
  localDiagram=window.IdeaLabLocalRelations.create({
   panel:localPanel,svg:$("local-svg"),heading:$("local-heading"),summary:$("local-summary"),
-  pageLabel:$("local-page"),prev:$("local-prev"),next:$("local-next"),minimize:$("local-minimize"),
+  count:$("local-count"),minimize:$("local-minimize"),
   typeSummary:$("local-types-summary"),typeOptions:$("local-types-options"),typeAll:$("local-types-all"),typeNone:$("local-types-none"),
-  allNeighbors:true,nodeSingular:"idea",nodePlural:"ideas",conceptualRelations:true,
+  nodeSingular:"idea",nodePlural:"ideas",conceptualRelations:true,
   getNodeType:n=>category[n.kind]||n.kind,
   getRelationTier:e=>e.conceptKind==="cuestiona"||e.conceptKind==="matiza"?"concept-objection":e.conceptKind==="requiere_prueba"||e.conceptKind==="permite_contrastar"?"concept-prerequisite":"concept",
   mixedTier:"concept-mixed",

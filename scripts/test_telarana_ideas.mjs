@@ -349,7 +349,7 @@ console.log("OK: seis geometrías 3D del grafo de ideas, filtro, cámara y semá
  assert(ideas.indexOf('class="graph-stack"')<ideas.indexOf('id="local-relations"')&&ideas.indexOf('id="local-relations"')<ideas.indexOf('id="inspector"'),"El esquema queda debajo del mapa y antes del inspector");
  for(const id of ["local-svg","local-heading","local-summary","local-types-options","local-minimize","local-jump"])assert(ideas.includes('id="'+id+'"'),"Falta "+id);
  assert(scripts[0][1].includes("drawInspector();drawLocal();"),"La selección debe actualizar ambas vistas");
- assert(scripts[0][1].includes("allNeighbors:true")&&scripts[0][1].includes("conceptualRelations:true"),"Todos los vecinos y semántica conceptual");
+ assert(scripts[0][1].includes("conceptualRelations:true")&&!/id="local-(prev|next|page)"|local-pager/.test(ideas),"Todos los vecinos y semántica conceptual");
  assert(ideas.includes(".graph-stack>#local-relations .local-scroll{height:auto;max-height:none;overflow-y:hidden}"),"No recortar la altura en la vista normal");
  class FakeLocal{
   constructor(tag="div"){this.tagName=tag;this.children=[];this.attrs={};this.handlers={};this.hidden=false;this.textContent="";this.checked=false;this.disabled=false;const c=new Set();this.classList={add:x=>c.add(x),remove:x=>c.delete(x),contains:x=>c.has(x),toggle:x=>{if(c.has(x)){c.delete(x);return false}c.add(x);return true}}}
@@ -365,7 +365,7 @@ console.log("OK: seis geometrías 3D del grafo de ideas, filtro, cámara y semá
  const root=n.slice().sort((a,b)=>e.filter(x=>x.a===b.id||x.b===b.id).length-e.filter(x=>x.a===a.id||x.b===a.id).length)[0];
  const direct=e.filter(x=>x.a===root.id||x.b===root.id),neighborIDs=new Set(direct.map(x=>x.a===root.id?x.b:x.a));
  const original=JSON.stringify({n,e});let selectedNode=null,selectedEdge=null;
- const p={panel:new FakeLocal(),svg:new FakeLocal(),heading:new FakeLocal(),summary:new FakeLocal(),pageLabel:new FakeLocal(),prev:new FakeLocal(),next:new FakeLocal(),minimize:new FakeLocal(),typeSummary:new FakeLocal(),typeOptions:new FakeLocal(),typeAll:new FakeLocal(),typeNone:new FakeLocal(),nodeSingular:"idea",nodePlural:"ideas",allNeighbors:true,conceptualRelations:true,getNodeType:x=>x.kind,getRelationTier:x=>x.conceptKind==="cuestiona"?"concept-objection":"concept",mixedTier:"concept-mixed",formatRelationLabel:(x,c)=>(x.a===c?"→ ":"← ")+x.type,onSelectNode:id=>{selectedNode=id},onSelectCenter:id=>{selectedNode=id},onSelectEdge:id=>{selectedEdge=id}};
+ const p={panel:new FakeLocal(),svg:new FakeLocal(),heading:new FakeLocal(),summary:new FakeLocal(),count:new FakeLocal(),minimize:new FakeLocal(),typeSummary:new FakeLocal(),typeOptions:new FakeLocal(),typeAll:new FakeLocal(),typeNone:new FakeLocal(),nodeSingular:"idea",nodePlural:"ideas",conceptualRelations:true,getNodeType:x=>x.kind,getRelationTier:x=>x.conceptKind==="cuestiona"?"concept-objection":"concept",mixedTier:"concept-mixed",formatRelationLabel:(x,c)=>(x.a===c?"→ ":"← ")+x.type,onSelectNode:id=>{selectedNode=id},onSelectCenter:id=>{selectedNode=id},onSelectEdge:id=>{selectedEdge=id}};
  const local=win.IdeaLabLocalRelations.create(p);
  const cards=()=>p.svg.children.filter(x=>x.attrs.class?.startsWith("local-node"));
  const pills=()=>p.svg.children.filter(x=>x.attrs.class?.startsWith("local-edge-pill"));
@@ -373,7 +373,7 @@ console.log("OK: seis geometrías 3D del grafo de ideas, filtro, cámara y semá
  assert.equal(p.panel.hidden,false);assert.equal(p.heading.textContent,root.name);
  assert.equal(cards().length,neighborIDs.size+1,"Centro y todos los vecinos, incluso más de doce");
  assert.equal(pills().length,direct.length,"Cada relación directa tiene su propia etiqueta");
- assert(p.next.disabled&&p.prev.disabled,"No paginar el esquema de ideas");
+ assert.equal(p.count.textContent,"Ideas vecinas: "+neighborIDs.size);
  assert.equal(Number(p.svg.attrs.height),Number(p.svg.attrs.viewBox.split(" ").at(-1)),"Altura ajustada al dibujo");
  assert(cards().every(card=>{const r=card.children.find(c=>c.tagName==="rect"),y=Number(r.attrs.y)+Number(r.attrs.height);return y<=Number(p.svg.attrs.height)&&card.children.filter(c=>c.tagName==="text").every(c=>Number(c.attrs.y)<y)}),"Tarjetas y texto completos dentro del SVG");
  const sample=cards().find(c=>c.attrs.class==="local-node");sample.click();assert(neighborIDs.has(selectedNode),"El vecino abre su ficha");
