@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "scope": "Acontecimientos fechados verificados durante la revisión de fuentes de La Telaraña. El episodio puede referirse al hecho, pero no constituye la fuente probatoria principal.",
   "reviewProtocol": {
     "required": [
@@ -25856,6 +25856,164 @@
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "Se identifican el barco, la ciudad y la persona que recibe a los retornados. La fecha se verifica en la ficha de la fotografía."
         }
+      }
+    },
+    {
+      "id": "study-libro-espana-solucion-estatuto-2010",
+      "y": 2010.4876712328767,
+      "t": "Sentencia 31/2010 sobre el Estatuto de Cataluña",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F91 · capítulo 4",
+      "d": "El Pleno del Tribunal Constitucional resuelve el recurso presentado contra diversos preceptos de la reforma de 2006. El fallo distingue las declaraciones de nulidad de los preceptos que admite con una interpretación determinada.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2010-06-28",
+        "datePrecision": "dia",
+        "bookSourceId": "libro-espana-solucion",
+        "sourceTitle": "España tiene solución · capítulo 4",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=espana-solucion",
+        "confirmedBy": {
+          "label": "Tribunal Constitucional · STC 31/2010",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2010-11409"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c04-stc-31-2010",
+          "libro-espana-solucion-c04-tribunal-constitucional",
+          "libro-espana-solucion-c04-estatuto-de-autonomia-de-cataluna-de-2006"
+        ],
+        "methodologicalLimits": "La sentencia acredita el alcance del fallo. Las consecuencias electorales y políticas se estudian por separado."
+      }
+    },
+    {
+      "id": "study-libro-espana-solucion-sortu-2012",
+      "y": 2012.467213114754,
+      "t": "El Tribunal Constitucional otorga el amparo en el caso Sortu",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F91 · capítulo 4",
+      "d": "La STC 138/2012 reconoce la vulneración del derecho de asociación en su vertiente de creación de partidos y anula el auto que había impedido la inscripción de Sortu.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2012-06-20",
+        "datePrecision": "dia",
+        "bookSourceId": "libro-espana-solucion",
+        "sourceTitle": "España tiene solución · capítulo 4",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=espana-solucion",
+        "confirmedBy": {
+          "label": "Tribunal Constitucional · STC 138/2012",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2012-9214"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c04-stc-138-2012",
+          "libro-espana-solucion-c04-sortu",
+          "libro-espana-solucion-c04-tribunal-constitucional"
+        ],
+        "methodologicalLimits": "Se refiere a una formación y a un procedimiento concretos. No permite trasladar el fallo a otros partidos."
+      }
+    },
+    {
+      "id": "study-libro-espana-solucion-ley-referendum-2017",
+      "y": 2017.7917808219179,
+      "t": "El Tribunal Constitucional anula la Ley catalana 19/2017",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F91 · capítulo 4",
+      "d": "La sentencia 114/2017 declara inconstitucional y nula la Ley del Parlamento de Cataluña 19/2017, de 6 de septiembre, relativa al referéndum de autodeterminación.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2017-10-17",
+        "datePrecision": "dia",
+        "bookSourceId": "libro-espana-solucion",
+        "sourceTitle": "España tiene solución · capítulo 4",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=espana-solucion",
+        "confirmedBy": {
+          "label": "Tribunal Constitucional · STC 114/2017",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2017-12206"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c04-stc-114-2017",
+          "libro-espana-solucion-c04-ley-catalana-19-2017",
+          "libro-espana-solucion-c04-tribunal-constitucional"
+        ],
+        "methodologicalLimits": "El recurso trata de una norma autonómica. La resolución no establece responsabilidad penal individual."
+      }
+    },
+    {
+      "id": "study-libro-espana-solucion-deficit-2010",
+      "y": 2010.3808219178081,
+      "t": "Real Decreto-ley 8/2010 de reducción del déficit público",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F91 · capítulo 5",
+      "d": "El Real Decreto-ley 8/2010 dispone medidas de ajuste en España, entre ellas una reducción de retribuciones públicas y cambios en las ayudas por nacimiento o adopción con efectos desde 2011.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2010-05-20",
+        "datePrecision": "dia",
+        "bookSourceId": "libro-espana-solucion",
+        "sourceTitle": "España tiene solución · capítulo 5",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=espana-solucion",
+        "confirmedBy": {
+          "label": "BOE · Real Decreto-ley 8/2010",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-8228"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c04-jose-luis-rodriguez-zapatero",
+          "libro-espana-solucion-c05-ley-35-2007"
+        ],
+        "methodologicalLimits": "El documento identifica las medidas aprobadas. No acredita el contenido ni la influencia de llamadas diplomáticas."
+      }
+    },
+    {
+      "id": "study-libro-espana-solucion-orden-14158-2025",
+      "y": 2025.0520547945205,
+      "t": "Orden ejecutiva 14158 sobre la reorganización del servicio digital de Estados Unidos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F91 · capítulo 5",
+      "d": "La orden cambia la denominación del United States Digital Service y establece en su seno una organización temporal para llevar a cabo la agenda de eficiencia de la Presidencia.",
+      "g": [
+        "América"
+      ],
+      "p": [
+        "USA"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2025-01-20",
+        "datePrecision": "dia",
+        "bookSourceId": "libro-espana-solucion",
+        "sourceTitle": "España tiene solución · capítulo 5",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=espana-solucion",
+        "confirmedBy": {
+          "label": "Federal Register · Executive Order 14158, art. 3",
+          "url": "https://www.federalregister.gov/d/2025-02005"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c05-department-of-government-efficiency-doge",
+          "libro-espana-solucion-c05-donald-trump"
+        ],
+        "methodologicalLimits": "El plazo afecta a la organización temporal. La orden no verifica los importes de ahorro que menciona el ensayo."
       }
     }
   ]

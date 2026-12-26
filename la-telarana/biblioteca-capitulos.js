@@ -240,7 +240,9 @@
   "espana-solucion": {sha256: "2aba7b05685eed2c27cc9202c9569f6f6248ea1c824084612489cda524475eb9", sections: [
    ["1. Introducción y 1984", 26, 22348],
    ["2. La importancia de las ideas", 22384, 106325],
-   ["3. España, ¿el mejor país del mundo?", 106367, 153219]
+   ["3. España, ¿el mejor país del mundo?", 106367, 153219],
+   ["4. España desde la Transición",0,84220,"capitulo-4","abf582dcf61d7f641417ea8db4431f1aa13d7d3b81f7d9a4689469d22d02a8ed"],
+   ["5. La necesidad de reconstruir nuestra nación",0,132420,"capitulo-5","f272f4470ada0bac290617e255ae222b7dea93d35ae34d5342478e5dd8beca7a"]
   ]}
  };
 
@@ -301,7 +303,15 @@
   list.className = "book-chapter-list";
   for (const chapter of progress.sections) {
    const row = document.createElement("li");
-   const name = document.createElement("span");
+   const video = sourceUrl?.endsWith("?libro=espana-solucion") &&
+    ["q5bQrqF08Ro","HCQadmsJltc","V2dHYG3YhDA","rhNsuZzm_Fg","jExmFz65flQ"][progress.sections.indexOf(chapter)];
+   const name = document.createElement(video ? "a" : "span");
+   if (video) {
+    name.href = sourceUrl + "&video=" + video;
+    name.target = "_blank";
+    name.rel = "noopener noreferrer";
+    name.title = "Abrir el vídeo en la Biblioteca de Montecristo";
+   }
    name.textContent = chapter.title;
    if (chapter.appendix) name.textContent += " · OCR";
    const value = document.createElement("strong");
