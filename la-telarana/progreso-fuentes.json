@@ -5,8 +5,8 @@
   "total": 100,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 87,
-    "notStarted": 10,
+    "inReview": 88,
+    "notStarted": 9,
     "pending": 97,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -13402,15 +13402,129 @@
         "fullEditorialQA": false,
         "strictComplete": false
       }
+    },
+    {
+      "order": 99,
+      "videoId": "g-6OuKIq36Q",
+      "title": "Mario Conde: La verdad oculta sobre el sistema de poder en la sociedad #LFDE",
+      "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26",
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Uri Sabat",
+        "Mario Conde"
+      ],
+      "qualityNotes": "866/866 segmentos leídos en 4 lotes. Verificación documental selectiva. Audio y revisión editorial integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "bd7203dcf662c4f3d234703f8ba3a323cd67fb64d41844bdfcc1b60a45c578c7",
+        "unit": "caption_segments",
+        "totalUnits": 866,
+        "readbackVerified": true,
+        "lastRead": "2026-12-26",
+        "batches": [
+          {
+            "start": 0,
+            "end": 180,
+            "sha256": "3cd6be6794b093ed6e33af7b521d010ba4ccb7efcce1e2ea4ac51167a3820499",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Presentación, operación intestinal y balance personal. Se separan la publicidad, los recuerdos del discurso y de una comida de banqueros, las competencias del BCE y la propiedad de plataformas.",
+            "startSec": 0,
+            "endSec": 1322
+          },
+          {
+            "start": 180,
+            "end": 425,
+            "sha256": "5bfbc31853de4c6309d8e2c675bc7bbe191dbea41ed842611c801256c2c12ee6",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Sociedad civil, disciplina de voto, intervención, monarquía, prensa y cárcel. Se separan las versiones personales de la sustitución del consejo y las penas judiciales. Tiempo, carácter y venta empresarial.",
+            "startSec": 1322,
+            "endSec": 3120
+          },
+          {
+            "start": 425,
+            "end": 645,
+            "sha256": "a5a46b1f14d95a1e707764c4f6cf37a17521cfb6f01e428cebae41cbefce9fc9",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Presidencia frente a celda, afán de acumulación, fe, conciencia, IA y duración de las civilizaciones. Las pruebas simuladas no acreditan una experiencia subjetiva.",
+            "startSec": 3120,
+            "endSec": 4705
+          },
+          {
+            "start": 645,
+            "end": 866,
+            "sha256": "3e37896c2fce505b3681d3a75c35e724e1f45707c3d1037f3d6f225357185597",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Unidad de cuenta, dólar, crédito, activos digitales, confianza y proyecto del Eurosistema. Oposiciones, ejemplo de aplicación y cata hasta la despedida. Se distinguen pronósticos y anuncios efectivos.",
+            "startSec": 4705,
+            "endSec": 6362
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "74512333c59cb90bf41e887b3b9e289664e5a81b33391669b09cba1934402623",
+          "checkedAt": "2026-12-26",
+          "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+          "result": "866 segmentos verificados, desde 0:00 hasta 1:46:02. Pendientes el análisis y el cotejo del audio."
+        }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-99-revision.js",
+      "sourceNodesDocumented": 98,
+      "sourceRelationsDocumented": 67,
+      "documentaryChecks": 12,
+      "sourceTimelineVerifiedEventsCommitted": 8,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "bd7203dcf662c4f3d234703f8ba3a323cd67fb64d41844bdfcc1b60a45c578c7",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 866,
+        "reviewedRanges": [
+          [
+            0,
+            180
+          ],
+          [
+            180,
+            425
+          ],
+          [
+            425,
+            645
+          ],
+          [
+            645,
+            866
+          ]
+        ],
+        "reviewedSegments": 866,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-26",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 866,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 906,
+    "committedVerifiedEvents": 914,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 585,
+    "fromSourceInReview": 593,
     "fromBibliography": 188,
     "publishedInPages": false,
     "eventsBySource": {
@@ -14237,6 +14351,16 @@
         "study-f98-vieira",
         "study-v2-pegasus-revelacion-2022"
       ],
+      "99": [
+        "study-f99-honor",
+        "study-f99-euro",
+        "study-f99-instagram",
+        "study-f99-twitter",
+        "study-f99-banesto",
+        "study-f99-recurso",
+        "study-f99-dolar",
+        "study-f99-eurodigital"
+      ],
       "105": [
         "study-f105-galileo-1633",
         "study-f105-pascal-1654",
@@ -14540,17 +14664,6 @@
   },
   "originalCatalogTotal": 33,
   "pendingSources": [
-    {
-      "order": 99,
-      "videoId": "g-6OuKIq36Q",
-      "title": "Mario Conde: La verdad oculta sobre el sistema de poder en la sociedad #LFDE",
-      "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": true,
-      "transcriptDocHasFullText": true,
-      "lastUpdated": "2026-12-26"
-    },
     {
       "order": 100,
       "videoId": "GvoE0215Lr4",
@@ -36531,16 +36644,16 @@
         "videoId": "g-6OuKIq36Q",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
         "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
           "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
           "lastUpdated": "2026-12-26",
           "driveReadbackVerified": true,
@@ -36554,32 +36667,49 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "pendiente_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 98,
+            "relations": 67,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "statements": 45,
+            "independentChecks": 12,
+            "verifiedTimelineEvents": 8,
             "captionSegments": 866
           },
-          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "nextAction": "Cotejar el audio, las identificaciones inciertas y las afirmaciones que requieren contraste adicional.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
             "sha256": "bd7203dcf662c4f3d234703f8ba3a323cd67fb64d41844bdfcc1b60a45c578c7",
             "hashBasis": "texto_UTF8_devuelto_por_Drive",
             "totalSegments": 866,
-            "reviewedRanges": [],
-            "reviewedSegments": 0,
-            "textCoverage": 0,
-            "lastReviewed": null,
+            "reviewedRanges": [
+              [
+                0,
+                180
+              ],
+              [
+                180,
+                425
+              ],
+              [
+                425,
+                645
+              ],
+              [
+                645,
+                866
+              ]
+            ],
+            "reviewedSegments": 866,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-26",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 0,
+            "nextSegment": 866,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false
@@ -36594,7 +36724,48 @@
           "totalUnits": 866,
           "readbackVerified": true,
           "lastRead": "2026-12-26",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 180,
+              "sha256": "3cd6be6794b093ed6e33af7b521d010ba4ccb7efcce1e2ea4ac51167a3820499",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Presentación, operación intestinal y balance personal. Se separan la publicidad, los recuerdos del discurso y de una comida de banqueros, las competencias del BCE y la propiedad de plataformas.",
+              "startSec": 0,
+              "endSec": 1322
+            },
+            {
+              "start": 180,
+              "end": 425,
+              "sha256": "5bfbc31853de4c6309d8e2c675bc7bbe191dbea41ed842611c801256c2c12ee6",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Sociedad civil, disciplina de voto, intervención, monarquía, prensa y cárcel. Se separan las versiones personales de la sustitución del consejo y las penas judiciales. Tiempo, carácter y venta empresarial.",
+              "startSec": 1322,
+              "endSec": 3120
+            },
+            {
+              "start": 425,
+              "end": 645,
+              "sha256": "a5a46b1f14d95a1e707764c4f6cf37a17521cfb6f01e428cebae41cbefce9fc9",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Presidencia frente a celda, afán de acumulación, fe, conciencia, IA y duración de las civilizaciones. Las pruebas simuladas no acreditan una experiencia subjetiva.",
+              "startSec": 3120,
+              "endSec": 4705
+            },
+            {
+              "start": 645,
+              "end": 866,
+              "sha256": "3e37896c2fce505b3681d3a75c35e724e1f45707c3d1037f3d6f225357185597",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Unidad de cuenta, dólar, crédito, activos digitales, confianza y proyecto del Eurosistema. Oposiciones, ejemplo de aplicación y cata hasta la despedida. Se distinguen pronósticos y anuncios efectivos.",
+              "startSec": 4705,
+              "endSec": 6362
+            }
+          ],
           "ingestionCheck": {
             "sha256": "74512333c59cb90bf41e887b3b9e289664e5a81b33391669b09cba1934402623",
             "checkedAt": "2026-12-26",
