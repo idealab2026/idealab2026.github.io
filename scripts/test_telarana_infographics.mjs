@@ -19,8 +19,11 @@ const posters = JSON.parse(read("scripts/telarana_source_infographic_editorial.j
 const base = process.argv[2];
 protectManuals(base);
 const previous = new Map();
+const revisedImages = new Set();
 if (base && !/^0+$/.test(base)) {
     assert(/^(?:[0-9a-f]{40}|origin\/main)$/.test(base), "Referencia editorial no válida");
+    const files = execFileSync("git", ["diff","--name-only",base,"--","la-telarana/infografias/"], {cwd:root,encoding:"utf8"});
+    for (const file of files.split("\n")) if (file) revisedImages.add("/"+file);
     const raw = execFileSync("git", ["show", base + ":scripts/telarana_source_infographic_editorial.json"], {cwd: root});
     for (const poster of JSON.parse(raw)) previous.set(poster.code, poster);
 }
@@ -61,6 +64,13 @@ function validatePng(data, code, poster, original) {
     assert(data[24] === 8 && channels && data[28] === 0, `${label}: exporta PNG RGB o RGBA de 8 bits sin entrelazado`);
     if (code !== referenceCode) {
         const orientation = poster.orientation ?? "vertical";
+        // También se controla el cambio de composición que no modifica el guion.
+        // Mantener las dimensiones de las antiguas hasta su próxima edición.
+        if (code === "105" || revisedImages.has(registry[code]) || (previous.size && !previous.has(code))) {
+            const short = Math.min(width, height), long = Math.max(width, height);
+            assert(Math.abs(long - short * 297 / 210) <= 1,
+                `${label}: se necesita proporción A4 (210 × 297) en cualquier orientación. Se recibió ${width} × ${height}`);
+        }
         assert(["vertical", "horizontal"].includes(orientation), `${label}: orientación desconocida`);
         assert(Math.min(width, height) >= 1440 && Math.max(width, height) >= 2016 &&
             (orientation === "horizontal" ? width > height : height > width),
@@ -202,8 +212,7 @@ for (const poster of posters) {
     assert([accent, tint].every(color => /^[0-9a-f]{6}$/i.test(color)), `F${code}: color editorial inválido`);
     const changed = previous.size && JSON.stringify(previous.get(code)) !== JSON.stringify(poster);
     if (changed && previous.get(code)?.file === file) {
-        const paths = execFileSync("git", ["diff", "--name-only", base, "--", registry[code].slice(1)], {cwd: root});
-        assert(paths.length, `F${code}: falta regenerar la imagen tras cambiar el guion`);
+        assert(revisedImages.has(registry[code]), `F${code}: falta regenerar la imagen tras cambiar el guion`);
     }
     if (poster.outline || !archived[code] || changed) {
         verifySummary(verifyOutline(poster, changed), code);

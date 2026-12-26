@@ -206,161 +206,218 @@ func chronology(_ keys: [Tile], _ accent: NSColor, _ tint: NSColor) {
     }
 }
 
-// Mismos capítulos y localizadores en una composición apaisada.
-// El número de columnas responde al contenido de cada fila.
-func widePoster(_ item: Poster, _ groups: [Chapter], _ art: NSImage) -> NSImage {
-    let accent = pigment(item.accent)
-    let tint = pigment(item.tint)
-    let width: CGFloat = 2560
-    let rowCount = groups.reduce(0) { $0 + ($1.blocks.count + 4) / 5 }
-    let h = max(1600, 544 + 96 * groups.count + 432 * rowCount)
-    precondition(h < Int(width), "Demasiados tramos para una sola lámina apaisada. Usar la versión vertical.")
-    let cellHeight = (CGFloat(h - 544 - 96 * groups.count) / CGFloat(rowCount)) - 16
-    return NSImage(size: NSSize(width: width, height: CGFloat(h)), flipped: true) { canvas in
-        panel(canvas, paper)
-        for right in [false, true] {
-            let frame = rect(right ? width-386 : 0, 0, 386, 426)
-            let src = rect(right ? art.size.width-386 : 0, 0, 386, 426)
-            art.draw(in: frame, from: src, operation: .sourceOver, fraction: 1, respectFlipped: true, hints: nil)
-            NSGradient(starting: paper.withAlphaComponent(0), ending: paper)!
-                .draw(in: rect(right ? frame.minX : frame.maxX-55, 0, 55, 426), angle: right ? 180 : 0)
-        }
-        watermark(width)
-        let first = groups.first!.blocks.first!.start
-        let last = groups.last!.blocks.last!.end
-        let tag = item.tags + "    ·    " + first + " – " + last
-        panel(rect(1000, 32, 560, 56), accent, radius: 28)
-        type(tag, rect(1004, 33, 552, 53), 25, white, face: "Arial Bold", align: .center, centerVertically: true)
-        type(item.title.replacingOccurrences(of: "\n", with: " "), rect(395, 100, 1770, 110), 78,
-             ink, face: "Georgia Bold", align: .center, spacing: 0, centerVertically: true)
-        type(item.credit.replacingOccurrences(of: "\n", with: "  ·  "), rect(405, 208, 1750, 52), 35,
-             accent, face: "Georgia Italic", align: .center, centerVertically: true)
-        panel(rect(1100, 277, 360, 2), accent.withAlphaComponent(0.45))
-        type(item.thesis, rect(457, 291, 1646, 112), 33, ink, align: .center, spacing: 2, centerVertically: true)
-        panel(rect(0, 422, width, 4), accent)
-        var y: CGFloat = 442
-        var position = 1
-        for group in groups {
-            panel(rect(54, y+13, 60, 60), accent, radius: 30)
-            symbol(group.icon, rect(68, y+27, 32, 32), white)
-            type(group.heading, rect(134, y+9, 1880, 65), 46, ink, face: "Georgia Bold", centerVertically: true)
-            let span = group.blocks.first!.start + " – " + group.blocks.last!.end
-            type(span, rect(2115, y+16, 390, 52), 32, accent, face: "Arial Bold",
-                 align: .right, centerVertically: true)
-            y += 96
-            var start = 0
-            while start < group.blocks.count {
-                let left = group.blocks.count - start
-                let cols = (left + (left+4)/5 - 1) / ((left+4)/5)
-                let w = (width - 108 - CGFloat(cols - 1) * 20) / CGFloat(cols)
-                for j in 0..<cols {
-                    let x = 54 + CGFloat(j) * (w + 20)
-                    let block = group.blocks[start+j]
-                    panel(rect(x, y, w, cellHeight), j % 2 == 0 ? white : cream, radius: 23, stroke: lightRule)
-                    panel(rect(x+24, y+22, 56, 56), accent, radius: 28)
-                    type(String(format: "%02d", position), rect(x+24, y+22, 56, 56), 25, white,
-                         face: "Arial Bold", align: .center, centerVertically: true)
-                    symbol(block.icon, rect(x+97, y+28, 44, 44), accent)
-                    panel(rect(x+w-275, y+25, 250, 50), tint, radius: 12)
-                    type(block.start + " – " + block.end, rect(x+w-273, y+25, 246, 50), 27, accent,
-                         face: "Arial Bold", align: .center, spacing: 0, centerVertically: true)
-                    type(block.title, rect(x+25, y+99, w-50, 55), 34, ink, face: "Georgia Bold", spacing: 0)
-                    panel(rect(x+25, y+162, w-50, 2), accent.withAlphaComponent(0.30))
-                    type(block.body, rect(x+25, y+185, w-50, cellHeight-203), 28, ink, spacing: 3)
-                    position += 1
-                }
-                start += cols
-                y += cellHeight + 16
-            }
-        }
-        panel(rect(54, y+16, width-108, 2), accent.withAlphaComponent(0.42))
-        type(locatorCredit(item), rect(54, y+28, 1740, 46), 25, accent, face: "Arial", centerVertically: true)
-        type("IDEA LAB  ·  LA TELARAÑA", rect(1820, y+28, 686, 46), 26, accent,
-             face: "Arial Bold", align: .right, centerVertically: true)
-        return true
-    }
-}
-
+// A4 = 210 : 297. Se mide el texto antes de elegir la resolución y la
+// distribución de los capítulos. Nunca se escala el PNG terminado.
 func locatorCredit(_ item: Poster) -> String {
     item.locatorLabel ?? "Tiempos de la transcripción hasta la última marca registrada"
 }
 
-// Todos los intervalos, incluido el último, llevan el mismo tratamiento.
-// Los límites son marcas de subtítulos. La última no mide la duración del vídeo.
-func timedPoster(_ item: Poster, _ groups: [Chapter], _ art: NSImage) -> NSImage {
-    let accent = pigment(item.accent)
-    let tint = pigment(item.tint)
-    let all = groups.flatMap(\.blocks)
-    precondition(!all.isEmpty && groups.allSatisfy { !$0.blocks.isEmpty })
-    precondition(zip(all, all.dropFirst()).allSatisfy { $0.end == $1.start })
-    if item.orientation == "horizontal" { return widePoster(item, groups, art) }
-    let last = all.last!.end
-    let rows = groups.reduce(0) { $0 + ($1.blocks.count + 1) / 2 }
-    let strideY = max(228, ceil((2016 - 764 - CGFloat(groups.count) * 86) / CGFloat(rows)))
-    // Medir ambas tarjetas de cada fila antes de dibujar. El argumento y el
-    // ejemplo pueden necesitar más espacio que una enumeración de datos.
-    let rowHeights: [[CGFloat]] = groups.map { group in
-        stride(from: 0, to: group.blocks.count, by: 2).map { first in
-            let single = first + 1 == group.blocks.count
-            let width: CGFloat = single ? 1294 : 616
-            let paragraph = NSMutableParagraphStyle()
-            paragraph.lineSpacing = 2
-            let font = NSFont(name: "Georgia", size: single ? 30 : 26)!
-            let needed = group.blocks[first..<min(first + 2, group.blocks.count)].map { block in
-                let str = NSAttributedString(string: block.body, attributes: [
-                    .font: font, .paragraphStyle: paragraph
-                ])
-                return ceil(str.boundingRect(with: NSSize(width: width, height: 10000),
-                    options: [.usesLineFragmentOrigin, .usesFontLeading]).height)
-            }.max() ?? 0
-            return max(strideY, needed + 103)
-        }
-    }
-    let height = 764 + CGFloat(groups.count) * 86 + rowHeights.flatMap { $0 }.reduce(0, +)
-    return NSImage(size: NSSize(width: page.width, height: height), flipped: true) { canvas in
-        panel(canvas, paper)
-        header(item, art, accent)
-        panel(rect(50, 454, 1340, 164), tint, radius: 22)
-        panel(rect(50, 454, 250, 164), accent, radius: 22)
-        panel(rect(265, 454, 35, 164), accent)
-        type("En resumen", rect(59, 483, 232, 46), 31, white, face: "Georgia Bold", align: .center)
-        type(all[0].start + " – " + last, rect(55, 537, 240, 40), 24, white, face: "Arial Bold",
-             align: .center, spacing: 0, centerVertically: true)
-        type(item.thesis, rect(332, 465, 1026, 142), 33, centerVertically: true)
+func labelWidth(_ text: String, _ face: String, _ size: CGFloat) -> CGFloat {
+    ceil((text as NSString).size(withAttributes: [.font: NSFont(name: face, size: size)!]).width)
+}
 
-        var y: CGFloat = 640
-        for (groupIndex, group) in groups.enumerated() {
-            heading(group.heading, y + 6, group.icon, accent)
-            y += 86
-            for (i, block) in group.blocks.enumerated() {
-                let single = i % 2 == 0 && i == group.blocks.count - 1
-                let x: CGFloat = i % 2 == 0 ? 50 : 728
-                let w: CGFloat = single ? 1340 : 662
-                let rowHeight = rowHeights[groupIndex][i / 2]
-                let h = rowHeight - 14
-                let fill = single ? tint : ((i / 2 + i) % 2 == 0 ? white : cream)
-                panel(rect(x, y, w, h), fill, radius: 18, stroke: lightRule)
-                symbol(block.icon, rect(x + 21, y + 21, 33, 33), accent)
-                let stamp = block.start + " – " + block.end
-                let stampWidth = ceil((stamp as NSString).size(withAttributes:
-                    [.font: NSFont(name: "Arial Bold", size: 23)!]).width) + 32
-                let titleWidth = w - 105 - stampWidth
-                type(block.title, rect(x + 68, y + 15, titleWidth, 44), 30, ink,
-                     face: "Georgia Bold", spacing: 0, centerVertically: true)
-                panel(rect(x + w - stampWidth - 20, y + 17, stampWidth, 40), single ? accent : tint, radius: 10)
-                type(stamp, rect(x + w - stampWidth - 20, y + 17, stampWidth, 40), 23,
-                     single ? white : accent, face: "Arial Bold", align: .center, spacing: 0, centerVertically: true)
-                type(block.body, rect(x + 23, y + 68, w - 46, h - 81), single ? 30 : 26,
-                     ink, spacing: 2, centerVertically: single)
-                if i % 2 == 1 || single { y += rowHeight }
+func paragraphHeight(_ value: String, _ width: CGFloat, _ size: CGFloat,
+                     face: String = "Georgia", spacing: CGFloat = 2) -> CGFloat {
+    let style = NSMutableParagraphStyle()
+    style.lineSpacing = spacing
+    style.lineBreakMode = .byWordWrapping
+    let text = NSAttributedString(string: value, attributes: [
+        .font: NSFont(name: face, size: size)!, .paragraphStyle: style
+    ])
+    return ceil(text.boundingRect(with: NSSize(width: width, height: 10000),
+                                  options: [.usesLineFragmentOrigin, .usesFontLeading]).height)
+}
+
+// La cabecera reúne autoría, intervalo y tesis. Conservar ambos extremos
+// ilustrados con su escala original, sin ensanchar el libro ni el telescopio.
+func sheetHeader(_ item: Poster, _ art: NSImage, _ size: NSSize, _ accent: NSColor, _ tint: NSColor) {
+    NSGraphicsContext.saveGraphicsState()
+    defer { NSGraphicsContext.restoreGraphicsState() }
+    let scale = size.width / (size.width < 2100 ? 1440 : 2700)
+    let transform = NSAffineTransform()
+    transform.scale(by: scale)
+    transform.concat()
+    let groups = item.outline!
+    let span = groups.first!.blocks.first!.start + " – " + groups.last!.blocks.last!.end
+    if size.width < 2100 {
+        header(item, art, accent)
+        panel(rect(50, 450, 1340, 164), tint, radius: 22)
+        panel(rect(50, 450, 250, 164), accent, radius: 22)
+        panel(rect(265, 450, 35, 164), accent)
+        type("En resumen", rect(59, 481, 232, 46), 31, white, face: "Georgia Bold", align: .center)
+        type(span, rect(55, 535, 240, 40), 24, white, face: "Arial Bold", align: .center)
+        type(item.thesis, rect(332, 461, 1026, 142), 32, spacing: 2, centerVertically: true)
+        return
+    }
+    let width: CGFloat = 2700
+    for right in [false, true] {
+        let frame = rect(right ? width-386 : 0, 0, 386, 426)
+        let ratio = art.size.height / 426
+        let src = rect(right ? art.size.width-386*ratio : 0, 0, 386*ratio, art.size.height)
+        art.draw(in: frame, from: src, operation: .sourceOver, fraction: 1, respectFlipped: true, hints: nil)
+        NSGradient(starting: paper.withAlphaComponent(0), ending: paper)!
+            .draw(in: rect(right ? frame.minX : frame.maxX-55, 0, 55, 426), angle: right ? 180 : 0)
+    }
+    watermark(width)
+    let tag = item.tags + "    ·    " + span
+    let bar = min(1600, labelWidth(tag,"Arial Bold",26)+100)
+    panel(rect((width-bar)/2, 32, bar, 56), accent, radius: 28)
+    type(tag, rect((width-bar)/2, 32, bar, 56), 26, white, face: "Arial Bold",
+         align: .center, spacing: 0, centerVertically: true)
+    let title = item.title.replacingOccurrences(of: "\n", with: " ")
+    let points = min(86, floor(86 * 1810 / labelWidth(title,"Georgia Bold",86)))
+    type(title, rect(420, 98, 1860, 112), points, ink, face: "Georgia Bold",
+         align: .center, spacing: 0, centerVertically: true)
+    let credit = item.credit.replacingOccurrences(of: "\ncon ", with: " con ")
+        .replacingOccurrences(of: "\n", with: "  ·  ")
+    type(credit, rect(420, 209, 1860, 54), 36, accent, face: "Georgia Italic",
+         align: .center, spacing: 0, centerVertically: true)
+    panel(rect(1170, 277, 360, 3), pigment("CA974C"))
+    type(item.thesis, rect(472, 287, 1756, 125), 34, ink, align: .center, spacing: 2, centerVertically: true)
+    panel(rect(0, 422, width, 4), accent)
+}
+
+struct SheetRow {
+    let blocks: [Chapter.Block]
+    let width: CGFloat
+    let titleHeight: CGFloat
+    let height: CGFloat
+}
+
+struct SheetChapter {
+    let index: Int
+    let heading: String
+    let rows: [SheetRow]
+    var height: CGFloat { rows.reduce(86) { $0 + $1.height } }
+}
+
+struct Sheet {
+    let size: NSSize
+    let start: CGFloat
+    let columnWidth: CGFloat
+    let columns: [[SheetChapter]]
+    var bodyHeight: CGFloat { size.height - start - 82 }
+}
+
+func sheetLayout(_ groups: [Chapter], landscape: Bool) -> Sheet {
+    let count = groups.reduce(0) { $0 + $1.blocks.count }
+    let double = groups.count >= 2 && count >= (landscape ? 24 : 34)
+    let limit = landscape ? (double ? 3 : 5) : (double || count <= 16 ? 2 : 3)
+    for factor in 21...75 {
+        let width = CGFloat(factor * (landscape ? 99 : 70))
+        let height = CGFloat(factor * (landscape ? 70 : 99))
+        let colWidth = double ? (width-164)/2 : width-100
+        let columns = min(limit, Int((colWidth+16)/535))
+        if columns < (double ? 2 : 1) { continue }
+        let start = ceil(width * (width < 2100 ? 621/1440 : 426/2700)) + 16
+        let chapters = groups.enumerated().map { index, group -> SheetChapter in
+            var rows: [SheetRow] = []
+            let items = group.blocks
+            var i = 0
+            while i < items.count {
+                // Repartir los bloques para evitar una última tarjeta huérfana.
+                let left = items.count-i
+                let remainingRows = (left+columns-1)/columns
+                let n = (left+remainingRows-1)/remainingRows
+                let w = (colWidth+16)/CGFloat(n)-16
+                let blocks = Array(items[i..<(i+n)])
+                var titleHeight: CGFloat = 42
+                var bodyHeight: CGFloat = 0
+                for block in blocks {
+                    let span = block.start + " – " + block.end
+                    let titleWidth = w-101-labelWidth(span, "Arial Bold",23)-30
+                    let title = paragraphHeight(block.title, titleWidth, 30, face: "Georgia Bold", spacing: 0)
+                    titleHeight = max(titleHeight,title)
+                    bodyHeight = max(bodyHeight,paragraphHeight(block.body,w-44,27))
+                }
+                rows.append(SheetRow(blocks: blocks, width: w, titleHeight: titleHeight,
+                                     height: titleHeight+bodyHeight+59))
+                i += n
+            }
+            return SheetChapter(index: index, heading: group.heading, rows: rows)
+        }
+        let total = chapters.reduce(CGFloat(0)) { $0 + $1.height }
+        var panes = [chapters]
+        if double {
+            // Solo se cambia de columna entre capítulos completos.
+            var left: CGFloat = 0, best = total
+            for cut in 1..<chapters.count {
+                left += chapters[cut-1].height
+                let tallest = max(left, total-left)
+                if tallest < best {
+                    best = tallest
+                    panes = [Array(chapters[..<cut]),Array(chapters[cut...])]
+                }
             }
         }
-        let line = locatorCredit(item)
-        type(line, rect(50, y + 5, 1340, 33), 22, accent, face: "Arial", align: .center)
-        panel(rect(50, y + 66, 420, 1.5), accent.withAlphaComponent(0.55))
-        panel(rect(970, y + 66, 420, 1.5), accent.withAlphaComponent(0.55))
-        type("IDEA LAB  ·  LA TELARAÑA", rect(470, y + 43, 500, 48), 22, accent,
-             face: "Arial Bold", align: .center, centerVertically: true)
+        let sheet = Sheet(size: NSSize(width:width,height:height), start:start,
+                          columnWidth:colWidth,columns:panes)
+        if panes.allSatisfy({ $0.reduce(CGFloat(0)) { $0 + $1.height } <= sheet.bodyHeight }) {
+            return sheet
+        }
+    }
+    fatalError("Revisar el reparto de capítulos para conservar la proporción A4")
+}
+
+func timedPoster(_ item: Poster, _ groups: [Chapter], _ art: NSImage) -> NSImage {
+    let all = groups.flatMap(\.blocks)
+    precondition(!all.isEmpty && groups.allSatisfy { !$0.blocks.isEmpty })
+    precondition(zip(all,all.dropFirst()).allSatisfy { $0.end == $1.start })
+    let sheet = sheetLayout(groups, landscape: item.orientation == "horizontal")
+    let accent = pigment(item.accent), tint = pigment(item.tint)
+    let width = sheet.size.width, height = sheet.size.height
+    return NSImage(size: sheet.size, flipped: true) { canvas in
+        panel(canvas,paper)
+        sheetHeader(item,art,sheet.size,accent,tint)
+        if sheet.columns.count == 2 {
+            panel(rect(width/2-1,sheet.start+10,2,sheet.bodyHeight-26),accent.withAlphaComponent(0.32))
+        }
+        for (c,chapters) in sheet.columns.enumerated() {
+            let left = 50+CGFloat(c)*(sheet.columnWidth+64)
+            let space = sheet.bodyHeight - chapters.reduce(CGFloat(0)) { $0+$1.height }
+            let extra = space / CGFloat(chapters.reduce(0) { $0 + $1.rows.count })
+            var y = sheet.start
+            for chapter in chapters {
+                let badge = rect(left,y+11,58,58)
+                panel(badge,accent,radius:29)
+                type(String(format:"%02d",chapter.index+1), badge, 26, white, face:"Arial Bold",
+                     align:.center, spacing:0, centerVertically:true)
+                let line = chapter.heading
+                let available = sheet.columnWidth-88
+                let size = min(43, floor(43*(available-5)/labelWidth(line,"Georgia Bold",43)))
+                type(line,rect(left+78,y+5,available,70),size,ink,face:"Georgia Bold",spacing:0,centerVertically:true)
+                let rule = labelWidth(line,"Georgia Bold",size)+102
+                if rule < sheet.columnWidth {
+                    panel(rect(left+rule,y+41,sheet.columnWidth-rule,2),accent.withAlphaComponent(0.50))
+                }
+                y += 86
+                for (r,row) in chapter.rows.enumerated() {
+                    let h = row.height + extra - 14, w = row.width
+                    for (n,block) in row.blocks.enumerated() {
+                        let x = left+CGFloat(n)*(w+16)
+                        let fill = (r+n)%2 == 0 ? white : cream
+                        panel(rect(x,y,w,h),fill,radius:18,stroke:lightRule)
+                        let headY = y+14+extra*0.20
+                        let stamp = block.start+" – "+block.end
+                        let stampWidth = labelWidth(stamp,"Arial Bold",23)+30
+                        let pill = rect(x+w-20-stampWidth,headY+(row.titleHeight-40)/2,stampWidth,40)
+                        panel(pill,tint,radius:10)
+                        type(stamp,pill,23,accent,face:"Arial Bold",align:.center,spacing:0,centerVertically:true)
+                        symbol(block.icon,rect(x+20,pill.midY-16,32,32),accent)
+                        type(block.title,rect(x+65,headY,w-101-stampWidth,row.titleHeight),30,
+                             ink,face:"Georgia Bold",spacing:0,centerVertically:true)
+                        let bodyY = headY+row.titleHeight+10
+                        type(block.body,rect(x+22,bodyY,w-44,y+h-12-bodyY),27,ink,spacing:2)
+                    }
+                    y += row.height+extra
+                }
+            }
+            precondition(abs(y - (height-82)) < 0.5)
+        }
+        panel(rect(50,height-65,width-100,2),accent.withAlphaComponent(0.45))
+        type(locatorCredit(item),rect(50,height-58,width-520,46),23,accent,face:"Arial",centerVertically:true)
+        type("IDEA LAB  ·  LA TELARAÑA",rect(width-465,height-58,415,46),25,accent,face:"Arial Bold",
+             align:.right,centerVertically:true)
         return true
     }
 }
