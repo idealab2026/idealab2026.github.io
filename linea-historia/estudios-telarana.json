@@ -26415,6 +26415,268 @@
           "limits": "El informe contradice el relato sobre la esposa y no confirma el cargamento de droga que Bleda presenta como móvil del ataque."
         }
       }
+    },
+    {
+      "id": "study-f106-pamplona",
+      "y": 1521.3808219178081,
+      "t": "Íñigo de Loyola resulta herido en Pamplona",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 106 · contraste documental",
+      "d": "La defensa de la fortaleza de Pamplona terminó para Íñigo con una grave lesión en una pierna. El regreso a la casa familiar abrió un largo período de convalecencia y lectura.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1521-05-20",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 106,
+        "sourceTitle": "Ignacio de Loyola y el impacto de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q",
+        "confirmedBy": {
+          "label": "Archivo Romano de la Compañía de Jesús · Centenario de la herida de Pamplona",
+          "url": "https://arsi.jesuits.global/wp-content/uploads/2022/11/1_AHSI-2022-I-Soto.pdf#page=1"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c04-ignacio-de-loyola",
+          "f79-pamplona"
+        ],
+        "methodologicalLimits": "El archivo jesuita precisa el día. El efecto interior del episodio pertenece a la interpretación biográfica de la narración.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:01:55",
+          "seconds": 115,
+          "videoUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=115s",
+          "sourceOrder": 106,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El archivo jesuita precisa el día. El efecto interior del episodio pertenece a la interpretación biográfica de la narración."
+        }
+      }
+    },
+    {
+      "id": "study-f106-regreso",
+      "y": 1523.7232876712328,
+      "t": "Ignacio recibe la orden de regresar de Tierra Santa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 106 · contraste documental",
+      "d": "El superior franciscano comunicó a Ignacio que no podía quedarse en Jerusalén y le ordenó volver a Europa. Terminaba así su proyecto de establecerse en Tierra Santa para atender allí a los demás.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1523-09-22",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 106,
+        "sourceTitle": "Ignacio de Loyola y el impacto de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q",
+        "confirmedBy": {
+          "label": "Compañía de Jesús · Ignacio en Tierra Santa",
+          "url": "https://www.jesuits.global/sj_files/2023/09/2023-09-18_Ignatius-in-the-Holy-Land_ES.pdf#page=27"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c04-ignacio-de-loyola",
+          "f60-ciudad-jerusalen",
+          "f106-tierra"
+        ],
+        "methodologicalLimits": "La historia jesuita fecha la comunicación el 22. El vídeo se refiere al 23 al narrar el abandono de Tierra Santa. Se fecha aquí la orden, no el viaje.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:03:06",
+          "seconds": 186,
+          "videoUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=186s",
+          "sourceOrder": 106,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La historia jesuita fecha la comunicación el 22. El vídeo se refiere al 23 al narrar el abandono de Tierra Santa. Se fecha aquí la orden, no el viaje."
+        }
+      }
+    },
+    {
+      "id": "study-f106-montmartre",
+      "y": 1534.6191780821919,
+      "t": "Siete compañeros hacen votos en Montmartre",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 106 · contraste documental",
+      "d": "Ignacio y otros seis estudiantes se reunieron en una capilla de Montmartre, a las afueras de París. Los votos privados incluían vivir en pobreza y viajar a Tierra Santa. El reconocimiento pontificio llegaría seis años después.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1534-08-15",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 106,
+        "sourceTitle": "Ignacio de Loyola y el impacto de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q",
+        "confirmedBy": {
+          "label": "Compañía de Jesús · Votos de Francisco Javier en Montmartre",
+          "url": "https://www.jesuits.global/es/saint-blessed/san-francisco-javier/"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c04-ignacio-de-loyola",
+          "f106-fab",
+          "f106-jav",
+          "f106-lai",
+          "f106-sal",
+          "f106-bob",
+          "f106-rod",
+          "f106-mont",
+          "libro-conde-montecristo-paris"
+        ],
+        "methodologicalLimits": "El vídeo aporta la fecha y enumera a los integrantes. La documentación de la Compañía precisa el lugar y el carácter privado de los votos.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:04:20",
+          "seconds": 260,
+          "videoUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=260s",
+          "sourceOrder": 106,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El vídeo aporta la fecha y enumera a los integrantes. La documentación de la Compañía precisa el lugar y el carácter privado de los votos."
+        }
+      }
+    },
+    {
+      "id": "study-f106-bula",
+      "y": 1540.7377049180327,
+      "t": "Paulo III reconoce a la Compañía de Jesús",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 106 · contraste documental",
+      "d": "Mediante la bula Regimini militantis Ecclesiae, Paulo III reconoció la nueva orden y su forma de vida. La autorización dio un marco institucional al grupo de compañeros reunido en París años antes.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1540-09-27",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 106,
+        "sourceTitle": "Ignacio de Loyola y el impacto de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q",
+        "confirmedBy": {
+          "label": "Compañía de Jesús · Bula de aprobación de 1540",
+          "url": "https://www.jesuits.global/es/2021/09/26/el-27-de-septiembre-de-1540-la-compania-de-jesus-recibio-la-aprobacion-papal/"
+        },
+        "relatedTelarana": [
+          "f105-jesuitas",
+          "f106-pau",
+          "libro-espana-solucion-c04-ignacio-de-loyola"
+        ],
+        "methodologicalLimits": "La aprobación pontificia es distinta del compromiso de 1534 y de la posterior elección del primer superior general.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:05:02",
+          "seconds": 302,
+          "videoUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=302s",
+          "sourceOrder": 106,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La aprobación pontificia es distinta del compromiso de 1534 y de la posterior elección del primer superior general."
+        }
+      }
+    },
+    {
+      "id": "study-f106-muerte",
+      "y": 1556.5792349726776,
+      "t": "Muerte de Ignacio de Loyola",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 106 · contraste documental",
+      "d": "Ignacio de Loyola murió en Roma después de dedicar sus últimos años al gobierno de la Compañía de Jesús. La correspondencia había sido uno de sus medios de trabajo para mantener unido a un grupo disperso.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1556-07-31",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 106,
+        "sourceTitle": "Ignacio de Loyola y el impacto de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q",
+        "confirmedBy": {
+          "label": "Compañía de Jesús · Vida de Ignacio de Loyola",
+          "url": "https://www.jesuits.global/es/saint-blessed/saint-ignatius-of-loyola/"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c04-ignacio-de-loyola",
+          "f105-jesuitas",
+          "libro-espana-solucion-c05-roma"
+        ],
+        "methodologicalLimits": "El registro biográfico confirma la fecha de muerte. El millar de jesuitas es una estimación redondeada que aporta la narración.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:05:25",
+          "seconds": 325,
+          "videoUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=325s",
+          "sourceOrder": 106,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El registro biográfico confirma la fecha de muerte. El millar de jesuitas es una estimación redondeada que aporta la narración."
+        }
+      }
+    },
+    {
+      "id": "study-f106-venus",
+      "y": 1610.9945205479453,
+      "t": "Galileo comunica a Clavio las fases de Venus",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 106 · contraste documental",
+      "d": "Galileo dirigió sendas cartas a Benedetto Castelli y a Cristóbal Clavio en las que describía la apariencia cambiante de Venus. La correspondencia permite identificar una observación concreta debatida entre los astrónomos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1610-12-30",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 106,
+        "sourceTitle": "Ignacio de Loyola y el impacto de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q",
+        "confirmedBy": {
+          "label": "P. Palmieri · Galileo, Clavius y las fases de Venus",
+          "url": "https://sites.pitt.edu/~pap7/galileo%20and%20the%20discovery%20of%20the%20phases%20of%20Venus.pdf#page=1"
+        },
+        "relatedTelarana": [
+          "libro-sapiens-galileo-galilei",
+          "f106-cla"
+        ],
+        "methodologicalLimits": "El vídeo habla en general de las hipótesis de Galileo. La fecha y las cartas proceden del estudio histórico, sin atribuir a Clavio una aceptación general de la teoría heliocéntrica.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:06:47",
+          "seconds": 407,
+          "videoUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=407s",
+          "sourceOrder": 106,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El vídeo habla en general de las hipótesis de Galileo. La fecha y las cartas proceden del estudio histórico, sin atribuir a Clavio una aceptación general de la teoría heliocéntrica."
+        }
+      }
+    },
+    {
+      "id": "study-f106-supresion",
+      "y": 1773.5506849315068,
+      "t": "Clemente XIV dispone la supresión de la Compañía de Jesús",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 106 · contraste documental",
+      "d": "Clemente XIV decretó la supresión de la orden mediante el breve Dominus ac Redemptor. La medida puso fin a una etapa de expansión de la red de colegios. Su aplicación no fue simultánea en todos los territorios.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1773-07-21",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 106,
+        "sourceTitle": "Ignacio de Loyola y el impacto de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q",
+        "confirmedBy": {
+          "label": "Anuario de la Compañía de Jesús · Supresión y restauración",
+          "url": "https://www.jesuits.global/sj_files/2020/05/annuario2014_sp.pdf#page=31"
+        },
+        "relatedTelarana": [
+          "f106-cle",
+          "f105-jesuitas"
+        ],
+        "methodologicalLimits": "Se fecha el acto pontificio, no su comunicación posterior al superior general. La cifra de instituciones educativas se atribuye al vídeo.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:07:10",
+          "seconds": 430,
+          "videoUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q&t=430s",
+          "sourceOrder": 106,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se fecha el acto pontificio, no su comunicación posterior al superior general. La cifra de instituciones educativas se atribuye al vídeo."
+        }
+      }
     }
   ]
 }

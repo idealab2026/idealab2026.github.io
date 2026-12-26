@@ -5,8 +5,8 @@
   "total": 100,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 84,
-    "notStarted": 13,
+    "inReview": 85,
+    "notStarted": 12,
     "pending": 97,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -13053,15 +13053,126 @@
         "fullEditorialQA": false,
         "strictComplete": false
       }
+    },
+    {
+      "order": 106,
+      "videoId": "5olNQgL1h0Q",
+      "title": "Ignacio de Loyola y el impacto de los jesuitas",
+      "sourceUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26",
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [],
+      "qualityNotes": "62/62 segmentos leídos en 4 lotes. Verificación documental selectiva. Audio y revisión editorial integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "cc9dcb2f0f931863063112ddb49fd3d9fe3526e1ed825773af04a27ceaed6cfa",
+        "unit": "caption_segments",
+        "totalUnits": 62,
+        "readbackVerified": true,
+        "lastRead": "2026-12-26",
+        "batches": [
+          {
+            "start": 0,
+            "end": 18,
+            "sha256": "bc6e3e8f1cc45119d9003963a0f88dd8d67e7c9845126a9727c7bc5c123fb2ba",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Origen familiar, educación en Arévalo, servicio cortesano y herida en la defensa de Pamplona.",
+            "startSec": 0,
+            "endSec": 147
+          },
+          {
+            "start": 18,
+            "end": 33,
+            "sha256": "9b7dfb88529f8fa5810db28e1b96cb057baa7b4b1cce30f4665d8be9906f2126",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Lecturas, peregrinación, salida de Tierra Santa, formación en París y finalidad del servicio.",
+            "startSec": 147,
+            "endSec": 268
+          },
+          {
+            "start": 33,
+            "end": 45,
+            "sha256": "cb6c025e6e23b0667d74c2bba48e11394cb1dd20286cedb5a5d2bdcd97f2fe6e",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Compañeros, ejercicios, votos, aprobación pontificia, gobierno por correspondencia y muerte de Ignacio.",
+            "startSec": 268,
+            "endSec": 362
+          },
+          {
+            "start": 45,
+            "end": 62,
+            "sha256": "47616ab2b92925056a8439dbdb1c69d41fca638af17e21ec631ddde17386e696",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Misiones, estudio de idiomas, ciencias y artes, red educativa y supresión en 1773. El cierre incluye música y aplausos.",
+            "startSec": 362,
+            "endSec": 490
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "f36767331b4fcac6bc8bd74cfe1a676bd4a09f8e61c0c31a501aff45b8b3ba65",
+          "checkedAt": "2026-12-26",
+          "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+          "result": "62 segmentos verificados, desde 0:00 hasta 8:10. Pendientes el análisis y el cotejo del audio."
+        }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-106-revision.js",
+      "sourceNodesDocumented": 67,
+      "sourceRelationsDocumented": 52,
+      "documentaryChecks": 9,
+      "sourceTimelineVerifiedEventsCommitted": 7,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "cc9dcb2f0f931863063112ddb49fd3d9fe3526e1ed825773af04a27ceaed6cfa",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 62,
+        "reviewedRanges": [
+          [
+            0,
+            18
+          ],
+          [
+            18,
+            33
+          ],
+          [
+            33,
+            45
+          ],
+          [
+            45,
+            62
+          ]
+        ],
+        "reviewedSegments": 62,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-26",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 62,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 878,
+    "committedVerifiedEvents": 885,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 557,
+    "fromSourceInReview": 564,
     "fromBibliography": 188,
     "publishedInPages": false,
     "eventsBySource": {
@@ -13894,6 +14005,15 @@
         "study-f105-inmaculada-1854",
         "study-f105-penrose-2020"
       ],
+      "106": [
+        "study-f106-pamplona",
+        "study-f106-regreso",
+        "study-f106-montmartre",
+        "study-f106-bula",
+        "study-f106-muerte",
+        "study-f106-venus",
+        "study-f106-supresion"
+      ],
       "libro-sapiens": [
         "study-libro-sapiens-genoma-neandertal",
         "study-libro-sapiens-genoma-denisova",
@@ -14210,17 +14330,6 @@
       "videoId": "JpBwx8Leijo",
       "title": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
       "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": true,
-      "transcriptDocHasFullText": true,
-      "lastUpdated": "2026-12-26"
-    },
-    {
-      "order": 106,
-      "videoId": "5olNQgL1h0Q",
-      "title": "Ignacio de Loyola y el impacto de los jesuitas",
-      "sourceUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q",
       "status": "pendiente_revision",
       "reviewComplete": false,
       "rawTranscriptAvailable": true,
@@ -36827,16 +36936,16 @@
         "videoId": "5olNQgL1h0Q",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
         "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
           "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
           "lastUpdated": "2026-12-26",
           "driveReadbackVerified": true,
@@ -36850,32 +36959,49 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "pendiente_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 67,
+            "relations": 52,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "statements": 17,
+            "independentChecks": 9,
+            "verifiedTimelineEvents": 7,
             "captionSegments": 62
           },
-          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "nextAction": "Cotejar el audio, las identificaciones inciertas y las afirmaciones que requieren contraste adicional.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
             "sha256": "cc9dcb2f0f931863063112ddb49fd3d9fe3526e1ed825773af04a27ceaed6cfa",
             "hashBasis": "texto_UTF8_devuelto_por_Drive",
             "totalSegments": 62,
-            "reviewedRanges": [],
-            "reviewedSegments": 0,
-            "textCoverage": 0,
-            "lastReviewed": null,
+            "reviewedRanges": [
+              [
+                0,
+                18
+              ],
+              [
+                18,
+                33
+              ],
+              [
+                33,
+                45
+              ],
+              [
+                45,
+                62
+              ]
+            ],
+            "reviewedSegments": 62,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-26",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 0,
+            "nextSegment": 62,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false
@@ -36890,7 +37016,48 @@
           "totalUnits": 62,
           "readbackVerified": true,
           "lastRead": "2026-12-26",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 18,
+              "sha256": "bc6e3e8f1cc45119d9003963a0f88dd8d67e7c9845126a9727c7bc5c123fb2ba",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Origen familiar, educación en Arévalo, servicio cortesano y herida en la defensa de Pamplona.",
+              "startSec": 0,
+              "endSec": 147
+            },
+            {
+              "start": 18,
+              "end": 33,
+              "sha256": "9b7dfb88529f8fa5810db28e1b96cb057baa7b4b1cce30f4665d8be9906f2126",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Lecturas, peregrinación, salida de Tierra Santa, formación en París y finalidad del servicio.",
+              "startSec": 147,
+              "endSec": 268
+            },
+            {
+              "start": 33,
+              "end": 45,
+              "sha256": "cb6c025e6e23b0667d74c2bba48e11394cb1dd20286cedb5a5d2bdcd97f2fe6e",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Compañeros, ejercicios, votos, aprobación pontificia, gobierno por correspondencia y muerte de Ignacio.",
+              "startSec": 268,
+              "endSec": 362
+            },
+            {
+              "start": 45,
+              "end": 62,
+              "sha256": "47616ab2b92925056a8439dbdb1c69d41fca638af17e21ec631ddde17386e696",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Misiones, estudio de idiomas, ciencias y artes, red educativa y supresión en 1773. El cierre incluye música y aplausos.",
+              "startSec": 362,
+              "endSec": 490
+            }
+          ],
           "ingestionCheck": {
             "sha256": "f36767331b4fcac6bc8bd74cfe1a676bd4a09f8e61c0c31a501aff45b8b3ba65",
             "checkedAt": "2026-12-26",
