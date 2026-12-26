@@ -10,6 +10,12 @@ const review=window[source.review];
 const graph=window.IDEALAB_IDEAS_GRAPH;
 if(!source.evidence&&(!Array.isArray(review?.nodes)||!Array.isArray(graph?.nodes))){failure("No se pudieron cargar las conexiones de esta fuente. Vuelve a abrir la página.");return;}
 const originalUrl=source.url||review.metadata.url;
+function captionUrl(url, time){
+ const video=new URL(url);
+ const seconds=time.split(":").reduce((seconds,part)=>seconds*60+Number(part),0);
+ video.searchParams.set("t",seconds+"s");
+ return video.href;
+}
 document.title="F"+code+" · Análisis de la fuente · La Telaraña";
 document.body.classList.add("native-source","source-f"+code);
 if(source.evidence||code==="01")document.body.classList.add("evidence-source");
@@ -68,7 +74,7 @@ async function renderTranscript(){
    const line=node("article","native-row"+(starts.has(caption.index)?" native-selected":""));
    line.id="segment-"+caption.index;
    const time=node("a","native-time","["+caption.time+"]");
-   time.href=review.metadata.url+"&t="+caption.time.split(":").reduce((seconds,part)=>seconds*60+Number(part),0)+"s";
+   time.href=captionUrl(review.metadata.url,caption.time);
    time.target="_blank";time.rel="noopener noreferrer";
    const words=node("div","native-words");
    let cursor=0;
@@ -177,7 +183,7 @@ async function renderPublishedEvidence(transcript){
   const ranges=rangesByIndex.get(caption.index)||[];
   const line=node("article","native-row");line.id="segment-"+caption.index;
   const time=source.documentary?node("span","native-time",caption.time):node("a","native-time","["+caption.time+"]");
-  if(!source.documentary){time.href=originalUrl+"&t="+caption.time.split(":").reduce((seconds,part)=>seconds*60+Number(part),0)+"s";time.target="_blank";time.rel="noopener noreferrer";}
+  if(!source.documentary){time.href=captionUrl(originalUrl,caption.time);time.target="_blank";time.rel="noopener noreferrer";}
   const words=node("div","native-words");
   const gutter=node("span","evidence-gutter");gutter.setAttribute("aria-hidden","true");
   lineNodes.set(caption.index,{line,words,gutter,time});
