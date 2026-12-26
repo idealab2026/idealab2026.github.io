@@ -1030,60 +1030,227 @@
     "accent": "933327",
     "tint": "F2DED1",
     "thesis": "Cuando le pidieron que no difundiera un vídeo del rey, Javier Bleda aún no lo tenía. Dice que aceptó guardarlo. La sola creencia de que disponía de la cinta ya le daba poder para negociar.",
-    "section": "Quién decide qué se publica",
-    "keys": [
+    "outline": [
       {
-        "title": "El momento elegido",
-        "period": "14:45",
-        "body": "Las imágenes de Cristina Cifuentes salieron años después de grabarse. Quien conserva una copia puede elegir el día de mayor impacto.",
-        "icon": "clock"
+        "heading": "Una noticia puede esperar años",
+        "icon": "newspaper",
+        "blocks": [
+          {
+            "start": "0:22",
+            "end": "10:59",
+            "title": "El coste de publicar",
+            "body": "Javier Bleda recuerda la querella que provocó el apodo de un empresario. Una fianza podía ponerlo en apuros mucho antes de que un juez decidiera quién tenía razón.",
+            "icon": "building.columns"
+          },
+          {
+            "start": "10:59",
+            "end": "14:30",
+            "title": "El aviso sobre el rey",
+            "body": "Ante la posibilidad de ir a prisión, Bleda dice que amenazó con publicar imágenes del rey. Atribuye a esa llamada un efecto que la secuencia de hechos no permite probar.",
+            "icon": "phone"
+          },
+          {
+            "start": "14:30",
+            "end": "18:32",
+            "title": "Elegir el momento",
+            "body": "El vídeo de Cristina Cifuentes apareció años después de la grabación. Bleda reconoce haber publicado el de Pedro J. Ramírez y distingue al que lo grabó de quien lo difundió.",
+            "icon": "video"
+          },
+          {
+            "start": "18:32",
+            "end": "19:46",
+            "title": "Una huella prestada",
+            "body": "Según Bleda, se usó la huella de Antonio Anglés tomada de una ficha para simular que había bebido de un vaso. La huella podía ser auténtica y la entrevista, inventada.",
+            "icon": "doc.text"
+          }
+        ]
       },
       {
-        "title": "Una huella prestada",
-        "period": "19:01",
-        "body": "Según Bleda, una huella auténtica tomada de una ficha sirvió para simular que Antonio Anglés había bebido de un vaso durante una entrevista.",
-        "icon": "doc.text"
+        "heading": "Cómo se fabrica una versión",
+        "icon": "doc.on.doc",
+        "blocks": [
+          {
+            "start": "19:46",
+            "end": "23:39",
+            "title": "El cierre del diario",
+            "body": "Bleda sitúa en casa del editor del Ya las reuniones nocturnas que fijaban qué publicar sobre los GAL. Si otro medio reproducía la noticia, la fuente seguía siendo la misma.",
+            "icon": "moon.stars"
+          },
+          {
+            "start": "23:39",
+            "end": "30:55",
+            "title": "Archivo y filtración",
+            "body": "Una hemeroteca permitió contrastar lo que un periodista negaba haber dicho. Con el caso Argentia, Bleda explica que quien filtra también elige qué documentos deja fuera.",
+            "icon": "archivebox"
+          },
+          {
+            "start": "30:55",
+            "end": "38:30",
+            "title": "Los indultos",
+            "body": "Bleda interpreta el relevo de González por Aznar y los indultos como indicios de un pacto. Los decretos acreditan las medidas de gracia. El invitado admite que carece del acuerdo.",
+            "icon": "doc"
+          },
+          {
+            "start": "38:30",
+            "end": "45:14",
+            "title": "Una imagen borrosa",
+            "body": "Bleda rechazó difundir otra cinta porque no reconocía con certeza a la persona grabada. Las preguntas de otros periodistas le hicieron sospechar que sabían más.",
+            "icon": "eye"
+          },
+          {
+            "start": "45:14",
+            "end": "52:27",
+            "title": "Versiones familiares",
+            "body": "Al reconstruir la muerte de Érika Ortiz, Bleda contempla explicaciones incompatibles. Al final califica de hipótesis la posible intervención de terceros.",
+            "icon": "questionmark.circle"
+          },
+          {
+            "start": "52:27",
+            "end": "58:48",
+            "title": "El papel del CNI",
+            "body": "Bleda da prioridad a la información exterior. La ley permite al CNI actuar también en España. El invitado cuestiona cómo se supervisan ciertas decisiones y nombramientos.",
+            "icon": "building.2"
+          }
+        ]
       },
       {
-        "title": "La redacción nocturna",
-        "period": "20:02",
-        "body": "Al cerrar el Ya, Bleda acudía a casa del editor. Dice que allí se decidía qué versión sobre los GAL aparecería al día siguiente y qué reproducirían otros medios.",
-        "icon": "moon.stars"
+        "heading": "África, narcotráfico y presión política",
+        "icon": "globe",
+        "blocks": [
+          {
+            "start": "58:48",
+            "end": "1:04:01",
+            "title": "Costa de Marfil",
+            "body": "Tras el ataque de Bouaké de 2004, Francia destruyó aviones marfileños. Bleda cuenta que oyó amenazas contra franceses y que alertó a un contacto español.",
+            "icon": "exclamationmark.triangle"
+          },
+          {
+            "start": "1:04:01",
+            "end": "1:06:41",
+            "title": "Dos muertes",
+            "body": "En Guinea-Bisáu asesinaron al presidente Vieira horas después de la muerte del jefe militar Tagme. El informe de la ONU precisa que la esposa de Vieira salió ilesa.",
+            "icon": "doc.text"
+          },
+          {
+            "start": "1:06:41",
+            "end": "1:12:21",
+            "title": "Pegasus y Obiang",
+            "body": "Bleda especula sobre la autoría del espionaje. También cuenta que leyó que Obiang estaba hospitalizado en Marruecos mientras jugaba al tenis con él.",
+            "icon": "phone"
+          },
+          {
+            "start": "1:12:21",
+            "end": "1:20:20",
+            "title": "El dinero de la droga",
+            "body": "Bleda describe cómo la falta de medios, las amenazas y el dinero del narcotráfico presionan a la policía. Recuerda una llamada cuyo autor no pudo identificar.",
+            "icon": "banknote"
+          },
+          {
+            "start": "1:20:20",
+            "end": "1:23:18",
+            "title": "Una sopa de letras",
+            "body": "Bleda interpreta una sopa de letras como un mensaje sobre el asesinato de la fiscal Carmen Tagle. Queda por demostrar quién lo habría escrito, cuándo y para quién.",
+            "icon": "magnifyingglass"
+          },
+          {
+            "start": "1:23:18",
+            "end": "1:29:35",
+            "title": "Un medio a medida",
+            "body": "El periodista dice que desde Venezuela le propusieron abrir un medio para desacreditar adversarios. Ese relato deja sin resolver cómo se financiaban otros proyectos.",
+            "icon": "newspaper"
+          }
+        ]
       },
       {
-        "title": "El aviso de Bleda",
-        "period": "1:00:02",
-        "body": "En Bouaké, Costa de Marfil, murieron nueve soldados franceses y un civil de EE. UU. Bleda dice que oyó una llamada a atacar a franceses y avisó a un contacto español.",
-        "icon": "globe"
+        "heading": "Lo que sugiere un montaje",
+        "icon": "film",
+        "blocks": [
+          {
+            "start": "1:29:35",
+            "end": "1:34:42",
+            "title": "La cinta ausente",
+            "body": "Según Bleda, le pidieron que guardara un vídeo del rey antes de recibirlo. Baños plantea que el temor a una filtración puede condicionar incluso la elección de un cargo.",
+            "icon": "lock"
+          },
+          {
+            "start": "1:34:42",
+            "end": "1:38:01",
+            "title": "El sumario",
+            "body": "Bleda enlaza datos de un rastreo con archivos que cree que se buscaban. Las dificultades para obtener una copia del sumario dejan abierto qué contenía realmente.",
+            "icon": "folder"
+          },
+          {
+            "start": "1:38:01",
+            "end": "1:44:58",
+            "title": "El caso Biondo",
+            "body": "Al preguntar si había intervenido el padre o el hijo, Bleda ya daba por supuesta la intervención de uno de ellos. Elegir una opción no demuestra esa premisa.",
+            "icon": "bubble.left.and.bubble.right"
+          },
+          {
+            "start": "1:44:58",
+            "end": "1:54:37",
+            "title": "Dos años en un corte",
+            "body": "En la serie sobre Mario Biondo, un rótulo continúa sobre imágenes de los reyes grabadas dos años después. Bleda señala que el montaje puede sugerir una conexión.",
+            "icon": "film"
+          }
+        ]
       },
       {
-        "title": "¿El padre o el hijo?",
-        "period": "1:42:17",
-        "body": "Al preguntar quién organizó la muerte de Mario Biondo, Bleda ofreció dos opciones. La pregunta ya suponía una intervención que la respuesta no podía probar.",
-        "icon": "bubble.left.and.bubble.right"
-      },
-      {
-        "title": "Dos años en un corte",
-        "period": "1:45:48",
-        "body": "En la serie sobre Biondo, un rótulo continúa sobre imágenes de los reyes grabadas dos años después. El montaje sugiere una conexión que las fechas no demuestran.",
-        "icon": "film"
+        "heading": "De la presión económica al control de las copias",
+        "icon": "banknote",
+        "blocks": [
+          {
+            "start": "1:54:37",
+            "end": "2:02:40",
+            "title": "La caja del periódico",
+            "body": "Bleda atribuye parte del cierre de El Alcázar a la pérdida de publicidad y de suscripciones oficiales. También recuerda presiones para moderar las críticas a la Corona.",
+            "icon": "newspaper"
+          },
+          {
+            "start": "2:02:40",
+            "end": "2:20:16",
+            "title": "Fuentes indirectas",
+            "body": "Bleda reconstruye la muerte de Sandra Mozarowsky a través de varios intermediarios. Admite que carece de pruebas sobre la paternidad que sugiere.",
+            "icon": "person.3"
+          },
+          {
+            "start": "2:20:16",
+            "end": "2:25:15",
+            "title": "Las grabaciones",
+            "body": "Bleda valora lo que permitieron oír los audios de Villarejo. Baños teme que una imagen manipulada se difunda antes de que el afectado consiga desmentirla.",
+            "icon": "mic"
+          },
+          {
+            "start": "2:25:15",
+            "end": "2:36:05",
+            "title": "Años de litigio",
+            "body": "Bleda critica los plazos judiciales en el caso Presencia. Del expediente Royuela acepta unas sospechas y descarta otras. La cantidad de papeles no resuelve cada denuncia.",
+            "icon": "clock"
+          },
+          {
+            "start": "2:36:05",
+            "end": "2:41:17",
+            "title": "El coste de los GAL",
+            "body": "El invitado defiende una respuesta violenta contra ETA, pero reprocha a los GAL el daño a inocentes. Pide seguir el dinero de los fondos reservados hasta quien dio la orden.",
+            "icon": "banknote"
+          },
+          {
+            "start": "2:41:17",
+            "end": "2:46:54",
+            "title": "Quién paga",
+            "body": "Baños y Bleda vinculan los salarios bajos y la dependencia de quien paga una noticia con la dificultad de rechazar las presiones de anunciantes y editores.",
+            "icon": "person.2"
+          },
+          {
+            "start": "2:46:54",
+            "end": "2:50:11",
+            "title": "Pagar por ver y quedarse una copia",
+            "body": "Bleda cuenta que Antena 3 pagó por ver el vídeo de Pedro J. Ramírez y guardó una copia. Desde ese momento, quien conservaba la cinta original había perdido el control de su difusión.",
+            "icon": "video"
+          }
+        ]
       }
-    ],
-    "topics": [],
-    "reading": "El dinero detrás del silencio",
-    "notes": [
-      {
-        "title": "La caja del periódico",
-        "body": "Bleda atribuye el cierre de El Alcázar a la pérdida de publicidad y de miles de suscripciones oficiales.",
-        "icon": "newspaper"
-      },
-      {
-        "title": "El coste de los GAL",
-        "body": "Bleda reprocha a los GAL el daño a inocentes y pide rastrear los pagos de los fondos reservados hasta quien dio la orden.",
-        "icon": "banknote"
-      }
-    ],
-    "footer": "Bleda cuenta que Antena 3 pagó por ver el vídeo de Pedro J. Ramírez y se quedó con una copia. A partir de ahí, el dueño de la cinta ya no controlaba su difusión."
+    ]
   },
   {
     "code": "106",
