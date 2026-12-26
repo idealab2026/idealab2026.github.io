@@ -60,13 +60,57 @@ function validatePng(data, code) {
     assert.fail(`${label}: falta el cierre del PNG`);
 }
 
+function verifyOutline(poster) {
+    const {code, outline} = poster;
+    assert(Array.isArray(outline) && outline.length > 0, `F${code}: falta el resumen por bloques`);
+    const {captions, source} = JSON.parse(read(`la-telarana/analisis-fuente/f${code}-transcript.json`));
+    assert.equal(source, "F"+code);
+    const seconds = stamp => {
+        assert.match(stamp, /^(?:\d+:)?[0-5]?\d:[0-5]\d$/, `F${code}: minutaje inválido`);
+        return stamp.split(":").reduce((n, part) => n*60 + Number(part), 0);
+    };
+    const marks = new Set(captions.map(c => seconds(c.time)));
+    const titles = new Set();
+    let next = seconds(captions[0].time);
+    const copy = [poster.title, poster.thesis];
+    for (const {heading, icon, blocks} of outline) {
+        assert(hasText(heading) && hasText(icon) && Array.isArray(blocks) && blocks.length,
+            `F${code}: apartado sin título, símbolo o bloques`);
+        copy.push(heading);
+        for (const block of blocks) {
+            assert([block.start, block.end, block.title, block.body, block.icon].every(hasText),
+                `F${code}: faltan tiempos o contenido en ${heading}`);
+            assert(!titles.has(block.title), `F${code}: bloque repetido ${block.title}`);
+            titles.add(block.title);
+            assert.equal(seconds(block.start), next, `F${code}: salto o solapamiento en ${block.title}`);
+            const end = seconds(block.end);
+            assert(end > next && marks.has(end), `F${code}: fin sin pasaje en ${block.title}`);
+            next = end;
+            copy.push(block.title, block.body);
+        }
+    }
+    assert.equal(next, seconds(captions.at(-1).time), `F${code}: falta el final de la transcripción`);
+    return copy;
+}
+
 const hasText = value => typeof value === "string" && value.trim().length > 0;
+function verifySummary(copy, code) {
+    const presentation = /\b(?:(?:la entrevista|el episodio|el p[oó]dcast|la conversaci[oó]n|el libro|el documental)\s+(?:trata|habla|aborda|explora|repasa|recorre|re[uú]ne|presenta|evoca|gira|permite|ofrece|analiza)|(?:en la entrevista|en el episodio|en el p[oó]dcast)\s+se\s+(?:habla|trata|aborda|repasa)|claves (?:de la entrevista|para (?:leer|seguir))|qu[eé] permiten comprobar los archivos|sirve para explorar)\b/iu;
+    for (const line of copy) assert.doesNotMatch(line, presentation, `F${code}: contar el contenido directamente. Revisar «${line}»`);
+}
+
 for (const poster of posters) {
     const {code, file, tags, title, credit, accent, tint, thesis, section, keys, topics, reading, notes, footer} = poster;
     assert.equal(registry[code], "/la-telarana/infografias/" + file, `F${code}: el PNG del guion debe coincidir con el catálogo`);
-    assert([tags, title, credit, thesis, section, reading, footer].every(hasText), `F${code}: falta un bloque editorial`);
+    assert([tags, title, credit, thesis].every(hasText), `F${code}: falta la cabecera o la síntesis`);
     assert(tags.endsWith("F" + code), `F${code}: el rótulo identifica otra fuente`);
     assert([accent, tint].every(color => /^[0-9a-f]{6}$/i.test(color)), `F${code}: color editorial inválido`);
+    const changed = previous.size && JSON.stringify(previous.get(code)) !== JSON.stringify(poster);
+    if (poster.outline || code === "105" || (changed && Number(code) >= 98)) {
+        verifySummary(verifyOutline(poster), code);
+        continue;
+    }
+    assert([section, reading, footer].every(hasText), `F${code}: falta un bloque editorial`);
     const timeline = keys.some(tile => tile.period !== undefined);
     if (timeline) assert(keys.every(tile => hasText(tile.period)), `F${code}: falta una fecha en la cronología`);
     if (poster.quoteCredit !== undefined) {
@@ -78,11 +122,9 @@ for (const poster of posters) {
             `F${code}: bloque editorial vacío`);
         assert.equal(new Set(tiles.map(tile => tile.title.trim())).size, count, `F${code}: bloque editorial repetido`);
     }
-    const changed = previous.size && JSON.stringify(previous.get(code)) !== JSON.stringify(poster);
     if (code === "04" || timeline || changed) {
         const copy = [title, thesis, section, reading, footer, ...[...keys,...topics,...notes].flatMap(t => [t.title, t.body])];
-        const presentation = /\b(?:(?:la entrevista|el episodio|el p[oó]dcast|la conversaci[oó]n|el libro|el documental)\s+(?:trata|habla|aborda|explora|repasa|recorre|re[uú]ne|presenta|evoca|gira|permite|ofrece|analiza)|(?:en la entrevista|en el episodio|en el p[oó]dcast)\s+se\s+(?:habla|trata|aborda|repasa)|claves (?:de la entrevista|para (?:leer|seguir))|qu[eé] permiten comprobar los archivos|sirve para explorar)\b/iu;
-        for (const line of copy) assert.doesNotMatch(line, presentation, `F${code}: contar el contenido directamente. Revisar «${line}»`);
+                verifySummary(copy, code);
     }
 }
 

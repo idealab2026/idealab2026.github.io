@@ -840,61 +840,186 @@
     "credit": "José Carlos González-Hurtado\ncon Adrià Solà Pastor",
     "accent": "214E60",
     "tint": "E0ECEB",
-    "thesis": "González-Hurtado compara a Dios con un rey que sale en persona a buscar a su hijo perdido. Para él, la fe se reconoce también en lo que hacemos con los talentos, el dinero y el daño que causamos.",
-    "section": "De la fe a los actos",
-    "keys": [
+    "thesis": "González-Hurtado defiende que Jesús es Dios hecho hombre. A su juicio, creer cambia lo que hacemos con los talentos, el dinero y el daño que causamos.",
+    "outline": [
       {
-        "title": "Cuatro alternativas",
-        "period": "4:09",
-        "body": "El invitado descarta que Jesús mintiera, delirara, fuera malinterpretado o fuera un mito. Por descarte, concluye que Jesús es Dios.",
-        "icon": "person.crop.circle"
+        "heading": "¿Qué razones hay para creer en Jesús?",
+        "icon": "book",
+        "blocks": [
+          {
+            "start": "0:00",
+            "end": "8:41",
+            "title": "La identidad de Jesús",
+            "body": "González-Hurtado sostiene que Jesús es humano y divino. Llega a esa conclusión tras descartar que mintiera, delirara, fuera malinterpretado o fuera un mito.",
+            "icon": "person.crop.circle"
+          },
+          {
+            "start": "8:41",
+            "end": "10:21",
+            "title": "El rey y su hijo",
+            "body": "Los enviados del rey no logran que su hijo vuelva al castillo. El rey atraviesa el bosque para buscarlo él mismo. Así explica el invitado por qué Dios se haría hombre.",
+            "icon": "crown"
+          },
+          {
+            "start": "10:21",
+            "end": "16:53",
+            "title": "Los testigos",
+            "body": "El invitado ve en el riesgo que asumieron los discípulos un signo de sinceridad. Creer de buena fe en un hecho y acertar sobre lo ocurrido son cuestiones distintas.",
+            "icon": "person.3"
+          },
+          {
+            "start": "16:53",
+            "end": "25:49",
+            "title": "Los manuscritos",
+            "body": "El invitado compara las escasas copias de Tácito con los miles de manuscritos de los Evangelios. Al cotejarlos se pueden detectar cambios entre versiones.",
+            "icon": "doc.text"
+          }
+        ]
       },
       {
-        "title": "Los manuscritos",
-        "period": "18:50",
-        "body": "Frente a las escasas copias de Tácito, cita miles de copias de los Evangelios. Compararlas ayuda a detectar variantes. Su número por sí solo no prueba los milagros.",
-        "icon": "doc.text"
+        "heading": "De las parábolas a la vida cotidiana",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "start": "25:49",
+            "end": "29:54",
+            "title": "El llanto de Jesús",
+            "body": "Ante la muerte de Lázaro, Jesús llora. El invitado señala ese dolor como rasgo de humanidad y propone al lector reconocerse en algún personaje de cada parábola.",
+            "icon": "drop"
+          },
+          {
+            "start": "29:54",
+            "end": "32:05",
+            "title": "El talento enterrado",
+            "body": "El siervo devuelve intacto lo que recibió. Su falta fue dejarlo sin usar. González-Hurtado ve en ello una advertencia sobre el bien que dejamos de hacer.",
+            "icon": "hourglass"
+          },
+          {
+            "start": "32:05",
+            "end": "39:56",
+            "title": "El reloj roto",
+            "body": "Si rompes un reloj y no puedes pagarlo, alguien puede saldar tu deuda. Para el invitado, Jesús hace eso por cada persona y le pide que también haga su parte.",
+            "icon": "clock"
+          },
+          {
+            "start": "39:56",
+            "end": "46:49",
+            "title": "La voz de Bartimeo",
+            "body": "Jesús pregunta al ciego qué desea. Bartimeo pide recuperar la vista. Para el invitado, decir en voz alta lo que uno necesita ayuda a entenderlo y a perseverar.",
+            "icon": "bubble.left.and.bubble.right"
+          },
+          {
+            "start": "46:49",
+            "end": "54:41",
+            "title": "José y la infancia",
+            "body": "José apenas habla, pero asume el cuidado de Jesús. En el templo, el niño llama Padre a Dios. Para el invitado, esa respuesta muestra que ya conocía su misión.",
+            "icon": "house"
+          },
+          {
+            "start": "54:41",
+            "end": "58:18",
+            "title": "Las bodas de Caná",
+            "body": "María advierte que se ha acabado el vino y pide a los sirvientes que sigan las indicaciones de Jesús. Ella comunica la necesidad y él da la respuesta.",
+            "icon": "wineglass"
+          }
+        ]
       },
       {
-        "title": "El talento enterrado",
-        "period": "30:05",
-        "body": "El siervo devuelve intacto lo que recibió. Su falta fue dejarlo sin usar. Para el invitado, también se falla cuando se omite el bien que se podía hacer.",
-        "icon": "hourglass"
+        "heading": "Pedir, actuar y compartir",
+        "icon": "heart",
+        "blocks": [
+          {
+            "start": "58:18",
+            "end": "1:05:01",
+            "title": "La Inmaculada",
+            "body": "Según la doctrina católica, María estuvo libre del pecado original desde su concepción. Para los demás, explica el invitado, el bautismo borra ese pecado.",
+            "icon": "sparkles"
+          },
+          {
+            "start": "1:05:01",
+            "end": "1:07:13",
+            "title": "Dios hecho niño",
+            "body": "Al elegir el milagro que más le asombra, el invitado piensa primero en la resurrección y después en el nacimiento. Le sorprende que Dios acepte depender de otros.",
+            "icon": "star"
+          },
+          {
+            "start": "1:07:13",
+            "end": "1:21:19",
+            "title": "Pedir y actuar",
+            "body": "Imaginar que un programa será el más escuchado no atrae oyentes. Su propuesta es pedir ayuda, trabajar por esa meta y aceptar que el resultado pueda ser otro.",
+            "icon": "mic"
+          },
+          {
+            "start": "1:21:19",
+            "end": "1:28:39",
+            "title": "El joven rico",
+            "body": "El joven se marcha triste al oír que debe vender sus bienes. José de Arimatea pone los suyos al servicio de Jesús. Para el invitado, el peligro es el apego al dinero.",
+            "icon": "banknote"
+          }
+        ]
       },
       {
-        "title": "Poner voz al deseo",
-        "period": "41:16",
-        "body": "Jesús pregunta a Bartimeo qué quiere, aunque su ceguera sea visible. En Caná, María advierte que falta vino. Pedir empieza por nombrar una necesidad concreta.",
-        "icon": "bubble.left.and.bubble.right"
+        "heading": "La ciencia y los límites de la prueba",
+        "icon": "moon.stars",
+        "blocks": [
+          {
+            "start": "1:28:39",
+            "end": "1:33:28",
+            "title": "Científicos creyentes",
+            "body": "El invitado vincula la fe de Francis Collins con la genética y cuenta que Alexis Carrel tardó años en convertirse, pese a las curaciones que atribuye a Lourdes.",
+            "icon": "magnifyingglass"
+          },
+          {
+            "start": "1:33:28",
+            "end": "1:39:53",
+            "title": "¿Qué es un milagro?",
+            "body": "Para González-Hurtado, una experiencia cercana a la muerte es el recuerdo de lo vivido. Calificar la recuperación de milagro exige explicar por qué la atribuye a Dios.",
+            "icon": "cross.case"
+          },
+          {
+            "start": "1:39:53",
+            "end": "1:45:14",
+            "title": "El recuerdo de Pascal",
+            "body": "El 23 de noviembre de 1654, Pascal vivió una experiencia que interpretó como un encuentro con Dios. La dejó por escrito y llevó el relato cosido a su ropa.",
+            "icon": "book.closed"
+          },
+          {
+            "start": "1:45:14",
+            "end": "1:53:17",
+            "title": "Origen y libertad",
+            "body": "Para el invitado, el orden del universo apunta a un creador. También ve en la incertidumbre de la física cuántica un espacio para la libertad de elegir.",
+            "icon": "globe"
+          }
+        ]
       },
       {
-        "title": "Pedir y actuar",
-        "period": "1:07:13",
-        "body": "Imaginar que el programa será el más escuchado no crea oyentes. González-Hurtado propone pedir ayuda, trabajar por esa meta y admitir un desenlace distinto.",
-        "icon": "mic"
-      },
-      {
-        "title": "El joven rico",
-        "period": "1:25:04",
-        "body": "El joven se marcha triste cuando Jesús le propone vender sus bienes. El invitado sitúa el peligro en el apego al dinero y propone compartir lo ganado honradamente.",
-        "icon": "banknote"
+        "heading": "Galileo, la Biblia y el perdón",
+        "icon": "text.book.closed",
+        "blocks": [
+          {
+            "start": "1:53:17",
+            "end": "1:57:24",
+            "title": "La pena de Galileo",
+            "body": "El invitado resta importancia a la pena. En 1633 el tribunal condenó a Galileo, que pasó sus últimos años bajo arresto domiciliario en Arcetri.",
+            "icon": "moon.stars"
+          },
+          {
+            "start": "1:57:24",
+            "end": "1:59:25",
+            "title": "Dos relatos bíblicos",
+            "body": "Los libros de Reyes y de Crónicas cuentan de modos distintos algunos hechos. Para González-Hurtado, la inspiración divina es compatible con esas diferencias.",
+            "icon": "books.vertical"
+          },
+          {
+            "start": "1:59:25",
+            "end": "2:02:38",
+            "title": "Pedir perdón y poner límites",
+            "body": "Quien causó el daño puede pedir perdón, pero la respuesta depende de la otra persona. A su vez, quien perdona puede guardar distancia si teme que vuelvan a hacerle daño.",
+            "icon": "heart"
+          }
+        ]
       }
-    ],
-    "topics": [],
-    "reading": "Dos vidas entre la ciencia y la fe",
-    "notes": [
-      {
-        "title": "Pascal y el recuerdo cosido",
-        "body": "El 23 de noviembre de 1654 Pascal vivió una experiencia religiosa. Guardó el relato cosido en su ropa para llevar siempre consigo el recuerdo.",
-        "icon": "book"
-      },
-      {
-        "title": "La condena de Galileo",
-        "body": "El invitado minimiza la pena que recibió Galileo. El tribunal lo condenó en 1633 y el astrónomo pasó sus últimos años bajo arresto domiciliario.",
-        "icon": "moon.stars"
-      }
-    ],
-    "footer": "Pedir perdón está en manos de quien causó el daño. La respuesta depende del otro. Perdonar también permite guardar distancia de quien puede volver a herir."
+    ]
   },
   {
     "code": "98",

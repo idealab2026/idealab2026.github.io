@@ -9,6 +9,19 @@ struct Tile: Decodable {
     let icon: String
 }
 
+struct Chapter: Decodable {
+    struct Block: Decodable {
+        let start: String
+        let end: String
+        let title: String
+        let body: String
+        let icon: String
+    }
+    let heading: String
+    let icon: String
+    let blocks: [Block]
+}
+
 struct Poster: Decodable {
     let code: String
     let file: String
@@ -18,12 +31,13 @@ struct Poster: Decodable {
     let accent: String
     let tint: String
     let thesis: String
-    let section: String
-    let keys: [Tile]
-    let topics: [Tile]
-    let reading: String
-    let notes: [Tile]
-    let footer: String
+    let outline: [Chapter]?
+    let section: String?
+    let keys: [Tile]?
+    let topics: [Tile]?
+    let reading: String?
+    let notes: [Tile]?
+    let footer: String?
     let quoteCredit: String?
 }
 
@@ -132,10 +146,10 @@ func header(_ item: Poster, _ illustration: NSImage, _ accent: NSColor) {
     panel(rect(0, 423, page.width, 3), accent)
 }
 
-func keyGrid(_ item: Poster, _ accent: NSColor, _ tint: NSColor) {
+func keyGrid(_ keys: [Tile], _ topics: [Tile], _ accent: NSColor, _ tint: NSColor) {
     let cardWidth: CGFloat = 436
     let cardHeight: CGFloat = 211
-    for (index, key) in item.keys.enumerated() {
+    for (index, key) in keys.enumerated() {
         let x = 50 + CGFloat(index % 3) * 452
         let y = 732 + CGFloat(index / 3) * 224
         panel(rect(x, y, cardWidth, cardHeight), index % 2 == 0 ? white : cream, radius: 20, stroke: lightRule)
@@ -148,7 +162,7 @@ func keyGrid(_ item: Poster, _ accent: NSColor, _ tint: NSColor) {
     }
 
     heading("Temas principales", 1202, "square.stack.3d.up", accent)
-    for (index, topic) in item.topics.enumerated() {
+    for (index, topic) in topics.enumerated() {
         let x = 50 + CGFloat(index % 4) * 339
         let y = 1273 + CGFloat(index / 4) * 72
         panel(rect(x, y, 323, 62), tint, radius: 13)
@@ -177,7 +191,75 @@ func chronology(_ keys: [Tile], _ accent: NSColor, _ tint: NSColor) {
     }
 }
 
+// Todos los intervalos, incluido el último, llevan el mismo tratamiento.
+// Los límites son marcas de subtítulos. La última no mide la duración del vídeo.
+func timedPoster(_ item: Poster, _ groups: [Chapter], _ art: NSImage) -> NSImage {
+    let accent = pigment(item.accent)
+    let tint = pigment(item.tint)
+    let all = groups.flatMap(\.blocks)
+    precondition(!all.isEmpty && groups.allSatisfy { !$0.blocks.isEmpty })
+    precondition(zip(all, all.dropFirst()).allSatisfy { $0.end == $1.start })
+    let last = all.last!.end
+    let rows = groups.reduce(0) { $0 + ($1.blocks.count + 1) / 2 }
+    let strideY = max(228, ceil((2016 - 764 - CGFloat(groups.count) * 86) / CGFloat(rows)))
+    let height = 764 + CGFloat(groups.count) * 86 + CGFloat(rows) * strideY
+    return NSImage(size: NSSize(width: page.width, height: height), flipped: true) { canvas in
+        panel(canvas, paper)
+        header(item, art, accent)
+        panel(rect(50, 454, 1340, 164), tint, radius: 22)
+        panel(rect(50, 454, 250, 164), accent, radius: 22)
+        panel(rect(265, 454, 35, 164), accent)
+        type("En resumen", rect(59, 483, 232, 46), 31, white, face: "Georgia Bold", align: .center)
+        type(all[0].start + " – " + last, rect(55, 537, 240, 40), 24, white, face: "Arial Bold",
+             align: .center, spacing: 0, centerVertically: true)
+        type(item.thesis, rect(332, 465, 1026, 142), 33, centerVertically: true)
+
+        var y: CGFloat = 640
+        for group in groups {
+            heading(group.heading, y + 6, group.icon, accent)
+            y += 86
+            for (i, block) in group.blocks.enumerated() {
+                let single = i % 2 == 0 && i == group.blocks.count - 1
+                let x: CGFloat = i % 2 == 0 ? 50 : 728
+                let w: CGFloat = single ? 1340 : 662
+                let h = strideY - 14
+                let fill = single ? tint : ((i / 2 + i) % 2 == 0 ? white : cream)
+                panel(rect(x, y, w, h), fill, radius: 18, stroke: lightRule)
+                symbol(block.icon, rect(x + 21, y + 21, 33, 33), accent)
+                let stamp = block.start + " – " + block.end
+                let stampWidth = ceil((stamp as NSString).size(withAttributes:
+                    [.font: NSFont(name: "Arial Bold", size: 23)!]).width) + 32
+                let titleWidth = w - 105 - stampWidth
+                type(block.title, rect(x + 68, y + 15, titleWidth, 44), 30, ink,
+                     face: "Georgia Bold", spacing: 0, centerVertically: true)
+                panel(rect(x + w - stampWidth - 20, y + 17, stampWidth, 40), single ? accent : tint, radius: 10)
+                type(stamp, rect(x + w - stampWidth - 20, y + 17, stampWidth, 40), 23,
+                     single ? white : accent, face: "Arial Bold", align: .center, spacing: 0, centerVertically: true)
+                type(block.body, rect(x + 23, y + 68, w - 46, h - 81), single ? 30 : 26,
+                     ink, spacing: 2, centerVertically: single)
+                if i % 2 == 1 || single { y += strideY }
+            }
+        }
+        let line = "Tiempos de la transcripción hasta la última marca registrada"
+        type(line, rect(50, y + 5, 1340, 33), 22, accent, face: "Arial", align: .center)
+        panel(rect(50, y + 66, 420, 1.5), accent.withAlphaComponent(0.55))
+        panel(rect(970, y + 66, 420, 1.5), accent.withAlphaComponent(0.55))
+        type("IDEA LAB  ·  LA TELARAÑA", rect(470, y + 43, 500, 48), 22, accent,
+             face: "Arial Bold", align: .center, centerVertically: true)
+        return true
+    }
+}
+
 func compose(_ item: Poster, _ art: NSImage) -> NSImage {
+    if let outline = item.outline {
+        return timedPoster(item, outline, art)
+    }
+    guard let section = item.section, let keys = item.keys, let topics = item.topics,
+          let notes = item.notes, let reading = item.reading, let footer = item.footer else {
+        fatalError("Guion incompleto en F" + item.code)
+    }
+    precondition(keys.count == 6 && notes.count == 2)
+    precondition(topics.isEmpty ? keys.allSatisfy { !($0.period ?? "").isEmpty } : topics.count == 8)
     let accent = pigment(item.accent)
     let tint = pigment(item.tint)
     return NSImage(size: page, flipped: true) { canvas in
@@ -191,15 +273,15 @@ func compose(_ item: Poster, _ art: NSImage) -> NSImage {
         type("Idea central", rect(65, 532, 205, 47), 31, white, face: "Georgia Bold", align: .center)
         type(item.thesis, rect(317, 465, 1040, 145), 34, centerVertically: true)
 
-        heading(item.section, 655, item.topics.isEmpty ? "clock" : "key", accent)
-        if item.topics.isEmpty {
-            chronology(item.keys, accent, tint)
+        heading(section, 655, topics.isEmpty ? "clock" : "key", accent)
+        if topics.isEmpty {
+            chronology(keys, accent, tint)
         } else {
-            keyGrid(item, accent, tint)
+            keyGrid(keys, topics, accent, tint)
         }
 
-        heading(item.reading, 1440, "text.magnifyingglass", accent)
-        for (index, note) in item.notes.enumerated() {
+        heading(reading, 1440, "text.magnifyingglass", accent)
+        for (index, note) in notes.enumerated() {
             let x = 50 + CGFloat(index) * 677
             let y: CGFloat = 1515
             panel(rect(x, y, 663, 238), index == 0 ? cream : tint, radius: 20, stroke: lightRule)
@@ -210,13 +292,13 @@ func compose(_ item: Poster, _ art: NSImage) -> NSImage {
 
         panel(rect(50, 1786, 1340, 136), accent, radius: 21)
         if let credit = item.quoteCredit {
-            type(item.footer, rect(72, 1795, 1296, 70), 39, white, face: "Georgia Italic",
+            type(footer, rect(72, 1795, 1296, 70), 39, white, face: "Georgia Italic",
                  align: .center, spacing: 0, centerVertically: true)
             type(credit, rect(72, 1866, 1296, 37), 23, tint, face: "Arial Bold",
                  align: .center, spacing: 0, centerVertically: true)
         } else {
             symbol("scope", rect(77, 1830, 50, 50), white)
-            type(item.footer, rect(151, 1793, 1198, 118), 31, white, face: "Georgia Italic", centerVertically: true)
+            type(footer, rect(151, 1793, 1198, 118), 31, white, face: "Georgia Italic", centerVertically: true)
         }
         panel(rect(50, 1964, 420, 1.5), accent.withAlphaComponent(0.55))
         panel(rect(970, 1964, 420, 1.5), accent.withAlphaComponent(0.55))
@@ -235,10 +317,6 @@ precondition(!posters.isEmpty, "El guion no contiene la fuente solicitada")
 let illustrations = URL(fileURLWithPath: arguments[2], isDirectory: true)
 let output = URL(fileURLWithPath: arguments[3], isDirectory: true)
 for poster in posters {
-    precondition(poster.keys.count == 6 && poster.notes.count == 2)
-    precondition(poster.topics.isEmpty
-        ? poster.keys.allSatisfy { !($0.period ?? "").isEmpty }
-        : poster.topics.count == 8)
     guard let art = NSImage(contentsOf: illustrations.appendingPathComponent("F" + poster.code + ".png")) else {
         fatalError("Ilustración ausente para F" + poster.code)
     }
