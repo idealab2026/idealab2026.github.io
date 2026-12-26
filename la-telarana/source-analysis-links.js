@@ -65,5 +65,9 @@ function cell(source){
  }
  return td;
 }
-global.IdeaLabSourceAnalysis={cell:cell};
+function publicEvidence(order,id){
+ var url=publicViews[order];
+ return url&&id?url+"#evidence-"+encodeURIComponent(id):null;
+}
+global.IdeaLabSourceAnalysis={cell:cell,publicEvidence:publicEvidence};
 })(window);

@@ -104,7 +104,7 @@ function cardMetrics(node,center){
 function drawCard(svg,node,x,y,center,selected,onSelect,metrics,nodeSingular){
  var size=metrics||cardMetrics(node,center),width=size.width,height=size.height;
  var noun=nodeSingular||"entidad";
- var g=buttonGroup((center?noun.charAt(0).toUpperCase()+noun.slice(1)+" central: ":"Abrir "+noun+": ")+node.name,function(){onSelect(node.id)});
+ var g=buttonGroup(node.sourceView?"Ver pasajes de "+node.name:(center?noun.charAt(0).toUpperCase()+noun.slice(1)+" central: ":"Abrir "+noun+": ")+node.name,function(){onSelect(node.id)});
  g.setAttribute("class","local-node"+(center?" is-center":"")+(selected?" is-selected":""));
  g.appendChild(el("rect",{x:x-width/2,y:y,width:width,height:height,rx:12}));
  g.appendChild(el("circle",{cx:x-width/2+23,cy:y+27,r:12,"class":"local-avatar"}));
@@ -135,7 +135,8 @@ function create(config){
   var all=buildNeighborhood(state.nodes,state.edges,state.centerId,true,opts.isSourceMention);
   var filteredBase=filterTypes(base,state.excludedTypes);
   var filteredAll=filterTypes(all,state.excludedTypes);
-  state.autoMentions=filteredBase.totalEdges===0&&filteredAll.totalEdges>0;
+  state.autoMentions=(filteredBase.totalEdges===0&&filteredAll.totalEdges>0)||
+   filteredAll.neighbors.some(function(item){return item.node.sourceView});
   state.includeMentions=state.autoMentions;
   if(opts.mentions)opts.mentions.checked=state.includeMentions;
  }
@@ -207,6 +208,13 @@ function create(config){
     allDirect.totalEdges+" menciones ocultas · activa «Incluir menciones en fuentes» para ver el esquema."):
    (neighbors.length+" vecinos directos · "+neighborhood.totalEdges+" relaciones"+(opts.conceptualRelations?" conceptuales":"")+
     (!state.includeMentions&&excludedMentions?" · "+excludedMentions+" menciones excluidas":""));
+  var sourceCount=allDirect.neighbors.filter(function(item){return item.node.sourceView}).length;
+  if(sourceCount){
+   var other=allDirect.totalEdges-sourceCount-substantive.totalEdges;
+   opts.summary.textContent=substantive.totalEdges+(substantive.totalEdges===1?" relación":" relaciones")+
+    (other?" · "+other+" menciones en el grafo":"")+" · "+sourceCount+(sourceCount===1?" fuente":" fuentes")+
+    (state.includeMentions?" con pasajes":sourceCount===1?" oculta":" ocultas");
+  }
   var start=state.page*pageSize+1,end=Math.min(neighbors.length,(state.page+1)*pageSize);
   opts.pageLabel.textContent=neighbors.length?(allNeighbors?capitalPlural+" vecinas: "+neighbors.length:capitalPlural+" "+start+"–"+end+" de "+neighbors.length):"Sin relaciones inmediatas visibles";
   opts.prev.disabled=state.page===0;
@@ -254,8 +262,9 @@ function create(config){
     var edge=entry.edge;
     var edgeGrade=mentionOnly?"mention":tier(edge);
     var edgeSelected=state.selection&&state.selection.kind==="edge"&&state.selection.id===edge.id;
-    var badges=buttonGroup("Abrir relación completa entre "+neighborhood.center.name+" y "+item.node.name+": "+entry.label,function(){
-     if(opts.onSelectEdge)opts.onSelectEdge(edge.id);
+    var badges=buttonGroup(item.node.sourceView?"Abrir pasajes de "+item.node.name:"Abrir relación completa entre "+neighborhood.center.name+" y "+item.node.name+": "+entry.label,function(){
+     if(item.node.sourceView&&opts.onOpenSource)opts.onOpenSource(item.node.sourceView);
+     else if(opts.onSelectEdge)opts.onSelectEdge(edge.id);
     });
     badges.setAttribute("class","local-edge-pill "+edgeGrade+(edgeSelected?" is-selected":""));
     badges.appendChild(el("rect",{x:x-132,y:nextY,width:264,height:entry.height,rx:11}));
@@ -270,7 +279,8 @@ function create(config){
   drawCard(svg,neighborhood.center,480,centerTop,true,false,function(id){if(opts.onSelectCenter)opts.onSelectCenter(id)},centerSize,singular);
   pageItems.forEach(function(item,i){
    drawCard(svg,item.node,160+(i%columns)*320,layouts[Math.floor(i/columns)].nodeY,false,false,function(id){
-    if(opts.onSelectNode)opts.onSelectNode(id);
+    if(item.node.sourceView&&opts.onOpenSource)opts.onOpenSource(item.node.sourceView);
+    else if(opts.onSelectNode)opts.onSelectNode(id);
    },groups[i].card,singular);
   });
   if(!pageItems.length){
@@ -291,6 +301,23 @@ function create(config){
   else if(selection.kind==="edge"){
    var edge=state.edges.find(function(item){return item.id===selection.id});
    if(edge)focus=state.centerId&&(edge.a===state.centerId||edge.b===state.centerId)?state.centerId:edge.a;
+  }
+  // Proyección de lectura para este centro. No modifica los nodos,
+  // vínculos, clasificaciones ni recuentos del grafo principal.
+  if(focus&&opts.sourceMentions&&state.nodes.some(function(node){return node.id===focus})){
+   var sources=opts.sourceMentions(focus)||[];
+   if(sources.length){
+    var cards=[],mentions=[];
+    sources.forEach(function(s){
+     var key="F"+String(s.order).padStart(2,"0"),id="local-source-"+key;
+     var passages=s.passages+(s.passages===1?" pasaje":" pasajes");
+     cards.push({id:id,kind:"Fuente",name:key+(s.creator?" · "+s.creator:""),
+      subtitle:s.title+" · "+passages+" · Ver análisis ↗",sourceView:s.href});
+     mentions.push({id:id+"-"+focus,a:focus,b:id,claimStatus:"mencion_en_fuente",
+      type:key+" · "+s.occurrences+(s.occurrences===1?" mención":" menciones")});
+    });
+    state.nodes=state.nodes.concat(cards);state.edges=state.edges.concat(mentions);
+   }
   }
   if(focus!==state.centerId){
    state.centerId=focus;state.page=0;

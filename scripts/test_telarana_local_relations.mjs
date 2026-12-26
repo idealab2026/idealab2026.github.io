@@ -288,4 +288,26 @@ assert(html.includes("graphPanel.appendChild(localPanel)")&&html.includes("local
 assert(html.includes("var inspector=$(\"inspector\")")&&html.includes("syncFullscreenInspector();"),"Se conserva la ficha original");
 assert(html.indexOf('class="graph-stack"')<html.indexOf('id="local-relations"')&&html.indexOf('id="local-relations"')<html.indexOf('id="inspector"'),"El esquema debe aparecer debajo del orbe y antes del inspector en el DOM");
 assert(html.includes("Esquema 2D · un salto desde la selección"));
+// Un episodio se cuenta una vez. Un renglón puede contener varias apariciones.
+{
+ const w={};vm.runInNewContext(fs.readFileSync("la-telarana/fuente-105-revision.js","utf8"),{window:w});
+ const episode=w.IDEA_TELARANA_F105_REVIEW;
+ const tr=window.IdeaLabSourceFilters.createTracker([{order:105,title:episode.metadata.title,sourceUrl:episode.metadata.url}]);
+ const id="f105-dios",node=episode.nodes.find(n=>n.id===id);
+ for(let i=0;i<2;i++)tr.register("f105","F105",episode,[],[],episode.nodes,episode.edges);
+ assert.equal(tr.transcriptSources(id,new Set(["f98"])).length,0);
+ const sources=tr.transcriptSources(id,new Set(["f105"]));
+ assert.equal(sources.length,1);assert.equal(sources[0].passages,155);assert.equal(sources[0].occurrences,189);
+ const href="/la-telarana/analisis-fuente/?f=105#evidence-f105-dios";
+ let opened=null;
+ const opts=Object.fromEntries(["panel","svg","heading","summary","pageLabel","prev","next","mentions","minimize","typeSummary","typeOptions","typeAll","typeNone"].map(k=>[k,new FakeElement()]));
+ Object.assign(opts,{isSourceMention:e=>e.claimStatus==="mencion_en_fuente",sourceMentions:k=>tr.transcriptSources(k,null).map(s=>({...s,href})),onOpenSource:url=>{opened=url}});
+ const diagram=service.create(opts),before=JSON.stringify(episode);
+ diagram.update(episode.nodes,episode.edges,{kind:"node",id});
+ assert.equal(opts.summary.textContent,"4 relaciones · 1 fuente con pasajes");
+ const sourceCard=()=>opts.svg.children.find(g=>g.attrs["aria-label"]?.includes("Ver pasajes de F105"));
+ sourceCard().dispatch("click");assert.equal(opened,href);
+ opts.mentions.checked=false;opts.mentions.dispatch("change");assert(!sourceCard());
+ assert.equal(JSON.stringify(episode),before);
+}
 console.log("OK: relaciones completas multilínea sin elipsis, plurivínculos seleccionables, filas variables, 12 vecinos por página, fullscreen y ficha derecha.");
