@@ -2704,5 +2704,413 @@
         ]
       }
     ]
+  },
+  {
+    "code": "102",
+    "file": "f102-resumen-sierra-arte-misterio.png",
+    "tags": "PÓDCAST  ·  F102",
+    "title": "El arte de mirar\ndos veces",
+    "credit": "Javier Sierra y Álex Fidalgo\nPintura, arquitectura y misterio",
+    "accent": "734430",
+    "tint": "F2E5D7",
+    "thesis": "Un retoque bajo la pintura revela cómo trabajó un taller. Una silueta en el cielo puede recordar una nave espacial. Para Sierra, investigar empieza al mirar ambos detalles.",
+    "outline": [
+      {
+        "heading": "El oficio de leer",
+        "icon": "book",
+        "blocks": [
+          {
+            "start": "0:00",
+            "end": "1:22",
+            "title": "Un detalle extraño",
+            "body": "Los repintes de la Última cena, dos retratos de Lisa y un objeto en un cielo florentino llevan a Sierra a preguntar qué añade el espectador a lo que ve.",
+            "icon": "eye"
+          },
+          {
+            "start": "1:22",
+            "end": "3:53",
+            "title": "Preparar una novela",
+            "body": "Sierra reserva meses sin viajes para leer antes de escribir. Busca información con un plan, pero añade lecturas imprevistas para ampliar su mirada.",
+            "icon": "book"
+          },
+          {
+            "start": "3:53",
+            "end": "5:47",
+            "title": "Cómo se arma un libro",
+            "body": "Sierra estudia la estructura de una novela de Dolores Redondo. De Uclés esperaba más por las críticas y dice que como lector le decepcionó la trama.",
+            "icon": "books.vertical"
+          },
+          {
+            "start": "5:47",
+            "end": "7:52",
+            "title": "Referentes públicos",
+            "body": "Fidalgo recuerda a Marsé, Pla y Torrente Ballester. Sierra atribuye su visibilidad a una España en transición que necesitaba voces para interpretar los cambios.",
+            "icon": "person.3"
+          }
+        ]
+      },
+      {
+        "heading": "Quién decide qué merece atención",
+        "icon": "star",
+        "blocks": [
+          {
+            "start": "7:52",
+            "end": "10:42",
+            "title": "La criba del Planeta",
+            "body": "El jurado debe detectar textos hechos con IA y elegir una novela de calidad que llegue a muchos lectores. La editorial arriesga una gran inversión en promoción.",
+            "icon": "doc"
+          },
+          {
+            "start": "10:42",
+            "end": "12:07",
+            "title": "El lector compara",
+            "body": "Al leer se puede contrastar la historia con otras. Sierra cree que la promoción por sí sola no explica las ventas de la novela de Uclés que a él le decepcionó.",
+            "icon": "book"
+          },
+          {
+            "start": "12:07",
+            "end": "14:39",
+            "title": "Más subtramas",
+            "body": "El amor y la muerte siguen ahí, pero las tramas se entrecruzan más. En La añoranza, una joven se enamora de un hombre mayor y descubre la poesía de Machado.",
+            "icon": "text.book.closed"
+          },
+          {
+            "start": "14:39",
+            "end": "16:41",
+            "title": "El premio y el lector",
+            "body": "Sierra recuerda el salto de Eslava Galán desde la enseñanza y el premio de Espido Freire a los 25 años. El fallo crea una cita anual con nuevos libros.",
+            "icon": "star"
+          },
+          {
+            "start": "16:41",
+            "end": "19:07",
+            "title": "Voces en la cinta",
+            "body": "Torrente Ballester dictaba al magnetófono. Según recuerda Sierra, el escritor bromeaba con que en las cintas se colaban voces ajenas y llegaban a la novela.",
+            "icon": "mic"
+          },
+          {
+            "start": "19:07",
+            "end": "22:05",
+            "title": "Tiempo para explicar",
+            "body": "Tras las inundaciones de Valencia, Sierra echó en falta especialistas. Un buen comunicador puede ignorar la materia y un vídeo de medio minuto puede dejar fuera los datos clave.",
+            "icon": "clock"
+          }
+        ]
+      },
+      {
+        "heading": "Leonardo bajo la superficie",
+        "icon": "paintbrush",
+        "blocks": [
+          {
+            "start": "22:05",
+            "end": "25:04",
+            "title": "Debajo del repinte",
+            "body": "Sierra cuenta que el equipo de Brambilla tuvo que retirar hasta seis capas de la Última cena. Para el novelista, conocer también exige retirar versiones superpuestas.",
+            "icon": "paintbrush"
+          },
+          {
+            "start": "25:04",
+            "end": "27:25",
+            "title": "Un encargo sin rastro",
+            "body": "Si Leonardo cobró el retrato de Lisa, ¿por qué se lo llevó a Francia? A Sierra le intriga que un cliente sin cuadro no dejara noticia de una protesta.",
+            "icon": "person"
+          },
+          {
+            "start": "27:25",
+            "end": "30:12",
+            "title": "Dos Giocondas",
+            "body": "Los retoques coincidentes apuntan a trabajo en paralelo. Que el cliente recibiera la tabla de Madrid es una hipótesis. El Prado identifica su madera como nogal.",
+            "icon": "doc"
+          },
+          {
+            "start": "30:12",
+            "end": "31:28",
+            "title": "¿Sonríe Lisa?",
+            "body": "Una misma boca inquieta a un espectador y a otro le parece corriente. Sierra cree que cada uno proyecta sobre el cuadro su memoria y sus propias preguntas.",
+            "icon": "eye"
+          }
+        ]
+      },
+      {
+        "heading": "Roma y Florencia por dentro",
+        "icon": "map",
+        "blocks": [
+          {
+            "start": "31:28",
+            "end": "35:24",
+            "title": "Bajo una basílica",
+            "body": "Cerca del Coliseo, una escalera conduce de una iglesia a un mitreo. Sierra ve ecos rituales entre ambos cultos. La descripción encaja con San Clemente.",
+            "icon": "building.columns"
+          },
+          {
+            "start": "35:24",
+            "end": "38:00",
+            "title": "Las llaves de Roma",
+            "body": "Gómez Borrero indicaba a Sierra qué cripta pedir que le abrieran. Esas sorpresas explican que prefiera el desorden de Roma a la belleza ordenada de Florencia.",
+            "icon": "map"
+          },
+          {
+            "start": "38:00",
+            "end": "40:30",
+            "title": "Huellas de fuego",
+            "body": "Una feligresa mostró a Sierra libros y maderas quemados. El coleccionista interpretaba esas huellas como advertencias de almas del purgatorio.",
+            "icon": "flame"
+          },
+          {
+            "start": "40:30",
+            "end": "42:14",
+            "title": "Mirar un cráneo",
+            "body": "La colección que Sierra asocia a Lombroso conserva cráneos e instrumentos. La frenología pretendía deducir quién delinquiría a partir de la forma de la cabeza.",
+            "icon": "eye"
+          }
+        ]
+      },
+      {
+        "heading": "De la pintura al imaginario urbano",
+        "icon": "eye",
+        "blocks": [
+          {
+            "start": "42:14",
+            "end": "44:33",
+            "title": "Un perro mira arriba",
+            "body": "Al fondo de una Virgen florentina, un hombre y un perro miran una forma oscura que irradia luz. Sierra deja abierta la identidad del objeto.",
+            "icon": "sparkles"
+          },
+          {
+            "start": "44:33",
+            "end": "46:01",
+            "title": "Nubes de cine",
+            "body": "En El milagro de la nieve, el cielo le recuerda a Sierra las naves de Independence Day. Él mismo propone otra posibilidad, nubes pintadas con geometría inusual.",
+            "icon": "cloud"
+          },
+          {
+            "start": "46:01",
+            "end": "48:29",
+            "title": "El hombre león",
+            "body": "Una talla de marfil combina cuerpo humano y cabeza de león. A Sierra le recuerda el emblema de Peugeot y le hace pensar en el inconsciente colectivo de Jung.",
+            "icon": "hare"
+          },
+          {
+            "start": "48:29",
+            "end": "49:50",
+            "title": "La ciudad de novela",
+            "body": "Marsé y Mendoza hicieron de Barcelona un escenario literario. Para Sierra, La sombra del viento convirtió ese mapa reconocible en una ciudad de leyenda.",
+            "icon": "book"
+          }
+        ]
+      },
+      {
+        "heading": "El poder y la ciudad",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "start": "49:50",
+            "end": "52:17",
+            "title": "El poder en alto",
+            "body": "El Capitolio domina una colina y el Reichstag destaca por su cúpula. Sierra se pregunta si el Congreso español, eclipsado por el Palace, inspira menos respeto.",
+            "icon": "building.columns"
+          },
+          {
+            "start": "52:17",
+            "end": "53:52",
+            "title": "La puerta del poder",
+            "body": "Frente a la puerta reconocible de Downing Street, la residencia española queda apartada de la calle. Sierra interpreta esa distancia como un mensaje político.",
+            "icon": "door.left.hand.open"
+          },
+          {
+            "start": "53:52",
+            "end": "56:12",
+            "title": "Dragón y montaña",
+            "body": "En la cuadrícula del Eixample, el tejado de la Casa Batlló evoca al dragón de San Jorge. La Sagrada Familia funciona como una montaña visible desde la ciudad.",
+            "icon": "house"
+          },
+          {
+            "start": "56:12",
+            "end": "57:43",
+            "title": "Del Grial a Gaudí",
+            "body": "Una ficción sobre las ocho llaves guiaba al oyente por Cataluña tras el Grial. El centenario de Gaudí inspiró a Sierra otra ruta, ahora por los edificios del arquitecto.",
+            "icon": "headphones"
+          }
+        ]
+      },
+      {
+        "heading": "El Vaticano y la ficción de Gaudí",
+        "icon": "headphones",
+        "blocks": [
+          {
+            "start": "57:43",
+            "end": "1:00:07",
+            "title": "Un oficio vaticano",
+            "body": "Sierra soñaba con ser relator. En las causas de santidad se estudian vida y virtudes, y especialistas examinan los hechos que se presentan como milagros.",
+            "icon": "doc"
+          },
+          {
+            "start": "1:00:07",
+            "end": "1:01:10",
+            "title": "Qué se reconoció",
+            "body": "En 2025 se reconocieron las virtudes heroicas de Gaudí. Sierra distingue su condición de venerable del reconocimiento de un milagro para la beatificación.",
+            "icon": "building.columns"
+          },
+          {
+            "start": "1:01:10",
+            "end": "1:02:20",
+            "title": "La ficción sonora",
+            "body": "En seis capítulos, un investigador escéptico sigue a una médium que tiene visiones en edificios de Gaudí. La sospecha de fraude mueve la historia.",
+            "icon": "mic"
+          },
+          {
+            "start": "1:02:20",
+            "end": "1:06:53",
+            "title": "Un bosque habitable",
+            "body": "Gaudí aprendió cálculo antes de imitar curvas y ramificaciones. Ana Mombiedro explica cómo sus edificios pueden proteger del exterior sin borrar la sensación de bosque.",
+            "icon": "leaf"
+          }
+        ]
+      },
+      {
+        "heading": "Cómo leer las obras de Gaudí",
+        "icon": "house",
+        "blocks": [
+          {
+            "start": "1:06:53",
+            "end": "1:11:02",
+            "title": "Bajo Montjuïc",
+            "body": "Gaudí heredó una obra neogótica y planteó 18 torres. Sierra lee la decisión de quedar por debajo de Montjuïc como un gesto de humildad ante Dios.",
+            "icon": "building"
+          },
+          {
+            "start": "1:11:02",
+            "end": "1:14:02",
+            "title": "Vivir en la obra",
+            "body": "Gaudí llegó a vivir en el templo. Sierra cuenta que, tras el atropello, su ropa humilde dificultó que lo identificaran. Murió en 1926.",
+            "icon": "house"
+          },
+          {
+            "start": "1:14:02",
+            "end": "1:16:14",
+            "title": "El cuadrado del 33",
+            "body": "La guerra destruyó parte del taller. Otros artistas siguieron la obra. En la fachada de la Pasión, el cuadrado de Subirachs suma 33 por filas y columnas.",
+            "icon": "square.grid.3x3"
+          },
+          {
+            "start": "1:16:14",
+            "end": "1:20:08",
+            "title": "Subir a la luz",
+            "body": "Sierra pasa de los cielos estrellados del románico a las vidrieras de Gaudí. En las torres cree reconocer Montserrat, la montaña sagrada que imagina llevada a Barcelona.",
+            "icon": "mountain.2"
+          },
+          {
+            "start": "1:20:08",
+            "end": "1:21:48",
+            "title": "Leer una escalinata",
+            "body": "En Bellesguard, Sierra sigue el recuerdo de Martín el Humano. En el Parque Güell interpreta la salamandra, el horno y la piedra sin pulir como símbolos de transformación.",
+            "icon": "sparkles"
+          },
+          {
+            "start": "1:21:48",
+            "end": "1:23:18",
+            "title": "Un andén sin trenes",
+            "body": "Entre Sagrada Familia y Sant Pau, el metro pasa sin detenerse en la estación Gaudí. Esa parada fuera de uso da título al pódcast y escenario al desenlace.",
+            "icon": "tram"
+          }
+        ]
+      },
+      {
+        "heading": "Dalí entre el cálculo y la fama",
+        "icon": "camera",
+        "blocks": [
+          {
+            "start": "1:23:18",
+            "end": "1:26:07",
+            "title": "Curvas calculadas",
+            "body": "Las columnas inclinadas del Parque Güell requieren cálculos precisos. Sierra las compara con los relojes blandos de Dalí y su curiosidad por la física.",
+            "icon": "ruler"
+          },
+          {
+            "start": "1:26:07",
+            "end": "1:28:57",
+            "title": "El fondo de la foto",
+            "body": "Según Sierra, Dalí pedía posar en edificios de Gaudí. Los lectores querían saber dónde estaba el pintor y las fotografías devolvieron visibilidad al arquitecto.",
+            "icon": "camera"
+          },
+          {
+            "start": "1:28:57",
+            "end": "1:32:04",
+            "title": "Dalí en televisión",
+            "body": "Dalí aprendió a ser memorable en televisión y diseñó el logo de Chupa Chups. Sierra destaca también su precisión técnica al pintar mundos imposibles como los del Bosco.",
+            "icon": "paintpalette"
+          },
+          {
+            "start": "1:32:04",
+            "end": "1:33:18",
+            "title": "Genio y trabajo",
+            "body": "Apartarse de lo aprendido abre un camino. Sierra añade una tercera cualidad a la pareja de loco y genio, la constancia de trabajar hasta dominar ese camino.",
+            "icon": "person"
+          },
+          {
+            "start": "1:33:18",
+            "end": "1:37:29",
+            "title": "Obra y biografía",
+            "body": "Ante las vidas de Dalí y Caravaggio, Sierra defiende juzgar el legado artístico por separado. El museo de Figueres le parece un autorretrato mental de Dalí.",
+            "icon": "theatermasks"
+          },
+          {
+            "start": "1:37:29",
+            "end": "1:39:33",
+            "title": "Rocas y memoria",
+            "body": "Sierra reconoce en el cabo de Creus las formas de los cuadros de Dalí. Cree que el pintor buscó la inmortalidad en la alquimia y la encontró al perdurar su obra.",
+            "icon": "map"
+          }
+        ]
+      },
+      {
+        "heading": "El método de Javier Sierra",
+        "icon": "pencil",
+        "blocks": [
+          {
+            "start": "1:39:33",
+            "end": "1:41:28",
+            "title": "Del viaje a la mesa",
+            "body": "Después de recorrer los oráculos del Peloponeso en goleta, Sierra quiere pasar meses en casa. Su próxima novela aún es una mesa llena de notas y libros por ordenar.",
+            "icon": "sailboat"
+          },
+          {
+            "start": "1:41:28",
+            "end": "1:44:02",
+            "title": "Seis folios fuera",
+            "body": "Escribe en casa para tener a mano las fichas. Un día puede producir seis páginas y al siguiente descartarlas todas. La naturalidad final exige corregir.",
+            "icon": "pencil"
+          },
+          {
+            "start": "1:44:02",
+            "end": "1:46:32",
+            "title": "Al despertar",
+            "body": "Sierra anima a sus hijos a compartir lo que saben. Él anota enseguida las soluciones que imagina al despertar y reserva las pistas laterales para otra novela.",
+            "icon": "moon"
+          },
+          {
+            "start": "1:46:32",
+            "end": "1:50:07",
+            "title": "Volver a leer",
+            "body": "Dos sellos le recuerdan que leyó Caballo de Troya en tres días en 1986. Al releer La cena secreta encontró conexiones que ni él había visto al escribirla.",
+            "icon": "book"
+          },
+          {
+            "start": "1:50:07",
+            "end": "1:53:06",
+            "title": "España extraña",
+            "body": "Sierra guarda pistas por provincia y pueblo. Antes de salir en coche mira qué queda de paso. Una sola parada convierte un trayecto habitual en una investigación.",
+            "icon": "folder"
+          },
+          {
+            "start": "1:53:06",
+            "end": "1:54:44",
+            "title": "Sin fecha cerrada",
+            "body": "Sierra contempla finales de 2027 o principios de 2028 para su novela. Subordina el plazo a que el libro esté bien construido y aporte algo al lector.",
+            "icon": "calendar"
+          }
+        ]
+      }
+    ]
   }
 ]

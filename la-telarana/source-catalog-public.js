@@ -2765,7 +2765,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     "duplicateOf": null,
     "type": "Podcast / entrevista",
     "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
-    "percent": 0,
+    "percent": 100,
     "percentInherited": false,
     "creator": "Alex Fidalgo",
     "participants": [
@@ -2777,17 +2777,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 18,
       "targetStatements": 30,
       "targetReferences": 10,
-      "textCoverage": 0,
+      "textCoverage": 100,
       "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 0,
+      "recordedStatements": 48,
+      "recordedChecks": 19,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 0,
+        "reviewedSegments": 890,
         "totalSegments": 890,
         "complete": false
       }

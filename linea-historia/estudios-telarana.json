@@ -28486,6 +28486,445 @@
           "limits": "La organización fecha el acto. El dato no permite fijar por sí solo la fecha de publicación de la grabación."
         }
       }
+    },
+    {
+      "id": "study-f102-capitolio",
+      "y": 1793.7123287671234,
+      "t": "George Washington coloca la primera piedra del Capitolio",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 102 · contraste documental",
+      "d": "En la capital estadounidense el presidente participa en la ceremonia de colocación de la primera piedra. El acto sitúa en el tiempo el ejemplo arquitectónico de Sierra.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1793-09-18",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 102,
+        "sourceTitle": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+        "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "confirmedBy": {
+          "label": "Architect of the Capitol · primera piedra del Capitolio",
+          "url": "https://www.aoc.gov/explore-capitol-campus/art/capitol-cornerstone-ceremony-1793"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c03-washington",
+          "f106-cap",
+          "f102-was"
+        ],
+        "methodologicalLimits": "La institución documenta la ceremonia. La respuesta emocional que provocaría el edificio es una interpretación del escritor.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:49:58",
+          "seconds": 2998,
+          "videoUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=2998s",
+          "sourceOrder": 102,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La institución documenta la ceremonia. La respuesta emocional que provocaría el edificio es una interpretación del escritor."
+        }
+      }
+    },
+    {
+      "id": "study-f102-inicio",
+      "y": 1882.2109589041097,
+      "t": "Comienzan las obras de la Sagrada Familia",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 102 · contraste documental",
+      "d": "El obispo Urquinaona coloca la primera piedra en Barcelona según el proyecto de Francisco de Paula del Villar. Gaudí asumirá la dirección al año siguiente.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1882-03-19",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 102,
+        "sourceTitle": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+        "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "confirmedBy": {
+          "label": "Junta Constructora · historia de la Sagrada Familia",
+          "url": "https://sagradafamilia.org/documents/20142/1693656/SF_Cuaderno_02_20260227_digital_AF.pdf/64195f4d-9331-96f0-1f42-a09b1a009f8f#page=5"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c04-sagrada-familia",
+          "f105-barcelona",
+          "f102-gau"
+        ],
+        "methodologicalLimits": "Este hito corresponde al proyecto anterior al de Gaudí y explica por qué el arquitecto recibió una obra ya iniciada.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:08:24",
+          "seconds": 4104,
+          "videoUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=4104s",
+          "sourceOrder": 102,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Este hito corresponde al proyecto anterior al de Gaudí y explica por qué el arquitecto recibió una obra ya iniciada."
+        }
+      }
+    },
+    {
+      "id": "study-f102-gaudi",
+      "y": 1926.4383561643835,
+      "t": "Muere Antoni Gaudí en Barcelona",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 102 · contraste documental",
+      "d": "El arquitecto muere en Barcelona tras ser atropellado por un tranvía. Había dedicado sus últimos años a la actividad en la Sagrada Familia.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1926-06-10",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 102,
+        "sourceTitle": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+        "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "confirmedBy": {
+          "label": "Sagrada Familia · vida y obra de Antoni Gaudí",
+          "url": "https://sagradafamilia.org/es/antoni-gaudi/"
+        },
+        "relatedTelarana": [
+          "f102-gau",
+          "f105-barcelona",
+          "libro-espana-solucion-c04-sagrada-familia"
+        ],
+        "methodologicalLimits": "La documentación respalda la fecha. La supuesta influencia de su apariencia en el desenlace clínico queda como conjetura de Sierra.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:11:11",
+          "seconds": 4271,
+          "videoUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=4271s",
+          "sourceOrder": 102,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La documentación respalda la fecha. La supuesta influencia de su apariencia en el desenlace clínico queda como conjetura de Sierra."
+        }
+      }
+    },
+    {
+      "id": "study-f102-dali",
+      "y": 1989.0602739726028,
+      "t": "Muere Salvador Dalí en Figueres",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 102 · contraste documental",
+      "d": "El recorrido institucional de la Fundación Gala-Salvador Dalí fecha el fallecimiento del pintor en enero de 1989. Sierra contrasta la muerte física con la continuidad de su obra.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1989-01-23",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 102,
+        "sourceTitle": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+        "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "confirmedBy": {
+          "label": "Fundación Gala-Salvador Dalí · historia del museo y muerte del pintor",
+          "url": "https://www.salvador-dali.org/wp-content/uploads/2025/08/DossierdePremsa_ESP2025.pdf#page=12"
+        },
+        "relatedTelarana": [
+          "sf1821-salvador-dali",
+          "f102-fig"
+        ],
+        "methodologicalLimits": "Los subtítulos dan 1982. La cronología usa la fecha de la Fundación y conserva la discordancia en la vista del pasaje.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:30:04",
+          "seconds": 5404,
+          "videoUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=5404s",
+          "sourceOrder": 102,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Los subtítulos dan 1982. La cronología usa la fecha de la Fundación y conserva la discordancia en la vista del pasaje."
+        }
+      }
+    },
+    {
+      "id": "study-f102-ber",
+      "y": 1999.295890410959,
+      "t": "El Bundestag celebra su primera sesión en el Reichstag remodelado",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 102 · contraste documental",
+      "d": "La primera sesión en el edificio reconstruido de Berlín da contexto a la comparación de Sierra entre la cúpula moderna y la presencia urbana de otras cámaras legislativas.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1999-04-19",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 102,
+        "sourceTitle": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+        "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "confirmedBy": {
+          "label": "Bundestag · primera sesión en el Reichstag remodelado",
+          "url": "https://bilddatenbank.bundestag.de/site/picture-detail?id=2106050"
+        },
+        "relatedTelarana": [
+          "f102-rei",
+          "libro-espana-solucion-c04-berlin"
+        ],
+        "methodologicalLimits": "El registro parlamentario fecha el uso institucional de la sede, sin medir la confianza política que inspira.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:50:44",
+          "seconds": 3044,
+          "videoUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=3044s",
+          "sourceOrder": 102,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El registro parlamentario fecha el uso institucional de la sede, sin medir la confianza política que inspira."
+        }
+      }
+    },
+    {
+      "id": "study-f102-basilica",
+      "y": 2010.849315068493,
+      "t": "Dedicación de la Sagrada Familia en Barcelona",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 102 · contraste documental",
+      "d": "La liturgia de dedicación de la iglesia de la Sagrada Familia sitúa su uso religioso en medio de un proceso de construcción que proseguía por fases.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2010-11-07",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 102,
+        "sourceTitle": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+        "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "confirmedBy": {
+          "label": "Santa Sede · dedicación de la basílica de Barcelona",
+          "url": "https://www.vatican.va/news_services/liturgy/libretti/2010/messale-barcelona2010.pdf#page=1"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c04-sagrada-familia",
+          "f105-barcelona"
+        ],
+        "methodologicalLimits": "La fuente externa aporta la fecha de dedicación. El diálogo describe la función religiosa y los trabajos pendientes.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:16:10",
+          "seconds": 4570,
+          "videoUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=4570s",
+          "sourceOrder": 102,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La fuente externa aporta la fecha de dedicación. El diálogo describe la función religiosa y los trabajos pendientes."
+        }
+      }
+    },
+    {
+      "id": "study-f102-prado",
+      "y": 2012.139344262295,
+      "t": "El Prado presenta la Gioconda de taller tras su estudio",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 102 · contraste documental",
+      "d": "El museo fecha el inicio de su instalación temporal y explica los cambios compartidos bajo la pintura. Identifica la tabla de Madrid como una obra del taller sobre nogal.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2012-02-21",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 102,
+        "sourceTitle": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+        "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "confirmedBy": {
+          "label": "Museo del Prado · memoria de 2012 y soporte de la Gioconda",
+          "url": "https://content3.cdnprado.net/imagenes/proyectos/personalizacion/7317a29a-d846-4c54-9034-6a114c3658fe/cms/pdf/memoria_2012.pdf#page=103"
+        },
+        "relatedTelarana": [
+          "f102-cop",
+          "f102-pr",
+          "f102-gio"
+        ],
+        "methodologicalLimits": "La memoria corrige la referencia al roble. No demuestra que la tabla madrileña fuese la entregada al cliente.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:27:25",
+          "seconds": 1645,
+          "videoUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=1645s",
+          "sourceOrder": 102,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La memoria corrige la referencia al roble. No demuestra que la tabla madrileña fuese la entregada al cliente."
+        }
+      }
+    },
+    {
+      "id": "study-f102-premio",
+      "y": 2017.786301369863,
+      "t": "Javier Sierra gana el Premio Planeta por El fuego invisible",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 102 · contraste documental",
+      "d": "La edición de 2017 reconoce en Barcelona la novela de Javier Sierra. En la entrevista se recuerda la experiencia del novelista antes de discutir su incorporación al jurado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2017-10-15",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 102,
+        "sourceTitle": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+        "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "confirmedBy": {
+          "label": "Premio Planeta · fallo de 2017",
+          "url": "https://www.premioplaneta.es/edicion/2017.html"
+        },
+        "relatedTelarana": [
+          "f102-js",
+          "f102-prem"
+        ],
+        "methodologicalLimits": "La organización aporta el título y el día del fallo. El pasaje solo recuerda su condición de ganador.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:07:52",
+          "seconds": 472,
+          "videoUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=472s",
+          "sourceOrder": 102,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La organización aporta el título y el día del fallo. El pasaje solo recuerda su condición de ganador."
+        }
+      }
+    },
+    {
+      "id": "study-f102-dana",
+      "y": 2024.8251366120219,
+      "t": "Precipitaciones torrenciales e inundaciones en Valencia",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 102 · contraste documental",
+      "d": "La agencia meteorológica documenta las precipitaciones extraordinarias del 29 de octubre. Sierra las menciona para cuestionar la elección de expertos en la cobertura mediática.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2024-10-29",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 102,
+        "sourceTitle": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+        "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "confirmedBy": {
+          "label": "AEMET · episodio de precipitaciones del 29 de octubre de 2024",
+          "url": "https://repositorio.aemet.es/bitstream/20.500.11765/16360/1/informe_episodio_dana_29_oct_2024_.pdf#page=3"
+        },
+        "relatedTelarana": [
+          "f102-dan",
+          "libro-espana-solucion-c05-valencia"
+        ],
+        "methodologicalLimits": "El informe acredita el fenómeno meteorológico. La valoración del periodismo corresponde al entrevistado.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:19:47",
+          "seconds": 1187,
+          "videoUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=1187s",
+          "sourceOrder": 102,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El informe acredita el fenómeno meteorológico. La valoración del periodismo corresponde al entrevistado."
+        }
+      }
+    },
+    {
+      "id": "study-f102-virtudes",
+      "y": 2025.282191780822,
+      "t": "Se autoriza el decreto sobre las virtudes heroicas de Gaudí",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 102 · contraste documental",
+      "d": "La Santa Sede comunica la autorización para promulgar el decreto sobre las virtudes heroicas del arquitecto. El diálogo distingue ese grado del reconocimiento de un milagro.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-04-14",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 102,
+        "sourceTitle": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+        "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "confirmedBy": {
+          "label": "Santa Sede · decreto sobre las virtudes de Antoni Gaudí",
+          "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2025/04/14/0252/00477.html"
+        },
+        "relatedTelarana": [
+          "f102-gau",
+          "f102-causa"
+        ],
+        "methodologicalLimits": "Se documenta el paso a venerable. El expediente citado no acredita las curaciones de las que habla el escritor.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:00:16",
+          "seconds": 3616,
+          "videoUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=3616s",
+          "sourceOrder": 102,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se documenta el paso a venerable. El expediente citado no acredita las curaciones de las que habla el escritor."
+        }
+      }
+    },
+    {
+      "id": "study-f102-torre",
+      "y": 2026.4383561643835,
+      "t": "Se inaugura la torre de Jesucristo de la Sagrada Familia",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 102 · contraste documental",
+      "d": "León XIV preside en Barcelona la celebración y la bendición de la torre central en el centenario de la muerte de Gaudí. Sierra la presenta como hito en la silueta de la ciudad.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-06-10",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 102,
+        "sourceTitle": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+        "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "confirmedBy": {
+          "label": "Santa Sede · inauguración de la torre de Jesucristo",
+          "url": "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2026/06/10/100626f.html"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c04-sagrada-familia",
+          "f102-tor",
+          "f105-barcelona"
+        ],
+        "methodologicalLimits": "Se fecha la inauguración de la torre. La propia conversación reconoce trabajos ornamentales aún pendientes.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:55:21",
+          "seconds": 3321,
+          "videoUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=3321s",
+          "sourceOrder": 102,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se fecha la inauguración de la torre. La propia conversación reconoce trabajos ornamentales aún pendientes."
+        }
+      }
+    },
+    {
+      "id": "study-f102-fallo",
+      "y": 2026.7890410958903,
+      "t": "Planeta comunica el premio a Allende y reconoce a Hernández como finalista",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 102 · contraste documental",
+      "d": "La nota del Premio Planeta identifica a Isabel Allende como ganadora por La hora antes del alba y a Sergio Hernández como finalista por La añoranza.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-10-16",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 102,
+        "sourceTitle": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+        "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+        "confirmedBy": {
+          "label": "Premio Planeta · comunicación de los premiados de 2026",
+          "url": "https://premioplaneta.es/docs/prensa.html"
+        },
+        "relatedTelarana": [
+          "f102-prem",
+          "f102-isa",
+          "f102-ser",
+          "f102-ano"
+        ],
+        "methodologicalLimits": "Se fecha la comunicación de la editorial. El título oficial de la novela finalista figura en singular frente al plural del subtítulo.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:13:52",
+          "seconds": 832,
+          "videoUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=832s",
+          "sourceOrder": 102,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se fecha la comunicación de la editorial. El título oficial de la novela finalista figura en singular frente al plural del subtítulo."
+        }
+      }
     }
   ]
 }

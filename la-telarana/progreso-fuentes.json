@@ -5,8 +5,8 @@
   "total": 100,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 90,
-    "notStarted": 7,
+    "inReview": 91,
+    "notStarted": 6,
     "pending": 97,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -13743,15 +13743,143 @@
         "fullEditorialQA": false,
         "strictComplete": false
       }
+    },
+    {
+      "order": 102,
+      "videoId": "PsRqc0LqGXY",
+      "title": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+      "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26",
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Álex Fidalgo",
+        "Javier Sierra"
+      ],
+      "qualityNotes": "890/890 segmentos leídos en 5 lotes. Verificación documental selectiva. Audio y revisión editorial integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "3ad6a6c8333910064a11cbd76ddf14c2641577d6bae98857116882a3e3e7450b",
+        "unit": "caption_segments",
+        "totalUnits": 890,
+        "readbackVerified": true,
+        "lastRead": "2026-12-26",
+        "batches": [
+          {
+            "start": 0,
+            "end": 174,
+            "sha256": "e59c0344c4349c2c6909d21a18538c7f2b6f7152a337d9edd021fb2d9557c796",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Avance artístico, lecturas, premios, dictado, comunicación y experiencia de la dana. Se distingue el título oficial de la forma automática.",
+            "startSec": 0,
+            "endSec": 1325
+          },
+          {
+            "start": 174,
+            "end": 314,
+            "sha256": "de3a47dcf58c59bd11a865eb3044220b0842a4cca9487360ebbe9e37c8a634f6",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Mural, retratos, ciudades y espacios de culto. Se han contrastado el soporte de la tabla del Prado y la identificación probable del mitreo.",
+            "startSec": 1325,
+            "endSec": 2430
+          },
+          {
+            "start": 314,
+            "end": 436,
+            "sha256": "141541346d9d04bb3c2a1857fe357e69c66cfc59007b9766daf211eea3558a35",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Colecciones, iconografía, escultura prehistórica y lectura política y literaria de la arquitectura. Los paralelos se atribuyen al escritor.",
+            "startSec": 2430,
+            "endSec": 3372
+          },
+          {
+            "start": 436,
+            "end": 646,
+            "sha256": "45ef5cad3250ebbbd36d3754dea5b6e752053ef628f2383c80360f516743468e",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Ficción y causas de santidad, formación de Gaudí, accidente y obra. El cuadrado se sitúa en la fachada de la Pasión según la basílica.",
+            "startSec": 3372,
+            "endSec": 4998
+          },
+          {
+            "start": 646,
+            "end": 890,
+            "sha256": "4785d59180608ade7bc081afa2920c5e8a0015e5c1ac0619df0226c79dcd6e36",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Dalí, publicidad, ética y legado, escritura, relectura, viajes y despedida. Se distingue la fecha de muerte documentada de la enunciada y se conserva la incertidumbre editorial.",
+            "startSec": 4998,
+            "endSec": 6884
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "0aeb406c3d6f09dbffe820f1e322a8bda1f2dcc63ea40486f6d35e9220bb29d4",
+          "checkedAt": "2026-12-26",
+          "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+          "result": "890 segmentos verificados, desde 0:00 hasta 1:54:44. Pendientes el análisis y el cotejo del audio."
+        }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-102-revision.js",
+      "sourceNodesDocumented": 211,
+      "sourceRelationsDocumented": 199,
+      "documentaryChecks": 19,
+      "sourceTimelineVerifiedEventsCommitted": 12,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "3ad6a6c8333910064a11cbd76ddf14c2641577d6bae98857116882a3e3e7450b",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 890,
+        "reviewedRanges": [
+          [
+            0,
+            174
+          ],
+          [
+            174,
+            314
+          ],
+          [
+            314,
+            436
+          ],
+          [
+            436,
+            646
+          ],
+          [
+            646,
+            890
+          ]
+        ],
+        "reviewedSegments": 890,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-26",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 890,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 934,
+    "committedVerifiedEvents": 946,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 613,
+    "fromSourceInReview": 625,
     "fromBibliography": 188,
     "publishedInPages": false,
     "eventsBySource": {
@@ -14613,6 +14741,20 @@
         "study-f101-merz",
         "study-f101-premio"
       ],
+      "102": [
+        "study-f102-capitolio",
+        "study-f102-inicio",
+        "study-f102-gaudi",
+        "study-f102-dali",
+        "study-f102-ber",
+        "study-f102-basilica",
+        "study-f102-prado",
+        "study-f102-premio",
+        "study-f102-dana",
+        "study-f102-virtudes",
+        "study-f102-torre",
+        "study-f102-fallo"
+      ],
       "105": [
         "study-f105-galileo-1633",
         "study-f105-pascal-1654",
@@ -14916,17 +15058,6 @@
   },
   "originalCatalogTotal": 33,
   "pendingSources": [
-    {
-      "order": 102,
-      "videoId": "PsRqc0LqGXY",
-      "title": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
-      "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": true,
-      "transcriptDocHasFullText": true,
-      "lastUpdated": "2026-12-26"
-    },
     {
       "order": 103,
       "videoId": "bcXWez_dYMc",
@@ -37291,16 +37422,16 @@
         "videoId": "PsRqc0LqGXY",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
         "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
           "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
           "lastUpdated": "2026-12-26",
           "driveReadbackVerified": true,
@@ -37314,32 +37445,53 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "pendiente_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 211,
+            "relations": 199,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "statements": 48,
+            "independentChecks": 19,
+            "verifiedTimelineEvents": 12,
             "captionSegments": 890
           },
-          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "nextAction": "Cotejar el audio, las identificaciones inciertas y las afirmaciones que requieren contraste adicional.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
             "sha256": "3ad6a6c8333910064a11cbd76ddf14c2641577d6bae98857116882a3e3e7450b",
             "hashBasis": "texto_UTF8_devuelto_por_Drive",
             "totalSegments": 890,
-            "reviewedRanges": [],
-            "reviewedSegments": 0,
-            "textCoverage": 0,
-            "lastReviewed": null,
+            "reviewedRanges": [
+              [
+                0,
+                174
+              ],
+              [
+                174,
+                314
+              ],
+              [
+                314,
+                436
+              ],
+              [
+                436,
+                646
+              ],
+              [
+                646,
+                890
+              ]
+            ],
+            "reviewedSegments": 890,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-26",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 0,
+            "nextSegment": 890,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false
@@ -37354,7 +37506,58 @@
           "totalUnits": 890,
           "readbackVerified": true,
           "lastRead": "2026-12-26",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 174,
+              "sha256": "e59c0344c4349c2c6909d21a18538c7f2b6f7152a337d9edd021fb2d9557c796",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Avance artístico, lecturas, premios, dictado, comunicación y experiencia de la dana. Se distingue el título oficial de la forma automática.",
+              "startSec": 0,
+              "endSec": 1325
+            },
+            {
+              "start": 174,
+              "end": 314,
+              "sha256": "de3a47dcf58c59bd11a865eb3044220b0842a4cca9487360ebbe9e37c8a634f6",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Mural, retratos, ciudades y espacios de culto. Se han contrastado el soporte de la tabla del Prado y la identificación probable del mitreo.",
+              "startSec": 1325,
+              "endSec": 2430
+            },
+            {
+              "start": 314,
+              "end": 436,
+              "sha256": "141541346d9d04bb3c2a1857fe357e69c66cfc59007b9766daf211eea3558a35",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Colecciones, iconografía, escultura prehistórica y lectura política y literaria de la arquitectura. Los paralelos se atribuyen al escritor.",
+              "startSec": 2430,
+              "endSec": 3372
+            },
+            {
+              "start": 436,
+              "end": 646,
+              "sha256": "45ef5cad3250ebbbd36d3754dea5b6e752053ef628f2383c80360f516743468e",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Ficción y causas de santidad, formación de Gaudí, accidente y obra. El cuadrado se sitúa en la fachada de la Pasión según la basílica.",
+              "startSec": 3372,
+              "endSec": 4998
+            },
+            {
+              "start": 646,
+              "end": 890,
+              "sha256": "4785d59180608ade7bc081afa2920c5e8a0015e5c1ac0619df0226c79dcd6e36",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Dalí, publicidad, ética y legado, escritura, relectura, viajes y despedida. Se distingue la fecha de muerte documentada de la enunciada y se conserva la incertidumbre editorial.",
+              "startSec": 4998,
+              "endSec": 6884
+            }
+          ],
           "ingestionCheck": {
             "sha256": "0aeb406c3d6f09dbffe820f1e322a8bda1f2dcc63ea40486f6d35e9220bb29d4",
             "checkedAt": "2026-12-26",
