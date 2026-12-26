@@ -2392,5 +2392,317 @@
         ]
       }
     ]
+  },
+  {
+    "code": "101",
+    "file": "f101-resumen-thiel-ia-poder.png",
+    "tags": "PÓDCAST  ·  F101",
+    "title": "La IA y el futuro\nde Occidente",
+    "credit": "Peter Thiel y Mathias Döpfner\nMDMEETS",
+    "accent": "1D4566",
+    "tint": "DFEBF1",
+    "thesis": "Thiel ve dos riesgos en la IA. Perder el control de una tecnología potente y, al intentar frenarla, cerrar a los jóvenes el camino a una vida mejor.",
+    "outline": [
+      {
+        "heading": "El riesgo de avanzar y el de parar",
+        "icon": "cpu",
+        "blocks": [
+          {
+            "start": "0:03",
+            "end": "1:48",
+            "title": "Bits y átomos",
+            "body": "Para Thiel, desde los años setenta avanzaron el software y las comunicaciones mucho más que la ingeniería nuclear o la mecánica.",
+            "icon": "clock"
+          },
+          {
+            "start": "1:48",
+            "end": "3:15",
+            "title": "La suma cero",
+            "body": "Si cada mejora exige que otro pierda, crece la polarización. Thiel cree que la IA podría reactivar el crecimiento más de lo que logró internet.",
+            "icon": "chart.bar"
+          },
+          {
+            "start": "3:15",
+            "end": "5:30",
+            "title": "Medir el peligro",
+            "body": "Thiel duda que sea posible calcular la probabilidad de perder el control de la IA. Un riesgo del 5 % le parecería grave. Es un supuesto.",
+            "icon": "eye"
+          },
+          {
+            "start": "5:30",
+            "end": "7:00",
+            "title": "El coste de parar",
+            "body": "Las clases medias esperan que sus hijos vivan mejor. Para Thiel, frenar la innovación también arriesga la estabilidad que se intenta proteger.",
+            "icon": "person.2"
+          }
+        ]
+      },
+      {
+        "heading": "La carrera entre potencias",
+        "icon": "globe",
+        "blocks": [
+          {
+            "start": "7:00",
+            "end": "8:42",
+            "title": "Una pausa desigual",
+            "body": "Un freno mundial exigiría poder para imponerlo. Thiel teme que, si unos países obedecen y otros siguen, la ventaja pase a China.",
+            "icon": "globe"
+          },
+          {
+            "start": "8:42",
+            "end": "10:10",
+            "title": "El recelo interno",
+            "body": "Döpfner pregunta por una posible campaña china contra la IA. Thiel dice conocer poco la evidencia y atribuye más peso al rechazo interno.",
+            "icon": "network"
+          },
+          {
+            "start": "10:10",
+            "end": "12:10",
+            "title": "La señal de ventas",
+            "body": "Thiel ve más protestas en EE. UU. porque allí la IA ya cambia empresas. Cita la aceleración de las ventas de Palantir frente a la espera europea.",
+            "icon": "building.2"
+          },
+          {
+            "start": "12:10",
+            "end": "13:14",
+            "title": "Crecer y gobernar",
+            "body": "Thiel teme que, sin una expectativa de mejora común, los extremos ganen votos prometiendo redistribuir un pastel que dejó de crecer.",
+            "icon": "building.columns"
+          }
+        ]
+      },
+      {
+        "heading": "Democracia, competencia y voto",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "start": "13:14",
+            "end": "14:38",
+            "title": "Dos sentidos de mal",
+            "body": "Un cuchillo permite cocinar o matar. Thiel añade otra distinción. Un Ferrari puede consumir demasiado y funcionar bien. Un mal coche falla al circular.",
+            "icon": "gear"
+          },
+          {
+            "start": "14:38",
+            "end": "15:58",
+            "title": "Dos Faustos",
+            "body": "El Fausto de Marlowe acaba condenado y el de Goethe se redime. Thiel usa el contraste para reprochar que la discusión moral oculte la incompetencia.",
+            "icon": "book"
+          },
+          {
+            "start": "15:58",
+            "end": "18:20",
+            "title": "El escrito de 2009",
+            "body": "Thiel aclara que dudaba de ganar elecciones con un programa libertario y buscaba reducir el peso de la política. Niega querer retirar el voto.",
+            "icon": "doc"
+          },
+          {
+            "start": "18:20",
+            "end": "20:05",
+            "title": "El voto de 1932",
+            "body": "Thiel recuerda que nazis y comunistas superaron juntos la mitad del voto. Le preocupa que una mayoría pueda debilitar las reglas que la hicieron posible.",
+            "icon": "clock"
+          },
+          {
+            "start": "20:05",
+            "end": "23:27",
+            "title": "El alquiler berlinés",
+            "body": "Para Thiel, Die Linke capta el malestar de jóvenes que no pueden pagar un piso. Reconocer el problema da votos aunque la solución se discuta.",
+            "icon": "house"
+          },
+          {
+            "start": "23:27",
+            "end": "25:07",
+            "title": "Tres desacuerdos",
+            "body": "Thiel atribuye el avance de la AfD a los fallos del centro. Cuestiona su capacidad para cuadrar el presupuesto y sus posiciones sobre Ucrania, China e Israel.",
+            "icon": "globe"
+          }
+        ]
+      },
+      {
+        "heading": "Los partidos en Estados Unidos",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "start": "25:07",
+            "end": "26:56",
+            "title": "Lealtad y pericia",
+            "body": "Thiel apoyó a Trump ante el desgaste de las élites. Critica las luchas internas del primer mandato y el exceso de pruebas de lealtad en el segundo.",
+            "icon": "person.2"
+          },
+          {
+            "start": "26:56",
+            "end": "30:16",
+            "title": "El relevo de 2016",
+            "body": "Mientras Trump desplazaba a los Bush, Sanders atrajo a jóvenes al socialismo democrático. Thiel dice que la organización pasó de 5.000 a 50.000 socios.",
+            "icon": "person.3"
+          },
+          {
+            "start": "30:16",
+            "end": "32:09",
+            "title": "Un libro y el Senado",
+            "body": "Thiel animó a Vance a escribir mientras trabajaba en un fondo. En 2022 le ayudó con la campaña al Senado. Prefiere a Vance frente a Rubio.",
+            "icon": "book"
+          },
+          {
+            "start": "32:09",
+            "end": "33:54",
+            "title": "La duda de 2028",
+            "body": "Una victoria amplia en las legislativas podría animar a los demócratas a arriesgar con un socialista. Thiel cifra esa posibilidad en el 50 % como juicio personal.",
+            "icon": "chart.bar"
+          }
+        ]
+      },
+      {
+        "heading": "El precio de aplazar los cambios",
+        "icon": "banknote",
+        "blocks": [
+          {
+            "start": "33:54",
+            "end": "36:04",
+            "title": "Un siglo de deriva",
+            "body": "Thiel teme que EE. UU. y Europa repitan el largo declive que atribuye a Argentina. Confía en Milei y duda de que haga falta empeorar para reaccionar.",
+            "icon": "globe"
+          },
+          {
+            "start": "36:04",
+            "end": "38:50",
+            "title": "La factura de la deuda",
+            "body": "Si suben los intereses, aplazar ajustes sale más caro. Thiel reprocha a Merz seguir endeudándose y prevé una elección entre subir impuestos y recortar.",
+            "icon": "banknote"
+          },
+          {
+            "start": "38:50",
+            "end": "39:42",
+            "title": "Atención limitada",
+            "body": "Thiel descarta presentarse a las elecciones. Piensa a menudo en política, pero procura apartarla cuando interfiere con el trabajo que sí puede hacer.",
+            "icon": "person"
+          },
+          {
+            "start": "39:42",
+            "end": "42:08",
+            "title": "Autonomía europea",
+            "body": "A EE. UU. le conviene una Europa capaz de producir. Thiel propone competir donde pueda liderar y cooperar con empresas americanas donde la distancia sea grande.",
+            "icon": "globe"
+          }
+        ]
+      },
+      {
+        "heading": "¿Qué le falta a Europa para innovar?",
+        "icon": "airplane",
+        "blocks": [
+          {
+            "start": "42:08",
+            "end": "43:30",
+            "title": "Concorde o Minitel",
+            "body": "El Concorde permitió competir en vuelo supersónico. Minitel quedó atrás frente a internet. Para Thiel, la posición europea en IA se parece al segundo caso.",
+            "icon": "airplane"
+          },
+          {
+            "start": "43:30",
+            "end": "44:52",
+            "title": "Miedo al éxito",
+            "body": "Thiel sospecha que algunos fundadores alemanes venden en cuanto la empresa funciona. Cita a Musk y Zuckerberg como ejemplos de seguir creciendo.",
+            "icon": "chart.bar"
+          },
+          {
+            "start": "44:52",
+            "end": "46:22",
+            "title": "Fortuna heredada",
+            "body": "En su comparación de las 50 mayores fortunas por país, Thiel dice que los 20 alemanes nacidos desde 1965 heredaron. En EE. UU., 9 de 12 crearon su fortuna.",
+            "icon": "banknote"
+          },
+          {
+            "start": "46:22",
+            "end": "48:31",
+            "title": "Dos idiomas",
+            "body": "Thiel salió de Alemania con un año. Estudiaba en inglés y en casa hablaba alemán. Los abuelos y la lengua explican un vínculo que persiste pese a sus críticas.",
+            "icon": "house"
+          }
+        ]
+      },
+      {
+        "heading": "Las ventajas de mirar desde fuera",
+        "icon": "eye",
+        "blocks": [
+          {
+            "start": "48:31",
+            "end": "51:05",
+            "title": "Dentro y fuera",
+            "body": "Karp y Thiel pasaron por Stanford. Levchin llegó de Ucrania a Chicago. Thiel cree que combinar acceso a redes y distancia del entorno favorece emprender.",
+            "icon": "person.2"
+          },
+          {
+            "start": "51:05",
+            "end": "52:33",
+            "title": "Decir que no",
+            "body": "Invertir el signo de lo que opina la mayoría sigue dejando a la mayoría la elección de las ideas. Thiel prefiere formarse un criterio propio.",
+            "icon": "eye"
+          },
+          {
+            "start": "52:33",
+            "end": "53:50",
+            "title": "Los alfileres",
+            "body": "Cada especialista fabrica más alfileres, pero puede perder de vista la fábrica. Thiel busca conexiones entre historia, psicología, economía y tecnología.",
+            "icon": "network"
+          },
+          {
+            "start": "53:50",
+            "end": "55:39",
+            "title": "Ajedrez y límites",
+            "body": "De adolescente, Thiel veía el ajedrez como clave de toda la realidad. Aún juega en línea, aunque admite que un tablero no explica cómo influir en política.",
+            "icon": "square.grid.3x3"
+          }
+        ]
+      },
+      {
+        "heading": "El tiempo, el cuerpo y el poder",
+        "icon": "clock",
+        "blocks": [
+          {
+            "start": "55:39",
+            "end": "56:42",
+            "title": "Pensar en 2100",
+            "body": "Su hija mayor tendrá 81 años en 2100. Thiel dice que la paternidad cambió su calendario mental, antes centrado en el año siguiente.",
+            "icon": "clock"
+          },
+          {
+            "start": "56:42",
+            "end": "59:14",
+            "title": "Vivir más y mejor",
+            "body": "El miedo a envejecer influye en sus inversiones. Thiel evoca a Bacon y Franklin para preguntar por qué se ha perdido ambición frente a males como el alzhéimer.",
+            "icon": "heart"
+          },
+          {
+            "start": "59:14",
+            "end": "1:00:29",
+            "title": "¿Revertir la edad?",
+            "body": "Tras recordar los plazos fallidos frente al cáncer, Thiel especula con entender el organismo como información reversible. No ofrece resultados clínicos.",
+            "icon": "waveform"
+          },
+          {
+            "start": "1:00:29",
+            "end": "1:02:25",
+            "title": "Una copia digital",
+            "body": "Una simulación de su mente sería otro ser, dice Thiel. Su idea cristiana de vida eterna exige conservar el cuerpo y transformar también el alma.",
+            "icon": "person"
+          },
+          {
+            "start": "1:02:25",
+            "end": "1:03:24",
+            "title": "Una meta concreta",
+            "body": "Ante la petición de una innovación cercana, Thiel elige el deterioro cognitivo. Quiere invertir en intentar frenarlo y reconoce la dificultad de conseguirlo.",
+            "icon": "brain"
+          },
+          {
+            "start": "1:03:24",
+            "end": "1:05:24",
+            "title": "La última pregunta",
+            "body": "Thiel cree que su temor al Anticristo parece menos insólito si se traduce en miedo al totalitarismo. Supone que otros lo comparten en privado.",
+            "icon": "sparkles"
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -28155,6 +28155,337 @@
           "limits": "La referencia oral es breve. El Banco de Inglaterra aporta fecha y medida. No se atribuye el desenlace a un solo operador."
         }
       }
+    },
+    {
+      "id": "study-f101-reichstag",
+      "y": 1932.5792349726776,
+      "t": "El partido nazi obtiene el 37,3 % de los votos al Reichstag",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 101 · contraste documental",
+      "d": "Los comicios de julio colocan a la NSDAP al frente del Parlamento alemán. Thiel combina el voto de nazis y comunistas para ilustrar la crisis democrática de Weimar.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1932-07-31",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 101,
+        "sourceTitle": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+        "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+        "confirmedBy": {
+          "label": "Bundestag · La crisis y la destrucción de la República de Weimar",
+          "url": "https://www.bundestag.de/parlament/geschichte/100-jahre-weimar/machtuebergabe-972588"
+        },
+        "relatedTelarana": [
+          "f101-rei",
+          "f101-naz",
+          "f101-kpd",
+          "libro-espana-solucion-c03-alemania"
+        ],
+        "methodologicalLimits": "El diálogo solo dice 1932. Se fecha la elección de julio por el registro del Bundestag. También hubo elecciones en noviembre.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:19:22",
+          "seconds": 1162,
+          "videoUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM&t=1162s",
+          "sourceOrder": 101,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El diálogo solo dice 1932. Se fecha la elección de julio por el registro del Bundestag. También hubo elecciones en noviembre."
+        }
+      }
+    },
+    {
+      "id": "study-f101-x1",
+      "y": 1947.7835616438356,
+      "t": "Chuck Yeager supera la barrera del sonido con el X-1",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 101 · contraste documental",
+      "d": "El piloto alcanza una velocidad superior a la del sonido en el vuelo de prueba estadounidense que sirve de referencia a Thiel para comparar el desarrollo aeronáutico europeo.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1947-10-14",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 101,
+        "sourceTitle": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+        "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+        "confirmedBy": {
+          "label": "NASA · Chuck Yeager y el X-1",
+          "url": "https://www.nasa.gov/history/x1/chuck.html"
+        },
+        "relatedTelarana": [
+          "f101-ye",
+          "f15-united-states"
+        ],
+        "methodologicalLimits": "La NASA documenta el vuelo. Sus consecuencias para la industria de IA son una analogía del entrevistado.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:42:08",
+          "seconds": 2528,
+          "videoUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM&t=2528s",
+          "sourceOrder": 101,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La NASA documenta el vuelo. Sus consecuencias para la industria de IA son una analogía del entrevistado."
+        }
+      }
+    },
+    {
+      "id": "study-f101-concorde",
+      "y": 1969.164383561644,
+      "t": "El prototipo del Concorde hace su primer vuelo en Toulouse",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 101 · contraste documental",
+      "d": "El avión franco-británico realiza su primer vuelo de prueba. Thiel utiliza el proyecto para mostrar que una industria puede alcanzar a un competidor con ventaja inicial.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1969-03-02",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 101,
+        "sourceTitle": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+        "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+        "confirmedBy": {
+          "label": "Airbus · historia del primer vuelo del Concorde",
+          "url": "https://mediaassets.airbus.com/pm_38_736_736233-2t1c28y3td.pdf#page=34"
+        },
+        "relatedTelarana": [
+          "f101-con",
+          "f76-francia",
+          "f76-reino-unido"
+        ],
+        "methodologicalLimits": "Se fecha la primera prueba de vuelo, distinta del inicio del transporte comercial o la primera prueba supersónica.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:42:08",
+          "seconds": 2528,
+          "videoUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM&t=2528s",
+          "sourceOrder": 101,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se fecha la primera prueba de vuelo, distinta del inicio del transporte comercial o la primera prueba supersónica."
+        }
+      }
+    },
+    {
+      "id": "study-f101-cancer",
+      "y": 1971.9753424657533,
+      "t": "Nixon firma la ley nacional estadounidense contra el cáncer",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 101 · contraste documental",
+      "d": "Richard Nixon firma la ley que refuerza el programa nacional de investigación oncológica. El diálogo recupera la distancia entre las ambiciones de entonces y los resultados.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1971-12-23",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 101,
+        "sourceTitle": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+        "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+        "confirmedBy": {
+          "label": "National Cancer Institute · National Cancer Act de 1971",
+          "url": "https://www.cancer.gov/about-nci/overview/history/national-cancer-act-1971"
+        },
+        "relatedTelarana": [
+          "f101-war",
+          "sf1821-richard-nixon",
+          "f101-can"
+        ],
+        "methodologicalLimits": "La ley acredita el programa. El plazo de cinco años para una cura pertenece al relato del invitado.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:59:22",
+          "seconds": 3562,
+          "videoUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM&t=3562s",
+          "sourceOrder": 101,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La ley acredita el programa. El plazo de cinco años para una cura pertenece al relato del invitado."
+        }
+      }
+    },
+    {
+      "id": "study-f101-ensayo",
+      "y": 2009.2794520547945,
+      "t": "Peter Thiel publica The Education of a Libertarian",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 101 · contraste documental",
+      "d": "Cato Unbound publica el texto de Thiel sobre libertad y democracia. Döpfner pide al autor que aclare el sentido de una frase que se ha usado para caracterizar su posición política.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "2009-04-13",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 101,
+        "sourceTitle": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+        "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+        "confirmedBy": {
+          "label": "Cato Unbound · The Education of a Libertarian, de Peter Thiel",
+          "url": "https://www.cato-unbound.org/2009/04/13/peter-thiel/education-libertarian/"
+        },
+        "relatedTelarana": [
+          "f101-lib",
+          "f101-cat",
+          "on-peter-thiel"
+        ],
+        "methodologicalLimits": "Se fecha la publicación original. La explicación oral posterior representa la interpretación retrospectiva del autor.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:15:58",
+          "seconds": 958,
+          "videoUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM&t=958s",
+          "sourceOrder": 101,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se fecha la publicación original. La explicación oral posterior representa la interpretación retrospectiva del autor."
+        }
+      }
+    },
+    {
+      "id": "study-f101-voto",
+      "y": 2016.8524590163934,
+      "t": "Elecciones presidenciales estadounidenses de 2016",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 101 · contraste documental",
+      "d": "Donald Trump gana las elecciones presidenciales frente a Hillary Clinton por el resultado del colegio electoral. Thiel recuerda por qué respaldó la candidatura republicana.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "2016-11-08",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 101,
+        "sourceTitle": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+        "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+        "confirmedBy": {
+          "label": "Archivos Nacionales · resultado electoral de 2016",
+          "url": "https://www.archives.gov/electoral-college/2016"
+        },
+        "relatedTelarana": [
+          "f15-united-states",
+          "on-donald-trump",
+          "sf1821-hillary-clinton"
+        ],
+        "methodologicalLimits": "Se fecha la jornada de votación popular. El resultado del colegio electoral se formalizó después y no valida las causas atribuidas por el invitado.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:25:07",
+          "seconds": 1507,
+          "videoUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM&t=1507s",
+          "sourceOrder": 101,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se fecha la jornada de votación popular. El resultado del colegio electoral se formalizó después y no valida las causas atribuidas por el invitado."
+        }
+      }
+    },
+    {
+      "id": "study-f101-milei",
+      "y": 2023.9397260273972,
+      "t": "Javier Milei asume la presidencia argentina",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 101 · contraste documental",
+      "d": "El cambio de gobierno en Argentina sitúa la discusión sobre el ajuste fiscal y el posible giro de una trayectoria económica que Thiel interpreta como un declive prolongado.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "2023-12-10",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 101,
+        "sourceTitle": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+        "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+        "confirmedBy": {
+          "label": "Presidencia de Argentina · fecha de toma de posesión de Milei",
+          "url": "https://www.argentina.gob.ar/noticias/comunicado-oficial-numero-18"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c03-argentina",
+          "f75-milei"
+        ],
+        "methodologicalLimits": "La fecha se toma de la Presidencia de Argentina. El éxito del programa y la reelección son conjeturas.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:33:54",
+          "seconds": 2034,
+          "videoUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM&t=2034s",
+          "sourceOrder": 101,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La fecha se toma de la Presidencia de Argentina. El éxito del programa y la reelección son conjeturas."
+        }
+      }
+    },
+    {
+      "id": "study-f101-merz",
+      "y": 2025.3424657534247,
+      "t": "El Bundestag elige canciller a Friedrich Merz",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 101 · contraste documental",
+      "d": "El Parlamento alemán elige a Merz en segunda votación con 325 votos. El entrevistado cuestiona la estrategia presupuestaria de su gobierno y debate qué alternativas tendría.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-05-06",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 101,
+        "sourceTitle": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+        "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+        "confirmedBy": {
+          "label": "Bundestag · votación de investidura de Friedrich Merz",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw19-de-kanzlerwahl-1062470"
+        },
+        "relatedTelarana": [
+          "f23-friedrich-merz",
+          "libro-espana-solucion-c03-alemania"
+        ],
+        "methodologicalLimits": "La votación consta en el registro parlamentario. La predicción sobre su continuidad carece de fecha confirmada.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:36:27",
+          "seconds": 2187,
+          "videoUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM&t=2187s",
+          "sourceOrder": 101,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La votación consta en el registro parlamentario. La predicción sobre su continuidad carece de fecha confirmada."
+        }
+      }
+    },
+    {
+      "id": "study-f101-premio",
+      "y": 2026.7287671232878,
+      "t": "Peter Thiel recibe el Axel Springer Award en Berlín",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 101 · contraste documental",
+      "d": "Axel Springer entrega en Berlín su premio a Peter Thiel. La mención del acto da paso a recuerdos familiares y a los vínculos europeos de sus antiguos socios.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2026-09-24",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 101,
+        "sourceTitle": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+        "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+        "confirmedBy": {
+          "label": "Axel Springer · entrega del premio a Thiel en Berlín",
+          "url": "https://www.axelspringer.com/en/press-release/peter-thiel-receives-the-axel-springer-award-2026"
+        },
+        "relatedTelarana": [
+          "on-peter-thiel",
+          "f101-ax",
+          "libro-espana-solucion-c04-berlin"
+        ],
+        "methodologicalLimits": "La organización fecha el acto. El dato no permite fijar por sí solo la fecha de publicación de la grabación.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:46:22",
+          "seconds": 2782,
+          "videoUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM&t=2782s",
+          "sourceOrder": 101,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La organización fecha el acto. El dato no permite fijar por sí solo la fecha de publicación de la grabación."
+        }
+      }
     }
   ]
 }
