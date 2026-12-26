@@ -1356,59 +1356,89 @@
     "accent": "573B67",
     "tint": "ECE3F1",
     "thesis": "Francisco de Asís dejó el negocio familiar para vivir de limosnas. Los benedictinos sostuvieron escuelas y copiaron libros. Don Bosco abrió talleres para que los jóvenes de Turín aprendieran un oficio.",
-    "section": "Del camino al monasterio",
-    "keys": [
+    "outline": [
       {
-        "title": "Franciscanos",
-        "period": "0:00",
-        "body": "Los frailes recorrían los caminos y atendían a los pobres. En 1342, dos bulas reconocieron su labor de custodia de los santuarios de Tierra Santa.",
-        "icon": "figure.walk"
+        "heading": "Predicar, enseñar y conservar los libros",
+        "icon": "book",
+        "blocks": [
+          {
+            "start": "0:00",
+            "end": "1:26",
+            "title": "Franciscanos",
+            "body": "Los frailes recorrían los caminos y atendían a los pobres. En 1342, dos bulas reconocieron su labor de custodia de los santuarios de Tierra Santa.",
+            "icon": "figure.walk"
+          },
+          {
+            "start": "1:26",
+            "end": "2:50",
+            "title": "Jesuitas",
+            "body": "En China aprendieron la lengua de la corte. En Paraguay organizaron con los guaraníes poblados con escuelas, hospitales, teatros y orquestas.",
+            "icon": "globe"
+          },
+          {
+            "start": "2:50",
+            "end": "4:05",
+            "title": "Dominicos",
+            "body": "Domingo de Guzmán respondió al catarismo con estudio y predicación. Tomás de Aquino incorporó ideas de filósofos griegos y árabes a la teología cristiana.",
+            "icon": "books.vertical"
+          },
+          {
+            "start": "4:05",
+            "end": "5:14",
+            "title": "Benedictinos",
+            "body": "La regla de Benito combinó oración y trabajo. En los monasterios, los monjes copiaban manuscritos clásicos, cultivaban la tierra y preparaban remedios.",
+            "icon": "book"
+          }
+        ]
       },
       {
-        "title": "Jesuitas",
-        "period": "1:26",
-        "body": "En China aprendieron la lengua de la corte. En Paraguay organizaron con los guaraníes poblados con escuelas, hospitales, teatros y orquestas.",
-        "icon": "globe"
-      },
-      {
-        "title": "Dominicos",
-        "period": "2:50",
-        "body": "Domingo de Guzmán respondió al catarismo con estudio y predicación. Tomás de Aquino incorporó ideas de filósofos griegos y árabes a la teología cristiana.",
-        "icon": "books.vertical"
-      },
-      {
-        "title": "Benedictinos",
-        "period": "4:05",
-        "body": "La regla de Benito combinó oración y trabajo. En los monasterios, los monjes copiaban manuscritos clásicos, cultivaban la tierra y preparaban remedios.",
-        "icon": "book"
-      },
-      {
-        "title": "Carmelitas",
-        "period": "5:14",
-        "body": "Teresa de Jesús fundó San José de Ávila en 1562. Con Juan de la Cruz impulsó una vida de oración más austera y plasmó esa experiencia en sus escritos.",
-        "icon": "flame"
-      },
-      {
-        "title": "Agustinos",
-        "period": "6:16",
-        "body": "Los unía la regla de Agustín de Hipona. Lutero inició la Reforma y, siglos después, Mendel cruzó guisantes en Brno para estudiar la herencia.",
-        "icon": "leaf"
+        "heading": "La oración y el servicio",
+        "icon": "heart",
+        "blocks": [
+          {
+            "start": "5:14",
+            "end": "6:16",
+            "title": "Carmelitas",
+            "body": "Teresa de Jesús fundó San José de Ávila en 1562. Con Juan de la Cruz impulsó una vida de oración más austera y plasmó esa experiencia en sus escritos.",
+            "icon": "flame"
+          },
+          {
+            "start": "6:16",
+            "end": "7:28",
+            "title": "Agustinos",
+            "body": "Los unía la regla de Agustín de Hipona. Lutero inició la Reforma y, siglos después, Mendel cruzó guisantes en Brno para estudiar la herencia.",
+            "icon": "leaf"
+          },
+          {
+            "start": "7:28",
+            "end": "8:36",
+            "title": "Trapenses",
+            "body": "La reforma de La Trapa acentuó el silencio y el trabajo manual. En Chimay y Orval, la producción de cerveza contribuye al sustento de las comunidades.",
+            "icon": "mug"
+          },
+          {
+            "start": "8:36",
+            "end": "9:38",
+            "title": "Salesianos",
+            "body": "En el Turín industrial, Don Bosco abrió talleres para jóvenes sin recursos. Su método buscaba prevenir las faltas con diálogo y acompañamiento diario.",
+            "icon": "graduationcap"
+          },
+          {
+            "start": "9:38",
+            "end": "10:40",
+            "title": "Redentoristas",
+            "body": "Alfonso María de Ligorio organizó misiones en aldeas donde apenas llegaba un sacerdote. Escribió una obra de teología moral para orientar a los confesores.",
+            "icon": "figure.walk"
+          },
+          {
+            "start": "10:40",
+            "end": "11:51",
+            "title": "Capuchinos",
+            "body": "Esta reforma franciscana recuperó una vida de pobreza austera. Durante la peste de Milán de 1630, los frailes cuidaron a los enfermos y acompañaron a los moribundos.",
+            "icon": "cross.case"
+          }
+        ]
       }
-    ],
-    "topics": [],
-    "reading": "El trabajo y la educación",
-    "notes": [
-      {
-        "title": "7:28 · Trapenses",
-        "body": "En Chimay y Orval, la venta de cerveza ayuda a sostener a las comunidades que alternan silencio, lectura y trabajo.",
-        "icon": "mug"
-      },
-      {
-        "title": "8:36 · Salesianos",
-        "body": "Don Bosco acompañaba a los jóvenes en su día a día. Con el trato cercano y el diálogo buscaba prevenir las faltas.",
-        "icon": "graduationcap"
-      }
-    ],
-    "footer": "9:38 · Los redentoristas llegaban a aldeas sin sacerdote. 10:40 · Los capuchinos cuidaron a los enfermos durante la peste de Milán de 1630."
+    ]
   }
 ]

@@ -44,7 +44,6 @@ const archived = {
     "96": "933a6f981436a81b107ab3ec6d993b62d5adffb28a4787e3c6065e8a795c1801",
     "97": "fd7bc56e34e23f80ac61aa56ca50215e13921c58c34a340d69532f8e5e6a88a2",
     "98": "a1822205782845979cd1786f8060de4dc69630d6465afb8121e6c562d0d331ed",
-    "108": "789ef1b2d6122cd235c1d8500910d13af8127830483bcb88a3ca7cb9880b44c7",
 };
 const signature = "@IdeaLabES";
 assert(read("index.html").toString().includes(`name="twitter:site" content="${signature}"`));
