@@ -5,8 +5,8 @@
   "total": 100,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 89,
-    "notStarted": 8,
+    "inReview": 90,
+    "notStarted": 7,
     "pending": 97,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -13629,15 +13629,129 @@
         "fullEditorialQA": false,
         "strictComplete": false
       }
+    },
+    {
+      "order": 101,
+      "videoId": "B7yl7fEHeKM",
+      "title": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
+      "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26",
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Mathias Döpfner",
+        "Peter Thiel"
+      ],
+      "qualityNotes": "504/504 segmentos leídos en 4 lotes. Verificación documental selectiva. Audio y revisión editorial integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "39d26f49602a11fc748b83b30828e42f564629c11cd5f14dc528f23d3835c697",
+        "unit": "caption_segments",
+        "totalUnits": 504,
+        "readbackVerified": true,
+        "lastRead": "2026-12-26",
+        "batches": [
+          {
+            "start": 0,
+            "end": 196,
+            "sha256": "8a1b9130498147f4ca1e582ce96f0a42943be3387c67d8aff50e315de0312927",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Desaceleración, peligros de la IA y democracia. Se han separado ejemplos de ficción, analogías electorales e interpretaciones del escrito de 2009.",
+            "startSec": 3,
+            "endSec": 1507
+          },
+          {
+            "start": 196,
+            "end": 304,
+            "sha256": "dfd669b8cea53595ae7848671efde794163e03fa8e070521ab83101241520ece",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Dos mandatos de Trump, primarias, Vance, Argentina y alternativas fiscales. Las apuestas electorales permanecen como escenarios atribuidos.",
+            "startSec": 1507,
+            "endSec": 2382
+          },
+          {
+            "start": 304,
+            "end": 355,
+            "sha256": "e237118b37de6554065bc810ff096cbc23faa0ac69b3a71f066fe9216e8bedeb",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Alianzas, soberanía tecnológica y creación de empresas. Se separan las cifras atribuidas al inversor de los vuelos documentados.",
+            "startSec": 2382,
+            "endSec": 2782
+          },
+          {
+            "start": 355,
+            "end": 504,
+            "sha256": "967e9589e5c9bd50dbf6c7d7a0d70f1909c3630a9654bde70177cd105bd53bb7",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Orígenes, cofundadores, familia, filosofía del progreso, identidad, deterioro cognitivo y pregunta final. Se conserva el cierre musical.",
+            "startSec": 2782,
+            "endSec": 3924
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "4b736abf25be16130a67ef38c37365ecb0d1a50e00fbe590763dbb1ff6919a73",
+          "checkedAt": "2026-12-26",
+          "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+          "result": "504 segmentos verificados, desde 0:03 hasta 1:05:24. Pendientes el análisis y el cotejo del audio."
+        }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-101-revision.js",
+      "sourceNodesDocumented": 93,
+      "sourceRelationsDocumented": 98,
+      "documentaryChecks": 11,
+      "sourceTimelineVerifiedEventsCommitted": 9,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "39d26f49602a11fc748b83b30828e42f564629c11cd5f14dc528f23d3835c697",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 504,
+        "reviewedRanges": [
+          [
+            0,
+            196
+          ],
+          [
+            196,
+            304
+          ],
+          [
+            304,
+            355
+          ],
+          [
+            355,
+            504
+          ]
+        ],
+        "reviewedSegments": 504,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-26",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 504,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 925,
+    "committedVerifiedEvents": 934,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 604,
+    "fromSourceInReview": 613,
     "fromBibliography": 188,
     "publishedInPages": false,
     "eventsBySource": {
@@ -14487,6 +14601,18 @@
         "study-f100-sep",
         "study-f100-libra"
       ],
+      "101": [
+        "study-f101-reichstag",
+        "study-f101-x1",
+        "study-f101-concorde",
+        "study-f101-cancer",
+        "study-f101-ensayo",
+        "study-f101-voto",
+        "study-f101-milei",
+        "study-f28-trump-vance-investidura-2025",
+        "study-f101-merz",
+        "study-f101-premio"
+      ],
       "105": [
         "study-f105-galileo-1633",
         "study-f105-pascal-1654",
@@ -14790,17 +14916,6 @@
   },
   "originalCatalogTotal": 33,
   "pendingSources": [
-    {
-      "order": 101,
-      "videoId": "B7yl7fEHeKM",
-      "title": "Peter Thiel: The AI Crisis, Europe’s Decline & the Battle for America",
-      "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": true,
-      "transcriptDocHasFullText": true,
-      "lastUpdated": "2026-12-26"
-    },
     {
       "order": 102,
       "videoId": "PsRqc0LqGXY",
@@ -37037,16 +37152,16 @@
         "videoId": "B7yl7fEHeKM",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
         "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
           "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
           "lastUpdated": "2026-12-26",
           "driveReadbackVerified": true,
@@ -37060,32 +37175,49 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "pendiente_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 93,
+            "relations": 98,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "statements": 36,
+            "independentChecks": 11,
+            "verifiedTimelineEvents": 9,
             "captionSegments": 504
           },
-          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "nextAction": "Cotejar el audio, las identificaciones inciertas y las afirmaciones que requieren contraste adicional.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
             "sha256": "39d26f49602a11fc748b83b30828e42f564629c11cd5f14dc528f23d3835c697",
             "hashBasis": "texto_UTF8_devuelto_por_Drive",
             "totalSegments": 504,
-            "reviewedRanges": [],
-            "reviewedSegments": 0,
-            "textCoverage": 0,
-            "lastReviewed": null,
+            "reviewedRanges": [
+              [
+                0,
+                196
+              ],
+              [
+                196,
+                304
+              ],
+              [
+                304,
+                355
+              ],
+              [
+                355,
+                504
+              ]
+            ],
+            "reviewedSegments": 504,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-26",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 0,
+            "nextSegment": 504,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false
@@ -37100,7 +37232,48 @@
           "totalUnits": 504,
           "readbackVerified": true,
           "lastRead": "2026-12-26",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 196,
+              "sha256": "8a1b9130498147f4ca1e582ce96f0a42943be3387c67d8aff50e315de0312927",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Desaceleración, peligros de la IA y democracia. Se han separado ejemplos de ficción, analogías electorales e interpretaciones del escrito de 2009.",
+              "startSec": 3,
+              "endSec": 1507
+            },
+            {
+              "start": 196,
+              "end": 304,
+              "sha256": "dfd669b8cea53595ae7848671efde794163e03fa8e070521ab83101241520ece",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Dos mandatos de Trump, primarias, Vance, Argentina y alternativas fiscales. Las apuestas electorales permanecen como escenarios atribuidos.",
+              "startSec": 1507,
+              "endSec": 2382
+            },
+            {
+              "start": 304,
+              "end": 355,
+              "sha256": "e237118b37de6554065bc810ff096cbc23faa0ac69b3a71f066fe9216e8bedeb",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Alianzas, soberanía tecnológica y creación de empresas. Se separan las cifras atribuidas al inversor de los vuelos documentados.",
+              "startSec": 2382,
+              "endSec": 2782
+            },
+            {
+              "start": 355,
+              "end": 504,
+              "sha256": "967e9589e5c9bd50dbf6c7d7a0d70f1909c3630a9654bde70177cd105bd53bb7",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Orígenes, cofundadores, familia, filosofía del progreso, identidad, deterioro cognitivo y pregunta final. Se conserva el cierre musical.",
+              "startSec": 2782,
+              "endSec": 3924
+            }
+          ],
           "ingestionCheck": {
             "sha256": "4b736abf25be16130a67ef38c37365ecb0d1a50e00fbe590763dbb1ff6919a73",
             "checkedAt": "2026-12-26",

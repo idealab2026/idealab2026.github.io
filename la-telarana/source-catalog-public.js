@@ -2731,7 +2731,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     "duplicateOf": null,
     "type": "Podcast / entrevista",
     "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
-    "percent": 0,
+    "percent": 100,
     "percentInherited": false,
     "creator": "MDMEETS - Essential Talks with Mathias Döpfner",
     "participants": [
@@ -2743,17 +2743,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 11,
       "targetStatements": 18,
       "targetReferences": 6,
-      "textCoverage": 0,
+      "textCoverage": 100,
       "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 0,
+      "recordedStatements": 36,
+      "recordedChecks": 11,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 0,
+        "reviewedSegments": 504,
         "totalSegments": 504,
         "complete": false
       }
