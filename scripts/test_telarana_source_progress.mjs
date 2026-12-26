@@ -9,9 +9,10 @@ const rows=feed.sourceCatalog.entries;
 const next=rows.find(e=>e.order===feed.nextSource?.order);
 assert(next && next.videoId===feed.nextSource.videoId,"La siguiente fuente no corresponde al catálogo");
 assert.equal(feed.originalCatalogTotal,33);
-assert.equal(feed.total,94);
+assert.equal(feed.total,100);
 assert.equal(rows.length,feed.total);
-const recentVideoIds=["TEfTVozgiNs","vV7YgnPUxcU","ZNk047sMs04","pJ9MGbOUY4M","g-6OuKIq36Q","GvoE0215Lr4","B7yl7fEHeKM","PsRqc0LqGXY","bcXWez_dYMc"];
+const recentVideoIds=["TEfTVozgiNs","vV7YgnPUxcU","ZNk047sMs04","pJ9MGbOUY4M","g-6OuKIq36Q","GvoE0215Lr4","B7yl7fEHeKM","PsRqc0LqGXY","bcXWez_dYMc","JpBwx8Leijo","H9tDcRuhR5Q","5olNQgL1h0Q","VZpTQjwNWjg","7er-QZfaHB0","0esR2KrhWE8"];
+const segmentsFrom98=[1284,866,983,504,890,400,1427,976,62,419,91,507];
 const timestamps=new Map([[100,"4359s"],[103,"1662s"]]);
 const publicCatalog=JSON.parse(fs.readFileSync("la-telarana/source-catalog-public.js","utf8").split("window.IDEA_TELARANA_PUBLIC_SOURCES = ")[1].trim().slice(0,-1));
 for(const [i,videoId] of recentVideoIds.entries()){
@@ -22,15 +23,26 @@ for(const [i,videoId] of recentVideoIds.entries()){
  assert.deepEqual(matching.map(s=>s.order),[order],"El minuto del enlace no crea otro vídeo");
  assert.equal(matching[0].sourceUrl,source.sourceUrl);
  if(timestamps.has(order))assert.equal(new URL(source.sourceUrl).searchParams.get("t"),timestamps.get(order));
- if(order<98||source.tracking.transcriptContentImported)continue;
- const pending=feed.pendingSources.find(s=>s.order===order);
- const task=feed.analysisProgress.manualTranscriptionQueue.find(q=>q.sourceOrder===order);
- assert(pending?.videoId===videoId&&!pending.rawTranscriptAvailable&&!pending.transcriptDocHasFullText);
- assert(task?.videoId===videoId&&task.state==="awaiting_manual_transcription"&&task.plannedWeekStart==="2026-12-28");
- assert(!source.tracking.initiated&&!source.tracking.inReview&&!source.tracking.driveReadbackVerified);
- assert.equal(source.analysisCoverage.percent,0);
- assert.equal(matching[0].progressV2.textCoverage,null);
- assert.equal(matching[0].percent,0);
+ if(order<98)continue;
+ const t=source.tracking, audit=source.canonicalDriveReview, segments=segmentsFrom98[order-98];
+ assert(t.docTranscriptionCreated&&t.transcriptContentImported&&source.fullTranscriptAvailable);
+ assert(t.driveReadbackVerified&&t.timecodedTranscriptReadbackVerified&&audit.readbackVerified);
+ assert.equal(t.docTranscriptionUrl,null);
+ assert.equal(audit.totalUnits,segments);
+ assert.equal(audit.sha256,t.timecodedTranscriptSha256);
+ assert.equal(t.timecodedTranscriptSegments,segments);
+ assert(!feed.analysisProgress.manualTranscriptionQueue.some(q=>q.sourceOrder===order));
+ if(!t.initiated){
+  const pending=feed.pendingSources.find(s=>s.order===order);
+  assert(pending?.videoId===videoId&&pending.rawTranscriptAvailable&&pending.transcriptDocHasFullText);
+  assert(!t.inReview&&!t.complete&&!t.timecodedTranscriptAudioVerified);
+  assert.equal(source.analysisCoverage.percent,0);
+  assert.equal(matching[0].percent,0);
+  assert.equal(matching[0].progressV2.textCoverage,0);
+  assert.equal(matching[0].progressV2.strictAudit.totalSegments,segments);
+  assert.equal(matching[0].progressV2.strictAudit.reviewedSegments,0);
+  assert.deepEqual(audit.batches,[]);
+ }
 }
 const f92=rows.find(e=>e.order===92),review92=feed.inReview.find(e=>e.order===92);
 assert(f92&&review92&&f92.videoId==='gfoj5hBq-Rs'&&f92.tracking.docTranscriptionCreated&&f92.tracking.transcriptContentImported);

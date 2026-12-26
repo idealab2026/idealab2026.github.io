@@ -148,7 +148,7 @@ vm.runInNewContext(fs.readFileSync("la-telarana/source-catalog-public.js","utf8"
 const catalog=context.window.IDEA_TELARANA_PUBLIC_SOURCES;
 const sourceId=s=>"F"+String(s.order).padStart(2,"0");
 const canonical=new Set(catalog.filter(s=>!s.duplicateOf).map(sourceId));
-assert(catalog.length>=94 && canonical.size>=91,"No se puede perder el catálogo de fuentes existente");
+assert(catalog.length>=100 && canonical.size>=97,"No se puede perder el catálogo de fuentes existente");
 for(const id of bookIds)canonical.add(id);
 const progress=graph.sourceProgress||{};
 const monte=books.find(book=>book.slug==="conde-montecristo");

@@ -730,7 +730,7 @@ body.graph-expanded{overflow:hidden}
 </main>
 <script src="../graph-3d.js?v=20261213-temas1"></script>
 <script src="../local-relations-2d.js?v=20261208-ideas-local"></script>
-<script src="../source-catalog-public.js?v=20261222-f103"></script>
+<script src="../source-catalog-public.js?v=20261226-f109"></script>
 <script src="../source-infographics.js?v=resumen-f97"></script>
 <script src="../source-analysis-links.js?v=f91-c03-web"></script>
 <script src="../source-filter.js?v=f91-c03"></script>
@@ -1037,6 +1037,7 @@ function drawSources(){
   var cell=dom("td","sources-coverage");cell.appendChild(dom("strong",null,p.toLocaleString("es-ES",{maximumFractionDigits:2})+" %"));var bar=dom("div","sources-progress-bar"),fill=dom("span");fill.style.width=p+"%";bar.appendChild(fill);cell.appendChild(bar);
   if(chapters?.editorialAudit)cell.appendChild(dom("small",null,chapters.editorialAudit.completed+" / "+chapters.editorialAudit.total+" apartados auditados · lectura histórica: "+chapters.textCoverage+" %"));
   else if(chapters)cell.appendChild(dom("small",null,chapters.reviewedUnits+" / "+chapters.totalUnits+" caracteres del texto disponible"));
+  else if(s.progressV2?.strictAudit?.reviewedSegments===0)cell.appendChild(dom("small",null,"Transcripción guardada · análisis pendiente · "+s.progressV2.strictAudit.totalSegments+" segmentos"));
   else if(progress[id])cell.appendChild(dom("small",null,progress[id].batches.at(-1).end+" / "+progress[id].totalUnits+" unidades"));
   else if(s.type==="Podcast / entrevista"&&s.percent===0&&s.progressV2?.textCoverage===null&&!s.progressV2.originalUnavailable)cell.appendChild(dom("small",null,"Pendiente de transcripción"));
   tr.appendChild(cell);

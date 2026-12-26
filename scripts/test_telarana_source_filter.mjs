@@ -24,7 +24,7 @@ assert.equal(focusEdge.edges.length,1);
 assert.equal(mod.filterBySelection(people,links,{kind:"node",id:"other"}).nodes.length,2);
 assert.equal(mod.filterBySelection(people,links,{kind:"node",id:"invalid"}).nodes.length,0);
 
-assert.equal(catalog.length,94,"Catálogo público sin las 94 fuentes esperadas");
+assert.equal(catalog.length,100,"Catálogo público sin las 100 fuentes esperadas");
 assert.equal(new Set(catalog.map(x=>x.order)).size,catalog.length);
 assert(catalog.every(x=>typeof x.title==="string"&&!/docs.google.com|drive.google.com|transcripci[oó]n privada/i.test(x.title)));
 assert.equal(mod.sourceForModule({key:"IDEA_TELARANA_PODCAST_150"}),"f69");
