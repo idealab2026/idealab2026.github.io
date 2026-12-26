@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22",
-  "scope": "94 entradas audiovisuales y documentales, con 91 fuentes distintas y tres referencias duplicadas. F98–F103 pendientes de transcripción y análisis la semana del 28/12/2026. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96: 530/530 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F97: 1.296/1.296 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. La transcripción de F95 se muestra públicamente por instrucción expresa del propietario; los libros y demás datos privados permanecen fuera de la web.",
-  "total": 94,
+  "updatedAt": "2026-12-26",
+  "scope": "100 entradas audiovisuales y documentales, con 97 fuentes distintas y tres referencias duplicadas. F98–F109 con transcripciones de YouTube verificadas en Drive y análisis pendiente. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96: 530/530 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F97: 1.296/1.296 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. La transcripción de F95 se muestra públicamente por instrucción expresa del propietario; los libros y demás datos privados permanecen fuera de la web.",
+  "total": 100,
   "counts": {
     "reviewedPublished": 3,
     "inReview": 82,
-    "notStarted": 9,
-    "pending": 91,
+    "notStarted": 15,
+    "pending": 97,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
-    "uniqueSources": 91
+    "uniqueSources": 97
   },
   "reviewed": [
     {
@@ -13819,9 +13819,9 @@
       "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
       "status": "pendiente_revision",
       "reviewComplete": false,
-      "rawTranscriptAvailable": false,
-      "transcriptDocHasFullText": false,
-      "lastUpdated": "2026-12-22"
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26"
     },
     {
       "order": 99,
@@ -13830,9 +13830,9 @@
       "sourceUrl": "https://www.youtube.com/watch?v=g-6OuKIq36Q",
       "status": "pendiente_revision",
       "reviewComplete": false,
-      "rawTranscriptAvailable": false,
-      "transcriptDocHasFullText": false,
-      "lastUpdated": "2026-12-22"
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26"
     },
     {
       "order": 100,
@@ -13841,9 +13841,9 @@
       "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
       "status": "pendiente_revision",
       "reviewComplete": false,
-      "rawTranscriptAvailable": false,
-      "transcriptDocHasFullText": false,
-      "lastUpdated": "2026-12-22"
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26"
     },
     {
       "order": 101,
@@ -13852,9 +13852,9 @@
       "sourceUrl": "https://www.youtube.com/watch?v=B7yl7fEHeKM",
       "status": "pendiente_revision",
       "reviewComplete": false,
-      "rawTranscriptAvailable": false,
-      "transcriptDocHasFullText": false,
-      "lastUpdated": "2026-12-22"
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26"
     },
     {
       "order": 102,
@@ -13863,9 +13863,9 @@
       "sourceUrl": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
       "status": "pendiente_revision",
       "reviewComplete": false,
-      "rawTranscriptAvailable": false,
-      "transcriptDocHasFullText": false,
-      "lastUpdated": "2026-12-22"
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26"
     },
     {
       "order": 103,
@@ -13874,9 +13874,75 @@
       "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
       "status": "pendiente_revision",
       "reviewComplete": false,
-      "rawTranscriptAvailable": false,
-      "transcriptDocHasFullText": false,
-      "lastUpdated": "2026-12-22"
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "order": 104,
+      "videoId": "JpBwx8Leijo",
+      "title": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+      "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "order": 105,
+      "videoId": "H9tDcRuhR5Q",
+      "title": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
+      "sourceUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "order": 106,
+      "videoId": "5olNQgL1h0Q",
+      "title": "Ignacio de Loyola y el impacto de los jesuitas",
+      "sourceUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "order": 107,
+      "videoId": "VZpTQjwNWjg",
+      "title": "Breve historia de los jesuitas",
+      "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "order": 108,
+      "videoId": "7er-QZfaHB0",
+      "title": "10 Órdenes Católicas Explicadas en 12 Minutos",
+      "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "order": 109,
+      "videoId": "0esR2KrhWE8",
+      "title": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+      "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+      "status": "pendiente_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26"
     }
   ],
   "inventory": {
@@ -13963,7 +14029,7 @@
   },
   "sourceCatalog": {
     "provenance": "TSV NotebookLM del 09/11/2026 + fuentes remitidas por el usuario, cinco nuevas el 13/11/2026; títulos de estas cinco por verificar.",
-    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026. F80–F82: tres entrevistas electorales The Wild Project de Feijóo, Sánchez y Colau, con transcripción íntegra aportada en Drive y lectura textual 08/12/2026. F83–F91: libros de la Biblioteca de Montecristo, numeración compartida. F92: entrevista Vaquero Podcast #169 con César Vidal, incorporada el 13/12/2026. F93: entrevista Aladetres 213 con Iván Espinosa de los Monteros, incorporada el 13/12/2026. F94: The Ezra Klein Show, entrevista a Barack Obama, incorporada el 14/12/2026. F98–F103 corresponden a seis vídeos nuevos del 22/12/2026, en orden de recepción. El cuarto enlace (ZNk047sMs04, t=2s) corresponde a F97 y conserva su número y su cobertura.",
+    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026. F80–F82: tres entrevistas electorales The Wild Project de Feijóo, Sánchez y Colau, con transcripción íntegra aportada en Drive y lectura textual 08/12/2026. F83–F91: libros de la Biblioteca de Montecristo, numeración compartida. F92: entrevista Vaquero Podcast #169 con César Vidal, incorporada el 13/12/2026. F93: entrevista Aladetres 213 con Iván Espinosa de los Monteros, incorporada el 13/12/2026. F94: The Ezra Klein Show, entrevista a Barack Obama, incorporada el 14/12/2026. F98–F103 corresponden a seis vídeos nuevos del 22/12/2026, en orden de recepción. El cuarto enlace (ZNk047sMs04, t=2s) corresponde a F97 y conserva su número y su cobertura. F104–F109 corresponden a seis vídeos añadidos el 26/12/2026 en el orden de recepción.",
     "entries": [
       {
         "order": 1,
@@ -35599,24 +35665,30 @@
         "duplicateOf": null,
         "status": "pendiente_revision",
         "reviewComplete": false,
-        "fullTranscriptAvailable": false,
+        "fullTranscriptAvailable": true,
         "tracking": {
           "initiated": false,
-          "docTranscriptionCreated": false,
-          "transcriptContentImported": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
           "inReview": false,
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-12-22",
-          "driveReadbackVerified": false,
-          "timecodedTranscriptReadbackVerified": false,
-          "timecodedTranscriptAudioVerified": false
+          "lastUpdated": "2026-12-26",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 155472,
+          "timecodedTranscriptFormat": "YouTube_original_ES",
+          "timecodedTranscriptSegments": 1284,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "903dc294a7137bb6311f9ec9d3ddea8c17a3caf4c9010793671d61bfe6f9152b",
+          "transcriptAudioMatched": false
         },
         "analysisCoverage": {
           "percent": 0,
-          "state": "pendiente_transcripcion_manual",
-          "readyForDeepReview": false,
+          "state": "pendiente_analisis",
+          "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
             "entities": 0,
@@ -35625,9 +35697,42 @@
             "statements": 0,
             "independentChecks": 0,
             "verifiedTimelineEvents": 0,
-            "captionSegments": 0
+            "captionSegments": 1284
           },
-          "nextAction": "Semana del 28/12/2026 al 03/01/2027. Recopilar la transcripción completa desde el inicio del vídeo, guardarla en Drive institucional y verificar el texto y su huella antes del análisis."
+          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "903dc294a7137bb6311f9ec9d3ddea8c17a3caf4c9010793671d61bfe6f9152b",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 1284,
+            "reviewedRanges": [],
+            "reviewedSegments": 0,
+            "textCoverage": 0,
+            "lastReviewed": null,
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 0,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "903dc294a7137bb6311f9ec9d3ddea8c17a3caf4c9010793671d61bfe6f9152b",
+          "unit": "caption_segments",
+          "totalUnits": 1284,
+          "readbackVerified": true,
+          "lastRead": "2026-12-26",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "d92c38180b7297fbff6e56630941df599ace4bc7ebdacaae61be0d7bdb7561dc",
+            "checkedAt": "2026-12-26",
+            "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+            "result": "1284 segmentos verificados, desde 0:22 hasta 2:50:11. Pendientes el análisis y el cotejo del audio."
+          }
         }
       },
       {
@@ -35641,24 +35746,30 @@
         "duplicateOf": null,
         "status": "pendiente_revision",
         "reviewComplete": false,
-        "fullTranscriptAvailable": false,
+        "fullTranscriptAvailable": true,
         "tracking": {
           "initiated": false,
-          "docTranscriptionCreated": false,
-          "transcriptContentImported": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
           "inReview": false,
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-12-22",
-          "driveReadbackVerified": false,
-          "timecodedTranscriptReadbackVerified": false,
-          "timecodedTranscriptAudioVerified": false
+          "lastUpdated": "2026-12-26",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 85755,
+          "timecodedTranscriptFormat": "YouTube_original_ES",
+          "timecodedTranscriptSegments": 866,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "bd7203dcf662c4f3d234703f8ba3a323cd67fb64d41844bdfcc1b60a45c578c7",
+          "transcriptAudioMatched": false
         },
         "analysisCoverage": {
           "percent": 0,
-          "state": "pendiente_transcripcion_manual",
-          "readyForDeepReview": false,
+          "state": "pendiente_analisis",
+          "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
             "entities": 0,
@@ -35667,9 +35778,42 @@
             "statements": 0,
             "independentChecks": 0,
             "verifiedTimelineEvents": 0,
-            "captionSegments": 0
+            "captionSegments": 866
           },
-          "nextAction": "Semana del 28/12/2026 al 03/01/2027. Recopilar la transcripción completa desde el inicio del vídeo, guardarla en Drive institucional y verificar el texto y su huella antes del análisis."
+          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "bd7203dcf662c4f3d234703f8ba3a323cd67fb64d41844bdfcc1b60a45c578c7",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 866,
+            "reviewedRanges": [],
+            "reviewedSegments": 0,
+            "textCoverage": 0,
+            "lastReviewed": null,
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 0,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "bd7203dcf662c4f3d234703f8ba3a323cd67fb64d41844bdfcc1b60a45c578c7",
+          "unit": "caption_segments",
+          "totalUnits": 866,
+          "readbackVerified": true,
+          "lastRead": "2026-12-26",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "74512333c59cb90bf41e887b3b9e289664e5a81b33391669b09cba1934402623",
+            "checkedAt": "2026-12-26",
+            "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+            "result": "866 segmentos verificados, desde 0:00 hasta 1:46:02. Pendientes el análisis y el cotejo del audio."
+          }
         }
       },
       {
@@ -35683,24 +35827,30 @@
         "duplicateOf": null,
         "status": "pendiente_revision",
         "reviewComplete": false,
-        "fullTranscriptAvailable": false,
+        "fullTranscriptAvailable": true,
         "tracking": {
           "initiated": false,
-          "docTranscriptionCreated": false,
-          "transcriptContentImported": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
           "inReview": false,
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-12-22",
-          "driveReadbackVerified": false,
-          "timecodedTranscriptReadbackVerified": false,
-          "timecodedTranscriptAudioVerified": false
+          "lastUpdated": "2026-12-26",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 105426,
+          "timecodedTranscriptFormat": "YouTube_original_ES",
+          "timecodedTranscriptSegments": 983,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "a0aa2f449de5e9f9506603666caa875352e20cf7b3858a24f91182ebca76b118",
+          "transcriptAudioMatched": false
         },
         "analysisCoverage": {
           "percent": 0,
-          "state": "pendiente_transcripcion_manual",
-          "readyForDeepReview": false,
+          "state": "pendiente_analisis",
+          "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
             "entities": 0,
@@ -35709,9 +35859,42 @@
             "statements": 0,
             "independentChecks": 0,
             "verifiedTimelineEvents": 0,
-            "captionSegments": 0
+            "captionSegments": 983
           },
-          "nextAction": "Semana del 28/12/2026 al 03/01/2027. Recopilar la transcripción completa desde el inicio del vídeo, guardarla en Drive institucional y verificar el texto y su huella antes del análisis."
+          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "a0aa2f449de5e9f9506603666caa875352e20cf7b3858a24f91182ebca76b118",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 983,
+            "reviewedRanges": [],
+            "reviewedSegments": 0,
+            "textCoverage": 0,
+            "lastReviewed": null,
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 0,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "a0aa2f449de5e9f9506603666caa875352e20cf7b3858a24f91182ebca76b118",
+          "unit": "caption_segments",
+          "totalUnits": 983,
+          "readbackVerified": true,
+          "lastRead": "2026-12-26",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "fcd84f1cf1fc0868734eca2de957f81a7dcec64a160ad5adf2b43aad5d6bc23d",
+            "checkedAt": "2026-12-26",
+            "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+            "result": "983 segmentos verificados, desde 0:00 hasta 2:04:41. Pendientes el análisis y el cotejo del audio."
+          }
         }
       },
       {
@@ -35725,24 +35908,30 @@
         "duplicateOf": null,
         "status": "pendiente_revision",
         "reviewComplete": false,
-        "fullTranscriptAvailable": false,
+        "fullTranscriptAvailable": true,
         "tracking": {
           "initiated": false,
-          "docTranscriptionCreated": false,
-          "transcriptContentImported": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
           "inReview": false,
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-12-22",
-          "driveReadbackVerified": false,
-          "timecodedTranscriptReadbackVerified": false,
-          "timecodedTranscriptAudioVerified": false
+          "lastUpdated": "2026-12-26",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 60969,
+          "timecodedTranscriptFormat": "YouTube_original_EN",
+          "timecodedTranscriptSegments": 504,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "39d26f49602a11fc748b83b30828e42f564629c11cd5f14dc528f23d3835c697",
+          "transcriptAudioMatched": false
         },
         "analysisCoverage": {
           "percent": 0,
-          "state": "pendiente_transcripcion_manual",
-          "readyForDeepReview": false,
+          "state": "pendiente_analisis",
+          "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
             "entities": 0,
@@ -35751,9 +35940,42 @@
             "statements": 0,
             "independentChecks": 0,
             "verifiedTimelineEvents": 0,
-            "captionSegments": 0
+            "captionSegments": 504
           },
-          "nextAction": "Semana del 28/12/2026 al 03/01/2027. Recopilar la transcripción completa desde el inicio del vídeo, guardarla en Drive institucional y verificar el texto y su huella antes del análisis."
+          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "39d26f49602a11fc748b83b30828e42f564629c11cd5f14dc528f23d3835c697",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 504,
+            "reviewedRanges": [],
+            "reviewedSegments": 0,
+            "textCoverage": 0,
+            "lastReviewed": null,
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 0,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "39d26f49602a11fc748b83b30828e42f564629c11cd5f14dc528f23d3835c697",
+          "unit": "caption_segments",
+          "totalUnits": 504,
+          "readbackVerified": true,
+          "lastRead": "2026-12-26",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "4b736abf25be16130a67ef38c37365ecb0d1a50e00fbe590763dbb1ff6919a73",
+            "checkedAt": "2026-12-26",
+            "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+            "result": "504 segmentos verificados, desde 0:03 hasta 1:05:24. Pendientes el análisis y el cotejo del audio."
+          }
         }
       },
       {
@@ -35767,24 +35989,30 @@
         "duplicateOf": null,
         "status": "pendiente_revision",
         "reviewComplete": false,
-        "fullTranscriptAvailable": false,
+        "fullTranscriptAvailable": true,
         "tracking": {
           "initiated": false,
-          "docTranscriptionCreated": false,
-          "transcriptContentImported": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
           "inReview": false,
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-12-22",
-          "driveReadbackVerified": false,
-          "timecodedTranscriptReadbackVerified": false,
-          "timecodedTranscriptAudioVerified": false
+          "lastUpdated": "2026-12-26",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 103308,
+          "timecodedTranscriptFormat": "YouTube_original_ES",
+          "timecodedTranscriptSegments": 890,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "3ad6a6c8333910064a11cbd76ddf14c2641577d6bae98857116882a3e3e7450b",
+          "transcriptAudioMatched": false
         },
         "analysisCoverage": {
           "percent": 0,
-          "state": "pendiente_transcripcion_manual",
-          "readyForDeepReview": false,
+          "state": "pendiente_analisis",
+          "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
             "entities": 0,
@@ -35793,9 +36021,42 @@
             "statements": 0,
             "independentChecks": 0,
             "verifiedTimelineEvents": 0,
-            "captionSegments": 0
+            "captionSegments": 890
           },
-          "nextAction": "Semana del 28/12/2026 al 03/01/2027. Recopilar la transcripción completa desde el inicio del vídeo, guardarla en Drive institucional y verificar el texto y su huella antes del análisis."
+          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "3ad6a6c8333910064a11cbd76ddf14c2641577d6bae98857116882a3e3e7450b",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 890,
+            "reviewedRanges": [],
+            "reviewedSegments": 0,
+            "textCoverage": 0,
+            "lastReviewed": null,
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 0,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "3ad6a6c8333910064a11cbd76ddf14c2641577d6bae98857116882a3e3e7450b",
+          "unit": "caption_segments",
+          "totalUnits": 890,
+          "readbackVerified": true,
+          "lastRead": "2026-12-26",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "0aeb406c3d6f09dbffe820f1e322a8bda1f2dcc63ea40486f6d35e9220bb29d4",
+            "checkedAt": "2026-12-26",
+            "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+            "result": "890 segmentos verificados, desde 0:00 hasta 1:54:44. Pendientes el análisis y el cotejo del audio."
+          }
         }
       },
       {
@@ -35809,24 +36070,30 @@
         "duplicateOf": null,
         "status": "pendiente_revision",
         "reviewComplete": false,
-        "fullTranscriptAvailable": false,
+        "fullTranscriptAvailable": true,
         "tracking": {
           "initiated": false,
-          "docTranscriptionCreated": false,
-          "transcriptContentImported": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
           "inReview": false,
           "imageRuntimeVerified": false,
-          "lastUpdated": "2026-12-22",
-          "driveReadbackVerified": false,
-          "timecodedTranscriptReadbackVerified": false,
-          "timecodedTranscriptAudioVerified": false
+          "lastUpdated": "2026-12-26",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 49370,
+          "timecodedTranscriptFormat": "YouTube_original_ES",
+          "timecodedTranscriptSegments": 400,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "d5578cbdb404ca26dcda58f3af5cf8a16d8880c9e203baa3fcb28bcda1df87e9",
+          "transcriptAudioMatched": false
         },
         "analysisCoverage": {
           "percent": 0,
-          "state": "pendiente_transcripcion_manual",
-          "readyForDeepReview": false,
+          "state": "pendiente_analisis",
+          "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
             "entities": 0,
@@ -35835,9 +36102,528 @@
             "statements": 0,
             "independentChecks": 0,
             "verifiedTimelineEvents": 0,
-            "captionSegments": 0
+            "captionSegments": 400
           },
-          "nextAction": "Semana del 28/12/2026 al 03/01/2027. Recopilar la transcripción completa desde el inicio del vídeo, guardarla en Drive institucional y verificar el texto y su huella antes del análisis."
+          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "d5578cbdb404ca26dcda58f3af5cf8a16d8880c9e203baa3fcb28bcda1df87e9",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 400,
+            "reviewedRanges": [],
+            "reviewedSegments": 0,
+            "textCoverage": 0,
+            "lastReviewed": null,
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 0,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "d5578cbdb404ca26dcda58f3af5cf8a16d8880c9e203baa3fcb28bcda1df87e9",
+          "unit": "caption_segments",
+          "totalUnits": 400,
+          "readbackVerified": true,
+          "lastRead": "2026-12-26",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "72eeddf439ffa7d309549b25ee16b6d7cc9f96f4a8aebf61c507ef5b89485b39",
+            "checkedAt": "2026-12-26",
+            "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+            "result": "400 segmentos verificados, desde 0:00 hasta 52:37. Pendientes el análisis y el cotejo del audio."
+          }
+        }
+      },
+      {
+        "order": 104,
+        "notebook": null,
+        "title": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "originalUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "videoId": "JpBwx8Leijo",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-26",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 197769,
+          "timecodedTranscriptFormat": "YouTube_original_ES",
+          "timecodedTranscriptSegments": 1427,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "05972ebbb6f3943488c4816f2100b0dc6cacb2d390845509c71e8e3cbfbee741",
+          "transcriptAudioMatched": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_analisis",
+          "readyForDeepReview": true,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 1427
+          },
+          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "05972ebbb6f3943488c4816f2100b0dc6cacb2d390845509c71e8e3cbfbee741",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 1427,
+            "reviewedRanges": [],
+            "reviewedSegments": 0,
+            "textCoverage": 0,
+            "lastReviewed": null,
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 0,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "05972ebbb6f3943488c4816f2100b0dc6cacb2d390845509c71e8e3cbfbee741",
+          "unit": "caption_segments",
+          "totalUnits": 1427,
+          "readbackVerified": true,
+          "lastRead": "2026-12-26",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "aa47418581c27e7bab2d8360167be9559d3e9cf2808ab4609a8a86ed967d3810",
+            "checkedAt": "2026-12-26",
+            "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+            "result": "1427 segmentos verificados, desde 0:00 hasta 2:54:26. Pendientes el análisis y el cotejo del audio."
+          }
+        }
+      },
+      {
+        "order": 105,
+        "notebook": null,
+        "title": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
+        "sourceUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q",
+        "originalUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q",
+        "videoId": "H9tDcRuhR5Q",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-26",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 115704,
+          "timecodedTranscriptFormat": "YouTube_original_ES",
+          "timecodedTranscriptSegments": 976,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "5fb204fe5c27e11033ba003bf8dd61cd58221b432924dd7c320d335d7a9b02c9",
+          "transcriptAudioMatched": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_analisis",
+          "readyForDeepReview": true,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 976
+          },
+          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "5fb204fe5c27e11033ba003bf8dd61cd58221b432924dd7c320d335d7a9b02c9",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 976,
+            "reviewedRanges": [],
+            "reviewedSegments": 0,
+            "textCoverage": 0,
+            "lastReviewed": null,
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 0,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "5fb204fe5c27e11033ba003bf8dd61cd58221b432924dd7c320d335d7a9b02c9",
+          "unit": "caption_segments",
+          "totalUnits": 976,
+          "readbackVerified": true,
+          "lastRead": "2026-12-26",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "1d8564ba814f7e1eb9db3e03bfdb43128b4d9d26c9c17156b5135b428093d450",
+            "checkedAt": "2026-12-26",
+            "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+            "result": "976 segmentos verificados, desde 0:00 hasta 2:02:38. Pendientes el análisis y el cotejo del audio."
+          }
+        }
+      },
+      {
+        "order": 106,
+        "notebook": null,
+        "title": "Ignacio de Loyola y el impacto de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q",
+        "originalUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q",
+        "videoId": "5olNQgL1h0Q",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-26",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 7669,
+          "timecodedTranscriptFormat": "YouTube_original_ES",
+          "timecodedTranscriptSegments": 62,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "cc9dcb2f0f931863063112ddb49fd3d9fe3526e1ed825773af04a27ceaed6cfa",
+          "transcriptAudioMatched": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_analisis",
+          "readyForDeepReview": true,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 62
+          },
+          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "cc9dcb2f0f931863063112ddb49fd3d9fe3526e1ed825773af04a27ceaed6cfa",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 62,
+            "reviewedRanges": [],
+            "reviewedSegments": 0,
+            "textCoverage": 0,
+            "lastReviewed": null,
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 0,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "cc9dcb2f0f931863063112ddb49fd3d9fe3526e1ed825773af04a27ceaed6cfa",
+          "unit": "caption_segments",
+          "totalUnits": 62,
+          "readbackVerified": true,
+          "lastRead": "2026-12-26",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "f36767331b4fcac6bc8bd74cfe1a676bd4a09f8e61c0c31a501aff45b8b3ba65",
+            "checkedAt": "2026-12-26",
+            "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+            "result": "62 segmentos verificados, desde 0:00 hasta 8:10. Pendientes el análisis y el cotejo del audio."
+          }
+        }
+      },
+      {
+        "order": 107,
+        "notebook": null,
+        "title": "Breve historia de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+        "originalUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+        "videoId": "VZpTQjwNWjg",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-26",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 61865,
+          "timecodedTranscriptFormat": "YouTube_original_ES",
+          "timecodedTranscriptSegments": 419,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "c6c76e1cf259955ff9dec8a337bbf57e0d0d1230e84540ae0c4096b06de18e4c",
+          "transcriptAudioMatched": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_analisis",
+          "readyForDeepReview": true,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 419
+          },
+          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "c6c76e1cf259955ff9dec8a337bbf57e0d0d1230e84540ae0c4096b06de18e4c",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 419,
+            "reviewedRanges": [],
+            "reviewedSegments": 0,
+            "textCoverage": 0,
+            "lastReviewed": null,
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 0,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "c6c76e1cf259955ff9dec8a337bbf57e0d0d1230e84540ae0c4096b06de18e4c",
+          "unit": "caption_segments",
+          "totalUnits": 419,
+          "readbackVerified": true,
+          "lastRead": "2026-12-26",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "8c2ec4a67dbc513628bf42a8e8edc74c6ee13b14cbd19f06328f4668ff3bb1fd",
+            "checkedAt": "2026-12-26",
+            "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+            "result": "419 segmentos verificados, desde 0:00 hasta 56:00. Pendientes el análisis y el cotejo del audio."
+          }
+        }
+      },
+      {
+        "order": 108,
+        "notebook": null,
+        "title": "10 Órdenes Católicas Explicadas en 12 Minutos",
+        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "originalUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+        "videoId": "7er-QZfaHB0",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-26",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 11639,
+          "timecodedTranscriptFormat": "YouTube_original_ES",
+          "timecodedTranscriptSegments": 91,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "e6bc29d22c5703c340e449c702d73f1c618128fbe03910c0675f63615d8ee33f",
+          "transcriptAudioMatched": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_analisis",
+          "readyForDeepReview": true,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 91
+          },
+          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "e6bc29d22c5703c340e449c702d73f1c618128fbe03910c0675f63615d8ee33f",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 91,
+            "reviewedRanges": [],
+            "reviewedSegments": 0,
+            "textCoverage": 0,
+            "lastReviewed": null,
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 0,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "e6bc29d22c5703c340e449c702d73f1c618128fbe03910c0675f63615d8ee33f",
+          "unit": "caption_segments",
+          "totalUnits": 91,
+          "readbackVerified": true,
+          "lastRead": "2026-12-26",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "13222e294d931eb5599a1b0fa1c108703f2d02675c1e1f7d6465a391775f54c8",
+            "checkedAt": "2026-12-26",
+            "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+            "result": "91 segmentos verificados, desde 0:00 hasta 11:51. Pendientes el análisis y el cotejo del audio."
+          }
+        }
+      },
+      {
+        "order": 109,
+        "notebook": null,
+        "title": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "originalUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "videoId": "0esR2KrhWE8",
+        "type": "youtube",
+        "duplicateOf": null,
+        "status": "pendiente_revision",
+        "reviewComplete": false,
+        "fullTranscriptAvailable": true,
+        "tracking": {
+          "initiated": false,
+          "docTranscriptionCreated": true,
+          "transcriptContentImported": true,
+          "docTranscriptionUrl": null,
+          "complete": false,
+          "inReview": false,
+          "imageRuntimeVerified": false,
+          "lastUpdated": "2026-12-26",
+          "driveReadbackVerified": true,
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptAudioVerified": false,
+          "transcriptCharactersReadBack": 60043,
+          "timecodedTranscriptFormat": "YouTube_original_ES",
+          "timecodedTranscriptSegments": 507,
+          "timecodedTranscriptEditorialReviewComplete": false,
+          "timecodedTranscriptSha256": "b4fb34c400562322f380c204539b05a3ece3adaafe0afb8a19e8fcbd0b884138",
+          "transcriptAudioMatched": false
+        },
+        "analysisCoverage": {
+          "percent": 0,
+          "state": "pendiente_analisis",
+          "readyForDeepReview": true,
+          "audioVerified": false,
+          "signals": {
+            "entities": 0,
+            "relations": 0,
+            "biographies": 0,
+            "statements": 0,
+            "independentChecks": 0,
+            "verifiedTimelineEvents": 0,
+            "captionSegments": 507
+          },
+          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "strictAudit": {
+            "version": 1,
+            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+            "sha256": "b4fb34c400562322f380c204539b05a3ece3adaafe0afb8a19e8fcbd0b884138",
+            "hashBasis": "texto_UTF8_devuelto_por_Drive",
+            "totalSegments": 507,
+            "reviewedRanges": [],
+            "reviewedSegments": 0,
+            "textCoverage": 0,
+            "lastReviewed": null,
+            "segmentIndex": "zero_based_half_open",
+            "nextSegment": 0,
+            "audioVerified": false,
+            "fullEditorialQA": false,
+            "strictComplete": false
+          }
+        },
+        "canonicalDriveReview": {
+          "version": 1,
+          "source": "IDEA_LAB_DRIVE_CANONICAL",
+          "hashBasis": "texto_UTF8_devuelto_por_Drive",
+          "sha256": "b4fb34c400562322f380c204539b05a3ece3adaafe0afb8a19e8fcbd0b884138",
+          "unit": "caption_segments",
+          "totalUnits": 507,
+          "readbackVerified": true,
+          "lastRead": "2026-12-26",
+          "batches": [],
+          "ingestionCheck": {
+            "sha256": "591946e5baa3e44e2ec99485e62ec9d53127995ce794e685dea7dab3aea8f0f7",
+            "checkedAt": "2026-12-26",
+            "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+            "result": "507 segmentos verificados, desde 0:17 hasta 1:07:49. Pendientes el análisis y el cotejo del audio."
+          }
         }
       }
     ]
@@ -35975,11 +36761,14 @@
       "policy": "Keep untimed NotebookLM text distinct from timecoded transcripts; do not promote source allegations to verified facts; do not mark editorial review complete when text is merely recovered."
     },
     "latestIngestion": {
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-26",
       "sourceOrders": [
-        80,
-        81,
-        82
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
       ],
       "transcriptsArchivedBeforeAnalysis": true,
       "storage": "native_Google_Docs_in_canonical_folder",
@@ -36405,7 +37194,7 @@
   },
   "analysisProgress": {
     "method": "proxy_v1_2026-11-12",
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-26",
     "description": "Índice heurístico orientado a decidir la siguiente fuente, no medición de porcentaje real de audio o texto revisado. La mera disponibilidad de una transcripción no suma puntos al análisis.",
     "weights": {
       "inicio": 5,
@@ -36961,60 +37750,6 @@
         "needsAudioVerification": true,
         "manualTextCharacters": 42314,
         "manualTimeMarkers": 1296
-      },
-      {
-        "sourceOrder": 98,
-        "videoId": "pJ9MGbOUY4M",
-        "document": null,
-        "state": "awaiting_manual_transcription",
-        "plannedWeekStart": "2026-12-28",
-        "titleVerified": true,
-        "needsAudioVerification": true
-      },
-      {
-        "sourceOrder": 99,
-        "videoId": "g-6OuKIq36Q",
-        "document": null,
-        "state": "awaiting_manual_transcription",
-        "plannedWeekStart": "2026-12-28",
-        "titleVerified": true,
-        "needsAudioVerification": true
-      },
-      {
-        "sourceOrder": 100,
-        "videoId": "GvoE0215Lr4",
-        "document": null,
-        "state": "awaiting_manual_transcription",
-        "plannedWeekStart": "2026-12-28",
-        "titleVerified": true,
-        "needsAudioVerification": true
-      },
-      {
-        "sourceOrder": 101,
-        "videoId": "B7yl7fEHeKM",
-        "document": null,
-        "state": "awaiting_manual_transcription",
-        "plannedWeekStart": "2026-12-28",
-        "titleVerified": true,
-        "needsAudioVerification": true
-      },
-      {
-        "sourceOrder": 102,
-        "videoId": "PsRqc0LqGXY",
-        "document": null,
-        "state": "awaiting_manual_transcription",
-        "plannedWeekStart": "2026-12-28",
-        "titleVerified": true,
-        "needsAudioVerification": true
-      },
-      {
-        "sourceOrder": 103,
-        "videoId": "bcXWez_dYMc",
-        "document": null,
-        "state": "awaiting_manual_transcription",
-        "plannedWeekStart": "2026-12-28",
-        "titleVerified": true,
-        "needsAudioVerification": true
       }
     ]
   }

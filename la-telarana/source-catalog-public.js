@@ -1,4 +1,4 @@
-/* Catálogo público F01–F82 y F92–F103: enlaces, participantes y cobertura textual auditada cuando existe; F83–F91 son libros. Sin transcripciones ni documentos privados. */
+/* Catálogo público F01–F82 y F92–F109: enlaces, participantes y cobertura textual auditada cuando existe; F83–F91 son libros. Sin transcripciones ni documentos privados. */
 window.IDEA_TELARANA_PUBLIC_SOURCES = [
   {
     "order": 1,
@@ -2639,17 +2639,23 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     ],
     "progressV2": {
       "version": 2,
-      "targetEntities": 12,
-      "targetStatements": 20,
-      "targetReferences": 7,
-      "textCoverage": null,
-      "textBasis": null,
+      "targetEntities": 26,
+      "targetStatements": 45,
+      "targetReferences": 15,
+      "textCoverage": 0,
+      "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
       "recordedStatements": 0,
       "recordedChecks": 0,
-      "originalUnavailable": false
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 0,
+        "totalSegments": 1284,
+        "complete": false
+      }
     }
   },
   {
@@ -2667,17 +2673,23 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     ],
     "progressV2": {
       "version": 2,
-      "targetEntities": 12,
-      "targetStatements": 20,
-      "targetReferences": 7,
-      "textCoverage": null,
-      "textBasis": null,
+      "targetEntities": 15,
+      "targetStatements": 25,
+      "targetReferences": 9,
+      "textCoverage": 0,
+      "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
       "recordedStatements": 0,
       "recordedChecks": 0,
-      "originalUnavailable": false
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 0,
+        "totalSegments": 866,
+        "complete": false
+      }
     }
   },
   {
@@ -2694,17 +2706,23 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     ],
     "progressV2": {
       "version": 2,
-      "targetEntities": 12,
-      "targetStatements": 20,
-      "targetReferences": 7,
-      "textCoverage": null,
-      "textBasis": null,
+      "targetEntities": 18,
+      "targetStatements": 31,
+      "targetReferences": 11,
+      "textCoverage": 0,
+      "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
       "recordedStatements": 0,
       "recordedChecks": 0,
-      "originalUnavailable": false
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 0,
+        "totalSegments": 983,
+        "complete": false
+      }
     }
   },
   {
@@ -2722,17 +2740,23 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     ],
     "progressV2": {
       "version": 2,
-      "targetEntities": 12,
-      "targetStatements": 20,
-      "targetReferences": 7,
-      "textCoverage": null,
-      "textBasis": null,
+      "targetEntities": 11,
+      "targetStatements": 18,
+      "targetReferences": 6,
+      "textCoverage": 0,
+      "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
       "recordedStatements": 0,
       "recordedChecks": 0,
-      "originalUnavailable": false
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 0,
+        "totalSegments": 504,
+        "complete": false
+      }
     }
   },
   {
@@ -2750,17 +2774,23 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     ],
     "progressV2": {
       "version": 2,
-      "targetEntities": 12,
-      "targetStatements": 20,
-      "targetReferences": 7,
-      "textCoverage": null,
-      "textBasis": null,
+      "targetEntities": 18,
+      "targetStatements": 30,
+      "targetReferences": 10,
+      "textCoverage": 0,
+      "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
       "recordedStatements": 0,
       "recordedChecks": 0,
-      "originalUnavailable": false
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 0,
+        "totalSegments": 890,
+        "complete": false
+      }
     }
   },
   {
@@ -2778,17 +2808,219 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     ],
     "progressV2": {
       "version": 2,
-      "targetEntities": 12,
-      "targetStatements": 20,
-      "targetReferences": 7,
-      "textCoverage": null,
-      "textBasis": null,
+      "targetEntities": 10,
+      "targetStatements": 15,
+      "targetReferences": 5,
+      "textCoverage": 0,
+      "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
       "recordedStatements": 0,
       "recordedChecks": 0,
-      "originalUnavailable": false
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 0,
+        "totalSegments": 400,
+        "complete": false
+      }
+    }
+  },
+  {
+    "order": 104,
+    "title": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "LATITUD_X",
+    "participants": [
+      "Oliver Ibáñez",
+      "Husse Habbouti"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 33,
+      "targetStatements": 57,
+      "targetReferences": 19,
+      "textCoverage": 0,
+      "textBasis": "caption_segments",
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 0,
+        "totalSegments": 1427,
+        "complete": false
+      }
+    }
+  },
+  {
+    "order": 105,
+    "title": "Jesús Es Dios: La Conversación Más Profunda Que Escucharás | José Carlos González-Hurtado",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=H9tDcRuhR5Q",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "Adrià Solà Pastor",
+    "participants": [
+      "Adrià Solà Pastor",
+      "José Carlos González-Hurtado"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 20,
+      "targetStatements": 34,
+      "targetReferences": 12,
+      "textCoverage": 0,
+      "textBasis": "caption_segments",
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 0,
+        "totalSegments": 976,
+        "complete": false
+      }
+    }
+  },
+  {
+    "order": 106,
+    "title": "Ignacio de Loyola y el impacto de los jesuitas",
+    "duplicateOf": null,
+    "type": "Vídeo",
+    "sourceUrl": "https://www.youtube.com/watch?v=5olNQgL1h0Q",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "Academia Play",
+    "participants": [],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 10,
+      "targetStatements": 12,
+      "targetReferences": 5,
+      "textCoverage": 0,
+      "textBasis": "caption_segments",
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 0,
+        "totalSegments": 62,
+        "complete": false
+      }
+    }
+  },
+  {
+    "order": 107,
+    "title": "Breve historia de los jesuitas",
+    "duplicateOf": null,
+    "type": "Podcast / entrevista",
+    "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "ViOne",
+    "participants": [
+      "Alberto Garín"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 11,
+      "targetStatements": 18,
+      "targetReferences": 6,
+      "textCoverage": 0,
+      "textBasis": "caption_segments",
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 0,
+        "totalSegments": 419,
+        "complete": false
+      }
+    }
+  },
+  {
+    "order": 108,
+    "title": "10 Órdenes Católicas Explicadas en 12 Minutos",
+    "duplicateOf": null,
+    "type": "Vídeo",
+    "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "Entiende La Fe",
+    "participants": [],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 10,
+      "targetStatements": 12,
+      "targetReferences": 5,
+      "textCoverage": 0,
+      "textBasis": "caption_segments",
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 0,
+        "totalSegments": 91,
+        "complete": false
+      }
+    }
+  },
+  {
+    "order": 109,
+    "title": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+    "duplicateOf": null,
+    "type": "Vídeo",
+    "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+    "percent": 0,
+    "percentInherited": false,
+    "creator": "Centro Loyola - Loiola Zentroa",
+    "participants": [
+      "Juan V. Fernández de la Gala"
+    ],
+    "progressV2": {
+      "version": 2,
+      "targetEntities": 11,
+      "targetStatements": 18,
+      "targetReferences": 6,
+      "textCoverage": 0,
+      "textBasis": "caption_segments",
+      "anchorRecovery": null,
+      "closed": false,
+      "audioVerified": false,
+      "recordedStatements": 0,
+      "recordedChecks": 0,
+      "originalUnavailable": false,
+      "strictAudit": {
+        "active": true,
+        "reviewedSegments": 0,
+        "totalSegments": 507,
+        "complete": false
+      }
     }
   }
 ];

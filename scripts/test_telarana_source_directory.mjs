@@ -25,7 +25,7 @@ vm.runInNewContext(directoryJs,context,{timeout:7000});
 const catalog=context.window.IDEA_TELARANA_PUBLIC_SOURCES;
 const tracker=context.window.IdeaLabSourceFilters.createTracker(catalog);
 const table=context.window.IdeaLabSourceDirectory;
-assert.equal(catalog.length,94,"Hay que conservar las 94 entradas de catálogo");
+assert.equal(catalog.length,100,"Hay que conservar las 100 entradas de catálogo");
 assert.equal(new Set(catalog.map(s=>s.order)).size,catalog.length);
 assert(catalog.every(s=>Number.isInteger(s.percent)&&s.percent>=0&&s.percent<=100),"Porcentaje no válido");
 assert.equal(catalog.filter(s=>!!s.sourceUrl).length,catalog.length-2,"Hay dos entradas sin URL pública verificable");
@@ -218,7 +218,7 @@ assert.equal(table.rowsFor(withBooks.entries(),"Biblioteca de Montecristo","Libr
 assert.equal(table.rowsFor(rows,"","","order-asc").length,catalog.length);
 assert.equal(table.rowsFor(rows,"Frattini","todas","order-asc").some(s=>s.order===69),true);
 assert(table.rowsFor(rows,"","Podcast / entrevista","order-asc").every(s=>s.type==="Podcast / entrevista"));
-assert.equal(table.rowsFor(rows,"","todas","order-desc")[0].order,103);
+assert.equal(table.rowsFor(rows,"","todas","order-desc")[0].order,109);
 const desc=table.rowsFor(rows,"","todas","percent-desc");
 const visibleScore=s=>s.progress?.analysisCoverage??s.progress?.textCoverage??null;
 assert(desc.filter(s=>visibleScore(s)!==null).every((s,i,arr)=>!i||visibleScore(arr[i-1])>=visibleScore(s)),"Porcentaje descendente");
@@ -231,13 +231,19 @@ opts.type.value="todas";opts.sort.value="order-asc";
 const ui=table.mount(opts);
 assert.equal(opts.body.children.length,catalog.length);
 assert(opts.count.textContent.includes(catalog.length+" de "+catalog.length+" entradas"));
-for(const item of catalog.filter(s=>s.order>=98&&s.order<=103)){
+for(const item of catalog.filter(s=>s.order>=98&&s.order<=109)){
  const code="F"+item.order;
  const matches=table.rowsFor(rows,code,"todas","order-asc");
  assert.equal(matches.length,1,code+" debe ser localizable por número");
  const row=opts.body.children.find(r=>r.children[0].textContent===code);
  assert.equal(row.children[7].children[0].href,item.sourceUrl);
- if(item.progressV2.textCoverage===null&&item.percent===0){
+ if(item.progressV2.strictAudit?.reviewedSegments===0){
+  const labels=row.children[2].children.map(e=>e.textContent);
+  assert(labels.includes("Transcripción guardada · análisis pendiente"),code);
+  assert(labels.includes(item.progressV2.strictAudit.totalSegments+" segmentos"),code);
+  assert(labels.includes("0 % analizado")&&!labels.includes("Pendiente de transcripción"),code);
+  assert.equal(matches[0].available,false);
+ }else if(item.progressV2.textCoverage===null&&item.percent===0){
   assert(row.children[2].children.some(e=>e.textContent==="Pendiente de transcripción"),code);
   assert.equal(matches[0].available,false);
  }
