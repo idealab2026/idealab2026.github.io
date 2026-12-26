@@ -6,6 +6,8 @@ import re, sys, json
 
 ROOT = Path(__file__).resolve().parents[1]
 required = ("la-telarana/investigaciones/palantir.webp", "index.html", "stats.js", "data/traffic.json", "data/traffic-snapshot.json", "favicon.svg", "logo-idea-lab.svg", "social-preview.svg", "linea-historia/index.html", "linea-historia/favicon.png", "linea-historia/data.json", "linea-historia/country-links.json", "linea-historia/world-110m.json", "la-telarana/index.html", "la-telarana/ideas/index.html", "la-telarana/analisis-fuente/index.html", "la-telarana/lectura/f91-03/index.html", "la-telarana/lectura/f91-03/lector.css", "la-telarana/lectura/f91-03/lector.js", "la-telarana/ideas/data.js", "la-telarana/palantir.js", "la-telarana/palantir/index.html", "la-telarana/investigaciones/index.html", "la-telarana/palantir/estudio.css", "la-telarana/palantir/mapa.js", "biblioteca-montecristo/index.html", "biblioteca-montecristo/app.js", "biblioteca-montecristo/styles.css", "biblioteca-montecristo/catalogo.json", "biblioteca-montecristo/infografias/index.json", "icsa/index.html", "icsa/privacidad.html")
+f91_readers = ("la-telarana/lectura/f91-04/", "la-telarana/lectura/f91-05/")
+required += tuple(folder + asset for folder in f91_readers for asset in ("index.html", "lector.css", "lector.js"))
 errors = [f"Missing public asset: {file}" for file in required if not (ROOT / file).is_file()]
 html = (ROOT / "index.html").read_text(encoding="utf-8") if (ROOT / "index.html").exists() else ""
 class Scanner(HTMLParser):
@@ -27,6 +29,7 @@ for token in ("segundo-cerebro", "tfm", "tfg", "personal_mamg", "mamg97", "gmail
     # Do not echo any matched private data in errors or action logs.
     if token in html.lower(): errors.append("Unapproved source identity marker detected")
 allowed_html = {"arquitectura/index.html", "index.html", "linea-historia/index.html", "la-telarana/index.html", "la-telarana/ideas/index.html", "la-telarana/analisis-fuente/index.html", "la-telarana/lectura/f91-03/index.html", "la-telarana/palantir/index.html", "la-telarana/investigaciones/index.html", "biblioteca-montecristo/index.html", "icsa/index.html", "icsa/privacidad.html"}
+allowed_html.update(folder + "index.html" for folder in f91_readers)
 found_html = {str(path.relative_to(ROOT)) for path in ROOT.rglob("*.html") if ".git" not in path.parts}
 if found_html != allowed_html: errors.append("Unexpected or missing HTML page in public distribution")
 for page in ("icsa/index.html", "icsa/privacidad.html"):
