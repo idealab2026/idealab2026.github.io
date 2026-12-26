@@ -28925,6 +28925,335 @@
           "limits": "Se fecha la comunicación de la editorial. El título oficial de la novela finalista figura en singular frente al plural del subtítulo."
         }
       }
+    },
+    {
+      "id": "study-f103-ingreso",
+      "y": 1994.9753424657533,
+      "t": "Mario Conde ingresa en prisión provisional en Alcalá-Meco",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 103 · contraste documental",
+      "d": "El juez Manuel García-Castellón ordenó el ingreso de Mario Conde, expresidente de Banesto, en la prisión de Alcalá-Meco. La medida cautelar fue dictada durante la instrucción.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1994-12-23",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 103,
+        "sourceTitle": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
+        "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+        "confirmedBy": {
+          "label": "El País · Ingreso en Alcalá-Meco, 24 de diciembre de 1994",
+          "url": "https://elpais.com/diario/1994/12/24/economia/788223628_850215.html"
+        },
+        "relatedTelarana": [
+          "rv145-garcia-castellon",
+          "f78-mario-conde",
+          "f103-car"
+        ],
+        "methodologicalLimits": "La fecha se confirma en la crónica del día siguiente. La orden de prisión no resolvía la culpabilidad.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:02:39",
+          "seconds": 159,
+          "videoUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=159s",
+          "sourceOrder": 103,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La fecha se confirma en la crónica del día siguiente. La orden de prisión no resolvía la culpabilidad."
+        }
+      }
+    },
+    {
+      "id": "study-f103-fianza",
+      "y": 1995.0821917808219,
+      "t": "Mario Conde sale de Alcalá-Meco bajo fianza",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 103 · contraste documental",
+      "d": "La Audiencia Nacional había fijado una fianza de 2.000 millones de pesetas para Mario Conde. Tras aportar avales, el expresidente de Banesto salió de prisión de madrugada.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1995-01-31",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 103,
+        "sourceTitle": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
+        "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+        "confirmedBy": {
+          "label": "El País · Libertad bajo fianza, 31 de enero de 1995",
+          "url": "https://elpais.com/diario/1995/01/31/portada/791506801_850215.html"
+        },
+        "relatedTelarana": [
+          "f78-mario-conde",
+          "f103-car",
+          "cv26-audiencia"
+        ],
+        "methodologicalLimits": "La fecha corresponde a la salida efectiva. La libertad provisional dejaba abierto el procedimiento.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:03:59",
+          "seconds": 239,
+          "videoUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=239s",
+          "sourceOrder": 103,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La fecha corresponde a la salida efectiva. La libertad provisional dejaba abierto el procedimiento."
+        }
+      }
+    },
+    {
+      "id": "study-f103-jurado",
+      "y": 1995.386301369863,
+      "t": "La ley del jurado modifica el trámite de la prisión provisional",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 103 · contraste documental",
+      "d": "La Ley Orgánica 5/1995 incorpora el artículo 504 bis 2 a la Ley de Enjuiciamiento Criminal. Regula la comparecencia de las partes y las peticiones de medidas cautelares.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1995-05-22",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 103,
+        "sourceTitle": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
+        "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+        "confirmedBy": {
+          "label": "BOE · Ley Orgánica 5/1995, redacción original del artículo 504 bis 2",
+          "url": "https://boe.es/diario_boe/txt.php?id=BOE-A-1995-12095&lang=es"
+        },
+        "relatedTelarana": [
+          "f103-ley"
+        ],
+        "methodologicalLimits": "La fecha corresponde a la ley. Cómo se habría resuelto la situación personal de Conde bajo otra norma es un supuesto del entrevistado.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:03:10",
+          "seconds": 190,
+          "videoUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=190s",
+          "sourceOrder": 103,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La fecha corresponde a la ley. Cómo se habría resuelto la situación personal de Conde bajo otra norma es un supuesto del entrevistado."
+        }
+      }
+    },
+    {
+      "id": "study-f103-labor",
+      "y": 1987.164383561644,
+      "t": "Se anuncia el acuerdo de venta de Antibióticos a Montedison",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 103 · contraste documental",
+      "d": "Las compañías comunicaron un acuerdo de integración que aún requería verificación administrativa. La información contemporánea situó el precio en 58.200 millones de pesetas.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1987-03-02",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 103,
+        "sourceTitle": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
+        "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+        "confirmedBy": {
+          "label": "El País · Acuerdo de venta de Antibióticos, 3 de marzo de 1987",
+          "url": "https://elpais.com/diario/1987/03/03/economia/541724407_850215.html"
+        },
+        "relatedTelarana": [
+          "f78-mario-conde",
+          "f103-lab"
+        ],
+        "methodologicalLimits": "Es la fecha del anuncio recogido al día siguiente. El importe difiere ligeramente del citado en el programa.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:16:33",
+          "seconds": 993,
+          "videoUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=993s",
+          "sourceOrder": 103,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Es la fecha del anuncio recogido al día siguiente. El importe difiere ligeramente del citado en el programa."
+        }
+      }
+    },
+    {
+      "id": "study-f103-bilbao",
+      "y": 1987.9123287671232,
+      "t": "El Banco de Bilbao presenta una oferta sobre Banesto",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 103 · contraste documental",
+      "d": "La entidad presentó su oferta de adquisición de acciones ante la Junta Sindical de la Bolsa de Madrid. La prensa económica comunicó la operación al día siguiente.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1987-11-30",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 103,
+        "sourceTitle": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
+        "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+        "confirmedBy": {
+          "label": "El País · Oferta del Banco de Bilbao, 1 de diciembre de 1987",
+          "url": "https://elpais.com/diario/1987/12/01/economia/565311603_850215.html"
+        },
+        "relatedTelarana": [
+          "f103-bil",
+          "f99-ban",
+          "f103-opa"
+        ],
+        "methodologicalLimits": "La presentación pública es distinta de las conversaciones privadas que refiere Conde.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:18:16",
+          "seconds": 1096,
+          "videoUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1096s",
+          "sourceOrder": 103,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La presentación pública es distinta de las conversaciones privadas que refiere Conde."
+        }
+      }
+    },
+    {
+      "id": "study-f103-relevo",
+      "y": 1993.0191780821917,
+      "t": "José Fernando de Almansa es nombrado jefe de la Casa del Rey",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 103 · contraste documental",
+      "d": "Juan Carlos I nombró a José Fernando de Almansa jefe de su Casa mediante el Real Decreto 3/1993, publicado el 9 de enero en el Boletín Oficial del Estado.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1993-01-08",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 103,
+        "sourceTitle": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
+        "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+        "confirmedBy": {
+          "label": "BOE · Real Decreto 3/1993, de 8 de enero",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1993-539"
+        },
+        "relatedTelarana": [
+          "f103-alm",
+          "cv26-rey-emerito",
+          "f103-zar"
+        ],
+        "methodologicalLimits": "El nombramiento documentado no acredita las razones particulares del relevo.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:22:25",
+          "seconds": 1345,
+          "videoUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1345s",
+          "sourceOrder": 103,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El nombramiento documentado no acredita las razones particulares del relevo."
+        }
+      }
+    },
+    {
+      "id": "study-f103-elecciones",
+      "y": 1993.427397260274,
+      "t": "Elecciones a las Cortes Generales de 1993",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 103 · contraste documental",
+      "d": "El Real Decreto 534/1993, de 12 de abril, disolvió el Congreso y el Senado y convocó a los electores a elegir ambas cámaras el 6 de junio.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1993-06-06",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 103,
+        "sourceTitle": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
+        "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+        "confirmedBy": {
+          "label": "BOE · Convocatoria electoral de 1993",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1993-9513"
+        },
+        "relatedTelarana": [
+          "f103-ele",
+          "f17-espana"
+        ],
+        "methodologicalLimits": "El calendario electoral permite situar el recuerdo. La convocatoria no verifica una reunión privada.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:44:30",
+          "seconds": 2670,
+          "videoUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=2670s",
+          "sourceOrder": 103,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El calendario electoral permite situar el recuerdo. La convocatoria no verifica una reunión privada."
+        }
+      }
+    },
+    {
+      "id": "study-f103-ministro",
+      "y": 1994.3397260273973,
+      "t": "Juan Alberto Belloch es nombrado ministro de Justicia e Interior",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 103 · contraste documental",
+      "d": "El Real Decreto 911/1994 designó a Juan Alberto Belloch Julbe al frente del departamento de Justicia e Interior. Se publicó en el BOE del 6 de mayo de 1994.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1994-05-05",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 103,
+        "sourceTitle": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
+        "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+        "confirmedBy": {
+          "label": "BOE · Nombramiento de Juan Alberto Belloch",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1994-10244"
+        },
+        "relatedTelarana": [
+          "f103-bel",
+          "cv26-interior"
+        ],
+        "methodologicalLimits": "La fecha se refiere a la firma del nombramiento. Las conversaciones que Conde atribuye al ministro requieren otro respaldo.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:30:32",
+          "seconds": 1832,
+          "videoUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1832s",
+          "sourceOrder": 103,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La fecha se refiere a la firma del nombramiento. Las conversaciones que Conde atribuye al ministro requieren otro respaldo."
+        }
+      }
+    },
+    {
+      "id": "study-f103-crillon",
+      "y": 1995.5616438356165,
+      "t": "El Supremo archiva la denuncia sobre el informe Crillon",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 103 · contraste documental",
+      "d": "El Tribunal Supremo archivó la denuncia de Luis Roldán sobre la investigación de Mario Conde. La crónica del día siguiente recoge que el auto consideró el riesgo para el sistema financiero.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1995-07-25",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 103,
+        "sourceTitle": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
+        "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+        "confirmedBy": {
+          "label": "El País · Auto de archivo del caso Crillón, 26 de julio de 1995",
+          "url": "https://elpais.com/diario/1995/07/26/espana/806709620_850215.html?outputType=amp"
+        },
+        "relatedTelarana": [
+          "f75-supremo",
+          "f103-inf",
+          "ce26-luis-roldan",
+          "f78-mario-conde"
+        ],
+        "methodologicalLimits": "El auto se refiere al expediente concreto. Las conversaciones y motivaciones que refiere Conde son su versión.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:37:08",
+          "seconds": 2228,
+          "videoUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=2228s",
+          "sourceOrder": 103,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El auto se refiere al expediente concreto. Las conversaciones y motivaciones que refiere Conde son su versión."
+        }
+      }
     }
   ]
 }

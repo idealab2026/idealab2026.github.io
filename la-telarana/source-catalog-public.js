@@ -2799,7 +2799,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     "duplicateOf": null,
     "type": "Podcast / entrevista",
     "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
-    "percent": 0,
+    "percent": 100,
     "percentInherited": false,
     "creator": "Problemas del primer mundo",
     "participants": [
@@ -2811,17 +2811,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 10,
       "targetStatements": 15,
       "targetReferences": 5,
-      "textCoverage": 0,
+      "textCoverage": 100,
       "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 0,
+      "recordedStatements": 37,
+      "recordedChecks": 19,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 0,
+        "reviewedSegments": 400,
         "totalSegments": 400,
         "complete": false
       }
