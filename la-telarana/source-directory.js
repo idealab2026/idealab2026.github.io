@@ -32,7 +32,16 @@ function renderEntities(source){
   cell.appendChild(el("span","sources-unknown","Sin entidades registradas"));
   return cell;
  }
- if(source.catalogChapter&&source.chapterEntities?.length){
+ if(source.contextEntities?.length){
+  var outside=new Set(source.contextEntities),direct=names.filter(name=>!outside.has(name));
+  cell.appendChild(el("strong",null,"Con pasaje · "+direct.length));
+  if(direct.length)fillEntities(cell,source,direct,false);
+  var details=el("details","sources-entity-details"),list=el("ul","sources-entity-list");
+  details.appendChild(el("summary",null,"Contexto externo · "+outside.size));
+  names.filter(name=>outside.has(name)).forEach(name=>list.appendChild(el("li",null,name)));
+  details.appendChild(list);
+  cell.appendChild(details);
+ }else if(source.catalogChapter&&source.chapterEntities?.length){
   var chapter=new Set(source.chapterEntities),list=el("div");
   global.IdeaLabSourceFilters.chapterSwitch(cell,source.catalogChapter,chapter.size,function(only){
    list.replaceChildren();

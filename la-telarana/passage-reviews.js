@@ -7411,6 +7411,18 @@ const reviews = {
         "type": "Análisis técnico documentado por el CCN",
         "reason": "El análisis de los teléfonos consta en la documentación judicial. El entrevistado no atribuye explícitamente la responsabilidad al CNI."
       }
+    },
+    "documentNotes": {
+      "cv26-leire-diez": "El pasaje de Ferraz menciona una reunión y grabaciones. El nombre de Leire Díez procede de la información periodística enlazada.",
+      "cv26-santos-cerdan": "La conversación sobre los audios de Ferraz no identifica a Santos Cerdán. Su nombre procede de la referencia periodística.",
+      "cv26-ion-antolin": "El relato no identifica a Ion Antolín como interlocutor. La identificación procede de la noticia enlazada.",
+      "cv26-antonio-hernando": "La transcripción no nombra a Antonio Hernando ni permite identificarlo por su cargo. La referencia es periodística.",
+      "cv26-juanfran-serrano": "La noticia enlazada aporta el nombre de Juanfran Serrano. El lugar de la reunión por sí solo no permite identificarlo."
+    },
+    "entityReview": {
+      "reviewed": 5,
+      "located": [],
+      "external": 5
     }
   },
   "02": {
