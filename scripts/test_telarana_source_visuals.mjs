@@ -361,7 +361,11 @@ import {createHash} from "node:crypto";
 const publicReadings=progress.sourceCatalog.entries.filter(s=>s.order>=98&&s.order<=109&&s.tracking.initiated);
 assert.deepEqual(newPublicSources.slice().sort(),publicReadings.map(r=>String(r.order)).sort());
 const dateEvents=JSON.parse(fs.readFileSync("linea-historia/estudios-telarana.json","utf8")).items;
+const createReader=pages.indexOf("mkdir -p dist/la-telarana/analisis-fuente");
+assert(createReader>=0,"Falta crear el directorio de análisis de fuentes");
 for(const item of publicReadings){
+ const copyReader=pages.indexOf(`cp la-telarana/analisis-fuente/f${item.order}-transcript.json la-telarana/analisis-fuente/f${item.order}-analysis-map.json dist/la-telarana/analisis-fuente/`);
+ assert(copyReader>createReader,`F${item.order} debe copiarse después de crear su directorio en Pages`);
  const code=String(item.order),f="f"+code,F="F"+code;
  const ideas={nodes:[],edges:[]},w={IDEALAB_IDEAS_GRAPH:ideas};
  for(const file of ["fuente-"+code+"-revision.js","ideas/data-"+f+"-review.js"])
