@@ -3112,5 +3112,336 @@
         ]
       }
     ]
+  },
+  {
+    "code": "103",
+    "file": "f103-resumen-conde-1995.png",
+    "tags": "ENTREVISTA  ·  F103",
+    "title": "Banesto, dos años\ndespués",
+    "credit": "Mario Conde y Carlos Herrera\n22 de diciembre de 1995",
+    "accent": "224769",
+    "tint": "E2ECF3",
+    "thesis": "Conde defiende el origen de su fortuna y atribuye su caída a motivos políticos. Ante las preguntas de Herrera distingue lo que vivió, lo que le dijeron y lo que supone.",
+    "outline": [
+      {
+        "heading": "De presidente a preso",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "start": "0:00",
+            "end": "1:20",
+            "title": "El cargo y el yo",
+            "body": "Herrera contrapone la presidencia de Banesto y la cárcel. Conde recuerda días buenos y malos en ambas y dice que su identidad sobrevivió al cargo.",
+            "icon": "person"
+          },
+          {
+            "start": "1:20",
+            "end": "2:39",
+            "title": "La orden de ingreso",
+            "body": "García-Castellón firmó la orden. Conde cree que la prensa y una comisión crearon alarma social, aunque admite desconocer si hubo presiones directas.",
+            "icon": "doc"
+          },
+          {
+            "start": "2:39",
+            "end": "4:06",
+            "title": "¿Comprobar después?",
+            "body": "Conde recuerda que el juez iba a hacer comprobaciones con él ya en prisión. Se pregunta si la reforma de 1995 habría cambiado la decisión de 1994.",
+            "icon": "scale.3d"
+          },
+          {
+            "start": "4:06",
+            "end": "4:48",
+            "title": "Tres magistrados",
+            "body": "Conde recuerda que tres jueces vieron desproporcionada la prisión. Salió el 31 de enero de 1995 tras presentar avales por 2.000 millones de pesetas.",
+            "icon": "building.columns"
+          }
+        ]
+      },
+      {
+        "heading": "El dinero y la vida en el módulo",
+        "icon": "lock",
+        "blocks": [
+          {
+            "start": "4:48",
+            "end": "6:20",
+            "title": "La puerta se cierra",
+            "body": "Huellas, foto, cuestionario médico. Entrega la agenda, el dinero y los gemelos. Le dan vales y, al cerrarse la puerta de la celda, se queda solo.",
+            "icon": "lock"
+          },
+          {
+            "start": "6:20",
+            "end": "8:19",
+            "title": "El «Belén»",
+            "body": "En el patio coincidían 60 o 70 internos. Cada grupo tenía un líder. Conde cree que su fama le daba autoridad aunque no encabezara ninguno.",
+            "icon": "person.2"
+          },
+          {
+            "start": "8:19",
+            "end": "9:48",
+            "title": "8.000 pesetas",
+            "body": "Quien tenía saldo podía gastar 8.000 pesetas semanales en vales. Conde pensó en una cooperativa para mejorar el módulo o ayudar a pagar fianzas.",
+            "icon": "cart"
+          },
+          {
+            "start": "9:48",
+            "end": "10:52",
+            "title": "Una oficina dentro",
+            "body": "Se arreglaba cada mañana y trabajaba en la zona común con ordenador e impresora. La rutina de oficina le permitía mantener parte de su vida anterior.",
+            "icon": "desktopcomputer"
+          }
+        ]
+      },
+      {
+        "heading": "La familia, la prensa y el juzgado",
+        "icon": "doc",
+        "blocks": [
+          {
+            "start": "10:52",
+            "end": "12:08",
+            "title": "Antes de Navidad",
+            "body": "La familia había hablado de la posible detención. Según Conde, verla venir y saber que él estaba sereno alivió el golpe de la primera Navidad separados.",
+            "icon": "house"
+          },
+          {
+            "start": "12:08",
+            "end": "12:59",
+            "title": "La querella",
+            "body": "Conde dice que las declaraciones iban a suspenderse y se reanudaron al filtrarse la querella a El País. Deja abiertas la autoría y la finalidad de la filtración.",
+            "icon": "newspaper"
+          },
+          {
+            "start": "12:59",
+            "end": "14:49",
+            "title": "¿Qué juzgado?",
+            "body": "Con Sevilla y Badalona distingue la competencia del juzgado de la independencia de su titular. Dice reclamar el número 3, lo ocupe quien lo ocupe.",
+            "icon": "building.columns"
+          },
+          {
+            "start": "14:49",
+            "end": "16:10",
+            "title": "Fechas que pasan",
+            "body": "Abril, junio, septiembre, octubre y noviembre pasan sin el cierre anunciado del sumario. Conde duda de la fuerza de las pruebas, pero admite ignorar la causa.",
+            "icon": "calendar"
+          }
+        ]
+      },
+      {
+        "heading": "Del laboratorio a la banca",
+        "icon": "chart.bar",
+        "blocks": [
+          {
+            "start": "16:10",
+            "end": "18:09",
+            "title": "La venta",
+            "body": "Herrera cita 58.250 millones de pesetas por los laboratorios. Conde distingue el precio de la empresa de su parte, un 23 % antes de pagar impuestos.",
+            "icon": "banknote"
+          },
+          {
+            "start": "18:09",
+            "end": "19:49",
+            "title": "Un paquete decisivo",
+            "body": "Conde invirtió en Banesto. Dice que, al lanzar su oferta el Banco de Bilbao, pudo doblar la inversión si vendía y debilitaba al consejo. Prefirió seguir.",
+            "icon": "chart.bar"
+          },
+          {
+            "start": "19:49",
+            "end": "21:25",
+            "title": "El «pelotazo»",
+            "body": "Para Conde, ganar al vender acciones es normal. El privilegio consiste en reducir el riesgo gracias a información reservada, poder político o trato de favor.",
+            "icon": "scale.3d"
+          }
+        ]
+      },
+      {
+        "heading": "La Casa del Rey y los rumores",
+        "icon": "crown",
+        "blocks": [
+          {
+            "start": "21:25",
+            "end": "22:25",
+            "title": "Una conjura",
+            "body": "El rumor encadenaba dos relevos, el rey por el príncipe y González por Aznar, para abrir paso a una república. Conde lo considera inverosímil.",
+            "icon": "crown"
+          },
+          {
+            "start": "22:25",
+            "end": "24:28",
+            "title": "El relevo en Palacio",
+            "body": "Conde admite que Almansa, sucesor de Sabino Fernández Campo, era amigo suyo desde Deusto. Niega que él provocara la salida de Sabino.",
+            "icon": "person.2"
+          },
+          {
+            "start": "24:28",
+            "end": "25:35",
+            "title": "El rumor sobre el rey",
+            "body": "Herrera pregunta si Javier de la Rosa podía chantajear al rey. Conde lo descarta. La pregunta queda sin pruebas que acrediten el supuesto chantaje.",
+            "icon": "xmark.circle"
+          }
+        ]
+      },
+      {
+        "heading": "La reunión del abogado",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "start": "25:35",
+            "end": "28:18",
+            "title": "El peso del titular",
+            "body": "Conde sostiene que repetir «chantaje» en portada podía pesar más que los desmentidos de los ministros. Niega que hubiera chantaje al Gobierno.",
+            "icon": "newspaper"
+          },
+          {
+            "start": "28:18",
+            "end": "30:32",
+            "title": "Dos clientes",
+            "body": "Santaella representaba a Conde y a Perote. Conde dice que lo envió por Banesto y que ignora qué pudo tratar en nombre del otro cliente.",
+            "icon": "person.2"
+          },
+          {
+            "start": "30:32",
+            "end": "31:27",
+            "title": "Lo que le contaron",
+            "body": "Conde aguardó en un restaurante. Lo que cuenta sobre la postura de Belloch respecto al juzgado procede del abogado. Admite que el ministro la discutió.",
+            "icon": "quote.bubble"
+          },
+          {
+            "start": "31:27",
+            "end": "32:33",
+            "title": "El cálculo del daño",
+            "body": "Conde calcula 7 millones de acciones a 2.000 pesetas, unos 14.000 millones. Es su base para pedir una reparación si ganaba el recurso.",
+            "icon": "banknote"
+          }
+        ]
+      },
+      {
+        "heading": "Acciones, depósitos y papeles",
+        "icon": "doc",
+        "blocks": [
+          {
+            "start": "32:33",
+            "end": "33:33",
+            "title": "La misma oferta",
+            "body": "Dice que rechazó hablar de una venta al BBV y pidió una oferta abierta a todos. Usa ese interés como objeción al supuesto valor nulo del banco.",
+            "icon": "person.3"
+          },
+          {
+            "start": "33:33",
+            "end": "35:03",
+            "title": "¿Quién ganaba?",
+            "body": "Conde atribuye un móvil político a la intervención. Alega que salió un billón de pesetas en depósitos y otros bancos pudieron captarlos.",
+            "icon": "chart.bar"
+          },
+          {
+            "start": "35:03",
+            "end": "35:34",
+            "title": "Dos saneamientos",
+            "body": "Conde compara el ajuste de Banesto con el del Central Hispano y cuestiona la diferencia de trato. Las cifras del subtítulo final son confusas.",
+            "icon": "building.columns"
+          },
+          {
+            "start": "35:34",
+            "end": "37:08",
+            "title": "Las microfichas",
+            "body": "Conde admite que habló con Perote sobre el CESID y niega haber tenido papeles. Pregunta cómo se puede atribuir una sustracción sin mostrar las microfichas.",
+            "icon": "doc"
+          }
+        ]
+      },
+      {
+        "heading": "Quién encargó investigar a Conde",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "start": "37:08",
+            "end": "38:56",
+            "title": "El informe Crillon",
+            "body": "El Supremo archivó la denuncia sobre el informe. Conde pregunta qué podían decir sobre su gestión bancaria las pesquisas que sitúa en su vida matrimonial.",
+            "icon": "magnifyingglass"
+          },
+          {
+            "start": "38:56",
+            "end": "40:16",
+            "title": "Una cadena de voces",
+            "body": "Según Conde, Sancristóbal le contó en prisión que Roldán recibió instrucciones de Serra. La secuencia depende del relato de terceros y la denuncia se archivó.",
+            "icon": "person.3"
+          },
+          {
+            "start": "40:16",
+            "end": "41:34",
+            "title": "Dinero e intimidad",
+            "body": "Conde propone prohibir que un gobierno use fondos públicos para investigar la intimidad de un posible rival. Le preocupa que gaste en ello el dinero del investigado.",
+            "icon": "lock"
+          }
+        ]
+      },
+      {
+        "heading": "Las críticas al Gobierno",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "start": "41:34",
+            "end": "42:54",
+            "title": "Entre elecciones",
+            "body": "Conde niega que quisiera entrar en política. Defiende que las instituciones económicas y culturales ejerzan de contrapeso durante los cuatro años entre urnas.",
+            "icon": "person.2"
+          },
+          {
+            "start": "42:54",
+            "end": "44:30",
+            "title": "Criticar al ministro",
+            "body": "Conde recuerda que Solchaga cuestionó sus críticas. Replica que, si una decisión económica perjudica a los accionistas, el presidente del banco debe decirlo.",
+            "icon": "chart.bar"
+          },
+          {
+            "start": "44:30",
+            "end": "45:47",
+            "title": "Cinco o seis citas",
+            "body": "Conde sitúa contactos con González en los años de la corporación industrial y cinco o seis reuniones en 1993. Una habría precedido a las elecciones de junio.",
+            "icon": "calendar"
+          },
+          {
+            "start": "45:47",
+            "end": "46:57",
+            "title": "Antes del día 28",
+            "body": "A mediados de diciembre, dice Conde, se habló sobre todo del banco portugués Totta y apenas de Banesto. El día 28, el Banco de España sustituyó al consejo.",
+            "icon": "clock"
+          }
+        ]
+      },
+      {
+        "heading": "Qué admite, qué espera y de qué vive",
+        "icon": "quote.bubble",
+        "blocks": [
+          {
+            "start": "46:57",
+            "end": "49:03",
+            "title": "El límite de lo oído",
+            "body": "Conde invoca una cena con el ministro de Defensa, pero admite que no tiene pruebas de que González conociese o encargase el informe Crillon.",
+            "icon": "doc"
+          },
+          {
+            "start": "49:03",
+            "end": "50:17",
+            "title": "La alternancia",
+            "body": "Preguntado por Aznar, Conde señala la ventaja del PP en los sondeos. Dice que las cuentas pendientes exigirán un gobierno con capacidad para decidir.",
+            "icon": "person.3"
+          },
+          {
+            "start": "50:17",
+            "end": "51:39",
+            "title": "Vivir del crédito",
+            "body": "Conde dice que apenas genera ingresos y que su familia conserva bienes que sirven de garantía. Afirma que ha comprometido patrimonio para vivir y emprender.",
+            "icon": "banknote"
+          },
+          {
+            "start": "51:39",
+            "end": "52:37",
+            "title": "La libertad interior",
+            "body": "Conde recuerda las cartas que escribía preso. Dice que conoció internos que se sentían libres y, al salir, personas que vivían sometidas a sus miedos.",
+            "icon": "lock.open"
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -5,8 +5,8 @@
   "total": 100,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 91,
-    "notStarted": 6,
+    "inReview": 92,
+    "notStarted": 5,
     "pending": 97,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -13871,15 +13871,143 @@
         "fullEditorialQA": false,
         "strictComplete": false
       }
+    },
+    {
+      "order": 103,
+      "videoId": "bcXWez_dYMc",
+      "title": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
+      "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26",
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Carlos Herrera",
+        "Mario Conde"
+      ],
+      "qualityNotes": "400/400 segmentos leídos en 5 lotes. Verificación documental selectiva. Audio y revisión editorial integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "d5578cbdb404ca26dcda58f3af5cf8a16d8880c9e203baa3fcb28bcda1df87e9",
+        "unit": "caption_segments",
+        "totalUnits": 400,
+        "readbackVerified": true,
+        "lastRead": "2026-12-26",
+        "batches": [
+          {
+            "start": 0,
+            "end": 120,
+            "sha256": "719da6643415381fe94dbbd8af787997a96d5c67f0b27696c108eccac1a2ec42",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Ingreso y revisión de la prisión, módulo y peculio, hipótesis sobre una cooperativa, familia, querella y competencia del juzgado. Se distinguen las fechas documentadas del recuerdo y de las conjeturas.",
+            "startSec": 0,
+            "endSec": 970
+          },
+          {
+            "start": 120,
+            "end": 193,
+            "sha256": "0100b36a22a33860d1852caa48b43f2d8f7af2858da6b119db32253386d48435",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Procedencia del patrimonio, oferta de 1987, sentido de pelotazo, hipótesis republicana y jefatura de la Casa Real. Se reconoce la pausa antes del segundo tramo.",
+            "startSec": 970,
+            "endSec": 1543
+          },
+          {
+            "start": 193,
+            "end": 270,
+            "sha256": "5f9f0caf769bad2d8a2f6fec91e71d3078ea47d32d7d6815331a719540fbb5bd",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Recapitulación, encargos del letrado, reunión referida, reparación hipotética, oferta privada y alegaciones sobre la intervención. Se conserva la incertidumbre de las cifras.",
+            "startSec": 1543,
+            "endSec": 2134
+          },
+          {
+            "start": 270,
+            "end": 318,
+            "sha256": "2d9d407c5b1ceec439aee68a3cfde8de605f2dc23dc9fc0d62ff8ecedbe389da",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Papeles y microfichas, objeto de la investigación privada, versiones de terceros, resolución judicial y objeción de Conde sobre los límites de los fondos reservados.",
+            "startSec": 2134,
+            "endSec": 2509
+          },
+          {
+            "start": 318,
+            "end": 400,
+            "sha256": "6bec417858beacefb540bbc28acb4e78887cab380d7e10f29bc8d14cd98ba505",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Sociedad civil, disenso con Solchaga, cronología relatada de reuniones, cautela sobre las atribuciones, expectativas electorales, crédito y libertad interior.",
+            "startSec": 2509,
+            "endSec": 3157
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "72eeddf439ffa7d309549b25ee16b6d7cc9f96f4a8aebf61c507ef5b89485b39",
+          "checkedAt": "2026-12-26",
+          "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+          "result": "400 segmentos verificados, desde 0:00 hasta 52:37. Pendientes el análisis y el cotejo del audio."
+        }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-103-revision.js",
+      "sourceNodesDocumented": 72,
+      "sourceRelationsDocumented": 95,
+      "documentaryChecks": 19,
+      "sourceTimelineVerifiedEventsCommitted": 9,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "d5578cbdb404ca26dcda58f3af5cf8a16d8880c9e203baa3fcb28bcda1df87e9",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 400,
+        "reviewedRanges": [
+          [
+            0,
+            120
+          ],
+          [
+            120,
+            193
+          ],
+          [
+            193,
+            270
+          ],
+          [
+            270,
+            318
+          ],
+          [
+            318,
+            400
+          ]
+        ],
+        "reviewedSegments": 400,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-26",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 400,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 946,
+    "committedVerifiedEvents": 955,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 625,
+    "fromSourceInReview": 634,
     "fromBibliography": 188,
     "publishedInPages": false,
     "eventsBySource": {
@@ -14755,6 +14883,18 @@
         "study-f102-torre",
         "study-f102-fallo"
       ],
+      "103": [
+        "study-f103-ingreso",
+        "study-f103-fianza",
+        "study-f103-jurado",
+        "study-f103-labor",
+        "study-f103-bilbao",
+        "study-f103-relevo",
+        "study-f99-banesto",
+        "study-f103-elecciones",
+        "study-f103-ministro",
+        "study-f103-crillon"
+      ],
       "105": [
         "study-f105-galileo-1633",
         "study-f105-pascal-1654",
@@ -15058,17 +15198,6 @@
   },
   "originalCatalogTotal": 33,
   "pendingSources": [
-    {
-      "order": 103,
-      "videoId": "bcXWez_dYMc",
-      "title": "Mario Conde dos años después del Caso Banesto. El programa de Carlos Herrera (22/12/1995).",
-      "sourceUrl": "https://www.youtube.com/watch?v=bcXWez_dYMc&t=1662s",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": true,
-      "transcriptDocHasFullText": true,
-      "lastUpdated": "2026-12-26"
-    },
     {
       "order": 104,
       "videoId": "JpBwx8Leijo",
@@ -37575,16 +37704,16 @@
         "videoId": "bcXWez_dYMc",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
         "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
           "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
           "lastUpdated": "2026-12-26",
           "driveReadbackVerified": true,
@@ -37598,32 +37727,53 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "pendiente_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 72,
+            "relations": 95,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "statements": 37,
+            "independentChecks": 19,
+            "verifiedTimelineEvents": 9,
             "captionSegments": 400
           },
-          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "nextAction": "Cotejar el audio, las identificaciones inciertas y las afirmaciones que requieren contraste adicional.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
             "sha256": "d5578cbdb404ca26dcda58f3af5cf8a16d8880c9e203baa3fcb28bcda1df87e9",
             "hashBasis": "texto_UTF8_devuelto_por_Drive",
             "totalSegments": 400,
-            "reviewedRanges": [],
-            "reviewedSegments": 0,
-            "textCoverage": 0,
-            "lastReviewed": null,
+            "reviewedRanges": [
+              [
+                0,
+                120
+              ],
+              [
+                120,
+                193
+              ],
+              [
+                193,
+                270
+              ],
+              [
+                270,
+                318
+              ],
+              [
+                318,
+                400
+              ]
+            ],
+            "reviewedSegments": 400,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-26",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 0,
+            "nextSegment": 400,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false
@@ -37638,7 +37788,58 @@
           "totalUnits": 400,
           "readbackVerified": true,
           "lastRead": "2026-12-26",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 120,
+              "sha256": "719da6643415381fe94dbbd8af787997a96d5c67f0b27696c108eccac1a2ec42",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Ingreso y revisión de la prisión, módulo y peculio, hipótesis sobre una cooperativa, familia, querella y competencia del juzgado. Se distinguen las fechas documentadas del recuerdo y de las conjeturas.",
+              "startSec": 0,
+              "endSec": 970
+            },
+            {
+              "start": 120,
+              "end": 193,
+              "sha256": "0100b36a22a33860d1852caa48b43f2d8f7af2858da6b119db32253386d48435",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Procedencia del patrimonio, oferta de 1987, sentido de pelotazo, hipótesis republicana y jefatura de la Casa Real. Se reconoce la pausa antes del segundo tramo.",
+              "startSec": 970,
+              "endSec": 1543
+            },
+            {
+              "start": 193,
+              "end": 270,
+              "sha256": "5f9f0caf769bad2d8a2f6fec91e71d3078ea47d32d7d6815331a719540fbb5bd",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Recapitulación, encargos del letrado, reunión referida, reparación hipotética, oferta privada y alegaciones sobre la intervención. Se conserva la incertidumbre de las cifras.",
+              "startSec": 1543,
+              "endSec": 2134
+            },
+            {
+              "start": 270,
+              "end": 318,
+              "sha256": "2d9d407c5b1ceec439aee68a3cfde8de605f2dc23dc9fc0d62ff8ecedbe389da",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Papeles y microfichas, objeto de la investigación privada, versiones de terceros, resolución judicial y objeción de Conde sobre los límites de los fondos reservados.",
+              "startSec": 2134,
+              "endSec": 2509
+            },
+            {
+              "start": 318,
+              "end": 400,
+              "sha256": "6bec417858beacefb540bbc28acb4e78887cab380d7e10f29bc8d14cd98ba505",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Sociedad civil, disenso con Solchaga, cronología relatada de reuniones, cautela sobre las atribuciones, expectativas electorales, crédito y libertad interior.",
+              "startSec": 2509,
+              "endSec": 3157
+            }
+          ],
           "ingestionCheck": {
             "sha256": "72eeddf439ffa7d309549b25ee16b6d7cc9f96f4a8aebf61c507ef5b89485b39",
             "checkedAt": "2026-12-26",
