@@ -7,9 +7,10 @@ const home = fs.readFileSync("la-telarana/index.html","utf8");
 const ideas = fs.readFileSync("la-telarana/ideas/index.html","utf8");
 const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f84-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f92-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f93-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f94-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f95-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f96-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f97-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f106-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f98-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f105-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f83-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f89-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f90-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f91-review.js","utf8");
 const pages = fs.readFileSync(".github/workflows/pages.yml","utf8");
-assert(home.includes('<th scope="col">Infografía</th>')&&ideas.includes('<th scope="col">Infografía</th>'));
+const directory=fs.readFileSync("la-telarana/fuentes/index.html","utf8");
+assert(directory.includes('<th scope="col">Infografía</th>')&&directory.includes('src="../source-infographics.js?'));
 assert(home.includes('src="./source-infographics.js?')&&ideas.includes('src="../source-infographics.js?'));
-assert(ideas.includes('tr.appendChild(window.IdeaLabSourceFilters.infographicCell(s.order))'),"Las dos redes deben enlazar la misma infografía por ID");
+assert(fs.readFileSync('la-telarana/source-directory.js','utf8').includes('global.IdeaLabSourceFilters.infographicCell(s.order)'),"Las dos redes deben enlazar la misma infografía por ID");
 assert(pages.includes("cp la-telarana/source-infographics.js dist/la-telarana/source-infographics.js"));
 assert(pages.includes("cp -R la-telarana/infografias dist/la-telarana/"));
 
@@ -23,8 +24,8 @@ assert(ideas.includes('src="../graph-3d.js?'),"Las dos redes deben compartir el 
 assert(ideas.includes('src="./data.js'),"La vista de ideas debe cargar su propio modelo");
 assert(home.includes('src="./biblioteca-capitulos.js')&&ideas.includes('src="../biblioteca-capitulos.js'),"Falta el despliegue de capítulos en una red");
 assert(pages.includes("cp la-telarana/biblioteca-capitulos.js dist/la-telarana/biblioteca-capitulos.js"),"Falta el índice de capítulos en Pages");
-assert(ideas.includes("no su veracidad ni la comprobación del audio"),"Advertencia epistemológica visible requerida");
-assert(ideas.includes('src="../source-catalog-public.js?v=')&&ideas.includes('id="sources-directory"')&&ideas.includes('src="../source-filter.js?'),"Catálogo y selector común de fuentes requeridos");
+assert(directory.includes("no su veracidad ni la comprobación del audio"),"Advertencia epistemológica visible requerida");
+assert(ideas.includes('src="../source-catalog-public.js?v=')&&ideas.includes('id="header-sources" href="/la-telarana/fuentes/"')&&ideas.includes('src="../source-filter.js?'),"Catálogo y selector común de fuentes requeridos");
 for(const id of ["toggle","panel","search","list","summary","all","none","close"])assert(ideas.includes('id="source-filter-'+id+'"')&&home.includes('id="source-filter-'+id+'"'),"Falta control común de fuentes: "+id);
 assert(!ideas.includes('<select id="source-filter"'),"No regresar a la selección única de fuentes");
 assert(ideas.includes('id="network"')&&ideas.includes('id="inspector"')&&ideas.includes('id="gallery"'),"Faltan interacciones del mapa");
@@ -33,7 +34,7 @@ assert(ideas.includes('id="search"')&&ideas.includes('id="kind"')&&ideas.include
 
 const commonStyle=s=>s.match(/<style>([\s\S]*?)<\/style>/)?.[1];
 assert.equal(commonStyle(ideas),commonStyle(home),"El CSS del marco de ideas debe coincidir literalmente con el de entidades");
-for(const token of ['class="site-header"','class="site-header-inner"','class="site-identity"','class="site-nav"','class="telarana-branches"','class="top-controls"','class="toolbar"','class="workspace"','class="panel graph-panel"','class="panel inspector"','class="overview"','class="metric"','id="rankings-panel"','id="sources-directory"','id="mode"','id="zoom"','id="fullscreen"'])assert(ideas.includes(token)&&home.includes(token),"Marco común ausente: "+token);
+for(const token of ['class="site-header"','class="site-header-inner"','class="site-identity"','class="site-nav"','class="telarana-branches"','class="top-controls"','class="toolbar"','class="workspace"','class="panel graph-panel"','class="panel inspector"','class="overview"','class="metric"','id="rankings-panel"','id="header-sources" href="/la-telarana/fuentes/"','id="mode"','id="zoom"','id="fullscreen"'])assert(ideas.includes(token)&&home.includes(token),"Marco común ausente: "+token);
 assert(ideas.includes("<h1>Telaraña <i>de ideas.</i></h1>"),"Nombre exacto de la red conceptual");
 assert(ideas.includes('href="../" class="site-nav-link">Entidades')&&ideas.includes('id="header-map" aria-current="page">Ideas'),"Navegación entre ambas redes");
 assert(ideas.includes("Ver listado de ideas")&&ideas.includes("Cuaderno de investigación"),"Terminología del marco");

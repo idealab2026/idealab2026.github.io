@@ -34,8 +34,8 @@ for(const css of [
  "scroll-margin-top:104px"
 ])assert(style.includes(css),"Falta regla de cabecera "+css);
 assert(html.includes('id="mode"')&&html.includes('id="search"'),"La búsqueda original permanece funcional");
-assert(html.includes('id="rankings-panel"')&&html.includes('id="sources-directory"')&&html.includes('id="gallery"'),"Apartados originales conservados");
-assert(html.includes("openTopPanel(\"sources\")")&&html.includes("openTopPanel(\"rankings\")"),"El menú debe abrir los apartados existentes");
+assert(html.includes('id="rankings-panel"')&&html.includes('id="header-sources" href="/la-telarana/fuentes/"')&&html.includes('id="gallery"'),"Apartados originales conservados");
+assert(!html.includes('aria-controls="sources-directory"')&&html.includes("toggleRankings()"),"El menú debe abrir los apartados existentes");
 assert(html.includes('if(view!=="gallery")$("mode").click()'),"Fotografías activa la vista real");
 assert(html.includes('if(view!=="graph")$("mode").click()'),"Mapa regresa del panel fotográfico");
 assert(html.includes("function syncProductHeader()")&&html.includes("syncProductHeader();"),"Estados de navegación sincronizados");
@@ -47,7 +47,7 @@ const scripts=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)]
 assert.equal(scripts.length,1);
 new vm.Script(scripts[0],{filename:"la-telarana/index.html"});
 
-// Los botones de la cabecera reflejan la apertura de Rankings y Fuentes, y el modo Fotos.
+// Los botones de la cabecera reflejan la apertura de Rankings, y el modo Fotos.
 const elements={};
 class Fake{
  constructor(){this.open=false;this.attrs={};this.classes=new Set();
@@ -56,7 +56,7 @@ class Fake{
  setAttribute(key,value){this.attrs[key]=String(value)}
  removeAttribute(key){delete this.attrs[key]}
 }
-for(const id of ["sources-directory","rankings-panel","header-sources","header-rankings","header-photos","header-map"]){elements[id]=new Fake()}
+for(const id of ["rankings-panel","header-sources","header-rankings","header-photos","header-map"]){elements[id]=new Fake()}
 const code=scripts[0],from=code.indexOf("function syncProductHeader(){"),to=code.indexOf("function moveToHeaderSection(",from);
 assert(from>=0&&to>from,"Control del estado de navegación ausente");
 const context={$:id=>elements[id],view:"graph"};
@@ -64,10 +64,9 @@ vm.createContext(context);
 vm.runInContext(code.slice(from,to),context,{timeout:2000});
 context.syncProductHeader();
 assert.equal(elements["header-map"].attrs["aria-current"],"page");
-elements["sources-directory"].open=true;context.syncProductHeader();
-assert.equal(elements["header-sources"].attrs["aria-expanded"],"true");
+assert.equal(elements["header-sources"].attrs["aria-expanded"],undefined);
+elements["rankings-panel"].open=true;context.syncProductHeader();
 assert.equal(elements["header-map"].attrs["aria-current"],undefined);
-elements["sources-directory"].open=false;elements["rankings-panel"].open=true;context.syncProductHeader();
 assert.equal(elements["header-rankings"].attrs["aria-expanded"],"true");
 elements["rankings-panel"].open=false;context.view="gallery";context.syncProductHeader();
 assert.equal(elements["header-photos"].attrs["aria-pressed"],"true");

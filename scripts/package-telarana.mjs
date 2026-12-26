@@ -4,6 +4,7 @@ import {createHash} from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
+import {buildSources} from "./build-telarana-sources.mjs";
 import {loadTelaranaGraph} from "./load-telarana-graph.mjs";
 
 // Esta función viaja dentro del HTML. Los navegadores aplican SRI antes de
@@ -38,7 +39,10 @@ assert(dest === "--check" || dest === "dist", "Usar --check o dist");
 const root = dest === "--check" ? "." : dest;
 const base = path.join(root, "la-telarana");
 const read = file => fs.readFileSync(path.join(base, file), "utf8");
-const {html, nodes, edges, context} = loadTelaranaGraph(root);
+const graph = loadTelaranaGraph(root);
+const {html, nodes, edges, context} = graph;
+const directory = buildSources(base,graph);
+if (dest==="dist") fs.writeFileSync(path.join(base,"fuentes/index.html"),directory);
 assert(context.loadAudit.every(row=>row.available), "Faltan módulos en el inventario");
 const tags = [...html.matchAll(/<script src="\.\/([\w.-]+\.js)(?:\?[^"]*)?"><\/script>/g)];
 assert(tags.length > 90 && tags.length === (html.match(/<script\b[^>]*\bsrc=/gi)||[]).length);

@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuentes · La Telaraña · IDEA LAB</title>
+<meta name="theme-color" content="#111a24">
+<link rel="icon" href="../icon.svg">
+<style>
+:root{color-scheme:dark;--warm:#f1bb77;--ink:#eef4fa;--muted:#b3c5d5;--line:#354c5f;--aqua:#85dfda;--violet:#cebbf6;--link:#aedcf4;background:#10151d;color:var(--ink);font:16px/1.45 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body,h1,p,ul{margin:0}
+a{color:var(--link);text-underline-offset:3px}
+a:hover,summary:hover{color:white}
+:focus-visible{outline:2px solid var(--warm);outline-offset:3px}
+button,input,select{font:inherit;color:inherit}
+button,select,summary{cursor:pointer}
+header{background:linear-gradient(180deg,#172b3b,#112130);border-bottom:1px solid var(--line)}
+.head,main{max-width:1800px;margin:auto;padding-inline:clamp(18px,3vw,54px)}
+.head,.brand,nav,.identity,.heading,.filters,.filters label,.foot,.detail-top{display:flex;align-items:center;gap:18px}
+.head{min-height:84px;justify-content:space-between}
+.head a{text-decoration:none;white-space:nowrap}
+.identity{font:700 clamp(24px,2vw,32px)/1.1 Georgia,serif;color:#f3f6fa;letter-spacing:-.03em}
+.brand span,nav{font-size:.875rem;font-weight:650;color:#becdda}
+.brand span,.brand span a{display:flex;align-items:center;gap:8px}
+nav{margin-left:auto;gap:clamp(14px,1.8vw,32px)}
+nav a{color:inherit;padding-block:12px}
+nav a:hover,nav a[aria-current]{color:white;text-decoration:underline;text-decoration-color:#dfa454;text-underline-offset:8px;text-decoration-thickness:2px}
+#menu{display:none}
+main{padding-block:26px 48px}
+.heading,.foot{justify-content:space-between;flex-wrap:wrap}
+h1{font:700 clamp(32px,3vw,45px)/1.1 Georgia,serif;letter-spacing:-.025em}
+.heading{justify-content:flex-start;gap:16px;margin-bottom:20px}
+#sources-dir-count{color:var(--muted);font-size:.84rem;line-height:1.55;font-variant-numeric:tabular-nums}
+.heading details{margin-left:auto}
+summary{font-weight:650;color:var(--link)}
+details p{max-width:68ch;color:var(--muted);line-height:1.6;margin-top:8px}
+.filters{display:grid;grid-template-columns:minmax(0,1fr) max-content max-content auto;gap:14px;margin-bottom:17px;font-size:.875rem}
+.filters label{gap:8px;color:var(--muted)}
+.filters .query{position:relative}
+.query svg{position:absolute;left:15px;pointer-events:none}
+input,select,button{background:#172532;color:var(--ink);border:1px solid #476076;border-radius:8px;padding:9px 12px;min-height:44px}
+input{display:block;width:100%;min-width:0;padding-left:44px}
+input::placeholder{color:#a7bbcc}
+select{max-width:100%;padding-right:7px}
+button:hover,select:hover{border-color:var(--warm)}
+#clear{font-weight:650}
+#clear:disabled{opacity:.55;cursor:default;border-color:var(--line)}
+table{width:100%;border-spacing:0;border-collapse:separate;table-layout:fixed;text-align:left;background:#172532;border:1px solid var(--line);border-radius:11px;font-size:.86rem}
+th{background:#24384a;color:#f4d7a6;position:sticky;top:0;z-index:1;font-size:.81rem;padding:13px 10px}
+th:first-child{width:5.7%;border-top-left-radius:10px}
+th:nth-child(2){width:29%}
+th:nth-child(3){width:19%}
+th:nth-child(4),th:nth-child(5){width:8%}
+th:nth-child(6){width:7%}
+th:nth-child(7){width:10%}
+th:last-child{border-top-right-radius:10px}
+th:first-child,td:first-child{padding-left:17px}
+th:nth-child(4),th:nth-child(5),.sources-entities,.sources-ideas{text-align:center}
+td{padding:16px 10px;vertical-align:top;overflow-wrap:anywhere;border-top:1px solid var(--line)}
+tr:hover,tr:focus-within,tr.selected{background:#1c3041}
+.sources-id a{color:var(--warm);text-decoration:none;font-weight:800;font-variant-numeric:tabular-nums}
+.sources-id a:hover{text-decoration:underline}
+.sources-title-cell strong,.book-chapters>summary{font-size:.97rem;font-weight:730;line-height:1.37}
+small,.sources-unknown,.sources-type,.sources-participants,.source-match{display:block;font-size:.775rem;line-height:1.4;margin-top:5px;color:var(--muted)}
+.sources-type{color:#cfdeec}
+.sources-duplicate,.source-match{color:#ffcb8d}
+.sources-coverage{font-variant-numeric:tabular-nums;padding-right:2%}
+.sources-coverage strong{color:var(--warm);font-size:.84rem}
+.sources-progress-bar{height:4px;background:#34495b;border-radius:6px;margin:6px 0 8px;overflow:hidden}
+.sources-progress-bar span{display:block;height:100%;background:#dfaa63;border-radius:6px}
+.sources-coverage small{font-size:.735rem}
+.sources-open-link{display:block;width:fit-content;font-weight:670;font-size:.81rem;margin-bottom:4px}
+.sources-analysis-note{font-size:.745rem}
+.sources-unknown{color:#abc0d0;margin-top:0}
+.sources-none{text-align:center;padding:35px 10px}
+.sources-entities,.entity-list{--accent:var(--aqua)}
+.sources-ideas,.idea-list{--accent:var(--violet)}
+.total{display:inline-flex;align-items:center;gap:11px;justify-content:center;min-height:34px;font-size:.92rem;font-weight:750;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);background:color-mix(in srgb,var(--accent) 7%,transparent);padding:4px 10px;border-radius:6px;min-width:64px;font-variant-numeric:tabular-nums}
+.total:hover,.total[aria-expanded=true]{background:var(--accent);color:#11202c;border-color:var(--accent)}
+.total::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg)}
+.total[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
+.zero{color:var(--muted);line-height:34px}
+.detail-row td{padding:16px 2% 20px;background:#112030;border-left:3px solid var(--accent)}
+.detail-top{flex-wrap:wrap;gap:12px;margin-bottom:13px}
+.detail-top strong{color:var(--accent);font-size:1rem}
+.detail-top a{font-weight:650}
+.detail-top button{margin-left:auto;min-height:34px;padding:4px 12px}
+.detail-row ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,255px),1fr));gap:0 20px;padding:0;list-style:none}
+.detail-row li a{display:block;padding:7px 0;border-top:1px solid #293d51;color:var(--ink);text-decoration:none}
+.detail-row li a:hover{color:var(--accent);text-decoration:underline}
+.book-chapter-list{padding:0;list-style:none;max-height:17rem;overflow:auto;margin-block:8px}
+.book-chapter-list li{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:8px;padding:5px 3px;border-top:1px solid var(--line)}
+.book-chapter-list li strong{font-size:.8rem;color:var(--warm)}
+.foot{margin-top:20px;font-size:.84rem;align-items:start}
+.foot details{max-width:72ch}
+#palantir-originals{margin-top:12px;padding-left:20px}
+#palantir-originals li{margin-top:6px}
+@media(max-width:1250px){
+ .brand span>span{display:none}
+ th:first-child{width:6%}
+ th:first-child,td:first-child{padding-left:10px}
+ th,td{padding-inline:6px}
+ th:nth-child(2){width:26%}
+ th:nth-child(3){width:20%}
+ th:nth-child(4),th:nth-child(5){width:9%}
+ .total{min-width:54px;padding-inline:6px;gap:8px}
+}
+@media(max-width:1020px){
+ .head{flex-wrap:wrap;gap:0 16px;padding-block:12px}
+ nav{order:3;flex:0 0 100%;justify-content:space-between}
+ .head>img{width:38px;height:38px}
+ .filters{grid-template-columns:1fr 1fr auto;gap:10px}
+ .filters .query{grid-column:1/-1}
+ .filters label{min-width:0}
+ select{min-width:0;flex:1}
+ table,tbody,td{display:block}
+ thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ tbody tr{display:grid;grid-template-columns:4.2rem minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);grid-template-areas:"id name name name" ". review entities ideas" ". original graphic analysis";gap:12px;padding:17px;border-top:1px solid var(--line);align-items:start}
+ tbody tr:first-child{border-top:0;border-radius:10px 10px 0 0}
+ td,td:first-child{border:0;padding:0;min-width:0}
+ td:first-child{grid-area:id}
+ td:nth-child(2){grid-area:name}
+ td:nth-child(3){grid-area:review}
+ td:nth-child(4){grid-area:entities}
+ td:nth-child(5){grid-area:ideas}
+ td:nth-child(6){grid-area:original}
+ td:nth-child(7){grid-area:graphic}
+ td:nth-child(8){grid-area:analysis}
+ .sources-entities,.sources-ideas{text-align:left}
+ .sources-entities:before,.sources-ideas:before{display:block;font-weight:650;color:var(--accent);margin-bottom:5px}
+ .sources-entities:before{content:"Entidades"}
+ .sources-ideas:before{content:"Ideas"}
+ .detail-row,.empty-row{display:block;padding:0}
+ .detail-row td{padding:16px}
+ .total{min-width:75px;min-height:40px}
+}
+@media(max-width:650px){
+ .head,main{padding-inline:13px}
+ .head{min-height:62px;gap:10px}
+ .head>img,nav{display:none}
+ .brand{gap:11px}
+ .brand img{width:88px;height:auto}
+ #menu{display:block;min-height:37px;padding:6px 10px;margin-left:auto;font-size:.85rem}
+ nav.open{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+ main{padding-block:19px}
+ .heading{gap:7px;margin-bottom:14px}
+ .heading details{margin-left:0}
+ #sources-dir-count{font-size:.78rem}
+ .filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .filters label{display:grid;gap:3px;font-size:.81rem}
+ #clear{grid-column:1/-1;min-height:36px;padding:4px}
+ #clear:disabled{display:none}
+ tbody tr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"id id" "name name" "review review" "entities ideas" "original graphic" "analysis analysis";padding:14px;gap:10px 14px}
+ .sources-coverage{display:flex;flex-direction:column;align-items:start}
+ .sources-progress-bar{width:100%;margin-bottom:1px}
+ .sources-entities,.sources-ideas{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px}
+ .sources-entities:before,.sources-ideas:before{margin:0;font-size:.82rem}
+ .total{min-width:54px}
+ .sources-open-link{font-size:.84rem}
+ .detail-top{gap:10px}
+ .detail-row td{padding-inline:12px}
+ .foot{font-size:.8rem}
+}
+@media(max-width:350px){.brand span{display:none}}
+</style>
+</head>
+<body>
+<header><div class="head">
+ <div class="brand"><a class="identity" href="../">La Telaraña</a>
+ <span><span>Un producto de</span><a href="/"><img src="../logo-idea-lab-dark.svg" width="112" height="27" alt="IDEA LAB"></a></span></div>
+ <button id="menu" type="button" aria-controls="site-nav" aria-expanded="false">Menú ☰</button>
+ <nav id="site-nav" aria-label="Navegación principal de La Telaraña">
+  <a href="../">Entidades</a><a href="../ideas/">Ideas</a><a href="../investigaciones/">Investigaciones</a>
+  <a href="./" aria-current="page">Fuentes</a><a href="/linea-historia/">Línea de la Historia</a><a href="/">Más proyectos</a>
+ </nav>
+ <img src="../icon.svg" width="48" height="48" alt="">
+</div></header>
+<main id="sources-directory">
+ <div class="heading">
+  <h1>Fuentes</h1>
+  <p id="sources-dir-count" role="status" aria-live="polite">Cargando catálogo…</p>
+ </div>
+ <div class="filters" role="search" aria-label="Catálogo de fuentes">
+  <label class="query">
+   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l5.5 5.5"/></svg>
+   <input type="search" id="sources-dir-search" placeholder="Buscar fuente, autor, participante, entidad o idea…" aria-label="Buscar fuente, autor, participante, entidad o idea">
+  </label>
+  <label>Tipo <select id="sources-dir-type"><option value="todas">Todos los tipos</option></select></label>
+  <label>Orden <select id="sources-dir-sort"><option value="order-asc">Número ↑</option><option value="order-desc">Número ↓</option><option value="percent-desc">Más analizadas</option><option value="percent-asc">Menos analizadas</option></select></label>
+  <button type="button" id="clear" disabled>Restablecer</button>
+ </div>
+ <table class="sources-table" aria-label="Fuentes, entidades e ideas">
+  <thead><tr><th scope="col">N.º</th><th scope="col">Fuente</th><th scope="col">% analizado</th><th scope="col">Entidades</th><th scope="col">Ideas</th><th scope="col">Original</th><th scope="col">Infografía</th><th scope="col">Análisis visual</th></tr></thead>
+  <tbody id="sources-dir-body"></tbody>
+ </table>
+ <div class="foot">
+  <details><summary>Cómo se mide el análisis</summary>
+   <p>El porcentaje indica la revisión editorial por apartados cuando está disponible. En las demás fuentes mide la lectura del texto, no su veracidad ni la comprobación del audio. Cuando la lectura para extraer ideas tiene otro porcentaje, se muestra aparte. Las entradas duplicadas comparten los datos de la fuente original.</p>
+  </details>
+  <details><summary>Referencias del estudio sobre Palantir</summary><p><a href="../palantir/">Palantir y la defensa europea ↗</a></p><ul id="palantir-originals"></ul></details>
+ </div>
+</main>
+<script id="catalogue" type="application/json"></script>
+<script src="../source-filter.js?v=unificado"></script>
+<script src="../source-infographics.js?v=unificado"></script>
+<script src="../source-analysis-links.js?v=unificado"></script>
+<script src="../biblioteca-capitulos.js?v=unificado"></script>
+<script src="../source-directory.js?v=unificado"></script>
+<script>
+const $=id=>document.getElementById(id);
+function menu(open){
+ $("menu").setAttribute("aria-expanded",String(open));
+ $("site-nav").classList.toggle("open",open);
+}
+$("menu").addEventListener("click",()=>menu($("menu").getAttribute("aria-expanded")!=="true"));
+document.addEventListener("keydown",event=>{if(event.key==="Escape")menu(false)});
+try {
+ const {sources,references}=JSON.parse($("catalogue").textContent);
+ const type=$("sources-dir-type"),search=$("sources-dir-search"),sort=$("sources-dir-sort"),clear=$("clear");
+ for(const name of new Set(sources.map(s=>s.type))) type.add(new Option(name,name));
+ const params=new URLSearchParams(location.search);
+ search.value=params.get("fuente")||params.get("buscar")||"";
+ const ui=window.IdeaLabSourceDirectory.mount({engine:{entries:()=>sources},body:$("sources-dir-body"),
+  search,type,sort,count:$("sources-dir-count"),clear});
+ clear.addEventListener("click",()=>{
+  search.value="";type.value="todas";sort.value="order-asc";
+  history.replaceState(null,"",location.pathname);ui.render();search.focus();
+ });
+ for(const {label,url,level} of references){
+  const li=document.createElement("li"),link=document.createElement("a");
+  link.textContent=label+" ↗";link.href=url;link.target="_blank";link.rel="noopener noreferrer";
+  li.append(link," · "+level);$("palantir-originals").append(li);
+ }
+} catch(error){
+ $("sources-dir-count").textContent="No se ha podido cargar el catálogo. Vuelve a cargar la página.";
+ console.error(error);
+}
+</script>
+</body>
+</html>

@@ -17,8 +17,8 @@ const position=[
 assert(position.every((n,i)=>n>0&&(i===0||n>position[i-1])),"El orden debe ser fotografías/buscador, rankings y fuentes");
 assert(!nav.includes('<details')&&!nav.includes('<br'),"Los paneles desplegados no van dentro de la franja");
 assert(!html.includes('class="recent-links"')&&!html.includes("data-recent-id")&&!html.includes("Incorporaciones recientes"),"Los accesos recientes deben eliminarse del DOM y del código");
-assert(nav.includes('role="group"')&&nav.includes('aria-controls="rankings-panel"')&&nav.includes('aria-controls="sources-directory"'));
-for(const id of ["rankings-panel","sources-directory"]){
+assert(nav.includes('role="group"')&&nav.includes('aria-controls="rankings-panel"')&&nav.includes('id="sources-directory-toggle" href="/la-telarana/fuentes/"'));
+for(const id of ["rankings-panel"]){
  assert(html.indexOf('id="'+id+'"')>navEnd&&html.indexOf('id="'+id+'"')<html.indexOf('id="graph-panel"'),"Los desplegables siguen debajo de la franja, antes del grafo");
 }
 const css=html.slice(html.indexOf("<style>"),html.indexOf("</style>"));
@@ -27,8 +27,8 @@ for(const x of [
  'flex-wrap:nowrap','overflow-x:auto',
  '.top-controls .toolbar{display:flex','flex-wrap:nowrap',
  '.top-controls-tab','aria-expanded="true"',
- '#rankings-panel:not([open]),#sources-directory:not([open]){display:none}',
- '#rankings-panel>summary,#sources-directory>summary{display:none!important}',
+ '#rankings-panel:not([open]){display:none}',
+ '#rankings-panel>summary{display:none!important}',
  '@media(max-width:800px)'
 ])assert(css.includes(x),"Falta regla responsive "+x);
 const script=html.match(/<script>([\s\S]*?)<\/script><\/body><\/html>/)?.[1];
@@ -42,22 +42,19 @@ class Element{
  addEventListener(k,fn){this.events[k]=fn}
  click(){assert(this.events.click,"Falta listener");this.events.click()}
 }
-["rankings-panel","sources-directory","rankings-toggle","sources-directory-toggle"].forEach(k=>controls[k]=new Element());
+["rankings-panel","rankings-toggle"].forEach(k=>controls[k]=new Element());
 const start=script.indexOf("function syncTopControls(){"),end=script.indexOf('var statusPanel=$("load-status");',start);
 assert(script.indexOf("load();",end)>end && script.indexOf("fitGraph();",end)>script.indexOf("load();",end));
 assert(start>=0&&end>start,"El control de apertura debe registrarse antes de cargar el grafo");
 vm.runInNewContext(script.slice(start,end),{$:k=>controls[k],syncProductHeader:()=>{}}, {timeout:3000});
-const rankings=controls["rankings-panel"],sources=controls["sources-directory"],
- rButton=controls["rankings-toggle"],sButton=controls["sources-directory-toggle"];
+const rankings=controls["rankings-panel"],rButton=controls["rankings-toggle"];
 assert.equal(rButton.attributes["aria-expanded"],"false");
-assert.equal(sButton.attributes["aria-expanded"],"false");
 rButton.click();
-assert(rankings.open&&!sources.open,"Rankings abierto sin abrir Fuentes");
+assert(rankings.open);
 assert.equal(rButton.attributes["aria-expanded"],"true");
-sButton.click();
-assert(sources.open&&!rankings.open,"Fuentes sustituye Rankings, sin apilar dos paneles");
-assert.equal(sButton.attributes["aria-expanded"],"true");
+rButton.click();
 assert.equal(rButton.attributes["aria-expanded"],"false");
-sButton.click();
-assert(!sources.open&&!rankings.open,"El botón vuelve a cerrar la sección");
-console.log("OK: fotografías, buscador, Rankings y Fuentes en una línea, sin enlaces recientes; paneles completos y excluyentes.");
+assert(!rankings.open);
+assert(!html.includes('id="sources-directory"')&&!html.includes('aria-controls="sources-directory"'));
+assert(!script.includes('openTopPanel("sources")'));
+console.log("OK: búsqueda, Rankings y enlace al catálogo independiente en una línea.");
