@@ -308,7 +308,7 @@ const membersBySource={
  105:[founder,"f105-acosta","f105-belarmino"],
  106:[founder,"f105-acosta","f53-pedro-paez",..."fab jav lai sal bob rod ric pan rug bar kino kir cla poz her and".split(" ").map(p=>"f106-"+p)],
  107:[founder,"f106-jav","f106-lai","f107-ell","f107-sob","libro-espana-solucion-c03-mariana","f107-sua","f34-francisco"],
- 108:[founder,"f106-jav","f34-francisco"]
+ 108:[founder,"f34-francisco","f108-tc-te","f108-tc-arr","f108-tc-spa"]
 };
 const jesuits=new Set([...Object.values(membersBySource).flat(),"libro-espana-solucion-c03-molina"]);
 const affiliations=(edges,id)=>edges.filter(e=>e.a===id&&e.b===society&&/^Pertenencia\b/.test(e.type));
@@ -322,7 +322,7 @@ for(const person of joined.nodes.filter(n=>n.kind==="Persona")){
 for(const id of jesuits)assert.equal(affiliations(joined.edges,id).length,1,"Revisar pertenencia jesuita de "+id);
 for(const id of ["f105-kepler","libro-sapiens-galileo-galilei","f106-pau","f107-cat2","f42-jesus"])
  assert.equal(affiliations(joined.edges,id).length,0,"La mera relación con los jesuitas no indica pertenencia");
-assert(!html.includes('data-source="108"'),"Conservar fuera del listado la fuente retirada");
+assert(html.includes('data-source="108"')&&config["108"].url.endsWith("v=0esR2KrhWE8")&&config["108"].captionCount===507,"F108 debe ser la conferencia de Teilhard");
 // Lote de nombres detectados en F01–F10. Una fila puede contener varias menciones.
 const nameBatch=["01","02","03","04","05","06","07","08","09","10"].map(code=>{
  const decisions=additions[code].decisions;
@@ -379,7 +379,7 @@ console.log("OK: inventarios y evidencias de F01–F10, prueba del Gran Capitán
 
 import {createHash} from "node:crypto";
 // Las dos redes, la línea del tiempo y la lectura deben identificar los mismos pasajes.
-const publicReadings=progress.sourceCatalog.entries.filter(s=>s.order>=98&&s.order<=109&&s.tracking.initiated);
+const publicReadings=progress.sourceCatalog.entries.filter(s=>s.order>=98&&s.order<=108&&s.tracking.initiated);
 assert.deepEqual(newPublicSources.slice().sort(),publicReadings.map(r=>String(r.order)).sort());
 const dateEvents=JSON.parse(fs.readFileSync("linea-historia/estudios-telarana.json","utf8")).items;
 const createReader=pages.indexOf("mkdir -p dist/la-telarana/analisis-fuente");
@@ -397,6 +397,14 @@ for(const item of publicReadings){
  const required=new Set(membersBySource[item.order]||[]);
  for(const node of source.nodes)if(node.religiousOrder===society||jesuits.has(joined.aliases[node.id]||node.id))required.add(node.id);
  const scope=joined.tracker.filter(joined.nodes,joined.edges,new Set([f]));
+ if(item.order===108){
+  const retired="7er-QZfaHB0";
+  assert(!JSON.stringify([source,ideas,map]).includes(retired),"F108 arrastra datos de la fuente retirada");
+  assert(!dateEvents.some(e=>e.investigation.sourceOrder===108&&e.investigation.sourceUrl.includes(retired)));
+  for(const node of joined.nodes)for(const note of node.podcastNotes||[]){
+   if(note.sourceOrder===108)assert(note.source.includes(item.videoId),"F108 recibe una mención de otro vídeo");
+  }
+ }
  for(const id of required){
   assert.equal(source.nodes.find(n=>n.id===id)?.kind,"Persona",F+" identidad de "+id);
   assert.equal(source.nodes.find(n=>n.id===society)?.name,"Compañía de Jesús");

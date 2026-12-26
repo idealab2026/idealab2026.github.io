@@ -9,10 +9,10 @@ const rows=feed.sourceCatalog.entries;
 const next=rows.find(e=>e.order===feed.nextSource?.order);
 assert(next && next.videoId===feed.nextSource.videoId,"La siguiente fuente no corresponde al catálogo");
 assert.equal(feed.originalCatalogTotal,33);
-assert.equal(feed.total,100);
+assert.equal(feed.total,99);
 assert.equal(rows.length,feed.total);
-const recentVideoIds=["TEfTVozgiNs","vV7YgnPUxcU","ZNk047sMs04","pJ9MGbOUY4M","g-6OuKIq36Q","GvoE0215Lr4","B7yl7fEHeKM","PsRqc0LqGXY","bcXWez_dYMc","JpBwx8Leijo","H9tDcRuhR5Q","5olNQgL1h0Q","VZpTQjwNWjg","7er-QZfaHB0","0esR2KrhWE8"];
-const segmentsFrom98=[1284,866,983,504,890,400,1427,976,62,419,91,507];
+const recentVideoIds=["TEfTVozgiNs","vV7YgnPUxcU","ZNk047sMs04","pJ9MGbOUY4M","g-6OuKIq36Q","GvoE0215Lr4","B7yl7fEHeKM","PsRqc0LqGXY","bcXWez_dYMc","JpBwx8Leijo","H9tDcRuhR5Q","5olNQgL1h0Q","VZpTQjwNWjg","0esR2KrhWE8"];
+const segmentsFrom98=[1284,866,983,504,890,400,1427,976,62,419,507];
 const timestamps=new Map([[100,"4359s"],[103,"1662s"]]);
 const publicCatalog=JSON.parse(fs.readFileSync("la-telarana/source-catalog-public.js","utf8").split("window.IDEA_TELARANA_PUBLIC_SOURCES = ")[1].trim().slice(0,-1));
 for(const [i,videoId] of recentVideoIds.entries()){

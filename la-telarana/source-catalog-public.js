@@ -1,4 +1,4 @@
-/* Catálogo público F01–F82 y F92–F109: enlaces, participantes y cobertura textual auditada cuando existe; F83–F91 son libros. Sin transcripciones ni documentos privados. */
+/* Catálogo público F01–F82 y F92–F108: enlaces, participantes y cobertura textual auditada cuando existe; F83–F91 son libros. Sin transcripciones ni documentos privados. */
 window.IDEA_TELARANA_PUBLIC_SOURCES = [
   {
     "order": 1,
@@ -2961,42 +2961,11 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
   },
   {
     "order": 108,
-    "title": "10 Órdenes Católicas Explicadas en 12 Minutos",
-    "duplicateOf": null,
-    "type": "Vídeo",
-    "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
-    "percent": 100,
-    "percentInherited": false,
-    "creator": "Entiende La Fe",
-    "participants": [],
-    "progressV2": {
-      "version": 2,
-      "targetEntities": 10,
-      "targetStatements": 12,
-      "targetReferences": 5,
-      "textCoverage": 100,
-      "textBasis": "caption_segments",
-      "anchorRecovery": null,
-      "closed": false,
-      "audioVerified": false,
-      "recordedStatements": 29,
-      "recordedChecks": 19,
-      "originalUnavailable": false,
-      "strictAudit": {
-        "active": true,
-        "reviewedSegments": 91,
-        "totalSegments": 91,
-        "complete": false
-      }
-    }
-  },
-  {
-    "order": 109,
     "title": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
     "duplicateOf": null,
     "type": "Vídeo",
     "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
-    "percent": 0,
+    "percent": 100,
     "percentInherited": false,
     "creator": "Centro Loyola - Loiola Zentroa",
     "participants": [
@@ -3007,17 +2976,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 11,
       "targetStatements": 18,
       "targetReferences": 6,
-      "textCoverage": 0,
+      "textCoverage": 100,
       "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 0,
+      "recordedStatements": 44,
+      "recordedChecks": 38,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 0,
+        "reviewedSegments": 507,
         "totalSegments": 507,
         "complete": false
       }

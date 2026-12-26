@@ -26683,7 +26683,7 @@
       "y": 1216.9726775956285,
       "t": "Honorio III confirma la comunidad de predicadores de Domingo de Guzmán",
       "c": "Acontecimientos",
-      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "s": "Investigación IDEA LAB · Órdenes católicas · contraste documental",
       "d": "La bula Religiosam vitam dio respaldo pontificio a la comunidad reunida por Domingo de Guzmán. Su labor vinculaba el estudio y la predicación.",
       "g": [
         "Europa"
@@ -26692,7 +26692,7 @@
         "date": "1216-12-22",
         "datePrecision": "dia",
         "status": "hecho_documentado",
-        "sourceOrder": 108,
+        "sourceOrder": null,
         "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
         "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
         "confirmedBy": {
@@ -26708,10 +26708,11 @@
           "timecode": "00:02:50",
           "seconds": 170,
           "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=170s",
-          "sourceOrder": 108,
+          "sourceOrder": null,
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "La orden conserva el texto de la bula y distingue este acto de las iniciativas previas de Domingo."
-        }
+        },
+        "sourceCatalogStatus": "retirada_del_listado"
       }
     },
     {
@@ -26719,7 +26720,7 @@
       "y": 1342.8876712328768,
       "t": "Dos bulas reconocen la custodia franciscana en Tierra Santa",
       "c": "Acontecimientos",
-      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "s": "Investigación IDEA LAB · Órdenes católicas · contraste documental",
       "d": "Clemente VI reconoció mediante las bulas Gratias agimus y Nuper carissimae el servicio de los franciscanos en los santuarios de Tierra Santa, entre ellos el Santo Sepulcro.",
       "g": [
         "Asia"
@@ -26728,7 +26729,7 @@
         "date": "1342-11-21",
         "datePrecision": "dia",
         "status": "hecho_documentado",
-        "sourceOrder": 108,
+        "sourceOrder": null,
         "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
         "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
         "confirmedBy": {
@@ -26746,10 +26747,11 @@
           "timecode": "00:01:00",
           "seconds": 60,
           "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=60s",
-          "sourceOrder": 108,
+          "sourceOrder": null,
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "Se fecha la decisión pontificia. El siglo XI de la transcripción es anterior al nacimiento de Francisco de Asís."
-        }
+        },
+        "sourceCatalogStatus": "retirada_del_listado"
       }
     },
     {
@@ -26757,7 +26759,7 @@
       "y": 1377.0438356164384,
       "t": "Gregorio XI regresa a Roma desde Aviñón",
       "c": "Acontecimientos",
-      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "s": "Investigación IDEA LAB · Órdenes católicas · contraste documental",
       "d": "El regreso de Gregorio XI puso fin a la residencia de los papas en Aviñón. Catalina de Siena había escrito e insistido para que el pontífice regresase a Roma.",
       "g": [
         "Europa"
@@ -26766,7 +26768,7 @@
         "date": "1377-01-17",
         "datePrecision": "dia",
         "status": "hecho_documentado",
-        "sourceOrder": 108,
+        "sourceOrder": null,
         "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
         "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
         "confirmedBy": {
@@ -26784,10 +26786,11 @@
           "timecode": "00:03:35",
           "seconds": 215,
           "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=215s",
-          "sourceOrder": 108,
+          "sourceOrder": null,
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "La homilía identifica a Gregorio XI y aporta la fecha. Gregorio X es el nombre que figura en la transcripción."
-        }
+        },
+        "sourceCatalogStatus": "retirada_del_listado"
       }
     },
     {
@@ -26795,7 +26798,7 @@
       "y": 1528.5027322404371,
       "t": "Clemente VII autoriza la reforma capuchina",
       "c": "Acontecimientos",
-      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "s": "Investigación IDEA LAB · Órdenes católicas · contraste documental",
       "d": "La bula Religionis zelus dio respaldo pontificio a la iniciativa de los frailes que querían recuperar formas de vida austera e itinerante inspiradas en Francisco de Asís.",
       "g": [
         "Europa"
@@ -26804,7 +26807,7 @@
         "date": "1528-07-03",
         "datePrecision": "dia",
         "status": "hecho_documentado",
-        "sourceOrder": 108,
+        "sourceOrder": null,
         "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
         "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
         "confirmedBy": {
@@ -26821,10 +26824,11 @@
           "timecode": "00:10:40",
           "seconds": 640,
           "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=640s",
-          "sourceOrder": 108,
+          "sourceOrder": null,
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "El año 1525 citado en el vídeo corresponde al impulso inicial de la reforma. La fecha documental señala la aprobación."
-        }
+        },
+        "sourceCatalogStatus": "retirada_del_listado"
       }
     },
     {
@@ -26832,7 +26836,7 @@
       "y": 1562.6438356164383,
       "t": "Teresa de Jesús funda San José de Ávila",
       "c": "Acontecimientos",
-      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "s": "Investigación IDEA LAB · Órdenes católicas · contraste documental",
       "d": "La apertura del convento de San José de Ávila dio inicio a la reforma de Teresa de Jesús. La comunidad buscaba una vida más austera centrada en la oración.",
       "g": [
         "Europa"
@@ -26841,7 +26845,7 @@
         "date": "1562-08-24",
         "datePrecision": "dia",
         "status": "hecho_documentado",
-        "sourceOrder": 108,
+        "sourceOrder": null,
         "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
         "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
         "confirmedBy": {
@@ -26858,10 +26862,11 @@
           "timecode": "00:05:32",
           "seconds": 332,
           "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=332s",
-          "sourceOrder": 108,
+          "sourceOrder": null,
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "La conmemoración pontificia documenta el 24 de agosto de 1562 y permite corregir el siglo X que aparece en el texto automático."
-        }
+        },
+        "sourceCatalogStatus": "retirada_del_listado"
       }
     },
     {
@@ -26869,7 +26874,7 @@
       "y": 1732.8551912568305,
       "t": "Alfonso María de Ligorio funda la Congregación del Santísimo Redentor",
       "c": "Acontecimientos",
-      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "s": "Investigación IDEA LAB · Órdenes católicas · contraste documental",
       "d": "Ligorio fundó la congregación en el sur de Italia para llevar las misiones a poblaciones rurales pobres con poca atención pastoral estable.",
       "g": [
         "Europa"
@@ -26878,7 +26883,7 @@
         "date": "1732-11-09",
         "datePrecision": "dia",
         "status": "hecho_documentado",
-        "sourceOrder": 108,
+        "sourceOrder": null,
         "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
         "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
         "confirmedBy": {
@@ -26895,10 +26900,11 @@
           "timecode": "00:09:38",
           "seconds": 578,
           "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=578s",
-          "sourceOrder": 108,
+          "sourceOrder": null,
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "La memoria de la propia congregación precisa la fecha. La descripción de las creencias de los campesinos se atribuye al canal."
-        }
+        },
+        "sourceCatalogStatus": "retirada_del_listado"
       }
     },
     {
@@ -26906,7 +26912,7 @@
       "y": 1755.7890410958903,
       "t": "Muere el hermano redentorista Gerardo Mayela",
       "c": "Acontecimientos",
-      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "s": "Investigación IDEA LAB · Órdenes católicas · contraste documental",
       "d": "Gerardo Mayela murió con 29 años. La cronología biográfica del hermano redentorista lo sitúa en el siglo XVIII, antes de la expansión posterior de su culto.",
       "g": [
         "Europa"
@@ -26915,7 +26921,7 @@
         "date": "1755-10-16",
         "datePrecision": "dia",
         "status": "hecho_documentado",
-        "sourceOrder": 108,
+        "sourceOrder": null,
         "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
         "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
         "confirmedBy": {
@@ -26931,10 +26937,11 @@
           "timecode": "00:10:24",
           "seconds": 624,
           "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=624s",
-          "sourceOrder": 108,
+          "sourceOrder": null,
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "El diccionario redentorista fecha la muerte. Los milagros atribuidos a Mayela forman parte de la tradición religiosa."
-        }
+        },
+        "sourceCatalogStatus": "retirada_del_listado"
       }
     },
     {
@@ -26942,7 +26949,7 @@
       "y": 1859.9616438356165,
       "t": "Don Bosco reúne a los fundadores de la congregación salesiana en Turín",
       "c": "Acontecimientos",
-      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "s": "Investigación IDEA LAB · Órdenes católicas · contraste documental",
       "d": "En el oratorio de Turín, un grupo de jóvenes se reunió con Juan Bosco para constituir la sociedad dedicada a la educación y acogida de la juventud.",
       "g": [
         "Europa"
@@ -26951,7 +26958,7 @@
         "date": "1859-12-18",
         "datePrecision": "dia",
         "status": "hecho_documentado",
-        "sourceOrder": 108,
+        "sourceOrder": null,
         "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
         "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
         "confirmedBy": {
@@ -26968,10 +26975,11 @@
           "timecode": "00:08:36",
           "seconds": 516,
           "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=516s",
-          "sourceOrder": 108,
+          "sourceOrder": null,
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "La congregación sitúa la reunión constitutiva en esta fecha. Los primeros oratorios ya existían."
-        }
+        },
+        "sourceCatalogStatus": "retirada_del_listado"
       }
     },
     {
@@ -26979,7 +26987,7 @@
       "y": 1934.2465753424658,
       "t": "Pío XI canoniza a Juan Bosco",
       "c": "Acontecimientos",
-      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "s": "Investigación IDEA LAB · Órdenes católicas · contraste documental",
       "d": "Pío XI presidió el rito de canonización del fundador de la congregación salesiana el domingo de Pascua de 1934. La ceremonia reconoció oficialmente su culto en la Iglesia católica.",
       "g": [
         "Europa"
@@ -26988,7 +26996,7 @@
         "date": "1934-04-01",
         "datePrecision": "dia",
         "status": "hecho_documentado",
-        "sourceOrder": 108,
+        "sourceOrder": null,
         "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
         "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
         "confirmedBy": {
@@ -27005,10 +27013,11 @@
           "timecode": "00:08:36",
           "seconds": 516,
           "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=516s",
-          "sourceOrder": 108,
+          "sourceOrder": null,
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "El documento pontificio precisa el día y el celebrante. Es una ceremonia distinta a la posterior canonización de su alumno Domingo Savio."
-        }
+        },
+        "sourceCatalogStatus": "retirada_del_listado"
       }
     },
     {
@@ -27016,7 +27025,7 @@
       "y": 1954.4438356164383,
       "t": "Pío XII canoniza a Domingo Savio",
       "c": "Acontecimientos",
-      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "s": "Investigación IDEA LAB · Órdenes católicas · contraste documental",
       "d": "Domingo Savio, alumno del oratorio de Juan Bosco, fue canonizado por Pío XII en la plaza de San Pedro. Había muerto a los catorce años.",
       "g": [
         "Europa"
@@ -27025,7 +27034,7 @@
         "date": "1954-06-12",
         "datePrecision": "dia",
         "status": "hecho_documentado",
-        "sourceOrder": 108,
+        "sourceOrder": null,
         "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
         "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
         "confirmedBy": {
@@ -27042,10 +27051,11 @@
           "timecode": "00:09:14",
           "seconds": 554,
           "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=554s",
-          "sourceOrder": 108,
+          "sourceOrder": null,
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "La transcripción identifica por error al celebrante como Pío XI. La alocución de Pío XII acredita su intervención y la fecha."
-        }
+        },
+        "sourceCatalogStatus": "retirada_del_listado"
       }
     },
     {
@@ -27053,7 +27063,7 @@
       "y": 2002.454794520548,
       "t": "Juan Pablo II canoniza a Pío de Pietrelcina",
       "c": "Acontecimientos",
-      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "s": "Investigación IDEA LAB · Órdenes católicas · contraste documental",
       "d": "Juan Pablo II canonizó en Roma al capuchino conocido como Padre Pío. La ceremonia incorporó al religioso al catálogo de santos de la Iglesia católica.",
       "g": [
         "Europa"
@@ -27062,7 +27072,7 @@
         "date": "2002-06-16",
         "datePrecision": "dia",
         "status": "hecho_documentado",
-        "sourceOrder": 108,
+        "sourceOrder": null,
         "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
         "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
         "confirmedBy": {
@@ -27079,10 +27089,11 @@
           "timecode": "00:11:09",
           "seconds": 669,
           "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=669s",
-          "sourceOrder": 108,
+          "sourceOrder": null,
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "La documentación de la celebración acredita su fecha. Las cifras de asistentes y las horas diarias en el confesionario son afirmaciones del canal."
-        }
+        },
+        "sourceCatalogStatus": "retirada_del_listado"
       }
     },
     {
@@ -27090,7 +27101,7 @@
       "y": 2013.194520547945,
       "t": "Jorge Mario Bergoglio es elegido papa y toma el nombre de Francisco",
       "c": "Acontecimientos",
-      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "s": "Investigación IDEA LAB · Órdenes católicas · contraste documental",
       "d": "El entonces arzobispo de Buenos Aires, miembro de la Compañía de Jesús, fue elegido pontífice. Fue el primer jesuita en ocupar la sede romana.",
       "g": [
         "Europa"
@@ -27099,7 +27110,7 @@
         "date": "2013-03-13",
         "datePrecision": "dia",
         "status": "hecho_documentado",
-        "sourceOrder": 108,
+        "sourceOrder": null,
         "sourceTitle": "10 Órdenes Católicas Explicadas en 12 Minutos",
         "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
         "confirmedBy": {
@@ -27115,10 +27126,11 @@
           "timecode": "00:02:31",
           "seconds": 151,
           "videoUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0&t=151s",
-          "sourceOrder": 108,
+          "sourceOrder": null,
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "El vídeo identifica su pertenencia religiosa y la biografía pontificia precisa el día de la elección."
-        }
+        },
+        "sourceCatalogStatus": "retirada_del_listado"
       }
     },
     {
@@ -29252,6 +29264,591 @@
           "sourceOrder": 103,
           "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
           "limits": "El auto se refiere al expediente concreto. Las conversaciones y motivaciones que refiere Conde son su versión."
+        }
+      }
+    },
+    {
+      "id": "study-f108-nacimiento",
+      "y": 1881.3287671232877,
+      "t": "Nace Pierre Teilhard de Chardin en Sarcenat",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "Pierre Teilhard de Chardin nació en el castillo de Sarcenat, en el departamento de Puy-de-Dôme. Estudió las rocas y los fósiles de distintos continentes.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1881-05-01",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "Biblioteca Nacional de Francia · Pierre Teilhard de Chardin",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb11926160v"
+        },
+        "relatedTelarana": [
+          "f108-tc-te",
+          "f108-tc-sa",
+          "f108-tc-puy"
+        ],
+        "methodologicalLimits": "La Biblioteca Nacional de Francia precisa el lugar y el día. Los recuerdos familiares proceden del relato.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:13:50",
+          "seconds": 830,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=830s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La Biblioteca Nacional de Francia precisa el lugar y el día. Los recuerdos familiares proceden del relato."
+        }
+      }
+    },
+    {
+      "id": "study-f108-noviciado",
+      "y": 1899.213698630137,
+      "t": "Teilhard entra en el noviciado de Aix-en-Provence",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "El ingreso de Pierre Teilhard de Chardin en el noviciado de la Compañía de Jesús abrió una etapa de formación que lo llevaría a enseñar en Egipto.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1899-03-20",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "American Teilhard Association · Trayectoria de Teilhard",
+          "url": "https://teilharddechardin.org/teilhard-de-chardin/timeline/"
+        },
+        "relatedTelarana": [
+          "f108-tc-te",
+          "f105-jesuitas",
+          "f108-tc-aix"
+        ],
+        "methodologicalLimits": "La cronología aporta el día del ingreso. Los años de formación que expone el ponente son orientativos.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:20:49",
+          "seconds": 1249,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=1249s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La cronología aporta el día del ingreso. Los años de formación que expone el ponente son orientativos."
+        }
+      }
+    },
+    {
+      "id": "study-f108-douaumont",
+      "y": 1916.811475409836,
+      "t": "Las tropas francesas recuperan el fuerte de Douaumont",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "El ejército francés recuperó la fortificación en la batalla de Verdún. La conferencia sitúa una reflexión de Teilhard sobre la muerte en vísperas de la operación.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1916-10-24",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "Ministerio de Defensa de Francia · Douaumont",
+          "url": "https://www.cheminsdememoire.gouv.fr/fr/fort-de-douaumont"
+        },
+        "relatedTelarana": [
+          "f108-tc-ve",
+          "f108-tc-dou",
+          "f100-pg"
+        ],
+        "methodologicalLimits": "La documentación militar fecha la operación. El momento exacto de la carta queda sin cotejar.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:30:34",
+          "seconds": 1834,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=1834s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La documentación militar fecha la operación. El momento exacto de la carta queda sin cotejar."
+        }
+      }
+    },
+    {
+      "id": "study-f108-armisticio",
+      "y": 1918.8602739726027,
+      "t": "Firma del armisticio de Compiègne",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "Los representantes alemanes y aliados firmaron el armisticio que puso fin a los combates en el frente occidental. Teilhard reanudó su formación científica al acabar la guerra.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1918-11-11",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "Ministerio de Defensa de Francia · Armisticio de 1918",
+          "url": "https://www.cheminsdememoire.gouv.fr/fr/une-photographie-signee-par-les-plenipotentiaires-de-larmistice"
+        },
+        "relatedTelarana": [
+          "f100-pg",
+          "f76-francia"
+        ],
+        "methodologicalLimits": "La firma se distingue del posterior tratado de paz y de las fechas individuales de desmovilización.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:32:02",
+          "seconds": 1922,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=1922s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La firma se distingue del posterior tratado de paz y de las fechas individuales de desmovilización."
+        }
+      }
+    },
+    {
+      "id": "study-f108-ordos",
+      "y": 1923,
+      "t": "Teilhard compone La misa sobre el mundo en Ordos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "Durante una expedición en Asia, Teilhard compuso la oración que presenta el trabajo y el sufrimiento humanos como ofrenda. Francisco recordó su origen al cumplirse un siglo.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1923",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "Santa Sede · Homilía de Francisco en Ulán Bator",
+          "url": "https://www.vatican.va/content/francesco/es/homilies/2023/documents/20230903-mongolia-omelia.html"
+        },
+        "relatedTelarana": [
+          "f108-tc-te",
+          "f108-tc-misa"
+        ],
+        "methodologicalLimits": "Se conserva la precisión anual. La celebración en Ulán Bator de 2023 tuvo lugar en otra ubicación.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:44:08",
+          "seconds": 2648,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=2648s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se conserva la precisión anual. La celebración en Ulán Bator de 2023 tuvo lugar en otra ubicación."
+        }
+      }
+    },
+    {
+      "id": "study-f108-craneo",
+      "y": 1929.9150684931508,
+      "t": "Pei Wenzhong encuentra un cráneo en Zhoukoudian",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "El arqueólogo Pei Wenzhong encontró el primer cráneo completo del llamado hombre de Pekín en el yacimiento de Zhoukoudian, al suroeste de la capital china.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1929-12",
+        "datePrecision": "mes",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "Academia China de Ciencias · Excavación en Zhoukoudian",
+          "url": "https://english.cas.cn/newsroom/cas_media/201912/t20191203_226982.shtml"
+        },
+        "relatedTelarana": [
+          "f108-tc-pei",
+          "f108-tc-zhou",
+          "libro-sapiens-erectus"
+        ],
+        "methodologicalLimits": "La Academia China precisa el mes y distingue el hallazgo de la participación científica de otros investigadores.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:36:21",
+          "seconds": 2181,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=2181s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La Academia China precisa el mes y distingue el hallazgo de la participación científica de otros investigadores."
+        }
+      }
+    },
+    {
+      "id": "study-f108-crucero",
+      "y": 1931,
+      "t": "Teilhard se incorpora como geólogo al Crucero Amarillo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "Teilhard trabajó como geólogo en la expedición organizada por Citroën en Asia. El estudio del terreno coincidió con ensayos de vehículos en condiciones difíciles.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1931",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "Biblioteca Nacional de Francia · Pierre Teilhard de Chardin",
+          "url": "https://catalogue.bnf.fr/ark%3A/12148/cb11926160v"
+        },
+        "relatedTelarana": [
+          "f108-tc-te",
+          "libro-espana-solucion-c05-citroen",
+          "f108-tc-exp"
+        ],
+        "methodologicalLimits": "La referencia acredita su papel y el año de participación. No fecha la fotografía del herido.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:38:06",
+          "seconds": 2286,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=2286s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La referencia acredita su papel y el año de participación. No fecha la fotografía del herido."
+        }
+      }
+    },
+    {
+      "id": "study-f108-infarto",
+      "y": 1947.4136986301369,
+      "t": "Una crisis cardíaca interrumpe los viajes de Teilhard",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "Teilhard dejó constancia de la crisis que sufrió el primero de junio. El episodio obligó al investigador a reconsiderar el esfuerzo de las expediciones de campo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1947-06-01",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "Asociación italiana Teilhard de Chardin · Infarto y notas de 1947",
+          "url": "https://www.teilhard.it/il-fenomeno-teilhard"
+        },
+        "relatedTelarana": [
+          "f108-tc-te",
+          "libro-conde-montecristo-paris"
+        ],
+        "methodologicalLimits": "El apunte recordado por el biógrafo fija la fecha. La interpretación espiritual corresponde al propio autor.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:47:31",
+          "seconds": 2851,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=2851s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El apunte recordado por el biógrafo fija la fecha. La interpretación espiritual corresponde al propio autor."
+        }
+      }
+    },
+    {
+      "id": "study-f108-enciclica",
+      "y": 1950.6109589041096,
+      "t": "Pío XII publica Humani generis",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "La encíclica admite la investigación del origen del cuerpo humano a partir de materia viva anterior y fija límites doctrinales en el apartado 36.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1950-08-12",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "Santa Sede · Humani generis, apartado 36",
+          "url": "https://www.vatican.va/content/pius-xii/es/encyclicals/documents/hf_p-xii_enc_12081950_humani-generis.html"
+        },
+        "relatedTelarana": [
+          "f70-pio-xii",
+          "f108-tc-pg"
+        ],
+        "methodologicalLimits": "El documento corrige el ordinal que consta en el subtítulo. No demuestra el motivo de un destino personal.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:50:41",
+          "seconds": 3041,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=3041s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El documento corrige el ordinal que consta en el subtítulo. No demuestra el motivo de un destino personal."
+        }
+      }
+    },
+    {
+      "id": "study-f108-final",
+      "y": 1955.2712328767122,
+      "t": "Muere Teilhard de Chardin en Nueva York",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "El paleontólogo falleció el domingo de Pascua en Nueva York. Fue enterrado en el cementerio del antiguo noviciado de la Compañía junto al río Hudson.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1955-04-10",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "American Teilhard Association · Sepultura de Teilhard",
+          "url": "https://teilharddechardin.org/teilhard-de-chardin/teilhards-grave/"
+        },
+        "relatedTelarana": [
+          "f108-tc-te",
+          "f76-nueva-york",
+          "f108-tc-hud"
+        ],
+        "methodologicalLimits": "La asociación documenta la muerte y la sepultura. El deseo de morir en Pascua procede del relato.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:51:42",
+          "seconds": 3102,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=3102s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La asociación documenta la muerte y la sepultura. El deseo de morir en Pascua procede del relato."
+        }
+      }
+    },
+    {
+      "id": "study-f108-advertencia",
+      "y": 1962.4931506849316,
+      "t": "El Santo Oficio advierte sobre los escritos de Teilhard",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "La advertencia señaló dificultades doctrinales en los escritos de Teilhard y llamó la atención de los responsables de la formación de los jóvenes.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1962-06-30",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "L’Osservatore Romano · Advertencia del Santo Oficio de 1962",
+          "url": "https://www.vatican.va/news_services/or/or_quo/297q01.pdf#page=4"
+        },
+        "relatedTelarana": [
+          "f108-tc-inq",
+          "f108-tc-monit",
+          "f108-tc-te"
+        ],
+        "methodologicalLimits": "El aviso no acredita por sí solo las restricciones de acceso en todas las bibliotecas mencionadas.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:55:20",
+          "seconds": 3320,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=3320s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El aviso no acredita por sí solo las restricciones de acceso en todas las bibliotecas mencionadas."
+        }
+      }
+    },
+    {
+      "id": "study-f108-concilio",
+      "y": 1962.7753424657535,
+      "t": "Juan XXIII inaugura el Concilio Vaticano II",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "La apertura del concilio en Roma coincidió con la recepción de los escritos póstumos de Teilhard. El conferenciante sitúa a Henri de Lubac en ese contexto.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1962-10-11",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "Santa Sede · Apertura del Vaticano II",
+          "url": "https://www.vatican.va/special/annus_fidei/documents/annus-fidei_bxvi_inedito-50-concilio_sp.html"
+        },
+        "relatedTelarana": [
+          "f108-tc-v2",
+          "f108-tc-xx",
+          "libro-espana-solucion-c05-roma"
+        ],
+        "methodologicalLimits": "La fecha del concilio no implica que la asamblea adoptara como doctrina las ideas del autor.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:54:55",
+          "seconds": 3295,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=3295s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La fecha del concilio no implica que la asamblea adoptara como doctrina las ideas del autor."
+        }
+      }
+    },
+    {
+      "id": "study-f108-eucaristia",
+      "y": 2003.2904109589042,
+      "t": "Juan Pablo II firma Ecclesia de Eucharistia",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "El apartado octavo de la encíclica describe la celebración eucarística en su dimensión universal y cósmica, incluso cuando tiene lugar en una iglesia pequeña.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2003-04-17",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "Santa Sede · Ecclesia de Eucharistia, apartado 8",
+          "url": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html"
+        },
+        "relatedTelarana": [
+          "f70-juan-pablo-ii"
+        ],
+        "methodologicalLimits": "El paralelismo con La misa sobre el mundo procede del conferenciante. Se distingue de una cita literal de Teilhard.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:46:36",
+          "seconds": 2796,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=2796s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El paralelismo con La misa sobre el mundo procede del conferenciante. Se distingue de una cita literal de Teilhard."
+        }
+      }
+    },
+    {
+      "id": "study-f108-parlamento",
+      "y": 2004.549180327869,
+      "t": "Josep Borrell es elegido presidente del Parlamento Europeo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "El Parlamento Europeo eligió a Josep Borrell en la sesión plenaria de Estrasburgo. El conferenciante menciona el cargo al presentar al autor de un testimonio del epílogo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2004-07-20",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "Archivo Histórico del Parlamento Europeo · Elección de Josep Borrell",
+          "url": "https://historicalarchives.europarl.europa.eu/en/presidents/josep-borrell-fontelles"
+        },
+        "relatedTelarana": [
+          "f108-tc-bor",
+          "ce26-parlamento-europeo"
+        ],
+        "methodologicalLimits": "El archivo acredita la elección, sin extender el contraste a toda la trayectoria ministerial relatada.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:06:33",
+          "seconds": 3993,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=3993s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El archivo acredita la elección, sin extender el contraste a toda la trayectoria ministerial relatada."
+        }
+      }
+    },
+    {
+      "id": "study-f108-laudato",
+      "y": 2015.3917808219178,
+      "t": "Francisco firma Laudato si’",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "El papa Francisco fechó la encíclica sobre el cuidado de la casa común el domingo de Pentecostés. El ponente relaciona el texto con la espiritualidad de la materia.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2015-05-24",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "Santa Sede · Laudato si’",
+          "url": "https://www.vatican.va/content/dam/francesco/pdf/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si_sp.pdf#page=187"
+        },
+        "relatedTelarana": [
+          "f34-francisco",
+          "f108-tc-ls"
+        ],
+        "methodologicalLimits": "Se registra la fecha de firma que figura al pie del texto y se distingue de la presentación pública.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:10:16",
+          "seconds": 616,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=616s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se registra la fecha de firma que figura al pie del texto y se distingue de la presentación pública."
+        }
+      }
+    },
+    {
+      "id": "study-f108-ulaan",
+      "y": 2023.6712328767123,
+      "t": "Francisco lee a Teilhard en la misa de Ulán Bator",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 108 · contraste documental",
+      "d": "Al final de su homilía en el Steppe Arena, Francisco recordó el centenario de La misa sobre el mundo y leyó parte de la oración compuesta en el desierto de Ordos.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "2023-09-03",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 108,
+        "sourceTitle": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "confirmedBy": {
+          "label": "Santa Sede · Homilía de Francisco en Ulán Bator",
+          "url": "https://www.vatican.va/content/francesco/es/homilies/2023/documents/20230903-mongolia-omelia.html"
+        },
+        "relatedTelarana": [
+          "f34-francisco",
+          "f108-tc-ula",
+          "f108-tc-misa",
+          "f108-tc-te"
+        ],
+        "methodologicalLimits": "El texto publicado documenta las palabras del pontífice. No permite verificar los mensajes privados sobre el viaje.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:02:32",
+          "seconds": 3752,
+          "videoUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8&t=3752s",
+          "sourceOrder": 108,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El texto publicado documenta las palabras del pontífice. No permite verificar los mensajes privados sobre el viaje."
         }
       }
     }
