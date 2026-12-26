@@ -29851,6 +29851,628 @@
           "limits": "El texto publicado documenta las palabras del pontífice. No permite verificar los mensajes privados sobre el viaje."
         }
       }
+    },
+    {
+      "id": "study-f104-mision",
+      "y": 2003.8219178082193,
+      "t": "Pedro Duque regresa de la misión Cervantes",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "La nave Soyuz TMA-2 aterrizó en Kazajistán con Pedro Duque a bordo. El astronauta español había visitado la Estación Espacial Internacional en su segunda misión espacial.",
+      "g": [
+        "Asia",
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2003-10-28",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "Agencia Espacial Europea · regreso de Pedro Duque de la misión Cervantes",
+          "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Cervantes_Mission_Spanish/El_aterrizaje_de_la_Soyuz_TMA-2_pone_fin_a_la_Mision_Cervantes"
+        },
+        "relatedTelarana": [
+          "f104-du",
+          "f104-iss"
+        ],
+        "methodologicalLimits": "La Agencia Espacial Europea fecha el regreso. Ibáñez menciona al astronauta y a la estación en una comparación.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:04:34",
+          "seconds": 274,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=274s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La Agencia Espacial Europea fecha el regreso. Ibáñez menciona al astronauta y a la estación en una comparación."
+        }
+      }
+    },
+    {
+      "id": "study-f104-ns30",
+      "y": 2025.150684931507,
+      "t": "Jesús Calleja viaja en el vuelo NS-30 de New Shepard",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "La empresa Blue Origin registró a Jesús Calleja entre los seis tripulantes del vuelo suborbital NS-30 de New Shepard, décima misión con personas a bordo del programa.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "2025-02-25",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "Blue Origin · vuelo de Jesús Calleja en la misión NS-30",
+          "url": "https://www.blueorigin.com/missions/ns-30"
+        },
+        "relatedTelarana": [
+          "f104-cal",
+          "f104-kar"
+        ],
+        "methodologicalLimits": "El manifiesto del operador acredita la misión. Las dudas del invitado sobre las imágenes pertenecen a la entrevista.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:04:15",
+          "seconds": 255,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=255s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El manifiesto del operador acredita la misión. Las dudas del invitado sobre las imágenes pertenecen a la entrevista."
+        }
+      }
+    },
+    {
+      "id": "study-f104-ns31",
+      "y": 2025.282191780822,
+      "t": "Katy Perry y Lauren Sánchez vuelan en la misión NS-31",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "El registro de Blue Origin incluye a Katy Perry y Lauren Sánchez entre las seis pasajeras de la misión NS-31 de New Shepard. Era el undécimo vuelo tripulado del programa.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "2025-04-14",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "Blue Origin · tripulación de la misión NS-31",
+          "url": "https://www.blueorigin.com/missions/ns-31"
+        },
+        "relatedTelarana": [
+          "f104-kat",
+          "f104-ls"
+        ],
+        "methodologicalLimits": "La composición y la fecha proceden del registro del operador. La discusión sobre la palabra astronauta es independiente.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:04:58",
+          "seconds": 298,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=298s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La composición y la fecha proceden del registro del operador. La discusión sobre la palabra astronauta es independiente."
+        }
+      }
+    },
+    {
+      "id": "study-f104-oliver",
+      "y": 2025.4164383561645,
+      "t": "WORLDCA$T publica su conversación con Oliver Ibáñez",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "La entrega 193 de WORLDCA$T recoge la presentación de los libros de Enoc por Oliver Ibáñez. La primera parte de la F104 incorpora esta entrevista y termina con un enlace anunciado a la obra.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2025-06-02",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "WORLDCA$T 193 · presentación de Oliver Ibáñez y sus libros",
+          "url": "https://www.youtube.com/watch?v=agOtGa7kIcM"
+        },
+        "relatedTelarana": [
+          "f104-wc",
+          "f104-oi",
+          "f54-pedro-buerbaum",
+          "f104-eno"
+        ],
+        "methodologicalLimits": "La fecha procede de la publicación original del programa. La compilación de LATITUD_X reúne piezas de distinta fecha.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:02:52",
+          "seconds": 172,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=172s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La fecha procede de la publicación original del programa. La compilación de LATITUD_X reúne piezas de distinta fecha."
+        }
+      }
+    },
+    {
+      "id": "study-f104-husse",
+      "y": 2024.6120218579235,
+      "t": "WORLDCA$T publica la entrevista de Husse Habbouti",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "En la entrega 120 de WORLDCA$T, Husse Habbouti explica su decisión de regresar a Marruecos tras vivir en España. La publicación original es anterior a la de Oliver Ibáñez.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2024-08-12",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "WORLDCA$T 120 · Husse Habbouti y la migración entre España y Marruecos",
+          "url": "https://www.youtube.com/watch?v=-eryJFublPo"
+        },
+        "relatedTelarana": [
+          "f104-wc",
+          "f104-hh",
+          "f54-pedro-buerbaum",
+          "f17-espana"
+        ],
+        "methodologicalLimits": "Es la fecha de la entrega original. La posición que ocupa el diálogo en la compilación responde al montaje.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:17:20",
+          "seconds": 4640,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=4640s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Es la fecha de la entrega original. La posición que ocupa el diálogo en la compilación responde al montaje."
+        }
+      }
+    },
+    {
+      "id": "study-f104-monte",
+      "y": 1587,
+      "t": "Urbano Monte dibuja un planisferio de sesenta hojas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "El cartógrafo milanés trazó un planisferio manuscrito centrado en el polo norte. La colección David Rumsey conserva las sesenta hojas y permite consultar la composición.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1587",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "Colección David Rumsey · planisferio de Urbano Monte, 1587",
+          "url": "https://www.davidrumsey.com/blog/2017/11/26/largest-early-world-map-monte-s-10-ft-planisphere-of-1587"
+        },
+        "relatedTelarana": [
+          "f104-mon",
+          "f104-map"
+        ],
+        "methodologicalLimits": "La fecha se toma del catálogo. La iconografía del mapa no prueba la existencia de las criaturas que representa.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:22:18",
+          "seconds": 1338,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=1338s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La fecha se toma del catálogo. La iconografía del mapa no prueba la existencia de las criaturas que representa."
+        }
+      }
+    },
+    {
+      "id": "study-f104-qumran",
+      "y": 1947,
+      "t": "Primer hallazgo de manuscritos en las cuevas de Qumrán",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "Un pastor beduino dio con una cueva cerca del mar Muerto. El descubrimiento impulsó la exploración de otras cuevas y el estudio de los manuscritos del desierto de Judea.",
+      "g": [
+        "Asia"
+      ],
+      "investigation": {
+        "date": "1947",
+        "datePrecision": "año",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "Autoridad de Antigüedades de Israel · hallazgos de Qumrán",
+          "url": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-and-publication?locale=en_US"
+        },
+        "relatedTelarana": [
+          "f42-manuscritos-mar-muerto",
+          "f104-mar",
+          "f104-qum"
+        ],
+        "methodologicalLimits": "El año se refiere al descubrimiento inicial. El manuscrito de Enoc citado en el análisis procede de la cueva 4.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:19:24",
+          "seconds": 1164,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=1164s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El año se refiere al descubrimiento inicial. El manuscrito de Enoc citado en el análisis procede de la cueva 4."
+        }
+      }
+    },
+    {
+      "id": "study-f104-byrd",
+      "y": 1955.1616438356164,
+      "t": "Richard Byrd encabeza la primera fase de la operación Deep Freeze",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "La Marina estadounidense sitúa en marzo de 1955 el inicio de la dirección de la primera fase antártica por Richard E. Byrd. Su historial naval registra anteriores expediciones polares.",
+      "g": [
+        "Antártida"
+      ],
+      "investigation": {
+        "date": "1955-03",
+        "datePrecision": "mes",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "Historia Naval de EE. UU. · vida y expediciones de Richard E. Byrd",
+          "url": "https://www.history.navy.mil/our-collections/photography/us-people/b/byrd-richard-e.html"
+        },
+        "relatedTelarana": [
+          "f104-by",
+          "f104-deep",
+          "f104-nav",
+          "f104-ant"
+        ],
+        "methodologicalLimits": "La cronología naval fecha su muerte el 11 de marzo de 1957. La vinculación causal sugerida en la charla no se acredita.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:45:21",
+          "seconds": 2721,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=2721s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La cronología naval fecha su muerte el 11 de marzo de 1957. La vinculación causal sugerida en la charla no se acredita."
+        }
+      }
+    },
+    {
+      "id": "study-f104-marble",
+      "y": 1972.931693989071,
+      "t": "La tripulación del Apolo 17 fotografía la Tierra",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "En el viaje hacia la Luna, la tripulación registró la imagen terrestre conocida como Blue Marble. El catálogo de la NASA identifica la fecha y las circunstancias de la toma.",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "date": "1972-12-07",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "NASA · fotografía del Apolo 17, 7 de diciembre de 1972",
+          "url": "https://science.nasa.gov/resource/the-blue-marble/"
+        },
+        "relatedTelarana": [
+          "f104-blue",
+          "libro-la-ola-que-viene-nasa",
+          "f99-tierra"
+        ],
+        "methodologicalLimits": "Se distingue esa toma de las posteriores composiciones globales de observaciones por satélite con el mismo nombre.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:48:29",
+          "seconds": 2909,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=2909s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se distingue esa toma de las posteriores composiciones globales de observaciones por satélite con el mismo nombre."
+        }
+      }
+    },
+    {
+      "id": "study-f104-met",
+      "y": 2024.4972677595629,
+      "t": "Una cámara registra el impacto de un meteorito en Charlottetown",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "Una cámara doméstica de la isla del Príncipe Eduardo registró sonido e imagen de un meteorito al impactar. La Universidad de Alberta estudió los fragmentos recuperados en el lugar.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "2024-07",
+        "datePrecision": "mes",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "Universidad de Alberta · grabación y recuperación de un meteorito en Charlottetown",
+          "url": "https://www.ualberta.ca/en/science/news/2025/january/meteorite-impact-pei-charlottetown.html"
+        },
+        "relatedTelarana": [
+          "f104-mete"
+        ],
+        "methodologicalLimits": "Es un contraejemplo externo a la afirmación del invitado de que nunca se ha grabado un impacto. El vídeo no menciona Canadá en ese pasaje.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:57:45",
+          "seconds": 3465,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=3465s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Es un contraejemplo externo a la afirmación del invitado de que nunca se ha grabado un impacto. El vídeo no menciona Canadá en ese pasaje."
+        }
+      }
+    },
+    {
+      "id": "study-f104-ddk",
+      "y": 1999.9150684931508,
+      "t": "Kruger y Dunning publican su trabajo sobre autoevaluación",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "El artículo estudió cómo se relacionaban el desempeño y la capacidad de estimarlo en tareas de humor, gramática y razonamiento lógico. El invitado lo evoca al explicar el aprendizaje.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1999-12",
+        "datePrecision": "mes",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "Kruger y Dunning, 1999 · estudio original sobre la autoevaluación",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10626367/"
+        },
+        "relatedTelarana": [
+          "f104-dk"
+        ],
+        "methodologicalLimits": "La metáfora deportiva que se escucha es una ilustración de la conversación, ajena al diseño original del estudio.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:51:56",
+          "seconds": 6716,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=6716s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La metáfora deportiva que se escucha es una ilustración de la conversación, ajena al diseño original del estudio."
+        }
+      }
+    },
+    {
+      "id": "study-f104-velo",
+      "y": 2004.2021857923498,
+      "t": "Francia promulga la ley sobre signos religiosos ostensibles en escuelas públicas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "La Ley 2004-228 introdujo en el Código de Educación una regla para el alumnado de escuelas, colegios y liceos públicos franceses sobre el uso de signos o prendas que manifiesten ostensiblemente una pertenencia religiosa.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2004-03-15",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "Légifrance · Ley 2004-228 de 15 de marzo de 2004",
+          "url": "https://www.legifrance.gouv.fr/eli/loi/2004/3/15/2004-228/jo/texte"
+        },
+        "relatedTelarana": [
+          "f76-francia",
+          "f104-hiy"
+        ],
+        "methodologicalLimits": "La ley escolar no constituye por sí misma una prohibición general de trabajar con hiyab ni de llevarlo en la vía pública.",
+        "podcastTranscriptAnchor": {
+          "timecode": "02:51:26",
+          "seconds": 10286,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=10286s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La ley escolar no constituye por sí misma una prohibición general de trabajar con hiyab ni de llevarlo en la vía pública."
+        }
+      }
+    },
+    {
+      "id": "study-f104-hurt",
+      "y": 2015.2410958904109,
+      "t": "Reforma del artículo 234 del Código Penal español",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "La Ley Orgánica 1/2015 dio nueva redacción al artículo 234. Para el supuesto básico de hurto de cuantía no superior a 400 euros su apartado segundo previó multa de uno a tres meses, con las salvedades legales.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2015-03-30",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "BOE · redacción de 2015 del artículo 234 del Código Penal",
+          "url": "https://www.boe.es/eli/es/lo/2015/03/30/1/con/20150331"
+        },
+        "relatedTelarana": [
+          "f17-espana",
+          "f104-hur"
+        ],
+        "methodologicalLimits": "Se aporta el antecedente legal de la sanción. La fecha corresponde a la ley y no a un hurto de la bicicleta que se imagina en el diálogo.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:16:02",
+          "seconds": 4562,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=4562s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se aporta el antecedente legal de la sanción. La fecha corresponde a la ley y no a un hurto de la bicicleta que se imagina en el diálogo."
+        }
+      }
+    },
+    {
+      "id": "study-f104-qu",
+      "y": 2015.5534246575342,
+      "t": "Birmingham comunica la datación de un pergamino coránico",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "La Universidad de Birmingham comunicó el resultado de la datación por radiocarbono del soporte de dos hojas de su colección. El intervalo estimado abarca del año 568 al 645 de nuestra era.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2015-07-22",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "Universidad de Birmingham · datación del pergamino del Corán",
+          "url": "https://www.birmingham.ac.uk/news-archive/2015/birmingham-quran-manuscript-dated-among-the-oldest-in-the-world"
+        },
+        "relatedTelarana": [
+          "f105-coran",
+          "f104-ara"
+        ],
+        "methodologicalLimits": "El intervalo corresponde al soporte y no a la fecha precisa de escritura. No identifica los ejemplares de Medina mencionados en el vídeo.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:58:16",
+          "seconds": 7096,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=7096s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El intervalo corresponde al soporte y no a la fecha precisa de escritura. No identifica los ejemplares de Medina mencionados en el vídeo."
+        }
+      }
+    },
+    {
+      "id": "study-f104-estado",
+      "y": 2020.1994535519125,
+      "t": "España declara el estado de alarma por la crisis de la COVID-19",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "El Real Decreto 463/2020 declaró el estado de alarma y delimitó supuestos de circulación durante la crisis sanitaria. Habbouti sitúa un cambio de hábitos en ese periodo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2020-03-14",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "BOE · Real Decreto 463/2020, artículo 7",
+          "url": "https://www.boe.es/eli/es/rd/2020/03/14/463/"
+        },
+        "relatedTelarana": [
+          "f17-espana",
+          "libro-espana-solucion-c05-pandemia-de-covid-19"
+        ],
+        "methodologicalLimits": "La fecha se refiere a la disposición general y no al día en que el invitado inició una lectura o tomó una decisión personal.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:49:37",
+          "seconds": 6577,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=6577s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La fecha se refiere a la disposición general y no al día en que el invitado inició una lectura o tomó una decisión personal."
+        }
+      }
+    },
+    {
+      "id": "study-f104-arra",
+      "y": 2024.8825136612022,
+      "t": "España aprueba un nuevo Reglamento de Extranjería",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "El Real Decreto 1155/2024 estableció distintas modalidades de arraigo y una regla general de dos años de permanencia para el arraigo, con excepciones. El artículo 126 precisa su alcance.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2024-11-19",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "BOE · Real Decreto 1155/2024, artículos 125 a 127",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-24099"
+        },
+        "relatedTelarana": [
+          "f17-espana",
+          "f104-per"
+        ],
+        "methodologicalLimits": "La norma es posterior a la entrevista original de agosto. La referencia a tres años en la grabación no era un requisito único para todos los permisos.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:33:36",
+          "seconds": 5616,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=5616s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La norma es posterior a la entrevista original de agosto. La referencia a tres años en la grabación no era un requisito único para todos los permisos."
+        }
+      }
+    },
+    {
+      "id": "study-f104-fut",
+      "y": 2024.9426229508197,
+      "t": "La FIFA designa las sedes de la Copa del Mundo de 2030",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 104 · contraste documental",
+      "d": "El Congreso de la FIFA designó a España, Marruecos y Portugal como anfitriones de 2030. El plan también incluye tres partidos conmemorativos en Argentina, Paraguay y Uruguay.",
+      "g": [
+        "Europa",
+        "África",
+        "América"
+      ],
+      "investigation": {
+        "date": "2024-12-11",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 104,
+        "sourceTitle": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
+        "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
+        "confirmedBy": {
+          "label": "FIFA · decisión del Congreso sobre el Mundial de 2030",
+          "url": "https://inside.fifa.com/es/organisation/news/copa-mundial-2030-marruecos-espana-portugal-argentina-paraguay-uruguay-declaraciones"
+        },
+        "relatedTelarana": [
+          "f104-mund",
+          "rv145-marruecos",
+          "f17-espana"
+        ],
+        "methodologicalLimits": "La designación formal es posterior a la entrevista original. No acredita los rendimientos de negocios turísticos anticipados por el invitado.",
+        "podcastTranscriptAnchor": {
+          "timecode": "02:37:30",
+          "seconds": 9450,
+          "videoUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo&t=9450s",
+          "sourceOrder": 104,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La designación formal es posterior a la entrevista original. No acredita los rendimientos de negocios turísticos anticipados por el invitado."
+        }
+      }
     }
   ]
 }
