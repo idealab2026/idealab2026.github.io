@@ -25,7 +25,8 @@ import {loadPassageReviews} from "./telarana_passages.mjs";
 const additions=loadPassageReviews(context);
 const config=window.IDEA_TELARANA_SOURCE_VISUALS;
 assert(!("privateVisual" in config["95"]),"La vista F95 ya no depende de la previsualización PDF de Drive");
-assert.deepEqual(Object.keys(config).sort(),["01","02","03","04","05","06","07","08","09","10","95","96","97"]);
+const newPublicSources=["105",];
+assert.deepEqual(Object.keys(config).sort(),["01","02","03","04","05","06","07","08","09","10","95","96","97",...newPublicSources].sort());
 const graphIdeas=new Map(window.IDEALAB_IDEAS_GRAPH.nodes.map(item=>[item.id,item]));
 let count=0;
 for(const code of ["01","95","96","97"]){
@@ -354,3 +355,59 @@ const pages=fs.readFileSync(".github/workflows/pages.yml","utf8");
 assert(pages.includes("cp la-telarana/analisis-fuente/index.html")&&pages.includes("f01-transcript.json")&&pages.includes("f01-analysis-map.json")&&pages.includes("f96-transcript.json")&&pages.includes("f97-transcript.json dist/la-telarana/analisis-fuente/")&&pages.includes("node scripts/test_telarana_source_visuals.mjs"));
 assert(pages.includes("for source in 02 03 04")&&pages.includes("for source in 05 06 07 08 09 10")&&pages.includes('test ! -e "dist/la-telarana/analisis-fuente/f${source}-transcript.json"'));
 console.log("OK: inventarios y evidencias de F01–F10, prueba del Gran Capitán y textos privados excluidos de Pages.");
+
+import {createHash} from "node:crypto";
+// Las dos redes, la línea del tiempo y la lectura deben identificar los mismos pasajes.
+const publicReadings=progress.sourceCatalog.entries.filter(s=>s.order>=98&&s.order<=109&&s.tracking.initiated);
+assert.deepEqual(newPublicSources.slice().sort(),publicReadings.map(r=>String(r.order)).sort());
+const dateEvents=JSON.parse(fs.readFileSync("linea-historia/estudios-telarana.json","utf8")).items;
+for(const item of publicReadings){
+ const code=String(item.order),f="f"+code,F="F"+code;
+ const ideas={nodes:[],edges:[]},w={IDEALAB_IDEAS_GRAPH:ideas};
+ for(const file of ["fuente-"+code+"-revision.js","ideas/data-"+f+"-review.js"])
+  vm.runInNewContext(fs.readFileSync(root+file,"utf8"),{window:w},{filename:file});
+ const source=w["IDEA_TELARANA_"+F+"_REVIEW"];
+ const data=suffix=>JSON.parse(fs.readFileSync(root+"analisis-fuente/"+f+suffix+".json","utf8"));
+ const text=data("-transcript"),map=data("-analysis-map"),audit=item.canonicalDriveReview;
+ assert(source.metadata.transcriptInventory);
+ assert.equal(config[code].url,item.sourceUrl);
+ assert.equal(source.metadata.sourceOrder,item.order);
+ assert.equal(text.source,F);assert.equal(map.source,F);
+ assert.equal(map.captionCount,audit.totalUnits);
+ assert.equal(config[code].captionCount,audit.totalUnits);
+ assert.equal(text.captions.length,audit.totalUnits);
+ const raw=text.captions.map((line,i)=>{
+  assert.equal(line.index,i);
+  const tc=line.time.replace(/^00:/,"").replace(/^0(?=\d:)/,"");
+  return "["+tc+"] "+line.text;
+ });
+ const hash=lines=>createHash("sha256").update(lines.join("\n")).digest("hex");
+ assert.equal(hash(raw),audit.ingestionCheck.sha256,F+" texto o marcas alteradas");
+ for(const lot of audit.batches)assert.equal(hash(raw.slice(lot.start,lot.end)),lot.sha256,F+" lote alterado");
+ assert.deepEqual(JSON.parse(JSON.stringify(ideas.sourceProgress[F])),audit);
+ const eventIds=progress.timeline.eventsBySource[code];
+ const dates=eventIds.map(id=>dateEvents.find(d=>d.id===id));
+ for(const event of dates)assert(event?.investigation?.confirmedBy?.url.startsWith("https://"));
+ for(const [type,src] of Object.entries({entidad:source.nodes,relacion:source.edges,idea:ideas.nodes,acontecimiento:dates})){
+  const found=map.entries.filter(e=>e.type===type);
+  assert.equal(map.counts[type],src.length,F+" "+type);
+  assert.deepEqual(new Set(found.map(e=>e.id)),new Set(src.map(e=>e.id)),F+" identidad de "+type);
+  if(type!=="acontecimiento")for(const obj of src){
+   const evidence=type==="idea"?obj.evidence.map(e=>e.segmentRange):obj.podcastNotes.map(o=>o.transcriptLocator.segmentRange);
+   assert.deepEqual(found.filter(e=>e.id===obj.id).map(e=>e.range.join()).sort(),Array.from(evidence,x=>x.join()).sort(),F+" "+obj.id);
+  }
+ }
+ assert.deepEqual(new Set(map.entries.flatMap(e=>(e.conceptLinks||[]).map(r=>r.id))),new Set(ideas.edges.map(r=>r.id)));
+ assert.equal(map.referenceCount,map.entries.length);
+ assert.equal(map.passageAudit.documentary,0);
+ assert.equal(map.passageAudit.linked,new Set(map.entries.map(x=>x.id)).size);
+ for(const ref of map.entries){
+  const [a,b]=ref.range;
+  assert(a===ref.index&&a>=0&&b<=text.captions.length&&b>a&&ref.observation&&ref.spans.length>0,ref.id);
+  for(const span of ref.spans)assert(span.index>=a&&span.index<b&&span.start>=0&&span.end>span.start&&span.end<=text.captions[span.index].text.length,ref.id);
+  const dest=new URL(ref.url);
+  assert.equal(dest.searchParams.get("v"),item.videoId);
+  assert.equal(dest.searchParams.get("t"),text.captions[a].time.split(":").reduce((z,p)=>z*60+Number(p),0)+"s");
+ }
+ console.log(F, map.counts, map.referenceCount+" pasajes con identidad y cobertura verificadas");
+}

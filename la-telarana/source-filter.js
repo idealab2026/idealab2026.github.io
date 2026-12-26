@@ -114,7 +114,9 @@ function createTracker(sourceCatalog,bibliography){
  }
  function register(key,label,raw,beforeNodeIds,beforeEdgeIds,afterNodes,afterEdges){
   if(!key)return;
-  var part=section(key);if(label)labels.set(key,label);
+  var part=section(key);
+  if(raw?.metadata?.transcriptInventory===true)part.transcriptInventory=true;
+  if(label)labels.set(key,label);
   // Registrar identidad del episodio, no la mera pertenencia de una entidad a la fuente.
   if(raw&&raw.metadata){
    [raw.metadata.id,raw.metadata.episodeId].forEach(function(id){
@@ -197,7 +199,8 @@ function createTracker(sourceCatalog,bibliography){
     if(!node||!node.name)return;
     var mention=bookMentions&&bookMentions.get(norm(node.name));
     // Una obra citada puede compartir la URL de la ficha del libro que la menciona.
-    if(!mention&&entityType(node)==="Fuente"&&sameOriginal(node.source,s.sourceUrl))return;
+    // Excluir la ficha de la fuente, pero conservar las obras identificadas en el texto.
+    if(!mention&&!canonical.transcriptInventory&&entityType(node)==="Fuente"&&sameOriginal(node.source,s.sourceUrl))return;
     if(mention?.chapterReferences?.some(ref=>ref.chapter===s.catalogChapter))chapterEntities.add(node.name);
     entities.add(node.name);
    });
