@@ -27120,6 +27120,338 @@
           "limits": "El vídeo identifica su pertenencia religiosa y la biografía pontificia precisa el día de la elección."
         }
       }
+    },
+    {
+      "id": "study-f107-tesis",
+      "y": 1517.8301369863013,
+      "t": "Las tesis de Lutero sobre las indulgencias",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 107 · contraste documental",
+      "d": "La conmemoración de Wittenberg sitúa en esta fecha las noventa y cinco tesis de Martín Lutero. Garín las encuadra en un proceso reformador anterior.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1517-10-31",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 107,
+        "sourceTitle": "Breve historia de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+        "confirmedBy": {
+          "label": "Conmemoración de la Reforma · Las tesis y Wittenberg",
+          "url": "https://www.luther2017.de/de/erleben/staedte/lutherstadt-wittenberg/index.html"
+        },
+        "relatedTelarana": [
+          "f105-lutero",
+          "f107-tesis",
+          "f108-ref"
+        ],
+        "methodologicalLimits": "Se registra la fecha convencional de las tesis. El episodio no resuelve cómo se difundieron ni prueba que se clavaran en la puerta.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:02:49",
+          "seconds": 169,
+          "videoUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=169s",
+          "sourceOrder": 107,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se registra la fecha convencional de las tesis. El episodio no resuelve cómo se difundieron ni prueba que se clavaran en la puerta."
+        }
+      }
+    },
+    {
+      "id": "study-f107-trento",
+      "y": 1545.9479452054795,
+      "t": "Apertura del Concilio de Trento",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 107 · contraste documental",
+      "d": "La apertura del concilio dio un marco institucional a la reforma católica. Garín se interesa por el papel de la formación de los fieles y las misiones al aplicar sus conclusiones.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1545-12-13",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 107,
+        "sourceTitle": "Breve historia de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+        "confirmedBy": {
+          "label": "Santa Sede · Apertura del Concilio de Trento",
+          "url": "https://www.vatican.va/jubilee_2000/pilgrim/documents/ju_gp_15052000-6_it.html"
+        },
+        "relatedTelarana": [
+          "f107-tre",
+          "f12-iglesia"
+        ],
+        "methodologicalLimits": "La Santa Sede fecha la apertura. El año 1563 mencionado por el ponente corresponde al cierre de las sesiones.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:18:20",
+          "seconds": 1100,
+          "videoUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=1100s",
+          "sourceOrder": 107,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La Santa Sede fecha la apertura. El año 1563 mencionado por el ponente corresponde al cierre de las sesiones."
+        }
+      }
+    },
+    {
+      "id": "study-f107-tratado",
+      "y": 1750.0328767123287,
+      "t": "España y Portugal firman el Tratado de Madrid",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 107 · contraste documental",
+      "d": "La delimitación de los dominios americanos de las dos coronas cambia la adscripción territorial de pueblos de misión. El destino de los residentes guaraníes pasa al centro del relato.",
+      "g": [
+        "Europa",
+        "América"
+      ],
+      "investigation": {
+        "date": "1750-01-13",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 107,
+        "sourceTitle": "Breve historia de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+        "confirmedBy": {
+          "label": "Archivos Estatales · Tratado de límites de Madrid",
+          "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/6081178/imprimir"
+        },
+        "relatedTelarana": [
+          "f107-mad",
+          "f17-espana",
+          "f107-por",
+          "f108-gua"
+        ],
+        "methodologicalLimits": "Los archivos fechan el tratado. Las reacciones de pobladores y jesuitas se analizan en pasajes posteriores.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:41:48",
+          "seconds": 2508,
+          "videoUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=2508s",
+          "sourceOrder": 107,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Los archivos fechan el tratado. Las reacciones de pobladores y jesuitas se analizan en pasajes posteriores."
+        }
+      }
+    },
+    {
+      "id": "study-f107-portugal",
+      "y": 1759.6712328767123,
+      "t": "Ley de expulsión de los jesuitas de los dominios portugueses",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 107 · contraste documental",
+      "d": "La ley portuguesa expulsó a los miembros de la Compañía de Jesús. Es una de las medidas nacionales anteriores a la decisión pontificia de suprimir la orden.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1759-09-03",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 107,
+        "sourceTitle": "Breve historia de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+        "confirmedBy": {
+          "label": "Arquivo Distrital de Évora · Ley de expulsión de 1759",
+          "url": "https://adevr.dglab.gov.pt/2025/09/05/documento-do-mes-de-setembro-de-2025/"
+        },
+        "relatedTelarana": [
+          "f105-jesuitas",
+          "f107-por"
+        ],
+        "methodologicalLimits": "El día corresponde a la ley. Garín propone una relación con la resistencia guaraní que exige una evaluación causal independiente.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:43:34",
+          "seconds": 2614,
+          "videoUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=2614s",
+          "sourceOrder": 107,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El día corresponde a la ley. Garín propone una relación con la resistencia guaraní que exige una evaluación causal independiente."
+        }
+      }
+    },
+    {
+      "id": "study-f107-expulsion",
+      "y": 1767.2493150684932,
+      "t": "Pragmática de Carlos III sobre la expulsión de los jesuitas",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 107 · contraste documental",
+      "d": "La disposición impresa ordena el extrañamiento de los religiosos y la ocupación de los bienes de la Compañía. Garín destaca la reserva del rey al explicar sus motivos.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1767-04-02",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 107,
+        "sourceTitle": "Breve historia de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+        "confirmedBy": {
+          "label": "Archivos Estatales · Pragmática de Carlos III",
+          "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/118376"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c03-carlos-iii",
+          "f107-exp",
+          "f107-prag",
+          "f105-jesuitas"
+        ],
+        "methodologicalLimits": "Se fecha la pragmática, sin atribuir la misma hora de salida a todos los colegios ni dar por probado su uso posterior.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:44:10",
+          "seconds": 2650,
+          "videoUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=2650s",
+          "sourceOrder": 107,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se fecha la pragmática, sin atribuir la misma hora de salida a todos los colegios ni dar por probado su uso posterior."
+        }
+      }
+    },
+    {
+      "id": "study-f107-restauracion",
+      "y": 1814.5972602739726,
+      "t": "Restauración universal de la Compañía de Jesús",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 107 · contraste documental",
+      "d": "La orden volvió a tener reconocimiento general. La reconstrucción de sus comunidades y centros dependió de las condiciones de cada territorio.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1814-08-07",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 107,
+        "sourceTitle": "Breve historia de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+        "confirmedBy": {
+          "label": "Anuario de la Compañía · Restauración universal de 1814",
+          "url": "https://www.jesuits.global/sj_files/2020/05/annuario2014_sp.pdf#page=67"
+        },
+        "relatedTelarana": [
+          "f105-jesuitas",
+          "f107-rest"
+        ],
+        "methodologicalLimits": "La documentación proporciona el día de la restauración universal. El episodio la sitúa tras el periodo napoleónico.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:45:32",
+          "seconds": 2732,
+          "videoUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=2732s",
+          "sourceOrder": 107,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La documentación proporciona el día de la restauración universal. El episodio la sitúa tras el periodo napoleónico."
+        }
+      }
+    },
+    {
+      "id": "study-f107-decreto",
+      "y": 1932.0628415300546,
+      "t": "La Gaceta publica la disolución de los jesuitas en España",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 107 · contraste documental",
+      "d": "La Gaceta de Madrid publicó el decreto de disolución de la Compañía de Jesús en España. El texto dispone medidas sobre sus casas y sus bienes.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1932-01-24",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 107,
+        "sourceTitle": "Breve historia de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+        "confirmedBy": {
+          "label": "Gaceta de Madrid · Disolución en España, 24 de enero de 1932",
+          "url": "https://www.boe.es/gazeta/dias/1932/01/24/pdfs/GMD-1932-24.pdf#page=2"
+        },
+        "relatedTelarana": [
+          "f105-jesuitas",
+          "f107-rep",
+          "f17-espana"
+        ],
+        "methodologicalLimits": "Es la fecha de publicación de la norma. La expresión oral de expulsión se contrasta con la figura jurídica de disolución.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:45:40",
+          "seconds": 2740,
+          "videoUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=2740s",
+          "sourceOrder": 107,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Es la fecha de publicación de la norma. La expresión oral de expulsión se contrasta con la figura jurídica de disolución."
+        }
+      }
+    },
+    {
+      "id": "study-f107-uca",
+      "y": 1989.8739726027397,
+      "t": "Asesinato de Ignacio Ellacuría y otras siete personas en la UCA",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 107 · contraste documental",
+      "d": "En el campus de la Universidad Centroamericana de El Salvador fueron asesinados seis jesuitas, entre ellos Ignacio Ellacuría, y dos mujeres.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1989-11-16",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 107,
+        "sourceTitle": "Breve historia de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+        "confirmedBy": {
+          "label": "Universidad Centroamericana · Asesinatos en el campus de El Salvador",
+          "url": "https://noticias.uca.edu.sv/articulos/dias-de-dolor-y-compromiso"
+        },
+        "relatedTelarana": [
+          "f107-ell",
+          "f93-el-salvador",
+          "f105-jesuitas"
+        ],
+        "methodologicalLimits": "La universidad precisa la fecha, el lugar y las víctimas. El pasaje relaciona a dos teólogos con El Salvador y distingue a Jon Sobrino de las víctimas.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:50:27",
+          "seconds": 3027,
+          "videoUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=3027s",
+          "sourceOrder": 107,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La universidad precisa la fecha, el lugar y las víctimas. El pasaje relaciona a dos teólogos con El Salvador y distingue a Jon Sobrino de las víctimas."
+        }
+      }
+    },
+    {
+      "id": "study-f107-vuelo",
+      "y": 2013.5698630136985,
+      "t": "Francisco responde a los periodistas al regresar de Río de Janeiro",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 107 · contraste documental",
+      "d": "En el vuelo de regreso, el papa respondió a una pregunta de la prensa e introdujo una distinción sobre el juicio de una persona que busca a Dios de buena voluntad.",
+      "g": [
+        "América",
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2013-07-28",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 107,
+        "sourceTitle": "Breve historia de los jesuitas",
+        "sourceUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg",
+        "confirmedBy": {
+          "label": "Santa Sede · Rueda de prensa a la vuelta de Río de Janeiro",
+          "url": "https://press.vatican.va/content/francesco/it/speeches/2013/july/documents/papa-francesco_20130728_gmg-conferenza-stampa.html"
+        },
+        "relatedTelarana": [
+          "f34-francisco"
+        ],
+        "methodologicalLimits": "El documento pontificio contiene la intervención completa. El relato de Garín la parafrasea y añade su interpretación del estilo jesuita.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:50:59",
+          "seconds": 3059,
+          "videoUrl": "https://www.youtube.com/watch?v=VZpTQjwNWjg&t=3059s",
+          "sourceOrder": 107,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El documento pontificio contiene la intervención completa. El relato de Garín la parafrasea y añade su interpretación del estilo jesuita."
+        }
+      }
     }
   ]
 }
