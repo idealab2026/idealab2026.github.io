@@ -4,6 +4,7 @@ import {createHash} from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
+import {packageInfographics} from "./telarana-manual-infographics.mjs";
 import {buildSources} from "./build-telarana-sources.mjs";
 import {loadTelaranaGraph} from "./load-telarana-graph.mjs";
 
@@ -39,6 +40,7 @@ assert(dest === "--check" || dest === "dist", "Usar --check o dist");
 const root = dest === "--check" ? "." : dest;
 const base = path.join(root, "la-telarana");
 const read = file => fs.readFileSync(path.join(base, file), "utf8");
+packageInfographics(base,{publish:dest === "dist"});
 const graph = loadTelaranaGraph(root);
 const {html, nodes, edges, context} = graph;
 const directory = buildSources(base,graph);

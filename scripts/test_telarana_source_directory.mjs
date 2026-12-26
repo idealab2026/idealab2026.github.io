@@ -311,9 +311,12 @@ for(const code of [95,96,97]){
 assert(directory.includes('<th scope="col">Infografía</th>'));
 const helper=context.window.IdeaLabSourceFilters;
 const originalPath=context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"];
+const versioned = originalPath + "?v=0123456789abcdef";
+context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"]=versioned;
+assert.equal(helper.infographicPath(94),versioned);
 delete context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"];
 assert.equal(helper.infographicPath(94),null);
-for(const invalid of ["https://example.org/f94.png","/la-telarana/infografias/f93-incorrecta.png","/la-telarana/infografias/f94-../a.png"]){
+for(const invalid of [versioned + "&redir=otro",originalPath + "?v=0", "https://example.org/f94.png","/la-telarana/infografias/f93-incorrecta.png","/la-telarana/infografias/f94-../a.png"]){
  context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"]=invalid;
  assert.equal(helper.infographicPath(94),null);
 }

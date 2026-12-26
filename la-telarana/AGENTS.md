@@ -68,6 +68,14 @@ La cabecera acredita la fuente. El resto del espacio se dedica a su contenido. R
 
 Las verificaciones de GitHub comprueban la correspondencia entre guion, código de fuente, registro, orientación, firma de exportación, imagen y vista. Se comprueba la continuidad de los intervalos y, cuando hay transcripción pública, que cada límite exista en ella. La exactitud editorial y la legibilidad se comprueban revisando el PNG y su evidencia. Una infografía resume el análisis y su publicación no incrementa la cobertura de lectura o de revisión audiovisual.
 
+### Sustitución de infografías por el titular
+
+El archivo reservado `INFOGRAFIA_PUBLICAR.png` dentro de la carpeta institucional de una fuente identifica una versión final destinada a publicación. Comprobar la identidad de la carpeta, la fuente, la versión y la visibilidad antes de descargarlo. Ignorar documentos, enlaces, borradores y otras imágenes. Si hay dos candidatos, una identidad ambigua o un error de validación, conservar la última versión publicada. La copia permanece privada en Drive y se publica únicamente el PNG limpio. Ningún nombre de carpeta, enlace, identificador de Drive o dato de acceso se incorpora al sitio.
+
+Comprobar el resumen por bloques, la atribución, la marca de agua y la correspondencia con el original. Mantener el diseño que haya elegido el titular. Para importar la imagen revisada, usar `node scripts/telarana-manual-infographics.mjs FNN archivo.png sha256` en una rama limpia. El importador admite PNG estático RGB o RGBA de 8 bits, sin entrelazado, hasta 24 MiB y 40 megapíxeles. Limpiar los metadatos antes de incluir la imagen en Git. La única modificación pública de una sustitución es `la-telarana/ediciones-manuales/fNN.png`.
+
+La edición manual tiene prioridad permanente en el empaquetado. Conservar el guion y el PNG editorial. Volver a generar la pieza editorial o quitar el archivo de la carpeta de entrada mantiene la última versión manual. Una nueva versión del archivo reservado la sustituye. Verificar los dos enlaces y los bytes servidos tras el despliegue. Una versión manual no cambia la fuente, la transcripción, la cronología ni la cobertura.
+
 ## Pertenencia a la Compañía de Jesús
 
 Cuando una fuente identifica a alguien como jesuita, vincular a esa persona con la entidad única Compañía de Jesús (`f105-jesuitas`). Anotar `religiousOrder: "f105-jesuitas"` en su ficha y una relación directa `Pertenencia` con los pasajes que la acreditan. Si la pareja ya existe, conservar el cargo o la actividad en el mismo vínculo y todas sus evidencias. Al integrar otra fuente conservar su evidencia propia. En el análisis visual, destacar también las líneas que identifican al grupo al que pertenece una persona enumerada.
