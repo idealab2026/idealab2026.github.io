@@ -134,7 +134,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:02:27",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -916,7 +917,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:38:39",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -1024,7 +1026,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:03:22",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -1074,7 +1077,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:57:06",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -1235,7 +1239,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:10:42",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -2091,7 +2096,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:21:10",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -2979,7 +2985,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:43:18",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -3015,7 +3022,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:19:01",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -3198,7 +3206,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:20:42",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -3359,7 +3368,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:20:37",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -3384,7 +3394,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:20:46",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -4333,7 +4344,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:29:46",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -4805,7 +4817,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:35:08",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -5038,7 +5051,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:33:15",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 3
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -5393,7 +5407,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:37:33",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -5454,7 +5469,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:20:33",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -5673,7 +5689,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:43:43",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -5759,7 +5776,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:45:14",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -5995,7 +6013,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:47:12",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 3
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -6020,7 +6039,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:48:13",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -6975,7 +6995,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:55:13",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -7565,7 +7586,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:22:37",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -7699,7 +7721,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:02:22",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -8497,7 +8520,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:16:00",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -8589,7 +8613,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:07:11",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -8675,7 +8700,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:07:20",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -8919,7 +8945,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:12:55",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -9410,7 +9437,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:45:41",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -10101,7 +10129,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:20:53",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ],
       "documentaryReferences": [
@@ -10143,7 +10172,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:21:09",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -10559,7 +10589,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:25:19",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -10620,7 +10651,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:24:32",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -10717,7 +10749,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:23:59",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -11360,7 +11393,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:32:36",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -11626,7 +11660,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:37:46",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -12735,7 +12770,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:58:31",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -12918,7 +12954,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:05:10",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -12993,7 +13030,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:05:51",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -13323,7 +13361,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:09:21",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -13409,7 +13448,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:10:10",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -13570,7 +13610,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:10:47",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -13595,7 +13636,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:10:55",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -13745,7 +13787,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:16:42",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -14028,7 +14071,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:16:17",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -14520,7 +14564,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:24:04",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -14728,7 +14773,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:28:59",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -15371,7 +15417,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:44:36",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -15601,7 +15648,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:46:44",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -15662,7 +15710,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:46:54",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -16731,7 +16780,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "01:06:02",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -17117,7 +17167,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:32:52",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 3
         }
       ]
     },
@@ -17899,7 +17950,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:15:55",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -18360,7 +18412,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:38:51",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -18485,7 +18538,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:40:14",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -18871,7 +18925,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:53:12",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -19132,7 +19187,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:33:49",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -19182,7 +19238,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:34:02",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -19232,7 +19289,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:34:50",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -19593,7 +19651,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:43:35",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",
@@ -19618,7 +19677,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:44:00",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -19654,7 +19714,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "00:21:45",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         }
       ]
     },
@@ -20109,7 +20170,8 @@ window.IDEA_TELARANA_F98_REVIEW = {
             "timecode": "02:20:37",
             "indexBasis": "zero_based"
           },
-          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M"
+          "transcriptSource": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+          "occurrences": 2
         },
         {
           "episodeId": "idealab-f98-revision",

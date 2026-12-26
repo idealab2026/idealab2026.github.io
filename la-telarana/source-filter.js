@@ -118,6 +118,32 @@ function createTracker(sourceCatalog,bibliography){
   if(!membership.has(key))membership.set(key,{nodes:new Set(),edges:new Set(),claims:new Set(),references:new Set()});
   return membership.get(key);
  }
+ // Solo los inventarios con pasajes cotejados con el texto generan una ficha
+ // local. Mantener el ID de la vista original aunque el grafo fusione un alias.
+ var transcriptIndex=new Map();
+ function indexPassages(config,node,id){
+  if(!config||config.book||config.duplicateOf)return;
+  for(var note of node.podcastNotes||[]){
+   var range=note?.transcriptLocator?.segmentRange;
+   if(!note?.transcriptVerified||note.sourceOrder!==config.order||!Array.isArray(range)||
+    !Number.isInteger(range[0])||!Number.isInteger(range[1])||range[0]<0||range[1]<=range[0])continue;
+   if(!transcriptIndex.has(id))transcriptIndex.set(id,new Map());
+   var bySource=transcriptIndex.get(id);
+   if(!bySource.has(config.id))bySource.set(config.id,{source:config,itemId:node.id,ranges:new Map()});
+   var row=bySource.get(config.id),key=range.join("-");
+   row.ranges.set(key,Math.max(row.ranges.get(key)||1,Number.isInteger(note.occurrences)?note.occurrences:1));
+  }
+ }
+ function transcriptSources(id,selected){
+  var rows=[];
+  for(var row of transcriptIndex.get(id)?.values()||[]){
+   if(selected!=null&&!selected.has(row.source.id))continue;
+   var count=0;row.ranges.forEach(function(value){count+=value});
+   rows.push({order:row.source.order,title:row.source.title,creator:row.source.creator,
+    itemId:row.itemId,passages:row.ranges.size,occurrences:count});
+  }
+  return rows;
+ }
  function register(key,label,raw,beforeNodeIds,beforeEdgeIds,afterNodes,afterEdges){
   if(!key)return;
   var part=section(key);
@@ -173,7 +199,10 @@ function createTracker(sourceCatalog,bibliography){
    if(!n||!n.id)return;
    var alias=norm(n.name)==="palantir"?"on-palantir":norm(n.name)==="organizacion del tratado del atlantico norte otan"?"f21-nato":null;
    var canonical=nodeById.get(n.id)||nodeById.get(alias)||nodeByName.get(norm(n.name));
-   if(canonical){idMap.set(n.id,canonical.id);part.nodes.add(canonical.id)}
+   if(canonical){
+    idMap.set(n.id,canonical.id);part.nodes.add(canonical.id);
+    if(raw.metadata?.transcriptInventory===true)indexPassages(config,n,canonical.id);
+   }
   });
   if(!Array.isArray(raw.edges))return;
   var byPair=new Map();
@@ -239,7 +268,7 @@ function createTracker(sourceCatalog,bibliography){
   activeEdges.forEach(function(e){ids.add(e.a);ids.add(e.b)});
   return {nodes:(nodes||[]).filter(function(n){return ids.has(n.id)}),edges:activeEdges};
  }
- return {register:register,entries:entries,filter:filter,sourceForModule:sourceForModule,evidenceSourceKey:evidenceSourceKey,filterEvidence:filterEvidence,evidenceLabel:evidenceLabel};
+ return {register:register,entries:entries,filter:filter,transcriptSources:transcriptSources,sourceForModule:sourceForModule,evidenceSourceKey:evidenceSourceKey,filterEvidence:filterEvidence,evidenceLabel:evidenceLabel};
 }
 function mount(opts){
  var engine=opts.engine,button=opts.button,panel=opts.panel,search=opts.search,
@@ -417,5 +446,21 @@ function filterBySelection(nodes,edges,selection){
  return{nodes,edges};
 }
 
-global.IdeaLabSourceFilters={chapterSwitch:chapterSwitch,infographicPath:infographicPath,infographicCell:infographicCell,scoreProgress:scoreProgress,createTracker:createTracker,mount:mount,sourceForModule:sourceForModule,entityType:entityType,entityTypes:ENTITY_TYPES,filterByTypes:filterByTypes,filterBySelection:filterBySelection,mountTypes:mountTypes};
+// Los buscadores del mapa solo reciben el rótulo visible. No consultar
+// descripciones, identificadores, procedencia ni preguntas de análisis.
+function titleKey(text){
+ return String(text||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("es").trim();
+}
+function markTitle(element,label,query){
+ var text=String(label||"").normalize("NFC").trim(),key=titleKey(query);
+ if(!key){element.textContent=text;return element}
+ var folded=titleKey(text),cursor=0;
+ element.replaceChildren();
+ for(var at=folded.indexOf(key);at>=0;at=folded.indexOf(key,cursor)){
+  var mark=document.createElement("mark");mark.textContent=text.slice(at,at+key.length);
+  element.append(text.slice(cursor,at),mark);cursor=at+key.length;
+ }
+ element.append(text.slice(cursor));return element;
+}
+global.IdeaLabSourceFilters={titleKey:titleKey,markTitle:markTitle,chapterSwitch:chapterSwitch,infographicPath:infographicPath,infographicCell:infographicCell,scoreProgress:scoreProgress,createTracker:createTracker,mount:mount,sourceForModule:sourceForModule,entityType:entityType,entityTypes:ENTITY_TYPES,filterByTypes:filterByTypes,filterBySelection:filterBySelection,mountTypes:mountTypes};
 })(window);

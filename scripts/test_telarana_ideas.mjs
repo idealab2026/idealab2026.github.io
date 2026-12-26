@@ -42,6 +42,24 @@ assert(!ideas.includes('class="mode-shell"')&&!ideas.includes('class="site-head"
 const scripts = [...ideas.matchAll(/<script>([\s\S]*?)<\/script>/g)];
 assert.equal(scripts.length,1,"El motor independiente debe tener un único script interno");
 new vm.Script(scripts[0][1],{filename:"la-telarana/ideas/index.html"});
+// Mismo criterio para tarjetas, listado y mapa. Solo el rótulo aporta coincidencias.
+{
+ const browser={};
+ vm.runInNewContext(fs.readFileSync("la-telarana/source-filter.js","utf8"),{window:browser});
+ const titleKey=browser.IdeaLabSourceFilters.titleKey;
+ const state={kind:"all",theme:"all",search:"  DIOS  "};
+ const js=scripts[0][1],source=js.slice(js.indexOf("function sourcesFor("),js.indexOf("function selectedNeighbours("));
+ const match=vm.runInNewContext(source+";available",{state,sourceSelection:null,window:browser});
+ assert(match({title:"Acceso a medios"}));
+ assert(match({title:"Relatos tardíos"}));
+ assert(!match({title:"Contratos",statement:"medios",inquiry:"intermedios",domain:"Dios",source:{sourceId:"Dios"}}));
+ state.search="F105";assert(!match({title:"El nacimiento",evidence:[{sourceId:"F105"}]}));
+ const data={nodes:[{name:"Adiós, princesa"},{name:"Dios"},{name:"Persona",note:"Dios",subtitle:"medios"}]};
+ const search=vm.runInNewContext(home.slice(home.indexOf("function searchCandidates("),home.indexOf("function searchNeighbourhood("))+";searchCandidates",{titleKey,searchableData:data});
+ assert.deepEqual(Array.from(search("DIOS"),x=>x.name),["Dios","Adiós, princesa"]);
+ assert.equal(search("medios").length,0);
+ assert(home.includes("var list=q?searchCandidates(q):shownData.nodes"));
+}
 // La unión de las fuentes seleccionadas conserva la nota sin procedencia y el estado vacío.
 const matchesSourceCode=scripts[0][1].match(/function matchesSources\(refs,selected\)\{[^\n]+\}/)?.[0];
 assert(matchesSourceCode,"Falta la función de multiselección");
