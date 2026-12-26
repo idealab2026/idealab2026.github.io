@@ -10617,7 +10617,7 @@ window.IDEA_TELARANA_F105_REVIEW = {
       ]
     },
     {
-      "id": "f105-ignacio",
+      "id": "libro-espana-solucion-c04-ignacio-de-loyola",
       "name": "Ignacio de Loyola",
       "kind": "Persona",
       "topic3d": "iglesia",
@@ -12548,7 +12548,7 @@ window.IDEA_TELARANA_F105_REVIEW = {
     },
     {
       "id": "f105-familia",
-      "name": "Sagrada Familia",
+      "name": "Sagrada Familia de Nazaret",
       "kind": "Organización",
       "topic3d": "historia",
       "subtitle": "Jesús, José y María en los relatos de infancia.",

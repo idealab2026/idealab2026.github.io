@@ -32,7 +32,7 @@ function cell(source){
   a.href=url;
   a.target="_blank";
   a.rel="noopener noreferrer";
-  a.textContent=privateViews[source.order]?"Ver análisis privado ↗":"Ver análisis visual ↗";
+  a.textContent=privateViews[source.order]?"Análisis privado · 3 ↗":"Ver análisis visual ↗";
   var label="F"+String(source.order).padStart(2,"0");
   a.setAttribute("aria-label",privateViews[source.order]?"Abrir el análisis visual privado de "+label+" · capítulo 3 en otra pestaña":source.order===5?"Abrir el análisis y las referencias documentales de "+label:locatorsOnly?"Abrir las extracciones y localizadores de "+label:"Abrir la vista pública de "+label+" con transcripción íntegra");
   td.appendChild(a);
@@ -51,6 +51,17 @@ function cell(source){
   note.appendChild(previous);
  }
  td.appendChild(note);
+ if(source.order===91){
+  for(const n of [4,5]){
+   const chapter=document.createElement("a");
+   chapter.href="/la-telarana/lectura/f91-0"+n+"/";
+   chapter.className="sources-open-link";
+   chapter.textContent="Análisis privado · "+n+" ↗";
+   chapter.target="_blank";chapter.rel="noopener noreferrer";
+   chapter.setAttribute("aria-label","Abrir el análisis visual privado de F91 · capítulo "+n+" en otra pestaña");
+   td.appendChild(chapter);
+  }
+ }
  return td;
 }
 global.IdeaLabSourceAnalysis={cell:cell};

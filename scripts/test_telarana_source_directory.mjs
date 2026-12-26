@@ -128,7 +128,12 @@ for(const book of books){
 }
 const chapters=context.window.IdeaLabBookChapters;
 const sapiens=books.find(book=>book.slug==="sapiens");
-assert.equal(books.reduce((count,book)=>count+book.progress.sections.length,0),222);
+assert.equal(books.reduce((count,book)=>count+book.progress.sections.length,0),224);
+const f91=books.find(book=>book.order===91);
+assert.deepEqual(Array.from(f91.progress.sections.slice(3),c=>[c.title,c.percent,c.total]),[
+ ["4. España desde la Transición",100,84220],
+ ["5. La necesidad de reconstruir nuestra nación",100,132420]
+]);
 assert.equal(books.find(book=>book.slug==="1984").progress.sections.length,26,"F90 incluye los dos bloques finales del TXT");
 assert(books.every(book=>new Set(book.progress.sections.map(section=>section.title)).size===book.progress.sections.length));
 assert.equal(sapiens.progress.sections.length,21);
@@ -174,13 +179,17 @@ assert.equal(f91Analysis.children[0].href,"/la-telarana/lectura/f91-03/");
 assert.equal(f91Analysis.children[0].target,"_blank","El lector se abre en una pestaña independiente");
 assert.match(f91Analysis.children[0].attrs["aria-label"],/F91 .*capítulo 3/);
 assert.equal(f91Analysis.children[0].rel,"noopener noreferrer");
-{
- const folder="la-telarana/lectura/f91-03/";
+for(const chapter of ["03","04","05"]){
+ const folder="la-telarana/lectura/f91-"+chapter+"/";
+ const args=chapter==="03"?[]:[chapter];
+ const anchor=f91Analysis.children[chapter==="03"?0:Number(chapter)-2];
+ assert.equal(anchor.href,"/"+folder);
+ assert.equal(anchor.rel,"noopener noreferrer");
  const frame=fs.readFileSync(folder+"index.html","utf8");
  const code=fs.readFileSync(folder+"lector.js","utf8");
  const files=fs.readdirSync(folder).sort();
  assert.deepEqual(files,["capitulo.enc","index.html","lector.css","lector.js"],"Solo la interfaz y la edición cifrada de F91");
- const bundle=execFileSync(process.execPath,["scripts/pack_telarana_f91.mjs"],{encoding:"utf8"});
+ const bundle=execFileSync(process.execPath,["scripts/pack_telarana_f91.mjs",...args],{encoding:"utf8",maxBuffer:8000000});
  const encoded=bundle.match(/<template id="ciphertext">([A-Za-z0-9+/]+=*)<\/template>/)?.[1];
  assert(encoded && Buffer.from(encoded,"base64").equals(fs.readFileSync(folder+"capitulo.enc")));
  assert(bundle.replace(encoded,"")===frame,"La única adición a la interfaz debe ser el paquete verificado");
@@ -193,7 +202,7 @@ assert.equal(f91Analysis.children[0].rel,"noopener noreferrer");
  assert(code.includes("indexedDB.open(")&&code.includes("crypto.subtle.deriveKey("));
  const workflow=fs.readFileSync(".github/workflows/pages.yml","utf8");
  assert(workflow.includes("cp "+folder+"{lector.css,lector.js}"));
- assert(workflow.includes("node scripts/pack_telarana_f91.mjs > dist/"+folder+"index.html"));
+ assert(workflow.includes("node scripts/pack_telarana_f91.mjs"+(args.length?" "+chapter:"")+" > dist/"+folder+"index.html"));
 }
 assert.equal(f91Analysis.children[1].children[0].href,"https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKEFvo30D2oDgp1YG/view");
 assert(f91Analysis.children[1].textContent.includes("Copia privada del propietario"));
@@ -205,12 +214,6 @@ for(const file of ["index.html","ideas/index.html"]){
  const htmlText=fs.readFileSync(root+file,"utf8");
  const revision=htmlText.match(/source-analysis-links\.js\?v=(lectura-f\d+)/)?.[1];
  assert(revision && ["source-filter","source-catalog-public","source-infographics"].every(key=>htmlText.includes(key+".js?v="+revision)));
- for(const item of catalog.filter(s=>s.order>=98&&s.order<=109&&s.progressV2.strictAudit?.textCoverage===100)){
-  const order=String(item.order);
-  const row=opts.body.children.find(e=>e.children[0].textContent==="F"+order);
-  assert.equal(row.children[9].children[0].href,"/la-telarana/analisis-fuente/?f="+order+"&v=lectura-f"+order);
-  assert.equal(row.children[8].children[0].href,context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[order]);
- }
 }
 assert.equal(table.rowsFor(withBooks.entries(),"F84","todas","order-asc")[0].id,sapiens.id);
 const bookDisclosure=booksBody.children.find(row=>row.children[0].textContent==="F84").children[1].children[0];
@@ -288,6 +291,12 @@ for(const code of ["02","03","04","05"]){
  const map=JSON.parse(fs.readFileSync("la-telarana/analisis-fuente/f"+code+"-analysis-map.json","utf8"));
  assert.equal(row.children[9].children[0].href,"/la-telarana/analisis-fuente/?f="+code+"&v="+(map.passageAudit?"pasajes-f"+code:"evidencia"));
 }
+ for(const item of catalog.filter(s=>s.order>=98&&s.order<=109&&s.progressV2.textCoverage===100)){
+  const order=String(item.order);
+  const row=opts.body.children.find(e=>e.children[0].textContent==="F"+order);
+  assert.equal(row.children[9].children[0].href,"/la-telarana/analisis-fuente/?f="+order+"&v=lectura-f"+order);
+  assert.equal(row.children[8].children[0].href,context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[order]);
+ }
 for(const code of [95,96,97]){
  const row=opts.body.children.find(item=>item.children[0].textContent==="F"+code);
  const analysis=row.children[9];

@@ -93,6 +93,16 @@ const graph=context.window.IDEALAB_IDEAS_GRAPH;
  const book=books.find(b=>b.order===91), inChapter=e=>e.sourceId===book.id&&e.chapter===3;
  const items=graph.nodes.filter(n=>n.evidence.some(inChapter));
  const ids=new Set(items.map(n=>n.id)),evidence=items.flatMap(n=>n.evidence.filter(inChapter));
+ for(const [number,total,relations] of [[4,30,29],[5,56,58]]){
+  const review=graph.sourceProgress[book.id].appendices["capitulo-"+number];
+  assert.equal(review.sha256,book.canonicalDriveReview.appendices["capitulo-"+number].sha256);
+  const ideas=graph.nodes.filter(n=>n.evidence.some(e=>e.sourceId===book.id&&e.chapter===number));
+  const links=graph.edges.filter(e=>e.id.startsWith("r-f91-c0"+number+"-"));
+  assert.equal(ideas.length,total);assert.equal(links.length,relations);
+  assert.equal(review.batches.at(-1).end,review.totalUnits);
+  assert.deepEqual(new Set(links.flatMap(e=>[e.from,e.to])),new Set(ideas.map(n=>n.id)));
+  assert([...ideas,...links].every(n=>n.evidence.every(e=>e.archiveSha256===review.sha256&&e.characterRange[0]>=0&&e.characterRange[1]<=review.totalUnits)));
+ }
  assert.equal(items.length,25,"F91 · ideas del capítulo 3");
  assert.equal(evidence.length,37);
  assert(evidence.every(e=>e.archiveSha256===book.canonicalDriveReview.sha256&&e.characterRange[0]>=106367&&e.characterRange[1]<=153219));
