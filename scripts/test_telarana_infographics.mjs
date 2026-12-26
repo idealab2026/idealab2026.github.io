@@ -3,6 +3,8 @@ import fs from "node:fs";
 import vm from "node:vm";
 import {createHash} from "node:crypto";
 import {inflateSync} from "node:zlib";
+import "./test_telarana_manual_infographics.mjs";
+import {protectManuals} from "./telarana-manual-infographics.mjs";
 import {execFileSync} from "node:child_process";
 
 const root = new URL("../", import.meta.url);
@@ -15,6 +17,7 @@ const registry = window.IDEA_TELARANA_SOURCE_INFOGRAPHICS;
 const posters = JSON.parse(read("scripts/telarana_source_infographic_editorial.json"));
 // En la revisión de cada fuente, comprobar también su redacción aunque conserve el diseño anterior.
 const base = process.argv[2];
+protectManuals(base);
 const previous = new Map();
 if (base && !/^0+$/.test(base)) {
     assert(/^(?:[0-9a-f]{40}|origin\/main)$/.test(base), "Referencia editorial no válida");

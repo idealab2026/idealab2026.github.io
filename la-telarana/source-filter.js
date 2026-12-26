@@ -8,7 +8,7 @@ function infographicPath(order){
  var code=String(order).padStart(2,"0");
  var path=(global.IDEA_TELARANA_SOURCE_INFOGRAPHICS||{})[code];
  var prefix="/la-telarana/infografias/f"+code+"-";
- return typeof path==="string"&&path.startsWith(prefix)&&/^[a-z0-9-]+\.(?:png|webp|jpg|svg)$/.test(path.slice(prefix.length))?path:null;
+ return typeof path==="string"&&path.startsWith(prefix)&&/^[a-z0-9-]+\.(?:png|webp|jpg|svg)(?:\?v=[0-9a-f]{16})?$/.test(path.slice(prefix.length))?path:null;
 }
 function chapterSwitch(cell,groups,onChange){
  var label=document.createElement("label"),select=document.createElement("select");
