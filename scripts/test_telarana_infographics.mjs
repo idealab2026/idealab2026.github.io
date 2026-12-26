@@ -27,7 +27,30 @@ const posterCodes = posters.map(poster => poster.code);
 const formatCodes = Object.keys(registry).filter(code => code !== referenceCode);
 assert.deepEqual(posterCodes.sort(), formatCodes.sort(), "Cada infografía de la serie debe tener un guion editable único");
 
-function validatePng(data, code) {
+// Solo los guiones y PNG históricos intactos pueden conservar el formato anterior.
+// Retirar la huella al revisar la pieza. No añadir nuevas excepciones.
+const archived = {
+    "01": "726d7ebd23d1b00efa4241fb90ce79bbcf41f51ffd1fedf7a52322ee1a5083e1",
+    "02": "dbdbbd46fbec98f942f6b41ab76116ff058e28aa67eef7b4a92b65a594d2fc62",
+    "03": "6722792db39af755b655b9c193f2dc155574096436e1385be42f7d3205a8c746",
+    "04": "d8b30759e581b70b3fb7bf8b4638d2c60a3dbc0b17907092232a502b29813e33",
+    "05": "e3aa88e9f58ee3a7fe69e23ceac90baa9dca7198a67386c8cc730972e5b83eff",
+    "06": "1cfc00d3f1fd9a407dca0a43904c3ef48641ae95ab58b45e6b9c16f19c72198a",
+    "07": "fe931f83fccb479c67b3df40442670349a78f7dc92e993a3e761d3cbb71a661c",
+    "08": "c8ca225ec70085adcf3e745024dfa2034d81afefec5bdd323af17ff9be5788c7",
+    "09": "daa0daf07d3d0c1dc0f57a4a86598ac676a06a73d0fe1644aeac7f812f1d07a5",
+    "10": "8ca0d800d886d3cd7d34b543f640b802fdb0d0b44846c6535e74f7fefb529c5e",
+    "95": "ec5f789b28b2808efe44882aea70e785a373c725280d3883eacb0e261fa087f0",
+    "96": "933a6f981436a81b107ab3ec6d993b62d5adffb28a4787e3c6065e8a795c1801",
+    "97": "fd7bc56e34e23f80ac61aa56ca50215e13921c58c34a340d69532f8e5e6a88a2",
+    "105": "913201144747d4aea21cd7ad693390d06fe430961e1d37a22df13d99217736cf",
+    "98": "a1822205782845979cd1786f8060de4dc69630d6465afb8121e6c562d0d331ed",
+    "108": "789ef1b2d6122cd235c1d8500910d13af8127830483bcb88a3ca7cb9880b44c7",
+};
+const signature = "@IdeaLabES";
+assert(read("index.html").toString().includes(`name="twitter:site" content="${signature}"`));
+
+function validatePng(data, code, poster, original) {
     const label = `F${code}`;
     assert.equal(data.subarray(0, 8).toString("hex"), "89504e470d0a1a0a", `${label}: firma PNG inválida`);
     assert.equal(data.readUInt32BE(8), 13, `${label}: cabecera PNG inválida`);
@@ -37,9 +60,14 @@ function validatePng(data, code) {
     const channels = new Map([[2, 3], [6, 4]]).get(data[25]);
     assert(data[24] === 8 && channels && data[28] === 0, `${label}: exporta PNG RGB o RGBA de 8 bits sin entrelazado`);
     if (code !== referenceCode) {
-        assert(width >= 1440 && height >= 2016 && height > width, `${label}: requiere un cartel vertical de al menos 1440 × 2016`);
+        const orientation = poster.orientation ?? "vertical";
+        assert(["vertical", "horizontal"].includes(orientation), `${label}: orientación desconocida`);
+        assert(Math.min(width, height) >= 1440 && Math.max(width, height) >= 2016 &&
+            (orientation === "horizontal" ? width > height : height > width),
+            `${label}: el PNG debe ser ${orientation} con lados de al menos 1440 y 2016 píxeles`);
     }
 
+    let signed = false;
     const compressed = [];
     let offset = 33;
     while (offset + 12 <= data.length) {
@@ -47,12 +75,18 @@ function validatePng(data, code) {
         const kind = data.toString("ascii", offset + 4, offset + 8);
         const end = offset + length + 12;
         assert(end <= data.length, `${label}: PNG truncado`);
+        if (kind === "iTXt" || kind === "tEXt") {
+            const info = data.toString("utf8", offset + 8, end - 4);
+            signed ||= info === "Author\0" + signature ||
+                (info.includes("<dc:creator>") && info.includes(`<rdf:li>${signature}</rdf:li>`));
+        }
         if (kind === "IDAT") compressed.push(data.subarray(offset + 8, end - 4));
         if (kind === "IEND") {
             assert(length === 0 && end === data.length && compressed.length, `${label}: cierre del PNG inválido`);
             const expected = (width * channels + 1) * height;
             const pixels = inflateSync(Buffer.concat(compressed), {maxOutputLength: expected});
             assert.equal(pixels.length, expected, `${label}: faltan píxeles en el PNG`);
+            assert(original || signed, `${label}: falta la firma del generador con marca de agua ${signature}`);
             return;
         }
         offset = end;
@@ -60,18 +94,42 @@ function validatePng(data, code) {
     assert.fail(`${label}: falta el cierre del PNG`);
 }
 
-function verifyOutline(poster) {
-    const {code, outline} = poster;
-    assert(Array.isArray(outline) && outline.length > 0, `F${code}: falta el resumen por bloques`);
-    const {captions, source} = JSON.parse(read(`la-telarana/analisis-fuente/f${code}-transcript.json`));
-    assert.equal(source, "F"+code);
+// Las referencias de la transcripción son tiempos reales. Si el original es
+// privado, solo se consignan los límites de los pasajes, nunca su texto.
+function locators(poster) {
+    const {code, locatorLabel, locators} = poster;
+    const url = new URL(`la-telarana/analisis-fuente/f${code}-transcript.json`, root);
     const seconds = stamp => {
         assert.match(stamp, /^(?:\d+:)?[0-5]?\d:[0-5]\d$/, `F${code}: minutaje inválido`);
         return stamp.split(":").reduce((n, part) => n*60 + Number(part), 0);
     };
-    const marks = new Set(captions.map(c => seconds(c.time)));
+    if (fs.existsSync(url)) {
+        const {captions, source} = JSON.parse(fs.readFileSync(url));
+        assert.equal(source, "F"+code);
+        assert(!locators && !locatorLabel, `F${code}: usar el minutaje público de esta fuente`);
+        return {marks: captions.map(c => seconds(c.time)), position: seconds};
+    }
+    const catalog = JSON.parse(read("la-telarana/progreso-fuentes.json")).sourceCatalog;
+    const review = catalog.entries.find(e => e.order === Number(code))?.canonicalDriveReview;
+    assert(hasText(locatorLabel) && Array.isArray(locators) && locators.length >= 3 && locators.every(hasText),
+        `F${code}: documentar los límites de los bloques del original`);
+    if (review?.unit === "caption_segments") {
+        return {marks: locators.map(seconds), position: seconds};
+    }
+    assert.equal(new Set(locators).size, locators.length, `F${code}: localizador duplicado`);
+    return {marks: locators.map((_, i) => i), position: value => locators.indexOf(value)};
+}
+
+function verifyOutline(poster) {
+    const {code, outline} = poster;
+    assert(Array.isArray(outline) && outline.length > 0, `F${code}: falta el resumen por bloques`);
+    for (const key of ["section", "reading", "keys", "topics", "notes", "footer", "quoteCredit"]) {
+        assert(!(key in poster), `F${code}: integrar ${key} en los bloques con su referencia`);
+    }
+    const {marks, position} = locators(poster);
+    const valid = new Set(marks);
     const titles = new Set();
-    let next = seconds(captions[0].time);
+    let next = marks[0];
     const copy = [poster.title, poster.thesis];
     for (const {heading, icon, blocks} of outline) {
         assert(hasText(heading) && hasText(icon) && Array.isArray(blocks) && blocks.length,
@@ -79,17 +137,19 @@ function verifyOutline(poster) {
         copy.push(heading);
         for (const block of blocks) {
             assert([block.start, block.end, block.title, block.body, block.icon].every(hasText),
-                `F${code}: faltan tiempos o contenido en ${heading}`);
-            assert(!titles.has(block.title), `F${code}: bloque repetido ${block.title}`);
-            titles.add(block.title);
-            assert.equal(seconds(block.start), next, `F${code}: salto o solapamiento en ${block.title}`);
-            const end = seconds(block.end);
-            assert(end > next && marks.has(end), `F${code}: fin sin pasaje en ${block.title}`);
+                `F${code}: faltan límites o contenido en ${heading}`);
+            const title = block.title.trim().toLocaleLowerCase("es");
+            assert(!titles.has(title), `F${code}: bloque repetido ${block.title}`);
+            titles.add(title);
+            assert.equal(position(block.start), next, `F${code}: salto o solapamiento en ${block.title}`);
+            const end = position(block.end);
+            assert(end > next && valid.has(end), `F${code}: fin sin pasaje en ${block.title}`);
             next = end;
             copy.push(block.title, block.body);
         }
     }
-    assert.equal(next, seconds(captions.at(-1).time), `F${code}: falta el final de la transcripción`);
+    assert(titles.size >= 2, `F${code}: desglosar los temas en bloques`);
+    assert.equal(next, marks.at(-1), `F${code}: falta el final de la fuente`);
     return copy;
 }
 
@@ -106,7 +166,11 @@ for (const poster of posters) {
     assert(tags.endsWith("F" + code), `F${code}: el rótulo identifica otra fuente`);
     assert([accent, tint].every(color => /^[0-9a-f]{6}$/i.test(color)), `F${code}: color editorial inválido`);
     const changed = previous.size && JSON.stringify(previous.get(code)) !== JSON.stringify(poster);
-    if (poster.outline || code === "105" || (changed && Number(code) >= 98)) {
+    if (changed && previous.get(code)?.file === file) {
+        const paths = execFileSync("git", ["diff", "--name-only", base, "--", registry[code].slice(1)], {cwd: root});
+        assert(paths.length, `F${code}: falta regenerar la imagen tras cambiar el guion`);
+    }
+    if (poster.outline || !archived[code] || changed) {
         verifySummary(verifyOutline(poster), code);
         continue;
     }
@@ -124,7 +188,7 @@ for (const poster of posters) {
     }
     if (code === "04" || timeline || changed) {
         const copy = [title, thesis, section, reading, footer, ...[...keys,...topics,...notes].flatMap(t => [t.title, t.body])];
-                verifySummary(copy, code);
+        verifySummary(copy, code);
     }
 }
 
@@ -136,7 +200,11 @@ for (const [code, href] of Object.entries(registry)) {
     assert(href.startsWith(prefix) && /^[a-z0-9-]+\.png$/.test(href.slice(prefix.length)),
         `F${code}: la ruta debe ser un PNG público con el mismo código`);
     const png = read(href.slice(1));
-    validatePng(png, code);
+    const poster = posters.find(p => p.code === code);
+    const original = code === referenceCode || (archived[code] &&
+        createHash("sha256").update(JSON.stringify(poster)).update(png).digest("hex") === archived[code]);
+    if (!original) assert(poster.outline, `F${code}: una imagen nueva o revisada requiere bloques localizados`);
+    validatePng(png, code, poster, original);
     const hash = createHash("sha256").update(png).digest("hex");
     assert(!hashes.has(hash), `F${code}: la imagen se reutiliza en otra fuente`);
     hashes.add(hash);

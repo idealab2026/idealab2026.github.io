@@ -1261,60 +1261,91 @@
     "accent": "773C30",
     "tint": "F1E2D9",
     "thesis": "Íñigo dejó las armas y quiso vivir en Jerusalén. Al tener que regresar, buscó otra forma de servir. En París, seis compañeros se sumaron a su proyecto.",
-    "section": "De la corte a las misiones",
-    "keys": [
+    "outline": [
       {
-        "title": "La casa de Loyola",
-        "period": "0:24",
-        "body": "Íñigo nació en 1491 cerca de Azpeitia. El menor de trece hermanos creció entre historias de soldados y devociones familiares. A los quince años se fue a Arévalo.",
-        "icon": "house"
+        "heading": "De la casa de Loyola a París",
+        "icon": "map",
+        "blocks": [
+          {
+            "start": "0:00",
+            "end": "1:15",
+            "title": "La casa de Loyola",
+            "body": "Íñigo nació en 1491 cerca de Azpeitia. El menor de trece hermanos creció entre relatos de campañas militares, devociones familiares y visitas a los santuarios de la zona.",
+            "icon": "house"
+          },
+          {
+            "start": "1:15",
+            "end": "1:55",
+            "title": "La vida en la corte",
+            "body": "A los quince años, Íñigo se instaló en la casa del contador Juan Velázquez de Cuéllar en Arévalo. Allí aprendió retórica, manejo de armas y trabajo de despacho.",
+            "icon": "building.columns"
+          },
+          {
+            "start": "1:55",
+            "end": "3:06",
+            "title": "La herida",
+            "body": "En 1521, Íñigo cayó herido en la defensa de Pamplona. Durante la convalecencia en Loyola, una vida de Cristo y las historias de santos despertaron su deseo de peregrinar.",
+            "icon": "shield"
+          },
+          {
+            "start": "3:06",
+            "end": "3:41",
+            "title": "Veinte días",
+            "body": "Tras las dudas de Manresa y un viaje difícil, llegó a Jerusalén en 1523. Quería quedarse allí, pero a los veinte días tuvo que volver por orden de los franciscanos.",
+            "icon": "figure.walk"
+          },
+          {
+            "start": "3:41",
+            "end": "5:02",
+            "title": "Los votos de París",
+            "body": "Íñigo viajó a pie a París para formarse. El estudio y los ejercicios espirituales lo unieron a Francisco Javier, Pedro Fabro y otros cuatro compañeros. Hicieron votos en 1534.",
+            "icon": "person.3"
+          }
+        ]
       },
       {
-        "title": "La herida",
-        "period": "1:39",
-        "body": "En la corte aprendió retórica, armas y trabajo de despacho. En 1521, la defensa de Pamplona lo devolvió a casa con una pierna herida y sin carrera militar.",
-        "icon": "shield"
-      },
-      {
-        "title": "Veinte días",
-        "period": "2:42",
-        "body": "En cama leyó vidas de santos y soñó con vivir en Tierra Santa. En 1523, tras unos veinte días allí, tuvo que regresar por orden de los franciscanos.",
-        "icon": "book"
-      },
-      {
-        "title": "Siete amigos",
-        "period": "3:57",
-        "body": "En París, el estudio y los ejercicios espirituales unieron a Ignacio, Francisco Javier, Pedro Fabro y otros cuatro compañeros. Hicieron votos en 1534.",
-        "icon": "person.3"
-      },
-      {
-        "title": "Cartas desde Roma",
-        "period": "5:02",
-        "body": "Paulo III aprobó la Compañía en 1540. Ignacio la dirigió desde Roma por medio de miles de cartas. Cuando murió en 1556, ya eran cerca de mil jesuitas.",
-        "icon": "envelope"
-      },
-      {
-        "title": "Otras lenguas",
-        "period": "6:02",
-        "body": "Javier predicó en la India. En el virreinato del Perú, Bárzana aprendió hasta nueve lenguas indígenas. Acosta escribió sobre la naturaleza de las Indias.",
-        "icon": "globe"
+        "heading": "La Compañía de Jesús en el mundo",
+        "icon": "globe",
+        "blocks": [
+          {
+            "start": "5:02",
+            "end": "6:02",
+            "title": "Cartas desde Roma",
+            "body": "Paulo III aprobó la Compañía de Jesús en 1540. Ignacio la dirigió desde Roma por medio de miles de cartas. Cuando murió en 1556, ya eran cerca de mil jesuitas.",
+            "icon": "envelope"
+          },
+          {
+            "start": "6:02",
+            "end": "6:47",
+            "title": "Otras lenguas",
+            "body": "Javier predicó en la India. En el virreinato del Perú, Bárzana aprendió hasta nueve lenguas indígenas. Acosta escribió sobre la naturaleza y las costumbres de las Indias.",
+            "icon": "bubble.left.and.bubble.right"
+          },
+          {
+            "start": "6:47",
+            "end": "7:10",
+            "title": "Ciencia y arte",
+            "body": "Clavio contrastó observaciones de Galileo. Andrea Pozzo trabajó como pintor y arquitecto. El vídeo atribuye a Hervás y Panduro gramáticas de 25 lenguas.",
+            "icon": "moon.stars"
+          },
+          {
+            "start": "7:10",
+            "end": "7:27",
+            "title": "La red educativa",
+            "body": "Los colegios llegaron después de las primeras misiones. Según Academia Play, en 1773 los jesuitas contaban con 621 centros cuando Clemente XIV suprimió la orden.",
+            "icon": "graduationcap"
+          },
+          {
+            "start": "7:27",
+            "end": "8:10",
+            "title": "Buscar a Dios",
+            "body": "En la espiritualidad de Ignacio, Dios actúa en la vida cotidiana. Aprender una lengua, estudiar el cielo y enseñar podían ser otras tantas maneras de servir.",
+            "icon": "book"
+          }
+        ]
       }
     ],
-    "topics": [],
-    "reading": "La ciencia y las aulas",
-    "notes": [
-      {
-        "title": "6:47 · Mirar a Venus",
-        "body": "Clavio contrastó observaciones de Galileo. Las fases de Venus admitían más de una explicación sobre el movimiento de los planetas.",
-        "icon": "moon.stars"
-      },
-      {
-        "title": "7:10 · La red de colegios",
-        "body": "La enseñanza llegó después. Academia Play cifra en 621 los centros educativos cuando Clemente XIV suprimió la orden en 1773.",
-        "icon": "graduationcap"
-      }
-    ],
-    "footer": "Ignacio buscaba a Dios en la vida cotidiana. Para sus compañeros, aprender una lengua, estudiar el cielo y enseñar también podían ser formas de servicio."
+    "orientation": "horizontal"
   },
   {
     "code": "108",
