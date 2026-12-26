@@ -1,16 +1,16 @@
 {
   "version": 2,
   "updatedAt": "2026-12-26",
-  "scope": "100 entradas audiovisuales y documentales, con 97 fuentes distintas y tres referencias duplicadas. F98–F109 con transcripciones de YouTube verificadas en Drive. Cada ficha registra por separado lectura, contraste y cotejo de audio. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96: 530/530 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F97: 1.296/1.296 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. La transcripción de F95 se muestra públicamente por instrucción expresa del propietario; los libros y demás datos privados permanecen fuera de la web.",
-  "total": 100,
+  "scope": "99 entradas audiovisuales y documentales, con 96 fuentes distintas y tres referencias duplicadas. F98–F108 con transcripciones de YouTube verificadas en Drive. Cada ficha registra por separado lectura, contraste y cotejo de audio. F92: 638/638 segmentos leídos con contraste selectivo, audio y QA integral pendientes. F93 y F94: lectura textual completa con audio y QA integral pendientes. F95: 1.275/1.275 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F96: 530/530 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. F97: 1.296/1.296 segmentos ingleses leídos con contraste selectivo; audio y QA integral pendientes. La transcripción de F95 se muestra públicamente por instrucción expresa del propietario; los libros y demás datos privados permanecen fuera de la web.",
+  "total": 99,
   "counts": {
     "reviewedPublished": 3,
     "inReview": 92,
-    "notStarted": 5,
-    "pending": 97,
+    "notStarted": 4,
+    "pending": 96,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
-    "uniqueSources": 97
+    "uniqueSources": 96
   },
   "reviewed": [
     {
@@ -13166,117 +13166,6 @@
       }
     },
     {
-      "order": 108,
-      "videoId": "7er-QZfaHB0",
-      "title": "10 Órdenes Católicas Explicadas en 12 Minutos",
-      "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
-      "status": "en_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": true,
-      "transcriptDocHasFullText": true,
-      "lastUpdated": "2026-12-26",
-      "transcriptAudioMatched": false,
-      "verifiedMinuteReferences": 0,
-      "verifiedParticipants": [],
-      "qualityNotes": "91/91 segmentos leídos en 4 lotes. Verificación documental selectiva. Audio y revisión editorial integral pendientes.",
-      "canonicalDriveReview": {
-        "version": 1,
-        "source": "IDEA_LAB_DRIVE_CANONICAL",
-        "hashBasis": "texto_UTF8_devuelto_por_Drive",
-        "sha256": "e6bc29d22c5703c340e449c702d73f1c618128fbe03910c0675f63615d8ee33f",
-        "unit": "caption_segments",
-        "totalUnits": 91,
-        "readbackVerified": true,
-        "lastRead": "2026-12-26",
-        "batches": [
-          {
-            "start": 0,
-            "end": 22,
-            "sha256": "8f9ff42f7f801ea64b770aff21053ec58bab43a460679711afa6fc3ea7ad79e2",
-            "readAt": "2026-12-26",
-            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
-            "findings": "Franciscanos y jesuitas. El texto automático confunde la fecha de la custodia de Tierra Santa y presenta una cifra de bautismos ilegible.",
-            "startSec": 0,
-            "endSec": 170
-          },
-          {
-            "start": 22,
-            "end": 40,
-            "sha256": "db183840396d331a0ee35ecff21f4ce5b837bc75d7e76c03ab1d1ec1d3dc73b1",
-            "readAt": "2026-12-26",
-            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
-            "findings": "Dominicos y benedictinos. Se contrasta la identidad del papa que regresó de Aviñón y se separa la labor monástica de la conjetura sobre el Renacimiento.",
-            "startSec": 170,
-            "endSec": 314
-          },
-          {
-            "start": 40,
-            "end": 65,
-            "sha256": "82681d9523359e359f8d1b499a27b06e948b73403a437ce34a31796d7a558877",
-            "readAt": "2026-12-26",
-            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
-            "findings": "Carmelitas, agustinos y trapenses. Se cotejan la reforma de Ávila, el siglo de la estricta observancia y la atribución de un lema cartujo.",
-            "startSec": 314,
-            "endSec": 516
-          },
-          {
-            "start": 65,
-            "end": 91,
-            "sha256": "ab2f337e06190cdff83a4f0c1681141daedfefb9c0072a7c76e2528ac489d892",
-            "readAt": "2026-12-26",
-            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
-            "findings": "Salesianos, redentoristas y capuchinos. Se identifica al papa de la canonización de Savio y se distingue la reforma capuchina de su aprobación. Se incluye el cierre del canal.",
-            "startSec": 516,
-            "endSec": 711
-          }
-        ],
-        "ingestionCheck": {
-          "sha256": "13222e294d931eb5599a1b0fa1c108703f2d02675c1e1f7d6465a391775f54c8",
-          "checkedAt": "2026-12-26",
-          "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
-          "result": "91 segmentos verificados, desde 0:00 hasta 11:51. Pendientes el análisis y el cotejo del audio."
-        }
-      },
-      "sourcePrimaryModule": "la-telarana/fuente-108-revision.js",
-      "sourceNodesDocumented": 93,
-      "sourceRelationsDocumented": 91,
-      "documentaryChecks": 19,
-      "sourceTimelineVerifiedEventsCommitted": 12,
-      "strictAudit": {
-        "version": 1,
-        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
-        "sha256": "e6bc29d22c5703c340e449c702d73f1c618128fbe03910c0675f63615d8ee33f",
-        "hashBasis": "texto_UTF8_devuelto_por_Drive",
-        "totalSegments": 91,
-        "reviewedRanges": [
-          [
-            0,
-            22
-          ],
-          [
-            22,
-            40
-          ],
-          [
-            40,
-            65
-          ],
-          [
-            65,
-            91
-          ]
-        ],
-        "reviewedSegments": 91,
-        "textCoverage": 100,
-        "lastReviewed": "2026-12-26",
-        "segmentIndex": "zero_based_half_open",
-        "nextSegment": 91,
-        "audioVerified": false,
-        "fullEditorialQA": false,
-        "strictComplete": false
-      }
-    },
-    {
       "order": 107,
       "videoId": "VZpTQjwNWjg",
       "title": "Breve historia de los jesuitas",
@@ -13999,15 +13888,170 @@
         "fullEditorialQA": false,
         "strictComplete": false
       }
+    },
+    {
+      "order": 108,
+      "videoId": "0esR2KrhWE8",
+      "title": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+      "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26",
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Juan V. Fernández de la Gala"
+      ],
+      "qualityNotes": "507/507 segmentos leídos en 7 lotes. Verificación documental selectiva. Audio y revisión editorial integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "b4fb34c400562322f380c204539b05a3ece3adaafe0afb8a19e8fcbd0b884138",
+        "unit": "caption_segments",
+        "totalUnits": 507,
+        "readbackVerified": true,
+        "lastRead": "2026-12-26",
+        "batches": [
+          {
+            "start": 0,
+            "end": 48,
+            "sha256": "9366f46625f721191d70391916be0a6345b312fece5f4e64606c36dcafa04141",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Presentación del libro, primer contacto con Teilhard en el colegio, antropología y actividad de la asociación. Se distingue al ponente del autor que cita.",
+            "startSec": 17,
+            "endSec": 404
+          },
+          {
+            "start": 48,
+            "end": 101,
+            "sha256": "719cf475a1953c3b8262e3dede4bdff3db9f028c15aa41a25759408f81c756e4",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Metáforas de lectura, vocabulario de la evolución, Génesis y atención a la materia. Se distinguen las imágenes del ponente de las afirmaciones científicas.",
+            "startSec": 404,
+            "endSec": 830
+          },
+          {
+            "start": 101,
+            "end": 165,
+            "sha256": "ba33e17fc36da4692d0d6264b66615f7c28ce47a7dda8b10d22df2237c544283",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Infancia en Auvernia, muestras familiares, colegio y vocación. Bremond dejó la orden. El nombre del profesor de física queda abierto por las variantes del subtítulo.",
+            "startSec": 830,
+            "endSec": 1355
+          },
+          {
+            "start": 165,
+            "end": 238,
+            "sha256": "7f8edff008760cb11066d960ebf92d4f7a08c2ab7dca8e629f76dd1a75ba218d",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Magisterio egipcio, teología en Inglaterra y trabajo con Boule. Se separan las tradiciones devocionales, las citas personales y las fechas militares documentadas.",
+            "startSec": 1355,
+            "endSec": 1937
+          },
+          {
+            "start": 238,
+            "end": 348,
+            "sha256": "a9c9ba271637dde24f0435d25d81541a417b35a2190ff47c394ededfd7215726",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Tesis, notas sobre el pecado original, misiones asiáticas y oración de 1923. Se contrasta el papel de Pei Wenzhong para evitar confundir al autor de un telegrama con quien halló el fósil.",
+            "startSec": 1937,
+            "endSec": 2824
+          },
+          {
+            "start": 348,
+            "end": 440,
+            "sha256": "a510c78af78c661675b24d49f7e41348f657a0e69279ebb7844ff91974311751",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Crisis cardíaca, límites del trabajo de campo y legado editorial. Se contrasta el pontífice de Humani generis y se separa el aviso de las restricciones narradas por lectores.",
+            "startSec": 2824,
+            "endSec": 3541
+          },
+          {
+            "start": 440,
+            "end": 507,
+            "sha256": "2f9095ff3b633b2c2aada216350848f0b3a9e3cde139feaf5a726f9da9c219bc",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Novela y adaptación, carta de Arrupe, homilía de Francisco en Mongolia e índice de Convergencias. Las identificaciones probables y el origen biográfico de las pertenencias se señalan por separado.",
+            "startSec": 3541,
+            "endSec": 4069
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "591946e5baa3e44e2ec99485e62ec9d53127995ce794e685dea7dab3aea8f0f7",
+          "checkedAt": "2026-12-26",
+          "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+          "result": "507 segmentos verificados, desde 0:17 hasta 1:07:49. Pendientes el análisis y el cotejo del audio."
+        }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-108-revision.js",
+      "sourceNodesDocumented": 173,
+      "sourceRelationsDocumented": 199,
+      "documentaryChecks": 38,
+      "sourceTimelineVerifiedEventsCommitted": 16,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "b4fb34c400562322f380c204539b05a3ece3adaafe0afb8a19e8fcbd0b884138",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 507,
+        "reviewedRanges": [
+          [
+            0,
+            48
+          ],
+          [
+            48,
+            101
+          ],
+          [
+            101,
+            165
+          ],
+          [
+            165,
+            238
+          ],
+          [
+            238,
+            348
+          ],
+          [
+            348,
+            440
+          ],
+          [
+            440,
+            507
+          ]
+        ],
+        "reviewedSegments": 507,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-26",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 507,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 955,
+    "committedVerifiedEvents": 971,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 634,
+    "fromSourceInReview": 638,
     "fromBibliography": 188,
     "publishedInPages": false,
     "eventsBySource": {
@@ -14928,19 +14972,23 @@
         "study-f107-vuelo"
       ],
       "108": [
-        "study-f108-predicadores",
-        "study-f108-custodia",
-        "study-f108-retorno",
-        "study-f108-capuchinos",
-        "study-f106-bula",
-        "study-f108-avila",
-        "study-f108-ligorio",
-        "study-f108-mayela",
-        "study-f108-salesianos",
-        "study-f108-bosco",
-        "study-f108-savio",
-        "study-f108-pio",
-        "study-f108-bergoglio"
+        "study-f106-pamplona",
+        "study-f108-nacimiento",
+        "study-f108-noviciado",
+        "study-f108-douaumont",
+        "study-f108-armisticio",
+        "study-f108-ordos",
+        "study-f108-craneo",
+        "study-f108-crucero",
+        "study-f108-infarto",
+        "study-f108-enciclica",
+        "study-f108-final",
+        "study-f108-advertencia",
+        "study-f108-concilio",
+        "study-f108-eucaristia",
+        "study-f108-parlamento",
+        "study-f108-laudato",
+        "study-f108-ulaan"
       ],
       "libro-sapiens": [
         "study-libro-sapiens-genoma-neandertal",
@@ -15150,11 +15198,26 @@
         "study-libro-espana-solucion-ley-referendum-2017",
         "study-libro-espana-solucion-deficit-2010",
         "study-libro-espana-solucion-orden-14158-2025"
+      ],
+      "archivo-ordenes": [
+        "study-f108-predicadores",
+        "study-f108-custodia",
+        "study-f108-retorno",
+        "study-f108-capuchinos",
+        "study-f106-bula",
+        "study-f108-avila",
+        "study-f108-ligorio",
+        "study-f108-mayela",
+        "study-f108-salesianos",
+        "study-f108-bosco",
+        "study-f108-savio",
+        "study-f108-pio",
+        "study-f108-bergoglio"
       ]
     },
     "verifiedDeployRun": "https://github.com/idealab2026/idealab2026.github.io/actions/runs/42658751871",
     "publishedCheckDate": "2026-11-11",
-    "fromSupplementalResearch": 7
+    "fromSupplementalResearch": 19
   },
   "supplementalResearch": [
     {
@@ -15203,17 +15266,6 @@
       "videoId": "JpBwx8Leijo",
       "title": "\"Este es el Secreto más Oscuro del Vaticano\" | Oliver Ibáñez - WORLDCA$T",
       "sourceUrl": "https://www.youtube.com/watch?v=JpBwx8Leijo",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": true,
-      "transcriptDocHasFullText": true,
-      "lastUpdated": "2026-12-26"
-    },
-    {
-      "order": 109,
-      "videoId": "0esR2KrhWE8",
-      "title": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
-      "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
       "status": "pendiente_revision",
       "reviewComplete": false,
       "rawTranscriptAvailable": true,
@@ -15305,7 +15357,7 @@
   },
   "sourceCatalog": {
     "provenance": "TSV NotebookLM del 09/11/2026 + fuentes remitidas por el usuario, cinco nuevas el 13/11/2026; títulos de estas cinco por verificar.",
-    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026. F80–F82: tres entrevistas electorales The Wild Project de Feijóo, Sánchez y Colau, con transcripción íntegra aportada en Drive y lectura textual 08/12/2026. F83–F91: libros de la Biblioteca de Montecristo, numeración compartida. F92: entrevista Vaquero Podcast #169 con César Vidal, incorporada el 13/12/2026. F93: entrevista Aladetres 213 con Iván Espinosa de los Monteros, incorporada el 13/12/2026. F94: The Ezra Klein Show, entrevista a Barack Obama, incorporada el 14/12/2026. F98–F103 corresponden a seis vídeos nuevos del 22/12/2026, en orden de recepción. El cuarto enlace (ZNk047sMs04, t=2s) corresponde a F97 y conserva su número y su cobertura. F104–F109 corresponden a seis vídeos añadidos el 26/12/2026 en el orden de recepción.",
+    "numbering": "01–69: numeración anterior preservada; F70–F74: cinco vídeos aportados el 13/11/2026; F75–F77: incorporaciones posteriores del usuario. F77: Eric Frattini con Uri Sabat, 07/12/2026. F78–F79: Rubén Gisbert con Pedro Gallego y Vaquero Podcast con Chapu Apaolaza; transcripciones aportadas y leídas el 08/12/2026. F80–F82: tres entrevistas electorales The Wild Project de Feijóo, Sánchez y Colau, con transcripción íntegra aportada en Drive y lectura textual 08/12/2026. F83–F91: libros de la Biblioteca de Montecristo, numeración compartida. F92: entrevista Vaquero Podcast #169 con César Vidal, incorporada el 13/12/2026. F93: entrevista Aladetres 213 con Iván Espinosa de los Monteros, incorporada el 13/12/2026. F94: The Ezra Klein Show, entrevista a Barack Obama, incorporada el 14/12/2026. F98–F103 corresponden a seis vídeos nuevos del 22/12/2026, en orden de recepción. El cuarto enlace (ZNk047sMs04, t=2s) corresponde a F97 y conserva su número y su cobertura. F104–F108 son las cinco altas que se conservan del 26/12/2026. La conferencia de Teilhard ocupa el último puesto tras retirar el vídeo sobre diez órdenes religiosas.",
     "entries": [
       {
         "order": 1,
@@ -38391,10 +38443,10 @@
       {
         "order": 108,
         "notebook": null,
-        "title": "10 Órdenes Católicas Explicadas en 12 Minutos",
-        "sourceUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
-        "originalUrl": "https://www.youtube.com/watch?v=7er-QZfaHB0",
-        "videoId": "7er-QZfaHB0",
+        "title": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
+        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "originalUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
+        "videoId": "0esR2KrhWE8",
         "type": "youtube",
         "duplicateOf": null,
         "status": "en_revision",
@@ -38412,145 +38464,6 @@
           "driveReadbackVerified": true,
           "timecodedTranscriptReadbackVerified": true,
           "timecodedTranscriptAudioVerified": false,
-          "transcriptCharactersReadBack": 11639,
-          "timecodedTranscriptFormat": "YouTube_original_ES",
-          "timecodedTranscriptSegments": 91,
-          "timecodedTranscriptEditorialReviewComplete": false,
-          "timecodedTranscriptSha256": "e6bc29d22c5703c340e449c702d73f1c618128fbe03910c0675f63615d8ee33f",
-          "transcriptAudioMatched": false
-        },
-        "analysisCoverage": {
-          "percent": 100,
-          "state": "auditoria_canonica_parcial",
-          "readyForDeepReview": true,
-          "audioVerified": false,
-          "signals": {
-            "entities": 93,
-            "relations": 91,
-            "biographies": 0,
-            "statements": 29,
-            "independentChecks": 19,
-            "verifiedTimelineEvents": 12,
-            "captionSegments": 91
-          },
-          "nextAction": "Cotejar el audio, las identificaciones inciertas y las afirmaciones que requieren contraste adicional.",
-          "strictAudit": {
-            "version": 1,
-            "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
-            "sha256": "e6bc29d22c5703c340e449c702d73f1c618128fbe03910c0675f63615d8ee33f",
-            "hashBasis": "texto_UTF8_devuelto_por_Drive",
-            "totalSegments": 91,
-            "reviewedRanges": [
-              [
-                0,
-                22
-              ],
-              [
-                22,
-                40
-              ],
-              [
-                40,
-                65
-              ],
-              [
-                65,
-                91
-              ]
-            ],
-            "reviewedSegments": 91,
-            "textCoverage": 100,
-            "lastReviewed": "2026-12-26",
-            "segmentIndex": "zero_based_half_open",
-            "nextSegment": 91,
-            "audioVerified": false,
-            "fullEditorialQA": false,
-            "strictComplete": false
-          }
-        },
-        "canonicalDriveReview": {
-          "version": 1,
-          "source": "IDEA_LAB_DRIVE_CANONICAL",
-          "hashBasis": "texto_UTF8_devuelto_por_Drive",
-          "sha256": "e6bc29d22c5703c340e449c702d73f1c618128fbe03910c0675f63615d8ee33f",
-          "unit": "caption_segments",
-          "totalUnits": 91,
-          "readbackVerified": true,
-          "lastRead": "2026-12-26",
-          "batches": [
-            {
-              "start": 0,
-              "end": 22,
-              "sha256": "8f9ff42f7f801ea64b770aff21053ec58bab43a460679711afa6fc3ea7ad79e2",
-              "readAt": "2026-12-26",
-              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
-              "findings": "Franciscanos y jesuitas. El texto automático confunde la fecha de la custodia de Tierra Santa y presenta una cifra de bautismos ilegible.",
-              "startSec": 0,
-              "endSec": 170
-            },
-            {
-              "start": 22,
-              "end": 40,
-              "sha256": "db183840396d331a0ee35ecff21f4ce5b837bc75d7e76c03ab1d1ec1d3dc73b1",
-              "readAt": "2026-12-26",
-              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
-              "findings": "Dominicos y benedictinos. Se contrasta la identidad del papa que regresó de Aviñón y se separa la labor monástica de la conjetura sobre el Renacimiento.",
-              "startSec": 170,
-              "endSec": 314
-            },
-            {
-              "start": 40,
-              "end": 65,
-              "sha256": "82681d9523359e359f8d1b499a27b06e948b73403a437ce34a31796d7a558877",
-              "readAt": "2026-12-26",
-              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
-              "findings": "Carmelitas, agustinos y trapenses. Se cotejan la reforma de Ávila, el siglo de la estricta observancia y la atribución de un lema cartujo.",
-              "startSec": 314,
-              "endSec": 516
-            },
-            {
-              "start": 65,
-              "end": 91,
-              "sha256": "ab2f337e06190cdff83a4f0c1681141daedfefb9c0072a7c76e2528ac489d892",
-              "readAt": "2026-12-26",
-              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
-              "findings": "Salesianos, redentoristas y capuchinos. Se identifica al papa de la canonización de Savio y se distingue la reforma capuchina de su aprobación. Se incluye el cierre del canal.",
-              "startSec": 516,
-              "endSec": 711
-            }
-          ],
-          "ingestionCheck": {
-            "sha256": "13222e294d931eb5599a1b0fa1c108703f2d02675c1e1f7d6465a391775f54c8",
-            "checkedAt": "2026-12-26",
-            "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
-            "result": "91 segmentos verificados, desde 0:00 hasta 11:51. Pendientes el análisis y el cotejo del audio."
-          }
-        }
-      },
-      {
-        "order": 109,
-        "notebook": null,
-        "title": "Teilhard de Chardin, entre el cielo y el suelo: Testimonios para la Iglesia del futuro",
-        "sourceUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
-        "originalUrl": "https://www.youtube.com/watch?v=0esR2KrhWE8",
-        "videoId": "0esR2KrhWE8",
-        "type": "youtube",
-        "duplicateOf": null,
-        "status": "pendiente_revision",
-        "reviewComplete": false,
-        "fullTranscriptAvailable": true,
-        "tracking": {
-          "initiated": false,
-          "docTranscriptionCreated": true,
-          "transcriptContentImported": true,
-          "docTranscriptionUrl": null,
-          "complete": false,
-          "inReview": false,
-          "imageRuntimeVerified": false,
-          "lastUpdated": "2026-12-26",
-          "driveReadbackVerified": true,
-          "timecodedTranscriptReadbackVerified": true,
-          "timecodedTranscriptAudioVerified": false,
           "transcriptCharactersReadBack": 60043,
           "timecodedTranscriptFormat": "YouTube_original_ES",
           "timecodedTranscriptSegments": 507,
@@ -38559,32 +38472,61 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "pendiente_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 173,
+            "relations": 199,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "statements": 44,
+            "independentChecks": 38,
+            "verifiedTimelineEvents": 16,
             "captionSegments": 507
           },
-          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "nextAction": "Cotejar el audio, las identificaciones inciertas y las afirmaciones que requieren contraste adicional.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
             "sha256": "b4fb34c400562322f380c204539b05a3ece3adaafe0afb8a19e8fcbd0b884138",
             "hashBasis": "texto_UTF8_devuelto_por_Drive",
             "totalSegments": 507,
-            "reviewedRanges": [],
-            "reviewedSegments": 0,
-            "textCoverage": 0,
-            "lastReviewed": null,
+            "reviewedRanges": [
+              [
+                0,
+                48
+              ],
+              [
+                48,
+                101
+              ],
+              [
+                101,
+                165
+              ],
+              [
+                165,
+                238
+              ],
+              [
+                238,
+                348
+              ],
+              [
+                348,
+                440
+              ],
+              [
+                440,
+                507
+              ]
+            ],
+            "reviewedSegments": 507,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-26",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 0,
+            "nextSegment": 507,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false
@@ -38599,7 +38541,78 @@
           "totalUnits": 507,
           "readbackVerified": true,
           "lastRead": "2026-12-26",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 48,
+              "sha256": "9366f46625f721191d70391916be0a6345b312fece5f4e64606c36dcafa04141",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Presentación del libro, primer contacto con Teilhard en el colegio, antropología y actividad de la asociación. Se distingue al ponente del autor que cita.",
+              "startSec": 17,
+              "endSec": 404
+            },
+            {
+              "start": 48,
+              "end": 101,
+              "sha256": "719cf475a1953c3b8262e3dede4bdff3db9f028c15aa41a25759408f81c756e4",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Metáforas de lectura, vocabulario de la evolución, Génesis y atención a la materia. Se distinguen las imágenes del ponente de las afirmaciones científicas.",
+              "startSec": 404,
+              "endSec": 830
+            },
+            {
+              "start": 101,
+              "end": 165,
+              "sha256": "ba33e17fc36da4692d0d6264b66615f7c28ce47a7dda8b10d22df2237c544283",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Infancia en Auvernia, muestras familiares, colegio y vocación. Bremond dejó la orden. El nombre del profesor de física queda abierto por las variantes del subtítulo.",
+              "startSec": 830,
+              "endSec": 1355
+            },
+            {
+              "start": 165,
+              "end": 238,
+              "sha256": "7f8edff008760cb11066d960ebf92d4f7a08c2ab7dca8e629f76dd1a75ba218d",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Magisterio egipcio, teología en Inglaterra y trabajo con Boule. Se separan las tradiciones devocionales, las citas personales y las fechas militares documentadas.",
+              "startSec": 1355,
+              "endSec": 1937
+            },
+            {
+              "start": 238,
+              "end": 348,
+              "sha256": "a9c9ba271637dde24f0435d25d81541a417b35a2190ff47c394ededfd7215726",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Tesis, notas sobre el pecado original, misiones asiáticas y oración de 1923. Se contrasta el papel de Pei Wenzhong para evitar confundir al autor de un telegrama con quien halló el fósil.",
+              "startSec": 1937,
+              "endSec": 2824
+            },
+            {
+              "start": 348,
+              "end": 440,
+              "sha256": "a510c78af78c661675b24d49f7e41348f657a0e69279ebb7844ff91974311751",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Crisis cardíaca, límites del trabajo de campo y legado editorial. Se contrasta el pontífice de Humani generis y se separa el aviso de las restricciones narradas por lectores.",
+              "startSec": 2824,
+              "endSec": 3541
+            },
+            {
+              "start": 440,
+              "end": 507,
+              "sha256": "2f9095ff3b633b2c2aada216350848f0b3a9e3cde139feaf5a726f9da9c219bc",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Novela y adaptación, carta de Arrupe, homilía de Francisco en Mongolia e índice de Convergencias. Las identificaciones probables y el origen biográfico de las pertenencias se señalan por separado.",
+              "startSec": 3541,
+              "endSec": 4069
+            }
+          ],
           "ingestionCheck": {
             "sha256": "591946e5baa3e44e2ec99485e62ec9d53127995ce794e685dea7dab3aea8f0f7",
             "checkedAt": "2026-12-26",
@@ -38749,8 +38762,7 @@
         105,
         106,
         107,
-        108,
-        109
+        108
       ],
       "transcriptsArchivedBeforeAnalysis": true,
       "storage": "native_Google_Docs_in_canonical_folder",

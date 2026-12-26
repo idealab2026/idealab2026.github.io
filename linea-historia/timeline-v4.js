@@ -874,7 +874,7 @@ function showStudyNote(d){
  if(info.confirmedBy&&info.confirmedBy.url)documentedLink(proof,info.confirmedBy.url,info.confirmedBy.label||"Consultar fuente de contraste");
  root.append(proof);
  root.append(el("h3","Referencia en La Telaraña","wiki-section-title"));
- if(!info.bookSourceId)root.append(el("p",info.sourceOrder?("Estudio de la fuente "+info.sourceOrder+". El testimonio no sustituye a la documentación del hecho."):("Estudio complementario de La Telaraña. Numeración pendiente de reconciliar con el catálogo; el episodio no sustituye a las pruebas históricas."),"source-note"));
+ if(!info.bookSourceId)root.append(el("p",info.sourceOrder?("Estudio de la fuente "+info.sourceOrder+". El testimonio no sustituye a la documentación del hecho."):info.sourceCatalogStatus==="retirada_del_listado"?"Estudio complementario de La Telaraña. El vídeo se retiró del listado. La referencia documental se conserva.":("Estudio complementario de La Telaraña. Numeración pendiente de reconciliar con el catálogo; el episodio no sustituye a las pruebas históricas."),"source-note"));
  var contextual=el("div",null,"research-sources");
  if(info.sourceUrl)documentedLink(contextual,info.sourceUrl,info.bookSourceId?"Abrir ficha en la Biblioteca":"Consultar el episodio");
  if(Array.isArray(info.additionalSources))info.additionalSources.forEach(function(extra){

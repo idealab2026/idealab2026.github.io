@@ -1876,93 +1876,549 @@
   },
   {
     "code": "108",
-    "file": "f108-resumen-diez-ordenes-catolicas.png",
-    "tags": "VÍDEO  ·  F108",
-    "title": "Diez formas de\nvivir la fe",
-    "credit": "Órdenes y congregaciones católicas\nEntiende La Fe",
-    "accent": "573B67",
-    "tint": "ECE3F1",
-    "thesis": "Francisco de Asís dejó el negocio familiar para vivir de limosnas. Los benedictinos sostuvieron escuelas y copiaron libros. Don Bosco abrió talleres para que los jóvenes de Turín aprendieran un oficio.",
+    "file": "f108-resumen-teilhard.png",
+    "tags": "CONFERENCIA  ·  F108",
+    "title": "Teilhard, entre el\ncielo y el suelo",
+    "credit": "Juan V. Fernández de la Gala\nCentro Loyola",
+    "accent": "24516A",
+    "tint": "DFEBEC",
+    "thesis": "De niño vio oxidarse el hierro que creía eterno. De adulto, Teilhard estudió la evolución en los fósiles y vio en ella una creación que continúa.",
     "outline": [
       {
-        "heading": "Predicar, enseñar y conservar los libros",
+        "heading": "El encuentro con un geólogo",
         "icon": "book",
         "blocks": [
           {
-            "start": "0:00",
-            "end": "1:26",
-            "title": "Franciscanos",
-            "body": "Los frailes recorrían los caminos y atendían a los pobres. En 1342, dos bulas reconocieron su labor de custodia de los santuarios de Tierra Santa.",
-            "icon": "figure.walk"
+            "start": "0:17",
+            "end": "1:39",
+            "title": "Una voz silenciada",
+            "body": "Fernández de la Gala quiere que se oiga la voz del científico que tantos años tuvo que callar. Por eso cede la palabra a Teilhard y lee sus cartas.",
+            "icon": "mic",
+            "evidence": {
+              "idea": "0:17",
+              "support": "0:30"
+            }
           },
           {
-            "start": "1:26",
-            "end": "2:50",
-            "title": "Jesuitas",
-            "body": "En China aprendieron la lengua de la corte. En Paraguay organizaron con los guaraníes poblados con escuelas, hospitales, teatros y orquestas.",
-            "icon": "globe"
+            "start": "1:39",
+            "end": "3:03",
+            "title": "Cuarenta lectores",
+            "body": "Para Convergencias, el editor pidió a cuarenta personas que contaran qué había cambiado en su vida al leer a Teilhard. Boff y Chittister aceptaron.",
+            "icon": "book",
+            "evidence": {
+              "idea": "1:39",
+              "support": "1:54"
+            }
           },
           {
-            "start": "2:50",
-            "end": "4:05",
-            "title": "Dominicos",
-            "body": "Domingo de Guzmán respondió al catarismo con estudio y predicación. Tomás de Aquino incorporó ideas de filósofos griegos y árabes a la teología cristiana.",
-            "icon": "books.vertical"
+            "start": "3:03",
+            "end": "4:06",
+            "title": "Un nombre en tiza",
+            "body": "Un profesor escribió «Teilhard» en la pizarra. Para un alumno atraído por la fe y por la ciencia, era posible estudiar la evolución y seguir creyendo.",
+            "icon": "sparkles",
+            "evidence": {
+              "idea": "3:35",
+              "support": "3:50"
+            }
           },
           {
-            "start": "4:05",
-            "end": "5:14",
-            "title": "Benedictinos",
-            "body": "La regla de Benito combinó oración y trabajo. En los monasterios, los monjes copiaban manuscritos clásicos, cultivaban la tierra y preparaban remedios.",
-            "icon": "book"
+            "start": "4:06",
+            "end": "5:09",
+            "title": "Tres vértigos",
+            "body": "La distancia entre estrellas, el interior del átomo y la sucesión de generaciones dan vértigo al ponente. Cada escala cambia el lugar que se atribuye al ser humano.",
+            "icon": "star",
+            "evidence": {
+              "idea": "4:57",
+              "support": "5:03"
+            }
+          },
+          {
+            "start": "5:09",
+            "end": "6:44",
+            "title": "Bajo la cama",
+            "body": "El antropólogo llegó a guardar restos de 187 personas en casa, entre ellos dos fenicios bajo la cama. Reconstruir vidas exige imaginar cómo vivió cada persona.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "5:42",
+              "support": "5:58"
+            }
           }
         ]
       },
       {
-        "heading": "La oración y el servicio",
+        "heading": "Cómo leer la materia",
+        "icon": "eye",
+        "blocks": [
+          {
+            "start": "6:44",
+            "end": "9:00",
+            "title": "Cuatro oficios",
+            "body": "Para leer a Teilhard hay que cruzar geología, filosofía, mística y teología. Términos como «noosfera» y «punto omega» condensan ese esfuerzo.",
+            "icon": "network",
+            "evidence": {
+              "idea": "6:44",
+              "support": "8:17"
+            }
+          },
+          {
+            "start": "9:00",
+            "end": "10:16",
+            "title": "El barro",
+            "body": "Modelar el barro exige querer la materia que se transforma. El conferenciante traslada esa imagen al Génesis y al trabajo paciente con lo imperfecto.",
+            "icon": "heart",
+            "evidence": {
+              "idea": "9:17",
+              "support": "9:42"
+            }
+          },
+          {
+            "start": "10:16",
+            "end": "12:05",
+            "title": "Un fondo marino",
+            "body": "Donde otro ve una montaña, un geólogo reconoce un antiguo fondo marino. El ponente propone mirar una hoja con la misma atención a lo que esconde.",
+            "icon": "leaf",
+            "evidence": {
+              "idea": "11:20",
+              "support": "11:42"
+            }
+          },
+          {
+            "start": "12:05",
+            "end": "13:50",
+            "title": "La diafanía",
+            "body": "La geología lee estratos. El lector de la Biblia reconstruye lugares y épocas. Teilhard llama diafanía a ver a Dios a través de lo material.",
+            "icon": "eye",
+            "evidence": {
+              "idea": "12:15",
+              "support": "12:55"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Del volcán al noviciado",
+        "icon": "globe",
+        "blocks": [
+          {
+            "start": "13:50",
+            "end": "15:34",
+            "title": "Volcanes y plumas",
+            "body": "En la Auvernia volcánica, su padre le enseñó a recoger piedras, plumas e insectos. Los paseos de familia fueron su primera escuela de historia natural.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "14:59",
+              "support": "15:26"
+            }
+          },
+          {
+            "start": "15:34",
+            "end": "16:41",
+            "title": "Hierro y óxido",
+            "body": "El niño guardaba hierro junto a la cama porque parecía indestructible. El óxido le hizo buscar algo permanente más allá de la dureza de una piedra.",
+            "icon": "hourglass",
+            "evidence": {
+              "idea": "15:54",
+              "support": "16:26"
+            }
+          },
+          {
+            "start": "16:41",
+            "end": "18:59",
+            "title": "Pierre y piedra",
+            "body": "Bremond vio a un alumno serio, inmune a las lecturas más emocionantes. Tardó años en entender su pasión. En francés, «pierre» también significa piedra.",
+            "icon": "book",
+            "evidence": {
+              "idea": "18:18",
+              "support": "18:42"
+            }
+          },
+          {
+            "start": "18:59",
+            "end": "20:49",
+            "title": "Del aula al campo",
+            "body": "Su profesor de ciencias hacía visible una reacción química en el laboratorio y llevaba a la clase al campo. Allí Teilhard podía buscar sus propias muestras.",
+            "icon": "eye",
+            "evidence": {
+              "idea": "19:31",
+              "support": "19:48"
+            }
+          },
+          {
+            "start": "20:49",
+            "end": "22:35",
+            "title": "El noviciado",
+            "body": "En 1899 entra en el noviciado de Aix. Durante la formación jesuita, los años de letras y filosofía preceden a la docencia y al estudio de la teología.",
+            "icon": "clock",
+            "evidence": {
+              "idea": "20:49",
+              "support": "22:05"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Entre los fósiles y el frente",
+        "icon": "doc",
+        "blocks": [
+          {
+            "start": "22:35",
+            "end": "24:24",
+            "title": "El pozo de Egipto",
+            "body": "En El Cairo, Teilhard sale de excursión con sus alumnos. Una tradición sitúa en Matariya el pozo donde María habría lavado los pañales de Jesús.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "22:35",
+              "support": "23:40"
+            }
+          },
+          {
+            "start": "24:24",
+            "end": "25:57",
+            "title": "Dientes fósiles",
+            "body": "En sus días libres busca fósiles. En una carta cuenta que sus dientes de pez y una mandíbula de sirenio llegaron a la Sociedad Geológica de Francia.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "24:38",
+              "support": "24:46"
+            }
+          },
+          {
+            "start": "25:57",
+            "end": "27:10",
+            "title": "Un mundo en obras",
+            "body": "Para Teilhard, la creación continúa. Compara la presencia de Dios con el agua en que vive un pez y lee en san Pablo que el sufrimiento humano participa en la pasión.",
+            "icon": "cross",
+            "evidence": {
+              "idea": "26:05",
+              "support": "26:44"
+            }
+          },
+          {
+            "start": "27:10",
+            "end": "28:49",
+            "title": "El bosque inglés",
+            "body": "En Sussex estudia helechos fósiles. Al atardecer también percibe en el bosque una presencia religiosa. La misma mirada da lugar a dos lecturas del paisaje.",
+            "icon": "leaf",
+            "evidence": {
+              "idea": "27:42",
+              "support": "28:32"
+            }
+          },
+          {
+            "start": "28:49",
+            "end": "30:34",
+            "title": "Del museo al frente",
+            "body": "Boule le confía fósiles del Quercy. La guerra interrumpe el trabajo en 1914. Teilhard prefiere llevar heridos en Verdún a servir como capellán en retaguardia.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "29:14",
+              "support": "29:47"
+            }
+          },
+          {
+            "start": "30:34",
+            "end": "32:17",
+            "title": "La arcilla de Verdún",
+            "body": "Antes de la operación de Douaumont, imagina que su cuerpo podría mezclarse con la arcilla. La tierra que estudiaba adquiere un sentido personal.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "30:41",
+              "support": "31:25"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "La evolución y las expediciones de Asia",
+        "icon": "globe",
+        "blocks": [
+          {
+            "start": "32:17",
+            "end": "32:57",
+            "title": "Los mamíferos",
+            "body": "Tras la guerra retoma su investigación sobre los mamíferos del Eoceno francés. El tribunal destaca la claridad con que explica los resultados.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "32:17",
+              "support": "32:43"
+            }
+          },
+          {
+            "start": "32:57",
+            "end": "34:25",
+            "title": "El mal antes de Adán",
+            "body": "Si la muerte ya existía antes de los humanos, ¿cómo atribuirla a la falta de una primera pareja? Teilhard explora el mal que producen hasta las buenas intenciones.",
+            "icon": "book",
+            "evidence": {
+              "idea": "33:06",
+              "support": "34:10"
+            }
+          },
+          {
+            "start": "34:25",
+            "end": "35:42",
+            "title": "Un destino en China",
+            "body": "Las notas llegan a Roma y preocupan a sus superiores. En China, Émile Licent ya dirige una misión científica donde Teilhard puede seguir excavando.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "34:35",
+              "support": "35:09"
+            }
+          },
+          {
+            "start": "35:42",
+            "end": "36:21",
+            "title": "Una gran cuchara",
+            "body": "En una carta a su prima, Teilhard describe el Platybelodon con una imagen fácil de retener. Su mandíbula se alargaba y se redondeaba como una cuchara enorme.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "35:50",
+              "support": "36:07"
+            }
+          },
+          {
+            "start": "36:21",
+            "end": "38:06",
+            "title": "El cráneo de Pekín",
+            "body": "Un telegrama anuncia un cráneo casi entero, salvo la cara. Teilhard cuenta el hallazgo del equipo de Zhoukoudian en plena búsqueda del hombre de Pekín.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "36:31",
+              "support": "37:50"
+            }
+          },
+          {
+            "start": "38:06",
+            "end": "40:58",
+            "title": "El Crucero Amarillo",
+            "body": "Citroën quiere probar vehículos en el Gobi. En 1931, Teilhard se suma como geólogo. En una imagen vuelve a su antigua tarea de atender a un herido.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "39:07",
+              "support": "39:58"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De la estepa a la crisis cardíaca",
+        "icon": "cross",
+        "blocks": [
+          {
+            "start": "40:58",
+            "end": "42:27",
+            "title": "Lejos del altar",
+            "body": "Tras meses de viaje sin poder celebrar misa, recuerda una enseñanza de su madre. A falta de comunión sacramental, puede expresar interiormente el deseo de comulgar.",
+            "icon": "star",
+            "evidence": {
+              "idea": "41:29",
+              "support": "41:58"
+            }
+          },
+          {
+            "start": "42:27",
+            "end": "44:08",
+            "title": "El pan y el vino",
+            "body": "Imagina el paisaje como altar. En lugar de pan ofrece el trabajo humano y en lugar de vino, el sufrimiento. La copa de Getsemaní le da la segunda imagen.",
+            "icon": "cross",
+            "evidence": {
+              "idea": "43:05",
+              "support": "43:53"
+            }
+          },
+          {
+            "start": "44:08",
+            "end": "47:04",
+            "title": "La misa de 1923",
+            "body": "En 1923 Teilhard escribe La misa sobre el mundo. Su oración abarca a quienes trabajan y padecen en cualquier lugar, incluso a quienes no comparten su fe.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "44:17",
+              "support": "45:14"
+            }
+          },
+          {
+            "start": "47:04",
+            "end": "48:16",
+            "title": "El viaje cancelado",
+            "body": "El 1 de junio de 1947, según una carta, un infarto le impide volar a Johannesburgo para estudiar australopitecos. El trabajo de campo tendrá que cambiar.",
+            "icon": "heart",
+            "evidence": {
+              "idea": "47:38",
+              "support": "47:53"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "La enfermedad y los libros póstumos",
         "icon": "heart",
         "blocks": [
           {
-            "start": "5:14",
-            "end": "6:16",
-            "title": "Carmelitas",
-            "body": "Teresa de Jesús fundó San José de Ávila en 1562. Con Juan de la Cruz impulsó una vida de oración más austera y plasmó esa experiencia en sus escritos.",
-            "icon": "flame"
+            "start": "48:16",
+            "end": "50:10",
+            "title": "Una herida abierta",
+            "body": "Ante la vejez, Teilhard pide encontrar a Dios incluso en la pérdida de autonomía. El ponente lo compara con la conversión de Ignacio de Loyola tras su herida.",
+            "icon": "cross",
+            "evidence": {
+              "idea": "48:51",
+              "support": "49:46"
+            }
           },
           {
-            "start": "6:16",
-            "end": "7:28",
-            "title": "Agustinos",
-            "body": "Los unía la regla de Agustín de Hipona. Lutero inició la Reforma y, siglos después, Mendel cruzó guisantes en Brno para estudiar la herencia.",
-            "icon": "leaf"
+            "start": "50:10",
+            "end": "51:42",
+            "title": "París queda lejos",
+            "body": "Tras el infarto, Teilhard pide volver a París. Sus superiores le comunican que hay tensión en Roma y, a sus setenta años, le espera un nuevo destino en América.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "50:33",
+              "support": "51:21"
+            }
           },
           {
-            "start": "7:28",
-            "end": "8:36",
-            "title": "Trapenses",
-            "body": "La reforma de La Trapa acentuó el silencio y el trabajo manual. En Chimay y Orval, la producción de cerveza contribuye al sustento de las comunidades.",
-            "icon": "mug"
+            "start": "51:42",
+            "end": "53:50",
+            "title": "Una piedra en Pascua",
+            "body": "Teilhard deseaba morir el día de Pascua. Murió en Nueva York el domingo 10 de abril de 1955. Los visitantes dejan piedras en su tumba junto al Hudson.",
+            "icon": "star",
+            "evidence": {
+              "idea": "52:04",
+              "support": "52:43"
+            }
           },
           {
-            "start": "8:36",
-            "end": "9:38",
-            "title": "Salesianos",
-            "body": "En el Turín industrial, Don Bosco abrió talleres para jóvenes sin recursos. Su método buscaba prevenir las faltas con diálogo y acompañamiento diario.",
-            "icon": "graduationcap"
+            "start": "53:50",
+            "end": "55:20",
+            "title": "Los manuscritos",
+            "body": "Jeanne Mortier recibe sus escritos y promueve la edición póstuma. En España, Jesús Aguirre y Taurus contribuyen a difundir sus libros.",
+            "icon": "book",
+            "evidence": {
+              "idea": "54:37",
+              "support": "55:04"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Los libros bajo llave y la carta de Arrupe",
+        "icon": "book",
+        "blocks": [
+          {
+            "start": "55:20",
+            "end": "56:30",
+            "title": "La advertencia",
+            "body": "En 1962 el Santo Oficio advierte de ambigüedades doctrinales. El conferenciante recoge testimonios de bibliotecas en las que hacía falta permiso para leer a Teilhard.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "55:36",
+              "support": "56:14"
+            }
           },
           {
-            "start": "9:38",
-            "end": "10:40",
-            "title": "Redentoristas",
-            "body": "Alfonso María de Ligorio organizó misiones en aldeas donde apenas llegaba un sacerdote. Escribió una obra de teología moral para orientar a los confesores.",
-            "icon": "figure.walk"
+            "start": "56:30",
+            "end": "57:39",
+            "title": "La llave de Boff",
+            "body": "Como novicio franciscano, Leonardo Boff tenía acceso a los libros reservados. Según su testimonio, la llave le permitió organizar lecturas en grupo.",
+            "icon": "book",
+            "evidence": {
+              "idea": "56:45",
+              "support": "57:29"
+            }
           },
           {
-            "start": "10:40",
-            "end": "11:51",
-            "title": "Capuchinos",
-            "body": "Esta reforma franciscana recuperó una vida de pobreza austera. Durante la peste de Milán de 1630, los frailes cuidaron a los enfermos y acompañaron a los moribundos.",
-            "icon": "cross.case"
+            "start": "57:39",
+            "end": "58:53",
+            "title": "Un encargo urgente",
+            "body": "Janssens quiere aclarar las versiones contradictorias sobre Teilhard. Encarga un libro a Henri de Lubac, que lo había conocido y podía explicar su pensamiento.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "57:39",
+              "support": "58:23"
+            }
+          },
+          {
+            "start": "58:53",
+            "end": "1:00:14",
+            "title": "La novela y el cine",
+            "body": "Morris West imagina a un papa ucraniano. En la adaptación de 1968, con Anthony Quinn como pontífice, el ponente reconoce ecos de Teilhard en el padre Telemond.",
+            "icon": "book",
+            "evidence": {
+              "idea": "59:01",
+              "support": "59:52"
+            }
+          },
+          {
+            "start": "1:00:14",
+            "end": "1:01:11",
+            "title": "Un altar sin límites",
+            "body": "Pablo VI habría aludido a Teilhard sin nombrarlo. Juan Pablo II sitúa cada misa en una escala cósmica que trasciende el lugar y el momento de la celebración.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "1:00:23",
+              "support": "1:01:04"
+            }
+          },
+          {
+            "start": "1:01:11",
+            "end": "1:02:15",
+            "title": "La carta de Arrupe",
+            "body": "Para Arrupe, la obediencia de Teilhard tuvo un coste. Su carta del centenario contrapone dos tareas de un creyente, acompañar a su Iglesia y anticiparse a sus cambios.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "1:01:11",
+              "support": "1:01:36"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "La voz de Teilhard vuelve a Mongolia",
+        "icon": "mic",
+        "blocks": [
+          {
+            "start": "1:02:15",
+            "end": "1:04:05",
+            "title": "Un aviso al papa",
+            "body": "El viaje de Francisco a Mongolia coincide con los cien años de la oración. El ponente cuenta que pidió a Antonio Spadaro que avisara al papa.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "1:02:48",
+              "support": "1:03:42"
+            }
+          },
+          {
+            "start": "1:04:05",
+            "end": "1:05:12",
+            "title": "Ulán Bator",
+            "body": "El 3 de septiembre de 2023, Francisco cierra la misa en Mongolia leyendo a Teilhard. La ofrenda del desierto vuelve a oírse un siglo después.",
+            "icon": "book",
+            "evidence": {
+              "idea": "1:04:14",
+              "support": "1:04:51"
+            }
+          },
+          {
+            "start": "1:05:12",
+            "end": "1:06:33",
+            "title": "Voces distintas",
+            "body": "Núñez de Castro lee a Teilhard desde la bioquímica. Sequeiros lo hace desde la paleontología, Millán desde el sufismo y Bayon de La Tour desde la memoria familiar.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "1:05:51",
+              "support": "1:06:18"
+            }
+          },
+          {
+            "start": "1:06:33",
+            "end": "1:07:49",
+            "title": "El epílogo",
+            "body": "El editor pidió un testimonio a Josep Borrell y lo incluyó en el epílogo. Le incomoda ver su propio nombre tan grande en la cubierta de una obra de cuarenta voces.",
+            "icon": "book",
+            "evidence": {
+              "idea": "1:06:56",
+              "support": "1:07:26"
+            }
           }
         ]
       }

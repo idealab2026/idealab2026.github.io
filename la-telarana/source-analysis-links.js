@@ -7,13 +7,13 @@ var previousReports={
   91:"https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKEFvo30D2oDgp1YG/view"
 };
 var publicViews={
+  108:"/la-telarana/analisis-fuente/?f=108&v=teilhard-108",
   103:"/la-telarana/analisis-fuente/?f=103&v=lectura-f103",
   102:"/la-telarana/analisis-fuente/?f=102&v=lectura-f102",
   101:"/la-telarana/analisis-fuente/?f=101&v=lectura-f101",
   100:"/la-telarana/analisis-fuente/?f=100&v=lectura-f100",
   99:"/la-telarana/analisis-fuente/?f=99&v=lectura-f99",
   107:"/la-telarana/analisis-fuente/?f=107&v=lectura-f107",
-  108:"/la-telarana/analisis-fuente/?f=108&v=lectura-f108",
   106:"/la-telarana/analisis-fuente/?f=106&v=lectura-f106",
   98:"/la-telarana/analisis-fuente/?f=98&v=lectura-f98",
   105:"/la-telarana/analisis-fuente/?f=105&v=lectura-f105",

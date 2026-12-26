@@ -5,7 +5,7 @@ import vm from "node:vm";
 
 const home = fs.readFileSync("la-telarana/index.html","utf8");
 const ideas = fs.readFileSync("la-telarana/ideas/index.html","utf8");
-const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f84-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f92-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f93-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f94-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f95-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f96-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f97-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f103-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f102-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f101-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f100-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f99-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f107-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f108-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f106-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f98-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f105-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f83-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f89-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f90-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f91-review.js","utf8");
+const dataset = fs.readFileSync("la-telarana/ideas/data.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f84-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f92-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f93-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f94-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f95-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f96-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f97-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f108-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f103-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f102-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f101-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f100-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f99-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f107-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-archivo-ordenes.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f106-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f98-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f105-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f83-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f89-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f90-review.js","utf8")+"\n"+fs.readFileSync("la-telarana/ideas/data-f91-review.js","utf8");
 const pages = fs.readFileSync(".github/workflows/pages.yml","utf8");
 const directory=fs.readFileSync("la-telarana/fuentes/index.html","utf8");
 assert(directory.includes('<th scope="col">Infografía</th>')&&directory.includes('src="../source-infographics.js?'));
@@ -106,7 +106,7 @@ vm.runInNewContext(dataset,context,{timeout:3000});
 vm.runInNewContext(fs.readFileSync("la-telarana/passage-reviews.js","utf8"),context);
 const books=context.window.IdeaLabBibliography;
 const bookIds=new Set(books.map(b=>b.id));
-const isSource=id=>/^F\d{2,}$/.test(id)||bookIds.has(id);
+const isSource=id=>/^F\d{2,}$/.test(id)||bookIds.has(id)||id==="archivo-ordenes";
 const graph=context.window.IDEALAB_IDEAS_GRAPH;
 {
  const book=books.find(b=>b.order===91), inChapter=e=>e.sourceId===book.id&&e.chapter===3;
@@ -177,7 +177,9 @@ vm.runInNewContext(fs.readFileSync("la-telarana/source-catalog-public.js","utf8"
 const catalog=context.window.IDEA_TELARANA_PUBLIC_SOURCES;
 const sourceId=s=>"F"+String(s.order).padStart(2,"0");
 const canonical=new Set(catalog.filter(s=>!s.duplicateOf).map(sourceId));
-assert(catalog.length>=100 && canonical.size>=97,"No se puede perder el catálogo de fuentes existente");
+assert(catalog.length>=99 && canonical.size>=96,"No se puede perder el catálogo de fuentes existente");
+assert.equal(graph.sourceProgress["archivo-ordenes"].sha256,"e6bc29d22c5703c340e449c702d73f1c618128fbe03910c0675f63615d8ee33f");
+canonical.add("archivo-ordenes");
 for(const id of bookIds)canonical.add(id);
 const progress=graph.sourceProgress||{};
 const monte=books.find(book=>book.slug==="conde-montecristo");

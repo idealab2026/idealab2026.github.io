@@ -103,6 +103,9 @@ async function renderTranscript(){
  }catch(error){console.error("F"+code+": no se pudo cargar la transcripción",error);failure("No se pudo cargar la transcripción. Vuelve a abrir la página.");}
 }
 async function readEvidenceJSON(url){
+ // La referencia de vídeo distingue dos ediciones aunque el número se reutilice.
+ const video=source.url?.match(/[?&]v=([\w-]{11})(?:&|$)/)?.[1];
+ if(video)url+=(url.includes("?")?"&":"?")+"video="+video;
  const response=await fetch(url,{cache:"no-store"});
  if(!response.ok)throw Error("No se pudo cargar la fuente F"+code);
  return response.json();

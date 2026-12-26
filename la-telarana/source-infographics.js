@@ -1,12 +1,12 @@
 /* Material gráfico editorial de fuentes; solo rutas públicas propias, sin enlaces privados ni cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "108": "/la-telarana/infografias/f108-resumen-teilhard.png",
   "103": "/la-telarana/infografias/f103-resumen-conde-1995.png",
   "102": "/la-telarana/infografias/f102-resumen-sierra-arte-misterio.png",
   "101": "/la-telarana/infografias/f101-resumen-thiel-ia-poder.png",
   "100": "/la-telarana/infografias/f100-resumen-historia-imperios.png",
   "99": "/la-telarana/infografias/f99-resumen-mario-conde.png",
   "107": "/la-telarana/infografias/f107-resumen-jesuitas-y-expulsiones.png",
-  "108": "/la-telarana/infografias/f108-resumen-diez-ordenes-catolicas.png",
   "106": "/la-telarana/infografias/f106-resumen-ignacio-y-los-jesuitas.png",
   "98": "/la-telarana/infografias/f98-resumen-la-cinta-y-el-poder.png",
   "105": "/la-telarana/infografias/f105-resumen-jesus-la-fe-y-la-prueba.png",

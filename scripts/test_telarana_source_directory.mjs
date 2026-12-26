@@ -29,7 +29,7 @@ vm.runInNewContext(directoryJs,context,{timeout:7000});
 const catalog=context.window.IDEA_TELARANA_PUBLIC_SOURCES;
 const tracker=context.window.IdeaLabSourceFilters.createTracker(catalog);
 const table=context.window.IdeaLabSourceDirectory;
-assert.equal(catalog.length,100,"Hay que conservar las 100 entradas de catálogo");
+assert.equal(catalog.length,99,"Hay que conservar las 99 entradas de catálogo");
 assert.equal(new Set(catalog.map(s=>s.order)).size,catalog.length);
 assert(catalog.every(s=>Number.isInteger(s.percent)&&s.percent>=0&&s.percent<=100),"Porcentaje no válido");
 assert.equal(catalog.filter(s=>!!s.sourceUrl).length,catalog.length-2,"Hay dos entradas sin URL pública verificable");
@@ -216,7 +216,7 @@ for(const row of booksBody.children.slice(0,-1)){
 }
 for(const file of ["index.html","ideas/index.html"]){
  const htmlText=fs.readFileSync(root+file,"utf8");
- const revision=htmlText.match(/source-analysis-links\.js\?v=(lectura-f\d+)/)?.[1];
+ const revision=htmlText.match(/source-analysis-links\.js\?v=(lectura-f\d+|teilhard-108)/)?.[1];
  assert(revision && ["source-filter","source-catalog-public","source-infographics"].every(key=>htmlText.includes(key+".js?v="+revision)));
 }
 assert.equal(table.rowsFor(withBooks.entries(),"F84","todas","order-asc")[0].id,sapiens.id);
@@ -233,7 +233,7 @@ assert.equal(table.rowsFor(withBooks.entries(),"Biblioteca de Montecristo","Libr
 assert.equal(table.rowsFor(rows,"","","order-asc").length,catalog.length);
 assert.equal(table.rowsFor(rows,"Frattini","todas","order-asc").some(s=>s.order===69),true);
 assert(table.rowsFor(rows,"","Podcast / entrevista","order-asc").every(s=>s.type==="Podcast / entrevista"));
-assert.equal(table.rowsFor(rows,"","todas","order-desc")[0].order,109);
+assert.equal(table.rowsFor(rows,"","todas","order-desc")[0].order,108);
 const desc=table.rowsFor(rows,"","todas","percent-desc");
 const visibleScore=s=>s.progress?.analysisCoverage??s.progress?.textCoverage??null;
 assert(desc.filter(s=>visibleScore(s)!==null).every((s,i,arr)=>!i||visibleScore(arr[i-1])>=visibleScore(s)),"Porcentaje descendente");
@@ -246,7 +246,7 @@ opts.type.value="todas";opts.sort.value="order-asc";
 const ui=table.mount(opts);
 assert.equal(opts.body.children.length,catalog.length);
 assert(opts.count.textContent.includes(catalog.length+" de "+catalog.length+" entradas"));
-for(const item of catalog.filter(s=>s.order>=98&&s.order<=109)){
+for(const item of catalog.filter(s=>s.order>=98&&s.order<=108)){
  const code="F"+item.order;
  const matches=table.rowsFor(rows,code,"todas","order-asc");
  assert.equal(matches.length,1,code+" debe ser localizable por número");
@@ -295,10 +295,10 @@ for(const code of ["02","03","04","05"]){
  const map=JSON.parse(fs.readFileSync("la-telarana/analisis-fuente/f"+code+"-analysis-map.json","utf8"));
  assert.equal(row.children[7].children[0].href,"/la-telarana/analisis-fuente/?f="+code+"&v="+(map.passageAudit?"pasajes-f"+code:"evidencia"));
 }
- for(const item of catalog.filter(s=>s.order>=98&&s.order<=109&&s.progressV2.textCoverage===100)){
+ for(const item of catalog.filter(s=>s.order>=98&&s.order<=108&&s.progressV2.textCoverage===100)){
   const order=String(item.order);
   const row=opts.body.children.find(e=>e.children[0].children[0].textContent==="F"+order);
-  assert.equal(row.children[7].children[0].href,"/la-telarana/analisis-fuente/?f="+order+"&v=lectura-f"+order);
+  assert.equal(row.children[7].children[0].href,"/la-telarana/analisis-fuente/?f="+order+"&v="+(order==="108"?"teilhard-108":"lectura-f"+order));
   assert.equal(row.children[6].children[0].href,context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[order]);
  }
 for(const code of [95,96,97]){

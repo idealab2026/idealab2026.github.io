@@ -96,7 +96,10 @@ for(const e of feed.items){
  assert(!dedupKeys.has(key),"Evento repetido: "+key);
  dedupKeys.add(key);
  const sourceKey=book?.id??(inv.sourceOrder===null?"suplementaria":inv.sourceOrder);
- if(inv.sourceOrder===null)assert(inv.sourceCatalogStatus==="pendiente_de_reconciliar_con_inventario_33","Fuente sin numeración debe declarar su situación de catálogo");
+ if(inv.sourceCatalogStatus==="retirada_del_listado"){
+  assert.equal(inv.sourceOrder,null);assert.equal(inv.podcastTranscriptAnchor.sourceOrder,null);
+  assert(inv.sourceUrl.endsWith("v=7er-QZfaHB0")&&progress.timeline.eventsBySource["archivo-ordenes"].includes(e.id));
+ }else if(inv.sourceOrder===null)assert(inv.sourceCatalogStatus==="pendiente_de_reconciliar_con_inventario_33","Fuente sin numeración debe declarar su situación de catálogo");
  bySource[sourceKey]=(bySource[sourceKey]||0)+1;
 }
 // F01: the five original events remain mandatory. The 94 subsequent
@@ -618,7 +621,8 @@ assert.equal(retorno.sourceOrder,10);
 assert.equal(new URL(retorno.confirmedBy.url).hostname,"bibliotecavirtual.defensa.gob.es");
 assert(retorno.relatedTelarana.includes("sf1821-agustin-munoz-grandes"));
 assert.deepEqual(progress.timeline.eventsBySource["10"].slice().sort(),feed.items.filter(e=>e.investigation.sourceOrder===10).map(e=>e.id).sort());
-assert.equal(bySource.suplementaria,7,"Siete hechos contrastados de fuente no numerada");
+assert.equal(bySource.suplementaria,19,"Siete hechos originales y doce conservados al retirar la fuente de órdenes");
+assert.equal(feed.items.filter(i=>i.investigation.sourceCatalogStatus==="retirada_del_listado").length,12);
 assert.equal(progress.timeline.committedVerifiedEvents,feed.items.length,"Progreso histórico inconsistente");
 assert.equal(progress.timeline.fromSupplementalResearch,bySource.suplementaria,"La investigación suplementaria debe contabilizarse por separado");
 const bookStudies=feed.items.filter(e=>e.investigation.bookSourceId);

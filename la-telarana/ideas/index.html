@@ -669,10 +669,10 @@ body.graph-expanded{overflow:hidden}
 </main>
 <script src="../graph-3d.js?v=solo-titulos1"></script>
 <script src="../local-relations-2d.js?v=pasajes-y-busqueda1"></script>
-<script src="../source-catalog-public.js?v=lectura-f103"></script>
-<script src="../source-infographics.js?v=lectura-f103"></script>
-<script src="../source-analysis-links.js?v=lectura-f103"></script>
-<script src="../source-filter.js?v=lectura-f103"></script>
+<script src="../source-catalog-public.js?v=teilhard-108"></script>
+<script src="../source-infographics.js?v=teilhard-108"></script>
+<script src="../source-analysis-links.js?v=teilhard-108"></script>
+<script src="../source-filter.js?v=teilhard-108"></script>
 <script src="../biblioteca-capitulos.js?v=f91-c04-c05"></script>
 <script src="../fuentes-biblioteca.js?v=f91-c04-c05"></script>
 <script src="./data.js?v=20261215-palantir"></script>
@@ -684,13 +684,14 @@ body.graph-expanded{overflow:hidden}
 <script src="./data-f95-review.js?v=20261215-texto"></script>
 <script src="./data-f96-review.js?v=20261215-texto"></script>
 <script src="./data-f97-review.js?v=20261215-texto"></script>
+<script src="./data-f108-review.js?v=teilhard-108"></script>
 <script src="./data-f103-review.js?v=lectura-f103"></script>
 <script src="./data-f102-review.js?v=lectura-f102"></script>
 <script src="./data-f101-review.js?v=lectura-f101"></script>
 <script src="./data-f100-review.js?v=lectura-f100"></script>
 <script src="./data-f99-review.js?v=lectura-f99"></script>
 <script src="./data-f107-review.js?v=lectura-f107"></script>
-<script src="./data-f108-review.js?v=lectura-f108"></script>
+<script src="./data-archivo-ordenes.js?v=1"></script>
 <script src="./data-f106-review.js?v=lectura-f106"></script>
 <script src="./data-f98-review.js?v=lectura-f98"></script>
 <script src="./data-f105-review.js?v=lectura-f105"></script>
@@ -719,6 +720,7 @@ var sourceLabel=function(s){return "F"+String(s.order).padStart(2,"0")};
 var sourceId=function(s){return s.book?s.id:sourceLabel(s)};
 var canonicalId=function(s){return s.duplicateOf?"F"+String(s.duplicateOf).padStart(2,"0"):sourceId(s)};
 var sourceById=new Map(catalog.map(function(s){return[sourceId(s),s]}));
+sourceById.set("archivo-ordenes",{title:"Órdenes católicas · referencia complementaria",sourceUrl:"https://www.youtube.com/watch?v=7er-QZfaHB0",archived:true});
 var NS="http://www.w3.org/2000/svg";
 var category={tesis:"Tesis",mecanismo:"Mecanismo",concepto:"Concepto",objecion:"Objeción",metodo:"Método"};
 var status={sin_contrastar:"Sin contrastar",marco_analitico:"Marco analítico",pregunta:"Pregunta abierta",criterio:"Criterio metodológico",contrastada:"Contrastada",refutada:"Refutada",indeterminada:"Indeterminada"};
@@ -838,7 +840,7 @@ function draw(){
  });
 }
 function prop(title,text){var p=dom("div","research-section"),b=dom("h3",null,title),v=dom("p",null,text);p.appendChild(b);p.appendChild(v);return p}
-function appendReference(container,e){var item=dom("div","podcast-entry"),s=sourceById.get(e.sourceId);item.appendChild(dom("small",null,(s?.book?s.title:e.sourceId)+" · "+e.anchor+" · "+(e.speaker||"Interviniente pendiente")));item.appendChild(dom("p",null,e.description||"Referencia textual"));item.appendChild(dom("p","source-hint",e.role==="interpretacion_literaria"?"Interpretación de una ficción · pasaje localizado; no constituye prueba empírica.":e.verifiedFromCanonical?"Pasaje localizado en texto canónico; no equivale a hecho corroborado.":"Pendiente de lectura canónica."));if(s?.sourceUrl&&/^https:\/\//.test(s.sourceUrl)){var a=dom("a","source-link",s.book?"Ver ficha en la Biblioteca":"Ver fuente original");a.href=s.sourceUrl;a.target="_blank";a.rel="noopener noreferrer";item.appendChild(a)}if(s?.book){var event=dom("a","source-link","Ver publicación en la Línea de la Historia");event.href="../../linea-historia/?evento="+encodeURIComponent(s.timeline.id);item.appendChild(event)}container.appendChild(item)}
+function appendReference(container,e){var item=dom("div","podcast-entry"),s=sourceById.get(e.sourceId);item.appendChild(dom("small",null,(s?.book||s?.archived?s.title:e.sourceId)+" · "+e.anchor+" · "+(e.speaker||"Interviniente pendiente")));item.appendChild(dom("p",null,e.description||"Referencia textual"));item.appendChild(dom("p","source-hint",e.role==="interpretacion_literaria"?"Interpretación de una ficción · pasaje localizado; no constituye prueba empírica.":e.verifiedFromCanonical?"Pasaje localizado en texto canónico; no equivale a hecho corroborado.":"Pendiente de lectura canónica."));if(s?.sourceUrl&&/^https:\/\//.test(s.sourceUrl)){var a=dom("a","source-link",s.book?"Ver ficha en la Biblioteca":"Ver fuente original");a.href=s.sourceUrl;a.target="_blank";a.rel="noopener noreferrer";item.appendChild(a)}if(s?.book){var event=dom("a","source-link","Ver publicación en la Línea de la Historia");event.href="../../linea-historia/?evento="+encodeURIComponent(s.timeline.id);item.appendChild(event)}container.appendChild(item)}
 // Esquema de primer grado independiente del modo de representación.
 function initLocal(){
  if(!window.IdeaLabLocalRelations)return;
