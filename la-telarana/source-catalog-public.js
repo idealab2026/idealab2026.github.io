@@ -2630,7 +2630,7 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
     "duplicateOf": null,
     "type": "Podcast / entrevista",
     "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
-    "percent": 0,
+    "percent": 100,
     "percentInherited": false,
     "creator": "El Canal del Coronel",
     "participants": [
@@ -2642,17 +2642,17 @@ window.IDEA_TELARANA_PUBLIC_SOURCES = [
       "targetEntities": 26,
       "targetStatements": 45,
       "targetReferences": 15,
-      "textCoverage": 0,
+      "textCoverage": 100,
       "textBasis": "caption_segments",
       "anchorRecovery": null,
       "closed": false,
       "audioVerified": false,
-      "recordedStatements": 0,
-      "recordedChecks": 0,
+      "recordedStatements": 44,
+      "recordedChecks": 12,
       "originalUnavailable": false,
       "strictAudit": {
         "active": true,
-        "reviewedSegments": 0,
+        "reviewedSegments": 1284,
         "totalSegments": 1284,
         "complete": false
       }

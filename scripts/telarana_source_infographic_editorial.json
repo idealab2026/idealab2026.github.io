@@ -895,5 +895,69 @@
       }
     ],
     "footer": "Pedir perdón está en manos de quien causó el daño. La respuesta depende del otro. Perdonar también permite guardar distancia de quien puede volver a herir."
+  },
+  {
+    "code": "98",
+    "file": "f98-resumen-la-cinta-y-el-poder.png",
+    "tags": "PÓDCAST  ·  F98",
+    "title": "La cinta\ny el poder",
+    "credit": "Javier Bleda con Pedro Baños\nEl Canal del Coronel",
+    "accent": "933327",
+    "tint": "F2DED1",
+    "thesis": "Cuando le pidieron que no difundiera un vídeo del rey, Javier Bleda aún no lo tenía. Dice que aceptó guardarlo. La sola creencia de que disponía de la cinta ya le daba poder para negociar.",
+    "section": "Quién decide qué se publica",
+    "keys": [
+      {
+        "title": "El momento elegido",
+        "period": "14:45",
+        "body": "Las imágenes de Cristina Cifuentes salieron años después de grabarse. Quien conserva una copia puede elegir el día de mayor impacto.",
+        "icon": "clock"
+      },
+      {
+        "title": "Una huella prestada",
+        "period": "19:01",
+        "body": "Según Bleda, una huella auténtica tomada de una ficha sirvió para simular que Antonio Anglés había bebido de un vaso durante una entrevista.",
+        "icon": "doc.text"
+      },
+      {
+        "title": "La redacción nocturna",
+        "period": "20:02",
+        "body": "Al cerrar el Ya, Bleda acudía a casa del editor. Dice que allí se decidía qué versión sobre los GAL aparecería al día siguiente y qué reproducirían otros medios.",
+        "icon": "moon.stars"
+      },
+      {
+        "title": "El aviso de Bleda",
+        "period": "1:00:02",
+        "body": "En Bouaké, Costa de Marfil, murieron nueve soldados franceses y un civil de EE. UU. Bleda dice que oyó una llamada a atacar a franceses y avisó a un contacto español.",
+        "icon": "globe"
+      },
+      {
+        "title": "¿El padre o el hijo?",
+        "period": "1:42:17",
+        "body": "Al preguntar quién organizó la muerte de Mario Biondo, Bleda ofreció dos opciones. La pregunta ya suponía una intervención que la respuesta no podía probar.",
+        "icon": "bubble.left.and.bubble.right"
+      },
+      {
+        "title": "Dos años en un corte",
+        "period": "1:45:48",
+        "body": "En la serie sobre Biondo, un rótulo continúa sobre imágenes de los reyes grabadas dos años después. El montaje sugiere una conexión que las fechas no demuestran.",
+        "icon": "film"
+      }
+    ],
+    "topics": [],
+    "reading": "El dinero detrás del silencio",
+    "notes": [
+      {
+        "title": "La caja del periódico",
+        "body": "Bleda atribuye el cierre de El Alcázar a la pérdida de publicidad y de miles de suscripciones oficiales.",
+        "icon": "newspaper"
+      },
+      {
+        "title": "El coste de los GAL",
+        "body": "Bleda reprocha a los GAL el daño a inocentes y pide rastrear los pagos de los fondos reservados hasta quien dio la orden.",
+        "icon": "banknote"
+      }
+    ],
+    "footer": "Bleda cuenta que Antena 3 pagó por ver el vídeo de Pedro J. Ramírez y se quedó con una copia. A partir de ahí, el dueño de la cinta ya no controlaba su difusión."
   }
 ]
