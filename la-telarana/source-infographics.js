@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; solo rutas públicas propias, sin enlaces privados ni cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "100": "/la-telarana/infografias/f100-resumen-historia-imperios.png",
   "99": "/la-telarana/infografias/f99-resumen-mario-conde.png",
   "107": "/la-telarana/infografias/f107-resumen-jesuitas-y-expulsiones.png",
   "108": "/la-telarana/infografias/f108-resumen-diez-ordenes-catolicas.png",

@@ -360,6 +360,7 @@ jobs:
           cp la-telarana/ideas/data-f95-review.js dist/la-telarana/ideas/data-f95-review.js
           cp la-telarana/ideas/data-f96-review.js dist/la-telarana/ideas/data-f96-review.js
           cp la-telarana/ideas/data-f97-review.js dist/la-telarana/ideas/data-f97-review.js
+          cp la-telarana/ideas/data-f100-review.js dist/la-telarana/ideas/data-f100-review.js
           cp la-telarana/ideas/data-f99-review.js dist/la-telarana/ideas/data-f99-review.js
           cp la-telarana/ideas/data-f107-review.js dist/la-telarana/ideas/data-f107-review.js
           cp la-telarana/ideas/data-f108-review.js dist/la-telarana/ideas/data-f108-review.js
@@ -377,6 +378,7 @@ jobs:
           node --check dist/la-telarana/ideas/data-f95-review.js
           node --check dist/la-telarana/ideas/data-f96-review.js
           node --check dist/la-telarana/ideas/data-f97-review.js
+          node --check dist/la-telarana/ideas/data-f100-review.js
           node --check dist/la-telarana/ideas/data-f99-review.js
           node --check dist/la-telarana/ideas/data-f107-review.js
           node --check dist/la-telarana/ideas/data-f108-review.js
@@ -484,6 +486,7 @@ jobs:
           cp la-telarana/fuente-95-alex-karp.js dist/la-telarana/fuente-95-alex-karp.js
           cp la-telarana/fuente-96-thiel-douthat.js dist/la-telarana/fuente-96-thiel-douthat.js
           cp la-telarana/fuente-97-araghchi-carlson.js dist/la-telarana/fuente-97-araghchi-carlson.js
+          cp la-telarana/fuente-100-revision.js dist/la-telarana/fuente-100-revision.js
           cp la-telarana/fuente-99-revision.js dist/la-telarana/fuente-99-revision.js
           cp la-telarana/fuente-107-revision.js dist/la-telarana/fuente-107-revision.js
           cp la-telarana/fuente-108-revision.js dist/la-telarana/fuente-108-revision.js
@@ -542,6 +545,7 @@ jobs:
           node scripts/pack_telarana_f91.mjs 05 > dist/la-telarana/lectura/f91-05/index.html
           node --check dist/la-telarana/lectura/f91-05/lector.js
           mkdir -p dist/la-telarana/analisis-fuente
+          cp la-telarana/analisis-fuente/f100-transcript.json la-telarana/analisis-fuente/f100-analysis-map.json dist/la-telarana/analisis-fuente/
           cp la-telarana/analisis-fuente/f99-transcript.json la-telarana/analisis-fuente/f99-analysis-map.json dist/la-telarana/analisis-fuente/
           cp la-telarana/analisis-fuente/f107-transcript.json la-telarana/analisis-fuente/f107-analysis-map.json dist/la-telarana/analisis-fuente/
           cp la-telarana/analisis-fuente/f108-transcript.json la-telarana/analisis-fuente/f108-analysis-map.json dist/la-telarana/analisis-fuente/
@@ -633,6 +637,7 @@ jobs:
           node --check dist/la-telarana/fuente-95-alex-karp.js
           node --check dist/la-telarana/fuente-96-thiel-douthat.js
           node --check dist/la-telarana/fuente-97-araghchi-carlson.js
+          node --check dist/la-telarana/fuente-100-revision.js
           node --check dist/la-telarana/fuente-99-revision.js
           node --check dist/la-telarana/fuente-107-revision.js
           node --check dist/la-telarana/fuente-108-revision.js

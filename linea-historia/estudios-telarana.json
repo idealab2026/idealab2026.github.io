@@ -27744,6 +27744,417 @@
           "limits": "El acuerdo de preparación no equivale a emitir la moneda ni respalda el límite y la fecha que aventura Conde."
         }
       }
+    },
+    {
+      "id": "study-f100-paris",
+      "y": 1763.109589041096,
+      "t": "La paz de París redistribuye territorios en América",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 100 · contraste documental",
+      "d": "El acuerdo que pone fin a la Guerra de los Siete Años entre las potencias atlánticas transfiere Canadá a Gran Bretaña y modifica las posesiones francesas y españolas.",
+      "g": [
+        "América",
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1763-02-10",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 100,
+        "sourceTitle": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+        "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+        "confirmedBy": {
+          "label": "Departamento de Estado · Paz de París de 1763",
+          "url": "https://history.state.gov/milestones/1750-1775/treaty-of-paris"
+        },
+        "relatedTelarana": [
+          "f107-siete",
+          "f76-francia",
+          "libro-espana-solucion-c04-inglaterra",
+          "f17-espana"
+        ],
+        "methodologicalLimits": "El tratado documenta pérdidas y cesiones. No prueba que la independencia posterior fuese una represalia dirigida desde Francia.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:28:30",
+          "seconds": 1710,
+          "videoUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=1710s",
+          "sourceOrder": 100,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El tratado documenta pérdidas y cesiones. No prueba que la independencia posterior fuese una represalia dirigida desde Francia."
+        }
+      }
+    },
+    {
+      "id": "study-f100-indep",
+      "y": 1776.5054644808743,
+      "t": "Declaración de Independencia de Estados Unidos",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 100 · contraste documental",
+      "d": "El Congreso Continental aprobó la declaración que proclamaba la separación de las trece colonias de la Corona británica y justificaba la ruptura.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1776-07-04",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 100,
+        "sourceTitle": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+        "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+        "confirmedBy": {
+          "label": "Archivos Nacionales de Estados Unidos · Declaración de Independencia",
+          "url": "https://www.archives.gov/files/founding-docs/declaration-of-independence.pdf#page=1"
+        },
+        "relatedTelarana": [
+          "f15-united-states",
+          "libro-espana-solucion-c04-inglaterra",
+          "f100-tre"
+        ],
+        "methodologicalLimits": "La declaración documenta la ruptura y la justificación de los firmantes. No mide la ayuda de otras potencias.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:28:01",
+          "seconds": 1681,
+          "videoUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=1681s",
+          "sourceOrder": 100,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La declaración documenta la ruptura y la justificación de los firmantes. No mide la ayuda de otras potencias."
+        }
+      }
+    },
+    {
+      "id": "study-f100-amistad",
+      "y": 1778.0986301369862,
+      "t": "Francia y Estados Unidos firman tratados en París",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 100 · contraste documental",
+      "d": "Los tratados de amistad y comercio y de alianza formalizaron la relación entre Francia y los Estados Unidos durante la guerra de independencia.",
+      "g": [
+        "América",
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1778-02-06",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 100,
+        "sourceTitle": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+        "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+        "confirmedBy": {
+          "label": "Departamento de Estado · Tratados entre EE. UU. y Francia",
+          "url": "https://history.state.gov/countries/france"
+        },
+        "relatedTelarana": [
+          "f15-united-states",
+          "f76-francia"
+        ],
+        "methodologicalLimits": "La fecha diplomática es posterior a la declaración de 1776. No acredita que Francia provocara el inicio de la rebelión.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:28:44",
+          "seconds": 1724,
+          "videoUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=1724s",
+          "sourceOrder": 100,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La fecha diplomática es posterior a la declaración de 1776. No acredita que Francia provocara el inicio de la rebelión."
+        }
+      }
+    },
+    {
+      "id": "study-f100-cadiz",
+      "y": 1812.2131147540983,
+      "t": "Se promulga la Constitución de Cádiz",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 100 · contraste documental",
+      "d": "El artículo primero define una nación que abarca a los españoles de ambos hemisferios. La Constitución distingue además la condición de español de la ciudadanía.",
+      "g": [
+        "Europa",
+        "América"
+      ],
+      "investigation": {
+        "date": "1812-03-19",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 100,
+        "sourceTitle": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+        "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+        "confirmedBy": {
+          "label": "Congreso de los Diputados · Constitución de 1812, artículos 1 y 18",
+          "url": "https://www.congreso.es/constitucion/ficheros/historicas/cons_1812.pdf#page=1"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c03-cadiz",
+          "f17-espana",
+          "f100-reg"
+        ],
+        "methodologicalLimits": "La fórmula constitucional no implica una representación igual ni sufragio universal.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:20:51",
+          "seconds": 1251,
+          "videoUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=1251s",
+          "sourceOrder": 100,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La fórmula constitucional no implica una representación igual ni sufragio universal."
+        }
+      }
+    },
+    {
+      "id": "study-f100-vuelta",
+      "y": 1522.6794520547944,
+      "t": "La Victoria vuelve a Sanlúcar tras circunnavegar el mundo",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 100 · contraste documental",
+      "d": "Juan Sebastián Elcano informó a Carlos V de su regreso a Sanlúcar de Barrameda. Con la nave Victoria concluyó la expedición iniciada bajo Magallanes.",
+      "g": [
+        "Mundial"
+      ],
+      "investigation": {
+        "date": "1522-09-06",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 100,
+        "sourceTitle": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+        "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+        "confirmedBy": {
+          "label": "Ministerio de Cultura · Carta de Elcano desde Sanlúcar",
+          "url": "https://www.cultura.gob.es/cultura/archivos/informacion-general/adquisiciones-donaciones/2014/agi/elcano.html"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c04-juan-sebastian-elcano",
+          "f100-vic",
+          "f100-sl",
+          "libro-sapiens-fernando-de-magallanes"
+        ],
+        "methodologicalLimits": "La carta fecha el regreso. No se adoptan las cifras vacilantes de tripulantes del diálogo.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:32:04",
+          "seconds": 1924,
+          "videoUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=1924s",
+          "sourceOrder": 100,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La carta fecha el regreso. No se adoptan las cifras vacilantes de tripulantes del diálogo."
+        }
+      }
+    },
+    {
+      "id": "study-f100-mex",
+      "y": 1521.613698630137,
+      "t": "Cae Tenochtitlan tras el asedio",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 100 · contraste documental",
+      "d": "Las fuerzas de Cortés y sus aliados indígenas tomaron la capital mexica después de un sitio que cortó las vías de abastecimiento de la ciudad.",
+      "g": [
+        "América"
+      ],
+      "investigation": {
+        "date": "1521-08-13",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 100,
+        "sourceTitle": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+        "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+        "confirmedBy": {
+          "label": "INAH · El asedio de Tenochtitlan y los ejércitos aliados",
+          "url": "https://mexicograndezaydiversidad.inah.gob.mx/images/fasciculos/MexicoGrandezaDiversidad_F-07.pdf#page=15"
+        },
+        "relatedTelarana": [
+          "f100-ten",
+          "f76-cortes",
+          "f76-tlaxcala"
+        ],
+        "methodologicalLimits": "La fuente respalda el peso de los aliados sin fijar la ratio que aventura la invitada.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:33:21",
+          "seconds": 2001,
+          "videoUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=2001s",
+          "sourceOrder": 100,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La fuente respalda el peso de los aliados sin fijar la ratio que aventura la invitada."
+        }
+      }
+    },
+    {
+      "id": "study-f100-marshall",
+      "y": 1948.2540983606557,
+      "t": "Truman firma la ley de recuperación europea",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 100 · contraste documental",
+      "d": "El presidente estadounidense firmó la ley que puso en marcha el Plan Marshall para apoyar la recuperación económica de Europa tras la Segunda Guerra Mundial.",
+      "g": [
+        "América",
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1948-04-03",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 100,
+        "sourceTitle": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+        "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+        "confirmedBy": {
+          "label": "Archivos Nacionales de Estados Unidos · Ley de recuperación europea",
+          "url": "https://www.archives.gov/milestone-documents/marshall-plan"
+        },
+        "relatedTelarana": [
+          "f15-united-states",
+          "f100-plan",
+          "f15-europe"
+        ],
+        "methodologicalLimits": "La ley documenta la ayuda, sin establecer en qué medida explica el bienestar posterior.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:56:46",
+          "seconds": 3406,
+          "videoUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=3406s",
+          "sourceOrder": 100,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La ley documenta la ayuda, sin establecer en qué medida explica el bienestar posterior."
+        }
+      }
+    },
+    {
+      "id": "study-f100-put",
+      "y": 2001.731506849315,
+      "t": "Vladímir Putin interviene ante el Bundestag",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 100 · contraste documental",
+      "d": "El presidente ruso habló en el Parlamento alemán durante su visita a Berlín. La cooperación con Europa fue uno de los asuntos de su intervención.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2001-09-25",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 100,
+        "sourceTitle": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+        "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+        "confirmedBy": {
+          "label": "Bundestag · Intervención del presidente ruso",
+          "url": "https://www.bundestag.de/parlament/geschichte/gastredner/putin"
+        },
+        "relatedTelarana": [
+          "f21-putin",
+          "f100-bun",
+          "f21-russia"
+        ],
+        "methodologicalLimits": "La sede y la fecha se documentan. La sinceridad de la oferta y la atribución de responsabilidades son juicios de la invitada.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:08:16",
+          "seconds": 4096,
+          "videoUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4096s",
+          "sourceOrder": 100,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La sede y la fecha se documentan. La sinceridad de la oferta y la atribución de responsabilidades son juicios de la invitada."
+        }
+      }
+    },
+    {
+      "id": "study-f100-seb",
+      "y": 1578.5890410958905,
+      "t": "Muere Sebastián de Portugal en Alcazarquivir",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 100 · contraste documental",
+      "d": "La derrota portuguesa dio paso al breve reinado del cardenal Enrique. Su muerte sin descendencia en 1580 desencadenó una crisis sucesoria.",
+      "g": [
+        "África",
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1578-08-04",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 100,
+        "sourceTitle": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+        "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+        "confirmedBy": {
+          "label": "Ministerio de Defensa de Portugal · Las Azores y la sucesión de 1580",
+          "url": "https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ANO4/72024/7_9/"
+        },
+        "relatedTelarana": [
+          "f100-seb",
+          "f107-por",
+          "f04-felipe-ii"
+        ],
+        "methodologicalLimits": "Se distingue la batalla en el norte de África de la posterior sucesión a favor de Felipe II.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:28:51",
+          "seconds": 5331,
+          "videoUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=5331s",
+          "sourceOrder": 100,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "Se distingue la batalla en el norte de África de la posterior sucesión a favor de Felipe II."
+        }
+      }
+    },
+    {
+      "id": "study-f100-sep",
+      "y": 1640.9153005464482,
+      "t": "Comienza la restauración portuguesa en Lisboa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 100 · contraste documental",
+      "d": "El asalto al palacio en Lisboa desplazó a la virreina y abrió el proceso de restauración de la monarquía portuguesa bajo la casa de Braganza.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1640-12-01",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 100,
+        "sourceTitle": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+        "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+        "confirmedBy": {
+          "label": "Assembleia da República · La restauración portuguesa de 1640",
+          "url": "https://www.parlamento.pt/VisitaParlamento/Paginas/BiogDuquesadeMantua.aspx"
+        },
+        "relatedTelarana": [
+          "f107-por",
+          "f100-ubi"
+        ],
+        "methodologicalLimits": "El inicio de la restauración es anterior al reconocimiento diplomático. La explicación comercial no es una causa única demostrada.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:34:14",
+          "seconds": 5654,
+          "videoUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=5654s",
+          "sourceOrder": 100,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El inicio de la restauración es anterior al reconocimiento diplomático. La explicación comercial no es una causa única demostrada."
+        }
+      }
+    },
+    {
+      "id": "study-f100-libra",
+      "y": 1992.707650273224,
+      "t": "El Reino Unido suspende la participación de la libra en el mecanismo de cambios",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 100 · contraste documental",
+      "d": "Tras fuertes compras oficiales de libras en un mercado bajo presión, el Reino Unido suspendió la participación de su moneda en el mecanismo de tipos de cambio europeo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1992-09-16",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 100,
+        "sourceTitle": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+        "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+        "confirmedBy": {
+          "label": "Banco de Inglaterra · Operaciones de política monetaria en 1992",
+          "url": "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/1992/operation-of-monetary-policy-qb-1992-q4.pdf#page=1"
+        },
+        "relatedTelarana": [
+          "f100-lib",
+          "f76-reino-unido"
+        ],
+        "methodologicalLimits": "La referencia oral es breve. El Banco de Inglaterra aporta fecha y medida. No se atribuye el desenlace a un solo operador.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:58:03",
+          "seconds": 7083,
+          "videoUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=7083s",
+          "sourceOrder": 100,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La referencia oral es breve. El Banco de Inglaterra aporta fecha y medida. No se atribuye el desenlace a un solo operador."
+        }
+      }
     }
   ]
 }

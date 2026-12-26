@@ -5,8 +5,8 @@
   "total": 100,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 88,
-    "notStarted": 9,
+    "inReview": 89,
+    "notStarted": 8,
     "pending": 97,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -13516,15 +13516,128 @@
         "fullEditorialQA": false,
         "strictComplete": false
       }
+    },
+    {
+      "order": 100,
+      "videoId": "GvoE0215Lr4",
+      "title": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
+      "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26",
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "María Elvira Roca Barea"
+      ],
+      "qualityNotes": "983/983 segmentos leídos en 4 lotes. Verificación documental selectiva. Audio y revisión editorial integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "a0aa2f449de5e9f9506603666caa875352e20cf7b3858a24f91182ebca76b118",
+        "unit": "caption_segments",
+        "totalUnits": 983,
+        "readbackVerified": true,
+        "lastRead": "2026-12-26",
+        "batches": [
+          {
+            "start": 0,
+            "end": 248,
+            "sha256": "34a2b5a69e2e7a5e3478b851831798a59c47791ec961debd7394fcb0998c8b30",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Problemas de método y selección, lecturas de Powell, anuncio, expansión y colonia, representación de ultramar, mestizaje y Trece Colonias. Se contrastan las fechas diplomáticas y el texto de 1812.",
+            "startSec": 0,
+            "endSec": 1909
+          },
+          {
+            "start": 248,
+            "end": 492,
+            "sha256": "24d1e8335edc13145d954b6c2c0aaf81d9e76c0dbc448a8a1276728fb9792b7d",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Navegación y aliados, adaptaciones religiosas, hipótesis sobre la Reforma, demografía, leyenda de Kazán, balance de las conquistas y relevo imperial. La visita de la autora no sustituye al registro de la represión.",
+            "startSec": 1909,
+            "endSec": 3739
+          },
+          {
+            "start": 492,
+            "end": 745,
+            "sha256": "8f137b7576c44502f63e0d1568b171f27920afabb6642abb85c1908cb6329625",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Cornelia y la crisis romana, Gran Juego, acercamiento sino-ruso, Ceuta y cooperación regional, Unión Ibérica y vulnerabilidad de las redes comerciales. Se distinguen las fechas comprobadas de los motivos atribuidos.",
+            "startSec": 3739,
+            "endSec": 5720
+          },
+          {
+            "start": 745,
+            "end": 983,
+            "sha256": "b285be1b462f7f7b055b1ee9a795230653227f8dc9392a133113d7581db66362",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Orígenes atribuidos de la leyenda negra, disputa dinástica, método de búsqueda, Weber, novela de Padura y poder empresarial. La conversación termina con presión fiscal, autonomía económica y democracia.",
+            "startSec": 5720,
+            "endSec": 7481
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "fcd84f1cf1fc0868734eca2de957f81a7dcec64a160ad5adf2b43aad5d6bc23d",
+          "checkedAt": "2026-12-26",
+          "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+          "result": "983 segmentos verificados, desde 0:00 hasta 2:04:41. Pendientes el análisis y el cotejo del audio."
+        }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-100-revision.js",
+      "sourceNodesDocumented": 189,
+      "sourceRelationsDocumented": 116,
+      "documentaryChecks": 13,
+      "sourceTimelineVerifiedEventsCommitted": 11,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "a0aa2f449de5e9f9506603666caa875352e20cf7b3858a24f91182ebca76b118",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 983,
+        "reviewedRanges": [
+          [
+            0,
+            248
+          ],
+          [
+            248,
+            492
+          ],
+          [
+            492,
+            745
+          ],
+          [
+            745,
+            983
+          ]
+        ],
+        "reviewedSegments": 983,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-26",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 983,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 914,
+    "committedVerifiedEvents": 925,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 593,
+    "fromSourceInReview": 604,
     "fromBibliography": 188,
     "publishedInPages": false,
     "eventsBySource": {
@@ -14361,6 +14474,19 @@
         "study-f99-dolar",
         "study-f99-eurodigital"
       ],
+      "100": [
+        "study-f100-paris",
+        "study-f100-indep",
+        "study-f100-amistad",
+        "study-f100-cadiz",
+        "study-f100-vuelta",
+        "study-f100-mex",
+        "study-f100-marshall",
+        "study-f100-put",
+        "study-f100-seb",
+        "study-f100-sep",
+        "study-f100-libra"
+      ],
       "105": [
         "study-f105-galileo-1633",
         "study-f105-pascal-1654",
@@ -14664,17 +14790,6 @@
   },
   "originalCatalogTotal": 33,
   "pendingSources": [
-    {
-      "order": 100,
-      "videoId": "GvoE0215Lr4",
-      "title": "¿Y si la CONQUISTA de AMÉRICA te la contaron al revés? - M. Elvira Roca Barea | Aladetres 211",
-      "sourceUrl": "https://www.youtube.com/watch?v=GvoE0215Lr4&t=4359s",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": true,
-      "transcriptDocHasFullText": true,
-      "lastUpdated": "2026-12-26"
-    },
     {
       "order": 101,
       "videoId": "B7yl7fEHeKM",
@@ -36783,16 +36898,16 @@
         "videoId": "GvoE0215Lr4",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
         "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
           "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
           "lastUpdated": "2026-12-26",
           "driveReadbackVerified": true,
@@ -36806,32 +36921,49 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "pendiente_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 189,
+            "relations": 116,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "statements": 39,
+            "independentChecks": 13,
+            "verifiedTimelineEvents": 11,
             "captionSegments": 983
           },
-          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "nextAction": "Cotejar el audio, las identificaciones inciertas y las afirmaciones que requieren contraste adicional.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
             "sha256": "a0aa2f449de5e9f9506603666caa875352e20cf7b3858a24f91182ebca76b118",
             "hashBasis": "texto_UTF8_devuelto_por_Drive",
             "totalSegments": 983,
-            "reviewedRanges": [],
-            "reviewedSegments": 0,
-            "textCoverage": 0,
-            "lastReviewed": null,
+            "reviewedRanges": [
+              [
+                0,
+                248
+              ],
+              [
+                248,
+                492
+              ],
+              [
+                492,
+                745
+              ],
+              [
+                745,
+                983
+              ]
+            ],
+            "reviewedSegments": 983,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-26",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 0,
+            "nextSegment": 983,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false
@@ -36846,7 +36978,48 @@
           "totalUnits": 983,
           "readbackVerified": true,
           "lastRead": "2026-12-26",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 248,
+              "sha256": "34a2b5a69e2e7a5e3478b851831798a59c47791ec961debd7394fcb0998c8b30",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Problemas de método y selección, lecturas de Powell, anuncio, expansión y colonia, representación de ultramar, mestizaje y Trece Colonias. Se contrastan las fechas diplomáticas y el texto de 1812.",
+              "startSec": 0,
+              "endSec": 1909
+            },
+            {
+              "start": 248,
+              "end": 492,
+              "sha256": "24d1e8335edc13145d954b6c2c0aaf81d9e76c0dbc448a8a1276728fb9792b7d",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Navegación y aliados, adaptaciones religiosas, hipótesis sobre la Reforma, demografía, leyenda de Kazán, balance de las conquistas y relevo imperial. La visita de la autora no sustituye al registro de la represión.",
+              "startSec": 1909,
+              "endSec": 3739
+            },
+            {
+              "start": 492,
+              "end": 745,
+              "sha256": "8f137b7576c44502f63e0d1568b171f27920afabb6642abb85c1908cb6329625",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Cornelia y la crisis romana, Gran Juego, acercamiento sino-ruso, Ceuta y cooperación regional, Unión Ibérica y vulnerabilidad de las redes comerciales. Se distinguen las fechas comprobadas de los motivos atribuidos.",
+              "startSec": 3739,
+              "endSec": 5720
+            },
+            {
+              "start": 745,
+              "end": 983,
+              "sha256": "b285be1b462f7f7b055b1ee9a795230653227f8dc9392a133113d7581db66362",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Orígenes atribuidos de la leyenda negra, disputa dinástica, método de búsqueda, Weber, novela de Padura y poder empresarial. La conversación termina con presión fiscal, autonomía económica y democracia.",
+              "startSec": 5720,
+              "endSec": 7481
+            }
+          ],
           "ingestionCheck": {
             "sha256": "fcd84f1cf1fc0868734eca2de957f81a7dcec64a160ad5adf2b43aad5d6bc23d",
             "checkedAt": "2026-12-26",
