@@ -4,11 +4,21 @@
 function norm(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
 function score(s){var v=s.progress?.analysisCoverage??s.progress?.textCoverage;return Number.isFinite(v)&&v>=0&&v<=100?v:null}
 function label(s){return "F"+String(s.order).padStart(2,"0")}
+function match(s,query){
+ if(!query)return true;
+ if(/^f\d+$/i.test(query))return s.order===Number(query.slice(1));
+ if([label(s),s.title,s.type,s.creator,...(s.participants||[]),s.book?"Biblioteca de Montecristo":""].some(x=>norm(x).includes(query)))return true;
+ for(const [kind,list] of [["Entidad",s.entities],["Idea",s.ideas]]){
+  var hit=list?.find(x=>norm(x).includes(query));
+  if(hit)return kind+" · "+hit;
+ }
+ return false;
+}
 function rowsFor(sources,search,type,sort){
  var query=norm(search),shown=(sources||[]).filter(function(s){
   if(!s||s.extra)return false;
   if(type&&type!=="todas"&&s.type!==type)return false;
-  return !query||norm([label(s),s.title,s.type,s.creator,(s.participants||[]).join(" "),(s.entities||[]).join(" "),s.book?"Biblioteca de Montecristo":""].join(" ")).includes(query);
+  return match(s,query);
  });
  return shown.slice().sort(function(a,b){
   if(sort==="percent-desc"||sort==="percent-asc"){
@@ -26,67 +36,92 @@ function el(tag,cls,value){
  if(value!==undefined&&value!==null)item.textContent=String(value);
  return item;
 }
-function renderEntities(source){
- var cell=el("td","sources-entities"),names=source.entities||[];
- if(!names.length){
-  cell.appendChild(el("span","sources-unknown","Sin entidades registradas"));
+function renderCount(row,source,kind){
+ var isIdea=kind==="ideas",title=isIdea?"Ideas":"Entidades",items=source[kind]||[];
+ var cell=el("td","sources-"+kind);
+ if(!items.length){
+  cell.appendChild(el("span","zero",0));
   return cell;
  }
- if(source.catalogChapter&&source.chapterEntities?.length){
-  var list=el("div");
-  global.IdeaLabSourceFilters.chapterSwitch(cell,source.chapterEntitiesByNumber,function(only){
-   var chapter=new Set(only);
+ var code=label(source),id="list-"+code+"-"+kind;
+ var button=el("button","total",items.length);
+ button.type="button";
+ button.setAttribute("aria-label",items.length+" "+title.toLowerCase()+" de "+code);
+ button.setAttribute("aria-expanded","false");
+ cell.appendChild(button);
+ function close(){
+  row.classList.remove("selected");
+  button.setAttribute("aria-expanded","false");
+  button.removeAttribute("aria-controls");
+  document.getElementById(id)?.remove();
+  row.closeList=null;
+ }
+ button.addEventListener("click",function(){
+  var isOpen=button.getAttribute("aria-expanded")==="true";
+  if(row.closeList)row.closeList();
+  if(isOpen)return;
+  var panel=el("tr","detail-row "+(isIdea?"idea-list":"entity-list"));
+  var content=el("td"),head=el("div","detail-top"),list=el("ul");
+  var heading=el("strong"),link=el("a",null,"Ver en el mapa de "+title.toLowerCase());
+  var path=(isIdea?"../ideas/":"../")+"?fuente="+encodeURIComponent(source.ideaSource||code);
+  link.href=path;
+  panel.id=id;
+  content.colSpan=8;
+  function show(selection){
+   var names=selection||items;
+   heading.textContent=code+" · "+title+" ("+names.length+")";
    list.replaceChildren();
-   fillEntities(list,source,only?names.filter(name=>chapter.has(name)):names,true);
-  });
-  cell.appendChild(list);
-  fillEntities(list,source,names,false);
- }else fillEntities(cell,source,names,false);
+   var ids=isIdea?source.ideaIds:source.entityIds;
+   names.forEach(function(name,i){
+    var li=el("li"),a=el("a",null,name);
+    var key=ids?.[selection?items.indexOf(name):i];
+    a.href=key?path+(isIdea?"&idea=":"&entidad=")+encodeURIComponent(key):path+"&buscar="+encodeURIComponent(name);
+    li.appendChild(a);list.appendChild(li);
+   });
+  }
+  head.appendChild(heading);
+  var chapters=isIdea?source.chapterIdeas:source.chapterEntitiesByNumber;
+  if(chapters&&Object.keys(chapters).length)global.IdeaLabSourceFilters.chapterSwitch(head,chapters,show);
+  head.appendChild(link);
+  var dismiss=el("button",null,"Cerrar ×");dismiss.type="button";
+  dismiss.addEventListener("click",function(){close();button.focus()});
+  head.appendChild(dismiss);
+  show();content.appendChild(head);content.appendChild(list);panel.appendChild(content);
+  row.after(panel);row.closeList=close;row.classList.add("selected");
+  button.setAttribute("aria-controls",id);
+  button.setAttribute("aria-expanded","true");
+ });
  return cell;
 }
-function fillEntities(cell,source,names,expanded){
- var preview=el("ul","sources-entity-list"),limit=3;
- names.slice(0,limit).forEach(function(name){preview.appendChild(el("li",null,name))});
- cell.appendChild(preview);
- if(names.length>limit){
-  var details=el("details","sources-entity-details");
-  var more=names.length-limit,sourceId=source.book?source.title:label(source);
-  var summary=el("summary");
-  function labelDisclosure(){
-   summary.textContent=details.open?"Ocultar lista":"Ver "+more+" más";
-   var action=details.open?"Ocultar entidades de ":"Ver "+more+" "+(more===1?"entidad más de ":"entidades más de ");
-   summary.setAttribute("aria-label",action+sourceId);
-  }
-  details.open=expanded;
-  labelDisclosure();
-  details.addEventListener("toggle",labelDisclosure);
-  var remaining=el("ul","sources-entity-list");
-  names.slice(limit).forEach(function(name){remaining.appendChild(el("li",null,name))});
-  details.appendChild(summary);
-  details.appendChild(remaining);
-  cell.appendChild(details);
- }
-}
 function mount(opts){
- var engine=opts.engine,details=opts.details,body=opts.body,search=opts.search,type=opts.type,
+ var engine=opts.engine,body=opts.body,search=opts.search,type=opts.type,
      sort=opts.sort,count=opts.count;
- if(!engine||!details||!body||!search||!type||!sort||!count)throw Error("Faltan elementos del catálogo de fuentes");
+ if(!engine||!body||!search||!type||!sort||!count)throw Error("Faltan elementos del catálogo de fuentes");
  function render(){
   var all=engine.entries().filter(function(s){return !s.extra}),
       visible=rowsFor(all,search.value,type.value,sort.value);
   var unique=all.filter(function(s){return !s.duplicateOf}),measured=unique.filter(function(s){return score(s)!==null}),complete=measured.filter(function(s){return score(s)===100});
-  count.textContent=visible.length+" de "+all.length+" entradas del catálogo · "+measured.length+" de "+unique.length+" fuentes únicas con cobertura medida · "+complete.length+" al 100 % · "+(unique.length-measured.length)+" sin medir";
+  count.textContent=visible.length+" de "+all.length+" entradas · "+unique.length+" fuentes únicas";
+  count.title=measured.length+" con cobertura medida · "+complete.length+" al 100 % · "+(unique.length-measured.length)+" sin medir";
+  if(opts.clear)opts.clear.disabled=!search.value && type.value==="todas" && sort.value==="order-asc";
   body.replaceChildren();
   if(!visible.length){var tr=el("tr"),td=el("td","sources-none","No hay fuentes que cumplan esos filtros.");
-   td.colSpan=10;tr.appendChild(td);body.appendChild(tr);return}
+   tr.className="empty-row";td.colSpan=8;tr.appendChild(td);body.appendChild(tr);return}
   visible.forEach(function(s){
    var tr=el("tr");
    if(s.duplicateOf)tr.className="sources-is-duplicate";
-   tr.appendChild(el("td","sources-id",label(s)));
+   var code=label(s),number=el("td","sources-id"),permalink=el("a",null,code);
+   permalink.href="?fuente="+code;permalink.setAttribute("aria-label","Ver solo "+code);
+   number.appendChild(permalink);tr.appendChild(number);
    var name=el("td","sources-title-cell");
    if(s.book&&s.progress?.sections&&window.IdeaLabBookChapters)name.appendChild(window.IdeaLabBookChapters.render(s.title,s.progress,s.sourceUrl));
    else name.appendChild(el("strong",null,s.title));
    if(s.duplicateOf)name.appendChild(el("small","sources-duplicate","Duplicada de F"+String(s.duplicateOf).padStart(2,"0")));
+   name.appendChild(el("span","sources-type",[s.type,s.creator].filter(Boolean).join(" · ")));
+   if(s.participants?.length)name.appendChild(el("span","sources-participants",s.participants.join(" · ")));
+   else if(/podcast|entrevista/i.test(s.type||""))name.appendChild(el("span","sources-participants","Intervinientes por verificar"));
+   var reason=match(s,norm(search.value));
+   if(typeof reason==="string")name.appendChild(el("span","source-match",reason));
    tr.appendChild(name);
    var coverage=el("td","sources-coverage");
    var webText=s.type==="Artículo o web"&&s.progress?.textBasis==="characters";
@@ -106,24 +141,20 @@ function mount(opts){
      else if(pdfText)coverage.appendChild(el("small",null,p.closed?"PDF archivado · revisión editorial cerrada":"PDF archivado · revisión editorial pendiente"));
      else if(s.type==="Podcast / entrevista"&&s.percent===0&&p.textCoverage===null&&!p.originalUnavailable)coverage.appendChild(el("small",null,"Pendiente de transcripción"));
      else if(p.strictAudit?.reviewedSegments===0)coverage.appendChild(el("small",null,"Transcripción guardada · análisis pendiente"));
-     else if(p.textBasis==="caption_segments"&&p.strictAudit&&!p.strictAudit.complete)coverage.appendChild(el("small",null,"El porcentaje mide la lectura del texto. La revisión de las extracciones sigue abierta."));
+     else if(p.textBasis==="caption_segments"&&p.strictAudit&&!p.strictAudit.complete)coverage.appendChild(el("small",null,"Lectura del texto · extracciones en revisión"));
      else coverage.appendChild(el("small",null,p.originalUnavailable?"Original no localizado":"Texto: "+(p.textCoverage===null?"sin medir":p.textCoverage+" %"+(p.textBasis==="caption_segments"?" de segmentos":""))+(p.closed?" · cierre editorial":"")));
      if(p.strictAudit?.reviewedSegments===0)coverage.appendChild(el("small",null,p.strictAudit.totalSegments+" segmentos"));
-     else if(p.strictAudit)coverage.appendChild(el("small",null,p.strictAudit.reviewedSegments+"/"+p.strictAudit.totalSegments+" segmentos · "+(p.strictAudit.complete?"cierre integral":p.strictAudit.reviewedSegments===p.strictAudit.totalSegments?"texto completo · audio/QA pendientes":"auditoría secuencial en curso")));
+     else if(p.strictAudit)coverage.appendChild(el("small",null,p.strictAudit.reviewedSegments+"/"+p.strictAudit.totalSegments+" segmentos · "+(p.strictAudit.complete?"cierre integral":p.strictAudit.reviewedSegments===p.strictAudit.totalSegments?"texto completo · audio y revisión pendientes":"auditoría secuencial en curso")));
      if(p.anchorRecovery)coverage.appendChild(el("small",null,"Anclas únicas: "+p.anchorRecovery.unique+"/"+p.anchorRecovery.total+(p.anchorRecovery.ambiguous?" · "+p.anchorRecovery.ambiguous+" ambiguas":"")));
-     var listed=s.entities?.length;
-     var inventory=listed>0&&listed!==p.nodes?listed+" entidades en la lista · "+p.nodes+" nodos":p.nodes+" ent.";
-     coverage.appendChild(el("small",null,inventory+" · "+p.edges+" vínc."));
+     coverage.appendChild(el("small",null,p.edges+" vínculos"));
      coverage.title="Texto "+(b.text===null?"sin medir":b.text.toFixed(1))+"/30 · Entidades y relaciones "+b.extraction.toFixed(1)+"/20 · Declaraciones "+b.statements.toFixed(1)+"/20 ("+p.claims+" registradas) · Documentación "+b.documents.toFixed(1)+"/20 ("+p.references+" enlaces externos distintos; "+p.recordedChecks+" contrastes registrados) · QA "+b.qa+"/10."+(webText||pdfText?"":" Audio "+(p.audioVerified?"verificado":"sin cotejo"));
     }
    if(s.percentInherited)coverage.appendChild(el("small",null,"Heredado de F"+String(s.duplicateOf).padStart(2,"0")));
 
+   if(Number.isFinite(s.ideaCoverage)&&s.ideaCoverage!==score(s))coverage.appendChild(el("small",null,"Revisión de ideas · "+s.ideaCoverage.toLocaleString("es-ES")+" %"));
    tr.appendChild(coverage);
-   tr.appendChild(el("td","sources-type",s.type||"No identificado"));
-   tr.appendChild(el("td","sources-creator",s.creator||"Por identificar"));
-   tr.appendChild(el("td","sources-participants",(s.participants||[]).length?s.participants.join(" · "):
-    /podcast|entrevista/i.test(s.type||"")?"Intervinientes por verificar":"—"));
-   tr.appendChild(renderEntities(s));
+   tr.appendChild(renderCount(tr,s,"entities"));
+   tr.appendChild(renderCount(tr,s,"ideas"));
    var linkCell=el("td");
    if(s.sourceUrl){
     var anchor=el("a","sources-open-link","Abrir ↗");
@@ -136,7 +167,7 @@ function mount(opts){
   });
  }
  [search,type,sort].forEach(function(item){item.addEventListener(item===search?"input":"change",render)});
- details.addEventListener("toggle",function(){if(details.open)render()});
+
  render();
  return {render:render,rowsFor:rowsFor};
 }

@@ -312,7 +312,7 @@ for(const code of codes){
   const html=sourceHtml.replace(/  <link rel="(?:icon|stylesheet)"[^>]+>\n/g,"")
    .replace("</head>",`<style>${styles}</style></head>`).replace("<body>",`<body data-private-source="${code}">`)
    .replace(/  <script src="[^\n]+>\n/g,"").replace(/        <nav class="source-tabs"[\s\S]*?<\/nav>/,"")
-   .replace('href="../"',`href="${base}/"`).replace('href="../ideas/"',`href="${base}/ideas/"`)
+   .replace('href="../"',`href="${base}/"`).replace('href="../fuentes/"',`href="${base}/fuentes/"`)
    .replace("</body>",`${data("private-published-transcript",transcript)}\n${data("private-published-analysis",privateMap)}\n${scripts}\n</body>`)
    .replaceAll('"/la-telarana/infografias/',`"${base}/infografias/`);
   fs.mkdirSync(privateOutput,{recursive:true});

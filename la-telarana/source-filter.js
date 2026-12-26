@@ -462,5 +462,15 @@ function markTitle(element,label,query){
  }
  element.append(text.slice(cursor));return element;
 }
-global.IdeaLabSourceFilters={titleKey:titleKey,markTitle:markTitle,chapterSwitch:chapterSwitch,infographicPath:infographicPath,infographicCell:infographicCell,scoreProgress:scoreProgress,createTracker:createTracker,mount:mount,sourceForModule:sourceForModule,entityType:entityType,entityTypes:ENTITY_TYPES,filterByTypes:filterByTypes,filterBySelection:filterBySelection,mountTypes:mountTypes};
+// Una misma idea puede estar documentada por varias fuentes o por varias citas de una fuente.
+function ideaSources(n){
+ return new Set([n.source?.sourceId,...(n.evidence||[]).map(e=>e.sourceId)].filter(Boolean));
+}
+function ideaCoverage(progress,chapters){
+ if(chapters)return chapters.analysisCoverage??chapters.textCoverage;
+ if(!progress?.totalUnits)return 0;
+ var reviewed=(progress.batches||[]).reduce((sum,b)=>sum+b.end-b.start,0);
+ return Math.round(10000*reviewed/progress.totalUnits)/100;
+}
+global.IdeaLabSourceFilters={ideaSources,ideaCoverage,titleKey:titleKey,markTitle:markTitle,chapterSwitch:chapterSwitch,infographicPath:infographicPath,infographicCell:infographicCell,scoreProgress:scoreProgress,createTracker:createTracker,mount:mount,sourceForModule:sourceForModule,entityType:entityType,entityTypes:ENTITY_TYPES,filterByTypes:filterByTypes,filterBySelection:filterBySelection,mountTypes:mountTypes};
 })(window);

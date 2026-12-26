@@ -6,9 +6,13 @@ import {execFileSync} from "node:child_process";
 const root="la-telarana/",html=fs.readFileSync(root+"index.html","utf8");
 const catalogJs=fs.readFileSync(root+"source-catalog-public.js","utf8");
 const filterJs=fs.readFileSync(root+"source-filter.js","utf8");
+const directory=fs.readFileSync(root+"fuentes/index.html","utf8");
 const directoryJs=fs.readFileSync(root+"source-directory.js","utf8");
 class Elem{
  constructor(tag="div"){this.tagName=tag;this.children=[];this.events={};this.value="";this.style={};this.className="";this.attrs={};this.textContent="";this.open=true;}
+ getAttribute(name){return this.attrs[name]}
+ after(node){this.sibling=node}
+ classList={add:()=>{},remove:()=>{}};
  appendChild(c){this.children.push(c);return c}
  replaceChildren(...children){this.children=children}
  addEventListener(name,cb){this.events[name]=cb}
@@ -172,9 +176,9 @@ const booksType=new Elem("select");
 booksType.value="Libro";
 table.mount({engine:withBooks,details:new Elem("details"),body:booksBody,search:new Elem("input"),
  type:booksType,sort:new Elem("select"),count:new Elem("p")});
-assert.deepEqual(booksBody.children.map(row=>row.children[0].textContent),["F83","F84","F85","F86","F87","F88","F89","F90","F91"]);
-assert(booksBody.children.every(row=>row.children[3].textContent==="Libro"));
-const f91Analysis=booksBody.children.find(row=>row.children[0].textContent==="F91").children[9];
+assert.deepEqual(booksBody.children.map(row=>row.children[0].children[0].textContent),["F83","F84","F85","F86","F87","F88","F89","F90","F91"]);
+assert(booksBody.children.every(row=>row.children[1].children[1].textContent.startsWith("Libro")));
+const f91Analysis=booksBody.children.find(row=>row.children[0].children[0].textContent==="F91").children[7];
 assert.equal(f91Analysis.children[0].href,"/la-telarana/lectura/f91-03/");
 assert.equal(f91Analysis.children[0].target,"_blank","El lector se abre en una pestaña independiente");
 assert.match(f91Analysis.children[0].attrs["aria-label"],/F91 .*capítulo 3/);
@@ -207,8 +211,8 @@ for(const chapter of ["03","04","05"]){
 assert.equal(f91Analysis.children[1].children[0].href,"https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKEFvo30D2oDgp1YG/view");
 assert(f91Analysis.children[1].textContent.includes("Copia privada del propietario"));
 for(const row of booksBody.children.slice(0,-1)){
- assert.equal(row.children[9].children.length,1);
- assert(row.children[9].children[0].textContent.includes("no público por derechos de autor"));
+ assert.equal(row.children[7].children.length,1);
+ assert(row.children[7].children[0].textContent.includes("no público por derechos de autor"));
 }
 for(const file of ["index.html","ideas/index.html"]){
  const htmlText=fs.readFileSync(root+file,"utf8");
@@ -216,12 +220,12 @@ for(const file of ["index.html","ideas/index.html"]){
  assert(revision && ["source-filter","source-catalog-public","source-infographics"].every(key=>htmlText.includes(key+".js?v="+revision)));
 }
 assert.equal(table.rowsFor(withBooks.entries(),"F84","todas","order-asc")[0].id,sapiens.id);
-const bookDisclosure=booksBody.children.find(row=>row.children[0].textContent==="F84").children[1].children[0];
+const bookDisclosure=booksBody.children.find(row=>row.children[0].children[0].textContent==="F84").children[1].children[0];
 assert.equal(bookDisclosure.tagName,"details");
 assert.equal(bookDisclosure.children[0].tagName,"summary");
 assert.equal(bookDisclosure.children[1].children[0].children[1].textContent,"Auditado");
 assert.equal(bookDisclosure.children[1].children[3].children[1].textContent,"Pendiente");
-const f84row=booksBody.children.find(row=>row.children[0].textContent==="F84");
+const f84row=booksBody.children.find(row=>row.children[0].children[0].textContent==="F84");
 assert.equal(f84row.children[2].children[0].textContent,"14.29 % analizado");
 assert(f84row.children[2].children.some(el=>el.textContent.includes("3 / 21 apartados auditados")&&el.textContent.includes("lectura histórica: 100 %")));
 assert.equal(bookDisclosure.children[2].href,sapiens.sourceUrl);
@@ -246,8 +250,8 @@ for(const item of catalog.filter(s=>s.order>=98&&s.order<=109)){
  const code="F"+item.order;
  const matches=table.rowsFor(rows,code,"todas","order-asc");
  assert.equal(matches.length,1,code+" debe ser localizable por número");
- const row=opts.body.children.find(r=>r.children[0].textContent===code);
- assert.equal(row.children[7].children[0].href,item.sourceUrl);
+ const row=opts.body.children.find(r=>r.children[0].children[0].textContent===code);
+ assert.equal(row.children[5].children[0].href,item.sourceUrl);
  if(item.progressV2.strictAudit?.reviewedSegments===0){
   const labels=row.children[2].children.map(e=>e.textContent);
   assert(labels.includes("Transcripción guardada · análisis pendiente"),code);
@@ -259,14 +263,14 @@ for(const item of catalog.filter(s=>s.order>=98&&s.order<=109)){
   assert.equal(matches[0].available,false);
  }
 }
-const f75Row=opts.body.children.find(row=>row.children[0].textContent==="F75");
+const f75Row=opts.body.children.find(row=>row.children[0].children[0].textContent==="F75");
 assert(f75Row.children[2].children.some(element=>element.textContent==="100 % analizado"));
 assert(f75Row.children[2].children.some(element=>element.textContent.includes("1362/1362 segmentos")));
-assert(f75Row.children[2].children.some(element=>element.textContent.includes("lectura del texto")),"Separar lectura y revisión de extracciones");
-const first=opts.body.children[0];assert.equal(first.children.length,10);
-const infographicRow=opts.body.children.find(row=>row.children[0].textContent==="F94");
-assert.equal(infographicRow.children.length,10);
-const infographicLink=infographicRow.children[8].children[0];
+assert(f75Row.children[2].children.some(element=>element.textContent.toLowerCase().includes("lectura del texto")),"Separar lectura y revisión de extracciones");
+const first=opts.body.children[0];assert.equal(first.children.length,8);
+const infographicRow=opts.body.children.find(row=>row.children[0].children[0].textContent==="F94");
+assert.equal(infographicRow.children.length,8);
+const infographicLink=infographicRow.children[6].children[0];
 assert.equal(infographicLink.href,"/la-telarana/infografias/f94-obama-ia-confianza-democratica.png");
 assert.equal(infographicLink.textContent,"Ver infografía ↗");
 assert.equal(infographicLink.target,"_blank");
@@ -275,36 +279,36 @@ assert.equal(infographicLink.attrs["aria-label"],"Ver infografía de F94");
 assert(fs.existsSync("."+infographicLink.href));
 assert.equal(fs.readFileSync("."+infographicLink.href).subarray(0,8).toString("hex"),"89504e470d0a1a0a");
 for(const [code,href] of Object.entries(context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS)){
- const row=[...opts.body.children,...booksBody.children].find(item=>item.children[0].textContent==="F"+code);
+ const row=[...opts.body.children,...booksBody.children].find(item=>item.children[0].children[0].textContent==="F"+code);
  assert(row,`F${code}: la infografía debe aparecer en una fila del catálogo`);
- const infographic=row.children[8].children[0];
+ const infographic=row.children[6].children[0];
  assert.equal(infographic.href,href);
  assert.equal(infographic.attrs["aria-label"],"Ver infografía de F"+code);
 }
 const f01Analysis=context.window.IdeaLabSourceAnalysis.cell({order:1,book:false});
 assert.equal(f01Analysis.children[0].href,"/la-telarana/analisis-fuente/?f=01&v=pasajes-01167");
 assert(f01Analysis.children[1].textContent.includes("Transcripción íntegra pública"));
-const f01Row=opts.body.children.find(item=>item.children[0].textContent==="F01");
-assert.equal(f01Row.children[9].children[0].href,f01Analysis.children[0].href);
+const f01Row=opts.body.children.find(item=>item.children[0].children[0].textContent==="F01");
+assert.equal(f01Row.children[7].children[0].href,f01Analysis.children[0].href);
 for(const code of ["02","03","04","05"]){
- const row=opts.body.children.find(item=>item.children[0].textContent==="F"+code);
+ const row=opts.body.children.find(item=>item.children[0].children[0].textContent==="F"+code);
  const map=JSON.parse(fs.readFileSync("la-telarana/analisis-fuente/f"+code+"-analysis-map.json","utf8"));
- assert.equal(row.children[9].children[0].href,"/la-telarana/analisis-fuente/?f="+code+"&v="+(map.passageAudit?"pasajes-f"+code:"evidencia"));
+ assert.equal(row.children[7].children[0].href,"/la-telarana/analisis-fuente/?f="+code+"&v="+(map.passageAudit?"pasajes-f"+code:"evidencia"));
 }
  for(const item of catalog.filter(s=>s.order>=98&&s.order<=109&&s.progressV2.textCoverage===100)){
   const order=String(item.order);
-  const row=opts.body.children.find(e=>e.children[0].textContent==="F"+order);
-  assert.equal(row.children[9].children[0].href,"/la-telarana/analisis-fuente/?f="+order+"&v=lectura-f"+order);
-  assert.equal(row.children[8].children[0].href,context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[order]);
+  const row=opts.body.children.find(e=>e.children[0].children[0].textContent==="F"+order);
+  assert.equal(row.children[7].children[0].href,"/la-telarana/analisis-fuente/?f="+order+"&v=lectura-f"+order);
+  assert.equal(row.children[6].children[0].href,context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[order]);
  }
 for(const code of [95,96,97]){
- const row=opts.body.children.find(item=>item.children[0].textContent==="F"+code);
- const analysis=row.children[9];
+ const row=opts.body.children.find(item=>item.children[0].children[0].textContent==="F"+code);
+ const analysis=row.children[7];
  assert.equal(analysis.children[0].href,"/la-telarana/analisis-fuente/?f="+String(code).padStart(2,"0")+"&v=publica-20261215");
  assert.equal(analysis.children[0].textContent,"Ver análisis visual ↗");
  assert(analysis.children[1].textContent.includes("Transcripción íntegra pública con extracciones señaladas"));
 }
-assert(html.includes('<th scope="col">Infografía</th>'));
+assert(directory.includes('<th scope="col">Infografía</th>'));
 const helper=context.window.IdeaLabSourceFilters;
 const originalPath=context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"];
 delete context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"];
@@ -314,28 +318,28 @@ for(const invalid of ["https://example.org/f94.png","/la-telarana/infografias/f9
  assert.equal(helper.infographicPath(94),null);
 }
 context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"]=originalPath;
-assert.equal(first.children[0].textContent,"F01");
+assert.equal(first.children[0].children[0].textContent,"F01");
 const f01=rows.find(s=>s.order===1);
 assert.equal(f01.progress.textCoverage,100,"El despliegue no puede perder la auditoría F01");
 assert.equal(f01.progress.strictAudit.reviewedSegments,4146);
 assert.equal(f01.progress.strictAudit.complete,false);
 assert(first.children[2].children.some(x=>x.textContent==="100 % analizado"),"F01 muestra cobertura textual medida");
-assert(first.children[2].children.some(x=>x.textContent.includes("audio/QA pendientes")),"F01 no presenta cierre integral falso");
+assert(first.children[2].children.some(x=>x.textContent.includes("audio y revisión pendientes")),"F01 no presenta cierre integral falso");
 assert.equal(rows.find(s=>s.order===2).progress.anchorRecovery.anchoredRecords,14);
-const f69=opts.body.children.find(x=>x.children[0].textContent==="F69");
-assert(f69.children[4].textContent.includes("Vaquero Podcast"),"Creador visible en columna");
-assert(f69.children[5].textContent.includes("Eric Frattini"),"Interviniente en tabla");
-const link=f69.children[7].children[0];
+const f69=opts.body.children.find(x=>x.children[0].children[0].textContent==="F69");
+assert(f69.children[1].children[1].textContent.includes("Vaquero Podcast"),"Creador visible en columna");
+assert(f69.children[1].children[2].textContent.includes("Eric Frattini"),"Interviniente en tabla");
+const link=f69.children[5].children[0];
 assert.equal(link.href,catalog.find(s=>s.order===69).sourceUrl);
 assert.equal(link.target,"_blank");assert.equal(link.rel,"noopener noreferrer");
-const f48=opts.body.children.find(x=>x.children[0].textContent==="F48");
-assert(f48.children[7].children[0].textContent.includes("Sin URL pública"));
+const f48=opts.body.children.find(x=>x.children[0].children[0].textContent==="F48");
+assert(f48.children[5].children[0].textContent.includes("Sin URL pública"));
 assert.equal(f48.children[2].children[0].textContent,"100 % de texto del PDF revisado");
-const f49=opts.body.children.find(x=>x.children[0].textContent==="F49");
+const f49=opts.body.children.find(x=>x.children[0].children[0].textContent==="F49");
 assert.equal(f49.children[2].children[0].textContent,"100 % analizado");
-assert.equal(f49.children[3].textContent,"Documento · conversación");
-assert(f49.children[7].children[0].textContent.includes("Sin URL pública"));
-const f36=opts.body.children.find(x=>x.children[0].textContent==="F36");
+assert(f49.children[1].children[1].textContent.startsWith("Documento · conversación"));
+assert(f49.children[5].children[0].textContent.includes("Sin URL pública"));
+const f36=opts.body.children.find(x=>x.children[0].children[0].textContent==="F36");
 assert(f36.children[2].children.some(x=>/Heredado de F04/.test(x.textContent)));
 opts.search.value="Eric Frattini";opts.search.emit("input");
 assert(opts.body.children.length>=6);
@@ -343,15 +347,15 @@ opts.search.value="";opts.type.value="Documento PDF";opts.type.emit("change");
 assert(opts.body.children.length>=2);
 opts.type.value="todas";opts.sort.value="percent-desc";opts.sort.emit("change");
 assert.equal(opts.body.children[0].children[2].children[0].textContent,visibleScore(desc[0])+" % analizado");
-const f03=opts.body.children.find(x=>x.children[0].textContent==="F03");
+const f03=opts.body.children.find(x=>x.children[0].children[0].textContent==="F03");
 assert.equal(f03.children[2].children[0].textContent,"100 % analizado","F03 debe mostrar su cobertura real");
 assert.equal(rows.find(s=>s.order===3).progress.strictAudit.reviewedSegments,3224);
 const unknownOpts={...opts,engine:dynamic,body:new Elem("tbody"),details:new Elem("details"),search:new Elem("input"),type:new Elem("select"),sort:new Elem("select"),count:new Elem("p")};
 unknownOpts.type.value="todas";unknownOpts.sort.value="order-asc";
 table.mount(unknownOpts);
 assert.equal(unknownOpts.body.children[0].children[2].children[0].textContent,"Sin medir");
-assert(html.includes('<th scope="col">% analizado</th>'));
-assert(html.includes('<th scope="col">Entidades</th>'));
+assert(directory.includes('<th scope="col">% analizado</th>'));
+assert(directory.includes('<th scope="col">Entidades</th>'));
 const entityNodes=["Álvaro","Carmen","Elvira","Joaquín"].map((name,i)=>({id:"test-entity-"+i,name}));
 const ownSource={id:"test-episode",name:"El propio episodio",kind:"Fuente",source:catalog[3].sourceUrl};
 const testNodes=[ownSource,...entityNodes];
@@ -360,26 +364,42 @@ const entityLists=tracker.entries();
 assert.deepEqual(Array.from(entityLists.find(s=>s.order===4).entities),entityNodes.map(n=>n.name));
 assert.deepEqual(Array.from(entityLists.find(s=>s.order===36).entities),entityNodes.map(n=>n.name));
 opts.type.value="todas";opts.sort.value="order-asc";opts.search.value="joaquin";opts.search.emit("input");
-const entityRow=opts.body.children.find(row=>row.children[0].textContent==="F04");
+const entityRow=opts.body.children.find(row=>row.children[0].children[0].textContent==="F04");
 assert(entityRow,"La búsqueda debe encontrar incluso una entidad de la lista desplegable");
-const entityCell=entityRow.children[6];
-assert.deepEqual(entityCell.children[0].children.map(n=>n.textContent),["Álvaro","Carmen","Elvira"]);
-assert.equal(entityCell.children[1].children[0].textContent,"Ver 1 más");
-assert.equal(entityCell.children[1].children[1].children[0].textContent,"Joaquín");
+const entityButton=entityRow.children[3].children[0];
+assert.equal(entityButton.textContent,"4");
+assert.equal(entityButton.attrs["aria-expanded"],"false");
+entityButton.emit("click");
+assert.equal(entityButton.attrs["aria-expanded"],"true");
+const list=entityRow.sibling.children[0].children[1];
+assert.deepEqual(list.children.map(row=>row.children[0].textContent),["Álvaro","Carmen","Elvira","Joaquín"]);
+assert.equal(list.children[3].children[0].href,"../?fuente=F04&buscar=Joaqu%C3%ADn");
+assert.equal(entityRow.children[1].children.at(-1).textContent,"Entidad · Joaquín");
 opts.search.value="zzz-no-entity-zz";opts.search.emit("input");
-assert.equal(opts.body.children[0].children[0].colSpan,10);
+assert.equal(opts.body.children[0].children[0].colSpan,8);
 const htmlScripts=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(x=>x[1]).filter(x=>x.includes("var DEMO="));
 assert.equal(htmlScripts.length,1);
 new vm.Script(htmlScripts[0],{filename:"la-telarana/index.html"});
 for(const token of [
  'id="sources-directory"','id="sources-dir-body"','id="sources-dir-search"',
  'id="sources-dir-type"','id="sources-dir-sort"','id="sources-dir-count"',
- 'source-directory.js?v=','IdeaLabSourceDirectory.mount','source-catalog-public.js?v=',
- 'source-filter.js?v=','flex-wrap:nowrap!important',
- 'source-filter-percent','source-filter-link'
-])assert(html.includes(token),"Falta integración de "+token);
-assert(html.includes("scrollbar-width:thin"),"La barra se debe desplazar en horizontal sin crear segunda línea");
-assert(html.indexOf('id="sources-directory"')<html.indexOf('id="graph-panel"'),"Apartado Fuentes debe ser accesible antes del mapa");
+ 'source-directory.js?v=','IdeaLabSourceDirectory.mount','source-filter.js?v=',
+ '<th scope="col">Ideas</th>','<th scope="col">Entidades</th>','id="palantir-originals"'
+])assert(directory.includes(token),"Falta integración de "+token);
+assert(!directory.includes('id="graph-panel"')&&!directory.includes('id="search-results"'));
+for(const graph of [html,fs.readFileSync(root+"ideas/index.html","utf8")]){
+ for(const id of ["header-sources","sources-directory-toggle"]){
+  const pos=graph.indexOf('id="'+id+'" href="/la-telarana/fuentes/"');
+  assert(pos>0 && pos<graph.indexOf('id="graph-panel"'));
+ }
+ assert(!graph.includes('id="sources-directory"')&&!graph.includes('id="sources-dir-body"'));
+}
+for(const token of ['source-catalog-public.js?v=','source-filter.js?v=','flex-wrap:nowrap!important',
+ 'source-filter-percent','source-filter-link','scrollbar-width:thin'])assert(html.includes(token));
+assert(fs.readFileSync(root+"analisis-fuente/index.html","utf8").includes('class="back" href="../fuentes/"'));
+assert.equal(table.rowsFor([{...f01,ideas:["Los límites de la prueba"]}],"limites","todas","order-asc").length,1);
+assert.deepEqual(Array.from(table.rowsFor(rows,"F10","todas","order-asc"),s=>s.order),[10]);
+
 console.log("OK: "+catalog.length+" fuentes, "+catalog.filter(s=>s.sourceUrl).length+" URLs públicas, 3 duplicados trazados, porcentajes, participantes, tabla y toolbar de una fila.");
 
 const f76Module="fuente-76-mario-opazo.js";
