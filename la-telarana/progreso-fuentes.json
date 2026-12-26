@@ -5,8 +5,8 @@
   "total": 100,
   "counts": {
     "reviewedPublished": 3,
-    "inReview": 83,
-    "notStarted": 14,
+    "inReview": 84,
+    "notStarted": 13,
     "pending": 97,
     "missingOriginalUrl": 3,
     "duplicateEntries": 3,
@@ -12883,15 +12883,185 @@
         "fullEditorialQA": false,
         "strictComplete": false
       }
+    },
+    {
+      "order": 98,
+      "videoId": "pJ9MGbOUY4M",
+      "title": "Desvelando los secretos más inconfesables",
+      "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+      "status": "en_revision",
+      "reviewComplete": false,
+      "rawTranscriptAvailable": true,
+      "transcriptDocHasFullText": true,
+      "lastUpdated": "2026-12-26",
+      "transcriptAudioMatched": false,
+      "verifiedMinuteReferences": 0,
+      "verifiedParticipants": [
+        "Pedro Baños",
+        "Javier Bleda"
+      ],
+      "qualityNotes": "1284/1284 segmentos leídos en 8 lotes. Verificación documental selectiva. Audio y revisión editorial integral pendientes.",
+      "canonicalDriveReview": {
+        "version": 1,
+        "source": "IDEA_LAB_DRIVE_CANONICAL",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "sha256": "903dc294a7137bb6311f9ec9d3ddea8c17a3caf4c9010793671d61bfe6f9152b",
+        "unit": "caption_segments",
+        "totalUnits": 1284,
+        "readbackVerified": true,
+        "lastRead": "2026-12-26",
+        "batches": [
+          {
+            "start": 0,
+            "end": 278,
+            "sha256": "41a6da6b645f4d14d9e574f41300eb3f8c069ead9dc01471042d8421b164d917",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Trayectoria, costes de una querella, publicación del vídeo de Pedro J. Ramírez, montajes, filtraciones y política de indultos.",
+            "startSec": 22,
+            "endSec": 2243
+          },
+          {
+            "start": 278,
+            "end": 385,
+            "sha256": "83eabe188d856ceba20461c447a7ee43e584578327764f3a50aa7388107c4276",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Identificación dudosa en grabaciones, comprobación con otros medios, alcance del testimonio y libros sobre la familia real.",
+            "startSec": 2243,
+            "endSec": 3071
+          },
+          {
+            "start": 385,
+            "end": 525,
+            "sha256": "0a43c2972b86548beb0ad078e83358abdd5e49710828a8079f50e347e66e1349",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Funciones del CNI, crisis de Costa de Marfil y Guinea-Bisáu, Pegasus y negocios en Guinea Ecuatorial.",
+            "startSec": 3071,
+            "endSec": 4189
+          },
+          {
+            "start": 525,
+            "end": 650,
+            "sha256": "f40559a863dc83e2410fddb82335fb459c1666ce7ff115224e361e34c7d5e32a",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Contraste sobre Obiang, redes de narcotráfico, violencia de ETA y propuestas editoriales en Venezuela.",
+            "startSec": 4189,
+            "endSec": 5205
+          },
+          {
+            "start": 650,
+            "end": 800,
+            "sha256": "25ace8ffd525e0c3e866b39e1ca82535286ed54cc1079409a4c030a33db0fd12",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Chantaje y faroles con imágenes, archivos reservados, caso Biondo, testimonios de terceros e interpretación del montaje audiovisual.",
+            "startSec": 5205,
+            "endSec": 6389
+          },
+          {
+            "start": 800,
+            "end": 942,
+            "sha256": "d47698ee05ab3a9676a5bb0cc0d4d96b7202a453b31001004bd141ed9fa7a172",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Intereses de producción, entrevistas recortadas, límites de la acusación, publicidad institucional y cobertura de la Corona.",
+            "startSec": 6389,
+            "endSec": 7510
+          },
+          {
+            "start": 942,
+            "end": 1112,
+            "sha256": "2629c87d6427625dacf38bf164666784d901ed02fd4b7a69c432a1562ec0be8e",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Fuentes indirectas sobre Mozarowsky, relatos incompatibles, secuestros del GRAPO y riesgos de manipular las grabaciones.",
+            "startSec": 7510,
+            "endSec": 8846
+          },
+          {
+            "start": 1112,
+            "end": 1284,
+            "sha256": "3c1093a76023782be31d6f8928eb98d2e3f6d573811bc1a7b9ac9d2ece667438",
+            "readAt": "2026-12-26",
+            "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+            "findings": "Coste de litigar, expediente Royuela, fondos reservados, GAL, condiciones laborales y control de las copias del vídeo en televisión.",
+            "startSec": 8846,
+            "endSec": 10211
+          }
+        ],
+        "ingestionCheck": {
+          "sha256": "d92c38180b7297fbff6e56630941df599ace4bc7ebdacaae61be0d7bdb7561dc",
+          "checkedAt": "2026-12-26",
+          "method": "Comparación del texto y los tiempos del documento de Drive con cada segmento del panel de transcripción de YouTube. Huella de las líneas minutadas unidas con LF sin salto final.",
+          "result": "1284 segmentos verificados, desde 0:22 hasta 2:50:11. Pendientes el análisis y el cotejo del audio."
+        }
+      },
+      "sourcePrimaryModule": "la-telarana/fuente-98-revision.js",
+      "sourceNodesDocumented": 237,
+      "sourceRelationsDocumented": 145,
+      "documentaryChecks": 12,
+      "sourceTimelineVerifiedEventsCommitted": 7,
+      "strictAudit": {
+        "version": 1,
+        "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
+        "sha256": "903dc294a7137bb6311f9ec9d3ddea8c17a3caf4c9010793671d61bfe6f9152b",
+        "hashBasis": "texto_UTF8_devuelto_por_Drive",
+        "totalSegments": 1284,
+        "reviewedRanges": [
+          [
+            0,
+            278
+          ],
+          [
+            278,
+            385
+          ],
+          [
+            385,
+            525
+          ],
+          [
+            525,
+            650
+          ],
+          [
+            650,
+            800
+          ],
+          [
+            800,
+            942
+          ],
+          [
+            942,
+            1112
+          ],
+          [
+            1112,
+            1284
+          ]
+        ],
+        "reviewedSegments": 1284,
+        "textCoverage": 100,
+        "lastReviewed": "2026-12-26",
+        "segmentIndex": "zero_based_half_open",
+        "nextSegment": 1284,
+        "audioVerified": false,
+        "fullEditorialQA": false,
+        "strictComplete": false
+      }
     }
   ],
   "timeline": {
     "dataset": "../linea-historia/estudios-telarana.json",
     "workflow": "Al revisar una fuente, registrar personas/instituciones/tramas y vínculos en La Telaraña. Registrar además los acontecimientos con fecha sustentada en Línea de la Historia. La fuente del podcast se conserva separada de la referencia que acredita el evento.",
     "evidenceRules": "No publicar una alegación, un delito imputado sin prueba o una fecha inferida como hecho histórico. Conservar nivel probatorio, fecha y precisión, documento externo y entidades enlazadas. Evitar duplicados por ID y evento. Los episodios sin orden identificado en el catálogo conservan sourceOrder nulo y no incrementan el porcentaje de las 33 fuentes.",
-    "committedVerifiedEvents": 871,
+    "committedVerifiedEvents": 878,
     "fromReviewedSource": 126,
-    "fromSourceInReview": 550,
+    "fromSourceInReview": 557,
     "fromBibliography": 188,
     "publishedInPages": false,
     "eventsBySource": {
@@ -13705,6 +13875,19 @@
         "study-f94-telecommunications-act-1996",
         "study-f94-warren-pulitzer-1947"
       ],
+      "98": [
+        "study-f98-oriol",
+        "study-f98-herguedas",
+        "study-f98-tagle",
+        "study-f03-indultos-1998",
+        "study-f01-ley-cni-2002",
+        "study-v1-11m-2004",
+        "study-f98-bono",
+        "study-f98-bouake",
+        "study-f98-tagme",
+        "study-f98-vieira",
+        "study-v2-pegasus-revelacion-2022"
+      ],
       "105": [
         "study-f105-galileo-1633",
         "study-f105-pascal-1654",
@@ -13967,17 +14150,6 @@
   },
   "originalCatalogTotal": 33,
   "pendingSources": [
-    {
-      "order": 98,
-      "videoId": "pJ9MGbOUY4M",
-      "title": "Desvelando los secretos más inconfesables",
-      "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
-      "status": "pendiente_revision",
-      "reviewComplete": false,
-      "rawTranscriptAvailable": true,
-      "transcriptDocHasFullText": true,
-      "lastUpdated": "2026-12-26"
-    },
     {
       "order": 99,
       "videoId": "g-6OuKIq36Q",
@@ -35807,16 +35979,16 @@
         "videoId": "pJ9MGbOUY4M",
         "type": "youtube",
         "duplicateOf": null,
-        "status": "pendiente_revision",
+        "status": "en_revision",
         "reviewComplete": false,
         "fullTranscriptAvailable": true,
         "tracking": {
-          "initiated": false,
+          "initiated": true,
           "docTranscriptionCreated": true,
           "transcriptContentImported": true,
           "docTranscriptionUrl": null,
           "complete": false,
-          "inReview": false,
+          "inReview": true,
           "imageRuntimeVerified": false,
           "lastUpdated": "2026-12-26",
           "driveReadbackVerified": true,
@@ -35830,32 +36002,65 @@
           "transcriptAudioMatched": false
         },
         "analysisCoverage": {
-          "percent": 0,
-          "state": "pendiente_analisis",
+          "percent": 100,
+          "state": "auditoria_canonica_parcial",
           "readyForDeepReview": true,
           "audioVerified": false,
           "signals": {
-            "entities": 0,
-            "relations": 0,
+            "entities": 237,
+            "relations": 145,
             "biographies": 0,
-            "statements": 0,
-            "independentChecks": 0,
-            "verifiedTimelineEvents": 0,
+            "statements": 44,
+            "independentChecks": 12,
+            "verifiedTimelineEvents": 7,
             "captionSegments": 1284
           },
-          "nextAction": "Iniciar la lectura por lotes desde el primer segmento de la transcripción verificada en Drive.",
+          "nextAction": "Cotejar el audio, las identificaciones inciertas y las afirmaciones que requieren contraste adicional.",
           "strictAudit": {
             "version": 1,
             "method": "auditoria_secuencial_segmentos_extraccion_y_contraste",
             "sha256": "903dc294a7137bb6311f9ec9d3ddea8c17a3caf4c9010793671d61bfe6f9152b",
             "hashBasis": "texto_UTF8_devuelto_por_Drive",
             "totalSegments": 1284,
-            "reviewedRanges": [],
-            "reviewedSegments": 0,
-            "textCoverage": 0,
-            "lastReviewed": null,
+            "reviewedRanges": [
+              [
+                0,
+                278
+              ],
+              [
+                278,
+                385
+              ],
+              [
+                385,
+                525
+              ],
+              [
+                525,
+                650
+              ],
+              [
+                650,
+                800
+              ],
+              [
+                800,
+                942
+              ],
+              [
+                942,
+                1112
+              ],
+              [
+                1112,
+                1284
+              ]
+            ],
+            "reviewedSegments": 1284,
+            "textCoverage": 100,
+            "lastReviewed": "2026-12-26",
             "segmentIndex": "zero_based_half_open",
-            "nextSegment": 0,
+            "nextSegment": 1284,
             "audioVerified": false,
             "fullEditorialQA": false,
             "strictComplete": false
@@ -35870,7 +36075,88 @@
           "totalUnits": 1284,
           "readbackVerified": true,
           "lastRead": "2026-12-26",
-          "batches": [],
+          "batches": [
+            {
+              "start": 0,
+              "end": 278,
+              "sha256": "41a6da6b645f4d14d9e574f41300eb3f8c069ead9dc01471042d8421b164d917",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Trayectoria, costes de una querella, publicación del vídeo de Pedro J. Ramírez, montajes, filtraciones y política de indultos.",
+              "startSec": 22,
+              "endSec": 2243
+            },
+            {
+              "start": 278,
+              "end": 385,
+              "sha256": "83eabe188d856ceba20461c447a7ee43e584578327764f3a50aa7388107c4276",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Identificación dudosa en grabaciones, comprobación con otros medios, alcance del testimonio y libros sobre la familia real.",
+              "startSec": 2243,
+              "endSec": 3071
+            },
+            {
+              "start": 385,
+              "end": 525,
+              "sha256": "0a43c2972b86548beb0ad078e83358abdd5e49710828a8079f50e347e66e1349",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Funciones del CNI, crisis de Costa de Marfil y Guinea-Bisáu, Pegasus y negocios en Guinea Ecuatorial.",
+              "startSec": 3071,
+              "endSec": 4189
+            },
+            {
+              "start": 525,
+              "end": 650,
+              "sha256": "f40559a863dc83e2410fddb82335fb459c1666ce7ff115224e361e34c7d5e32a",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Contraste sobre Obiang, redes de narcotráfico, violencia de ETA y propuestas editoriales en Venezuela.",
+              "startSec": 4189,
+              "endSec": 5205
+            },
+            {
+              "start": 650,
+              "end": 800,
+              "sha256": "25ace8ffd525e0c3e866b39e1ca82535286ed54cc1079409a4c030a33db0fd12",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Chantaje y faroles con imágenes, archivos reservados, caso Biondo, testimonios de terceros e interpretación del montaje audiovisual.",
+              "startSec": 5205,
+              "endSec": 6389
+            },
+            {
+              "start": 800,
+              "end": 942,
+              "sha256": "d47698ee05ab3a9676a5bb0cc0d4d96b7202a453b31001004bd141ed9fa7a172",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Intereses de producción, entrevistas recortadas, límites de la acusación, publicidad institucional y cobertura de la Corona.",
+              "startSec": 6389,
+              "endSec": 7510
+            },
+            {
+              "start": 942,
+              "end": 1112,
+              "sha256": "2629c87d6427625dacf38bf164666784d901ed02fd4b7a69c432a1562ec0be8e",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Fuentes indirectas sobre Mozarowsky, relatos incompatibles, secuestros del GRAPO y riesgos de manipular las grabaciones.",
+              "startSec": 7510,
+              "endSec": 8846
+            },
+            {
+              "start": 1112,
+              "end": 1284,
+              "sha256": "3c1093a76023782be31d6f8928eb98d2e3f6d573811bc1a7b9ac9d2ece667438",
+              "readAt": "2026-12-26",
+              "method": "Lectura directa del original de Drive con minutaje de YouTube. Líneas unidas con LF sin salto final. Audio sin cotejar.",
+              "findings": "Coste de litigar, expediente Royuela, fondos reservados, GAL, condiciones laborales y control de las copias del vídeo en televisión.",
+              "startSec": 8846,
+              "endSec": 10211
+            }
+          ],
           "ingestionCheck": {
             "sha256": "d92c38180b7297fbff6e56630941df599ace4bc7ebdacaae61be0d7bdb7561dc",
             "checkedAt": "2026-12-26",

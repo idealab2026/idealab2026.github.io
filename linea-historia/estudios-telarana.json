@@ -26159,6 +26159,262 @@
           "limits": "El año y el premio permiten identificar a Penrose. El galardón no certifica el cálculo sobre la probabilidad de vida citado por el invitado."
         }
       }
+    },
+    {
+      "id": "study-f98-oriol",
+      "y": 1977.1123287671232,
+      "t": "Liberación del presidente del Consejo de Estado",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 98 · contraste documental",
+      "d": "La policía liberó a Antonio María de Oriol y Urquijo dos meses después de su secuestro en Madrid por los GRAPO. Al día siguiente explicó a Radio Nacional cómo la radio le había permitido seguir la actualidad durante el cautiverio.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1977-02-11",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 98,
+        "sourceTitle": "Desvelando los secretos más inconfesables",
+        "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+        "confirmedBy": {
+          "label": "Archivo de RNE · Entrevista con Oriol el 12 de febrero de 1977",
+          "url": "https://www.rtve.es/play/audios/joyas-del-archivo-sonoro/antonio-maria-oriol-secuestrado-grapo-rne-seguir-vida-1977/16921463/"
+        },
+        "relatedTelarana": [
+          "f98-ori",
+          "f98-grapo",
+          "libro-espana-solucion-c04-consejo-de-estado"
+        ],
+        "methodologicalLimits": "El archivo de Radio Nacional identifica al presidente del Consejo de Estado. No acredita la identidad de los informantes que menciona Bleda.",
+        "podcastTranscriptAnchor": {
+          "timecode": "02:16:51",
+          "seconds": 8211,
+          "videoUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M&t=8211s",
+          "sourceOrder": 98,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El archivo de Radio Nacional identifica al presidente del Consejo de Estado. No acredita la identidad de los informantes que menciona Bleda."
+        }
+      }
+    },
+    {
+      "id": "study-f98-herguedas",
+      "y": 1977.7369863013698,
+      "t": "Asesinato del policía Florentino Herguedas Carretero en Madrid",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 98 · contraste documental",
+      "d": "El Centro Memorial de las Víctimas del Terrorismo registra la muerte de Florentino Herguedas Carretero en Madrid el 27 de septiembre de 1977 en la cronología de atentados de los GRAPO.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1977-09-27",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 98,
+        "sourceTitle": "Desvelando los secretos más inconfesables",
+        "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+        "confirmedBy": {
+          "label": "Centro Memorial de las Víctimas del Terrorismo · Cronología del GRAPO",
+          "url": "https://www.memorialvt.com/wp-content/uploads/2025/10/Cat%C3%A1logo_digital_grapo_b.pdf#page=34"
+        },
+        "relatedTelarana": [
+          "f98-her",
+          "f98-grapo",
+          "f105-madrid"
+        ],
+        "methodologicalLimits": "La proximidad temporal con la muerte de una actriz no demuestra una conexión. El Memorial aporta el nombre y la fecha del atentado.",
+        "podcastTranscriptAnchor": {
+          "timecode": "02:15:47",
+          "seconds": 8147,
+          "videoUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M&t=8147s",
+          "sourceOrder": 98,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La proximidad temporal con la muerte de una actriz no demuestra una conexión. El Memorial aporta el nombre y la fecha del atentado."
+        }
+      }
+    },
+    {
+      "id": "study-f98-tagle",
+      "y": 1989.6986301369864,
+      "t": "Asesinato de la fiscal Carmen Tagle",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 98 · contraste documental",
+      "d": "Carmen Tagle González era fiscal de la Audiencia Nacional cuando fue asesinada el 13 de septiembre de 1989. La Fiscalía General del Estado la recuerda entre los miembros de la carrera fiscal víctimas del terrorismo.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "1989-09-13",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 98,
+        "sourceTitle": "Desvelando los secretos más inconfesables",
+        "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+        "confirmedBy": {
+          "label": "Fiscalía General del Estado · Homenaje a las víctimas del terrorismo",
+          "url": "https://www.fiscal.es/documents/13333297/13855533/2017-NOTICIAS-FGE.pdf/a6f7cb15-3b3e-11e8-dcc5-3fc5117a0b8e?download=true&t=1762781358509&version=1.0#page=85"
+        },
+        "relatedTelarana": [
+          "f98-tag",
+          "cv26-audiencia"
+        ],
+        "methodologicalLimits": "La conmemoración identifica a la víctima y fecha el atentado. No avala la hipótesis del invitado sobre el origen de la orden.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:20:46",
+          "seconds": 4846,
+          "videoUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M&t=4846s",
+          "sourceOrder": 98,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "La conmemoración identifica a la víctima y fecha el atentado. No avala la hipótesis del invitado sobre el origen de la orden."
+        }
+      }
+    },
+    {
+      "id": "study-f98-bono",
+      "y": 2004.292349726776,
+      "t": "José Bono es nombrado ministro de Defensa",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 98 · contraste documental",
+      "d": "El Real Decreto 558/2004 nombró a los ministros del primer Gobierno de José Luis Rodríguez Zapatero. La cartera de Defensa correspondió a José Bono Martínez.",
+      "g": [
+        "Europa"
+      ],
+      "investigation": {
+        "date": "2004-04-17",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 98,
+        "sourceTitle": "Desvelando los secretos más inconfesables",
+        "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+        "confirmedBy": {
+          "label": "BOE · Nombramiento de los ministros en 2004",
+          "url": "https://boe.es/buscar/doc.php?id=BOE-A-2004-6893"
+        },
+        "relatedTelarana": [
+          "cv26-bono",
+          "cv26-defensa",
+          "on-jose-luis-rodriguez-zapatero"
+        ],
+        "methodologicalLimits": "El decreto acredita el cargo y la fecha del nombramiento. Las explicaciones personales sugeridas por Bleda quedan fuera de ese registro.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:54:54",
+          "seconds": 3294,
+          "videoUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M&t=3294s",
+          "sourceOrder": 98,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El decreto acredita el cargo y la fecha del nombramiento. Las explicaciones personales sugeridas por Bleda quedan fuera de ese registro."
+        }
+      }
+    },
+    {
+      "id": "study-f98-bouake",
+      "y": 2004.8469945355191,
+      "t": "Bombardeo de la base francesa de Bouaké",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 98 · contraste documental",
+      "d": "Una incursión aérea de las fuerzas gubernamentales de Costa de Marfil alcanzó la base de la operación Licorne en Bouaké. Naciones Unidas registró la muerte de nueve soldados franceses y un ciudadano estadounidense.",
+      "g": [
+        "África"
+      ],
+      "investigation": {
+        "date": "2004-11-06",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 98,
+        "sourceTitle": "Desvelando los secretos más inconfesables",
+        "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+        "confirmedBy": {
+          "label": "Naciones Unidas · S/2004/962, ataque en Bouaké",
+          "url": "https://digitallibrary.un.org/record/537132/files/S_2004_962-EN.pdf#page=4"
+        },
+        "relatedTelarana": [
+          "f98-bou",
+          "f98-marfil",
+          "f76-francia"
+        ],
+        "methodologicalLimits": "El informe permite precisar las víctimas. No permite atribuir al presidente el diálogo o el propósito que le supone el invitado.",
+        "podcastTranscriptAnchor": {
+          "timecode": "00:59:38",
+          "seconds": 3578,
+          "videoUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M&t=3578s",
+          "sourceOrder": 98,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El informe permite precisar las víctimas. No permite atribuir al presidente el diálogo o el propósito que le supone el invitado."
+        }
+      }
+    },
+    {
+      "id": "study-f98-tagme",
+      "y": 2009.1616438356164,
+      "t": "Muere el jefe del Estado Mayor de Guinea-Bisáu en un atentado",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 98 · contraste documental",
+      "d": "Una bomba mató al general Batista Tagme Na Waie y destruyó parte del cuartel general del Estado Mayor. El informe del secretario general de la ONU distingue este ataque del cometido después contra la residencia presidencial.",
+      "g": [
+        "África"
+      ],
+      "investigation": {
+        "date": "2009-03-01",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 98,
+        "sourceTitle": "Desvelando los secretos más inconfesables",
+        "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+        "confirmedBy": {
+          "label": "Naciones Unidas · S/2009/169, apartados 4 y 5",
+          "url": "https://digitallibrary.un.org/record/650842/files/S_2009_169-EN.pdf#page=1"
+        },
+        "relatedTelarana": [
+          "f98-tagme",
+          "f98-gb"
+        ],
+        "methodologicalLimits": "El nombre, la fecha y el lugar proceden del informe de Naciones Unidas. El parentesco mencionado por Bleda requiere otra fuente.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:04:33",
+          "seconds": 3873,
+          "videoUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M&t=3873s",
+          "sourceOrder": 98,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El nombre, la fecha y el lugar proceden del informe de Naciones Unidas. El parentesco mencionado por Bleda requiere otra fuente."
+        }
+      }
+    },
+    {
+      "id": "study-f98-vieira",
+      "y": 2009.164383561644,
+      "t": "Asesinato del presidente de Guinea-Bisáu",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · fuente 98 · contraste documental",
+      "d": "João Bernardo Vieira murió tras el asalto a su residencia, horas después del atentado contra el general Tagme Na Waie. El informe del secretario general de Naciones Unidas indica que su esposa resultó ilesa.",
+      "g": [
+        "África"
+      ],
+      "investigation": {
+        "date": "2009-03-02",
+        "datePrecision": "dia",
+        "status": "hecho_documentado",
+        "sourceOrder": 98,
+        "sourceTitle": "Desvelando los secretos más inconfesables",
+        "sourceUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M",
+        "confirmedBy": {
+          "label": "Naciones Unidas · S/2009/169, apartados 4 y 5",
+          "url": "https://digitallibrary.un.org/record/650842/files/S_2009_169-EN.pdf#page=1"
+        },
+        "relatedTelarana": [
+          "f98-nino",
+          "f98-gb"
+        ],
+        "methodologicalLimits": "El informe contradice el relato sobre la esposa y no confirma el cargamento de droga que Bleda presenta como móvil del ataque.",
+        "podcastTranscriptAnchor": {
+          "timecode": "01:04:33",
+          "seconds": 3873,
+          "videoUrl": "https://www.youtube.com/watch?v=pJ9MGbOUY4M&t=3873s",
+          "sourceOrder": 98,
+          "evidenceType": "mencion_oral_en_subtitulos_no_cotejada_con_audio",
+          "limits": "El informe contradice el relato sobre la esposa y no confirma el cargamento de droga que Bleda presenta como móvil del ataque."
+        }
+      }
     }
   ]
 }
