@@ -109,7 +109,7 @@ function createTracker(sourceCatalog,bibliography){
   return key&&labels.get(key)||"";
  }
  function section(key){
-  if(!membership.has(key))membership.set(key,{nodes:new Set(),edges:new Set(),claims:new Set(),references:new Set()});
+  if(!membership.has(key))membership.set(key,{nodes:new Set(),contextNodes:new Set(),edges:new Set(),claims:new Set(),references:new Set()});
   return membership.get(key);
  }
  function register(key,label,raw,beforeNodeIds,beforeEdgeIds,afterNodes,afterEdges){
@@ -160,12 +160,16 @@ function createTracker(sourceCatalog,bibliography){
    }
   });
   if(!raw||!Array.isArray(raw.nodes))return;
-  var idMap=new Map();
+  var idMap=new Map(),review=global.IDEA_TELARANA_PASSAGE_REVIEWS?.[String(key).slice(1).padStart(2,"0")];
   raw.nodes.forEach(function(n){
    if(!n||!n.id)return;
    var alias=norm(n.name)==="palantir"?"on-palantir":norm(n.name)==="organizacion del tratado del atlantico norte otan"?"f21-nato":null;
    var canonical=nodeById.get(n.id)||nodeById.get(alias)||nodeByName.get(norm(n.name));
-   if(canonical){idMap.set(n.id,canonical.id);part.nodes.add(canonical.id)}
+   if(canonical){
+    idMap.set(n.id,canonical.id);part.nodes.add(canonical.id);
+    // El contexto de una fuente no se hereda de otras apariciones de la misma persona.
+    if(review?.entityReview&&review.documentNotes?.[n.id])part.contextNodes.add(canonical.id);
+   }
   });
   if(!Array.isArray(raw.edges))return;
   var byPair=new Map();
@@ -205,6 +209,7 @@ function createTracker(sourceCatalog,bibliography){
     available:count>0||relations>0,extra:false,percent:s.percent,progress:progress,editorialScore:progress?progress.score:s.percent,percentInherited:s.percentInherited,
     sourceUrl:s.sourceUrl,type:s.type,creator:s.creator||meta.creator||null,participants:people,
     catalogChapter:s.catalogChapter,chapterEntities:Array.from(chapterEntities),
+    contextEntities:Array.from(canonical?.contextNodes||[],id=>graphNodes.get(id)?.name).filter(name=>entities.has(name)),
     entities:Array.from(entities).sort(function(a,b){return a.localeCompare(b,"es")})};
   });
   membership.forEach(function(p,id){

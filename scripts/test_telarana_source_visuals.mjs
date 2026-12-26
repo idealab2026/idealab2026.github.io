@@ -314,6 +314,20 @@ for(const [code,review] of Object.entries(additions)){
  const active=joined.tracker.filter(joined.nodes,joined.edges,new Set(["f"+Number(code)]));
  const ids=type=>new Set(map.entries.filter(e=>e.type===type).map(e=>joined.aliases[e.id]||e.id));
  const entities=ids("entidad"),relations=ids("relacion"),events=ids("acontecimiento");
+ if(review.entityReview){
+  const {reviewed,located,external}=review.entityReview;
+  const outside=map.entries.filter(e=>e.type==="entidad"&&e.mode==="externo");
+  assert.equal(outside.length,external,source+" contexto sin revisar");
+  assert.equal(new Set([...located,...outside.map(e=>e.id)]).size,reviewed,source+" entidades revisadas");
+  for(const e of outside)assert(e.url&&e.index===null&&!e.range&&e.documentNote&&e.documentNote===review.documentNotes[e.id],source+" contexto sin justificar "+e.id);
+  for(const id of located){
+   const entries=map.entries.filter(e=>e.type==="entidad"&&e.id===id);
+   assert(entries.length&&entries.every(e=>e.documentEvidence?.url&&e.observation&&(e.range||e.locatorTime)),source+" falta pasaje o contraste "+id);
+  }
+  const row=joined.entries.find(s=>s.id==="f"+Number(code));
+  const names=outside.map(e=>active.nodes.find(n=>n.id===(joined.aliases[e.id]||e.id))?.name).filter(name=>row.entities.includes(name));
+  assert.deepEqual([...row.contextEntities].sort(),names.sort(),source+" contexto del listado");
+ }
  for(const n of active.nodes)assert(entities.has(n.id),source+" falta perfil "+n.id);
  for(const e of active.edges)assert(relations.has(e.id)||e.relationEvidence?.some(v=>relations.has(v.id)),source+" falta vínculo "+e.id);
  const projected=new Set(active.edges.flatMap(e=>[e.id,...(e.relationEvidence||[]).map(ev=>ev.id)]));
