@@ -16,7 +16,7 @@ const {nodes, edges, entries, aliases, tracker, window, html} = loadTelaranaGrap
  assert(entry.entities.includes("Agenda 2030")&&!entry.entities.includes(book.title));
  assert(entry.chapterEntities.includes("Rebelión en la granja")&&!entry.chapterEntities.includes("Agenda 2030"));
  assert.equal(aliases[book.id+"-c03-mediterraneo"],"libro-conde-montecristo-mediterraneo");
- const refs=chapter.flatMap(n=>n.chapterReferences),hash=book.canonicalDriveReview.sha256;
+ const refs=chapter.flatMap(n=>n.chapterReferences.filter(r=>r.chapter===3)),hash=book.canonicalDriveReview.sha256;
  assert.equal(refs.length,336);
  assert(refs.every(r=>r.archiveSha256===hash&&r.characterRange[0]>=106367&&r.characterRange[0]<r.characterRange[1]&&r.characterRange[1]<=153219));
  for(const item of chapter){
@@ -25,6 +25,17 @@ const {nodes, edges, entries, aliases, tracker, window, html} = loadTelaranaGrap
   const notes=node.podcastNotes.filter(note=>note.episodeId===book.id);
   assert.equal(notes.length,item.chapterReferences.length,"Conservar cada pasaje de "+node.name);
   assert(notes.every(n=>n.timeSec===null&&n.status==="mencion_en_obra"));
+ }
+ for(const [number,count,mentions,links] of [[4,223,731,70],[5,167,389,75]]){
+  const review=book.canonicalDriveReview.appendices["capitulo-"+number];
+  const references=book.entities.flatMap(n=>n.chapterReferences||[]).filter(r=>r.chapter===number);
+  const pairs=book.relationships.flatMap(r=>[r,...r.chapterReferences||[]]).filter(r=>r.chapter===number);
+  assert.equal(pairs.length,links);
+  assert.equal(references.length,mentions);
+  assert.equal(new Set(entry.chapterEntitiesByNumber[number]).size,count);
+  assert.equal(book.progress.sections[number-1].percent,100);
+  assert.equal(review.batches.at(-1).end,review.totalUnits);
+  assert([...references,...pairs].every(r=>r.archiveSha256===review.sha256&&r.characterRange[0]>=0&&r.characterRange[0]<r.characterRange[1]&&r.characterRange[1]<=review.totalUnits&&r.claimStatus==="mencion_en_obra"));
  }
  const links=book.relationships.filter(r=>r.chapter3Range);
  assert.equal(links.length,49,"F91 · relaciones entre entidades distintas de la obra");

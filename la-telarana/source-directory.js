@@ -33,8 +33,9 @@ function renderEntities(source){
   return cell;
  }
  if(source.catalogChapter&&source.chapterEntities?.length){
-  var chapter=new Set(source.chapterEntities),list=el("div");
-  global.IdeaLabSourceFilters.chapterSwitch(cell,source.catalogChapter,chapter.size,function(only){
+  var list=el("div");
+  global.IdeaLabSourceFilters.chapterSwitch(cell,source.chapterEntitiesByNumber,function(only){
+   var chapter=new Set(only);
    list.replaceChildren();
    fillEntities(list,source,only?names.filter(name=>chapter.has(name)):names,true);
   });
