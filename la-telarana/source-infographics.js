@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "79": "/la-telarana/infografias/f79-resumen-chapu-tras-las-urnas.png",
   "78": "/la-telarana/infografias/f78-resumen-constitucion-poder.png",
   "77": "/la-telarana/infografias/f77-resumen-inteligencia-frattini.png",
   "76": "/la-telarana/infografias/f76-resumen-opazo-convivencia.png",
@@ -93,6 +94,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "79": "https://drive.google.com/file/d/1jdFb9Nv0iXMPOApSd4CXgtolMZq5IwUZ/view?usp=drivesdk",
   "78": "https://drive.google.com/file/d/1qydE_HMqInxTShFghxwxpOJA_OqhOsO_/view?usp=drivesdk",
   "77": "https://drive.google.com/file/d/1afqoV9CWt5S5S9SPt3UxllF29LNSy5MC/view?usp=drivesdk",
   "76": "https://drive.google.com/file/d/1e4r0n8mQL5Nj941s_aXiWrrTp2rJdQHD/view?usp=drivesdk",

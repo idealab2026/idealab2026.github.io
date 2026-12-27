@@ -20347,5 +20347,185 @@
         ]
       }
     ]
+  },
+  {
+    "code": "79",
+    "file": "f79-resumen-chapu-tras-las-urnas.png",
+    "title": "Después de las urnas",
+    "tags": "PÓDCAST  ·  F79",
+    "credit": "Chapu Apaolaza con Roberto Vaquero\nVaquero Podcast · 167",
+    "accent": "56445C",
+    "tint": "F0E7F1",
+    "thesis": "Apaolaza distingue tres problemas para el día después de unas elecciones. Lograr una investidura, conservar los apoyos durante la legislatura y recuperar la confianza en las instituciones exigen acuerdos diferentes.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cómo se forma una mayoría",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "title": "La salida de Sánchez",
+            "start": "00:00:05",
+            "end": "00:04:28",
+            "icon": "flag",
+            "body": "Apaolaza recibe el resultado con alivio y teme que el nuevo Gobierno deje todo como estaba. La dimisión anunciada al frente del PSOE y el cese como presidente por las elecciones tienen efectos distintos.",
+            "evidence": {
+              "idea": "00:01:25",
+              "support": "00:03:25"
+            }
+          },
+          {
+            "title": "Investir y gobernar",
+            "start": "00:04:28",
+            "end": "00:07:18",
+            "icon": "building.columns",
+            "body": "Un apoyo socialista podría facilitar la investidura de Feijóo sin Vox. Vaquero pregunta de dónde saldrían después los votos para sostener al Gobierno. Apaolaza duda de que los votantes aceptaran el pacto.",
+            "evidence": {
+              "idea": "00:05:24",
+              "support": "00:06:49"
+            }
+          },
+          {
+            "title": "La distancia con la base",
+            "start": "00:07:18",
+            "end": "00:14:32",
+            "icon": "person.2",
+            "body": "Los interlocutores comparan el desgaste de Podemos con el que prevén para el PSOE. La casa de Galapagar les sirve para explicar por qué la imagen privada de un dirigente puede chocar con su discurso.",
+            "evidence": {
+              "idea": "00:09:29",
+              "support": "00:12:27"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Límites al poder y al periodismo",
+        "icon": "doc",
+        "blocks": [
+          {
+            "title": "Gobierno y justicia",
+            "start": "00:14:32",
+            "end": "00:18:36",
+            "icon": "shield",
+            "body": "Vaquero pregunta si el Ejecutivo puede sustituir al fiscal general. Apaolaza pide que Feijóo se mantenga al margen de las causas. Cambiar cargos y resolver procedimientos son decisiones distintas.",
+            "evidence": {
+              "idea": "00:16:55",
+              "support": "00:17:36"
+            }
+          },
+          {
+            "title": "Los apoyos en Pamplona",
+            "start": "00:18:36",
+            "end": "00:21:47",
+            "icon": "map",
+            "body": "Apaolaza reprocha al PSOE que facilitase el gobierno municipal de EH Bildu. Relaciona los pactos con la percepción de desamparo que atribuye a parte de los vecinos tras el fin de ETA.",
+            "evidence": {
+              "idea": "00:19:23",
+              "support": "00:20:59"
+            }
+          },
+          {
+            "title": "Qué publicar",
+            "start": "00:21:47",
+            "end": "00:28:46",
+            "icon": "mic",
+            "body": "Al recordar su trabajo en Onda Cero y ABC, Apaolaza se pregunta cuándo interesa la vida privada de un político. Cree que introducir a familiares en campaña modifica el debate sobre su exposición.",
+            "evidence": {
+              "idea": "00:25:18",
+              "support": "00:27:35"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Una oferta política dispersa",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "El relevo socialista",
+            "start": "00:28:46",
+            "end": "00:32:41",
+            "icon": "person.2",
+            "body": "García-Page, Puente, Cuerpo y Aagesen aparecen como posibilidades en la conversación. La duda de Apaolaza es si cambiar de líder bastaría para convencer a quienes apoyaron al anterior.",
+            "evidence": {
+              "idea": "00:30:13",
+              "support": "00:32:20"
+            }
+          },
+          {
+            "title": "La izquierda territorial",
+            "start": "00:32:41",
+            "end": "00:36:38",
+            "icon": "map",
+            "body": "Más Madrid, Compromís y Esquerra compiten en ámbitos distintos. Una frase que Apaolaza recuerda de Otegi sobre abrir un restaurante de cadena en su pueblo ilustra el peso del arraigo local.",
+            "evidence": {
+              "idea": "00:33:50",
+              "support": "00:35:21"
+            }
+          },
+          {
+            "title": "Dos campañas a la vez",
+            "start": "00:36:38",
+            "end": "00:42:24",
+            "icon": "mic",
+            "body": "Apaolaza interpreta que PP y Vox redujeron sus ataques mutuos para sumar. Compara la imagen moderada que Abascal buscó en televisión con la apelación de Feijóo al voto útil.",
+            "evidence": {
+              "idea": "00:39:18",
+              "support": "00:41:41"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Fronteras, convivencia y memoria",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "Residencia y voto",
+            "start": "00:42:24",
+            "end": "00:49:07",
+            "icon": "globe",
+            "body": "Una autorización de residencia y la nacionalidad son situaciones distintas. Los interlocutores discuten el voto en Ceuta y Melilla y comparan los giros del debate migratorio en varios países europeos.",
+            "evidence": {
+              "idea": "00:43:29",
+              "support": "00:47:20"
+            }
+          },
+          {
+            "title": "Quién se siente de aquí",
+            "start": "00:49:07",
+            "end": "00:57:31",
+            "icon": "person.2",
+            "body": "La expulsión del partido de Fico del socialismo europeo ilustra desacuerdos en la izquierda. En el País Vasco, Apaolaza recurre a Sémper y Mayor Oreja para discutir quién puede reivindicar su identidad vasca.",
+            "evidence": {
+              "idea": "00:50:27",
+              "support": "00:55:16"
+            }
+          },
+          {
+            "title": "El barrio y la memoria",
+            "start": "00:57:31",
+            "end": "01:02:44",
+            "icon": "shield",
+            "body": "En Torre Baró, el conductor Manuel Vital llevó un autobús al barrio para reclamar transporte. Al volver al País Vasco, Apaolaza cuestiona cómo se acompaña la reinserción de antiguos miembros de ETA.",
+            "evidence": {
+              "idea": "00:57:53",
+              "support": "01:00:38"
+            }
+          },
+          {
+            "title": "Un mínimo común",
+            "start": "01:02:44",
+            "end": "01:07:19",
+            "icon": "person.2",
+            "body": "Para Apaolaza, las respuestas sobre pertenencia que buscan los jóvenes están en las personas y los lugares que conocen. Vaquero defiende que se pueda discrepar si hay acuerdo sobre los hechos básicos.",
+            "evidence": {
+              "idea": "01:04:53",
+              "support": "01:06:20"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
