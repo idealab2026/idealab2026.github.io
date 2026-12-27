@@ -88,6 +88,12 @@ jobs:
         run: node scripts/test_telarana_infographics.mjs "$BASE_SHA"
       - name: Validar las conexiones visuales F95-F97
         run: node scripts/test_telarana_source_visuals.mjs
+      - name: Contrastar nombres y obras con los pasajes de cada fuente
+        env:
+          BASE_SHA: ${{ github.event.before }}
+        run: |
+          node --test scripts/test_telarana_mentions.mjs
+          node scripts/validate_telarana_mentions.mjs --base "$BASE_SHA"
       - name: Validar entrevistas electorales F80-F82 y sus hitos históricos
         run: node scripts/test_telarana_electoral_2026.mjs
       - name: Validar fila única de navegación de La Telaraña
