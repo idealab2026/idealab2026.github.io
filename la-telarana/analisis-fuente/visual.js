@@ -4,7 +4,7 @@ const code=document.body.dataset.privateSource||new URLSearchParams(location.sea
 const source=(window.IDEA_TELARANA_SOURCE_VISUALS||{})[code];
 const rows=document.getElementById("rows");
 function node(tag,className,value){const el=document.createElement(tag);if(className)el.className=className;if(value!=null)el.textContent=value;return el;}
-function failure(message){rows.replaceChildren(node("p","empty",message));document.getElementById("trace-count").textContent="No disponible";}
+function failure(message){rows.replaceChildren(node("p","empty",message));}
 if(!source){failure("Esta fuente todavía no tiene una vista de análisis disponible.");return;}
 const review=window[source.review];
 const graph=window.IDEALAB_IDEAS_GRAPH;
@@ -20,7 +20,6 @@ document.title="F"+code+" · Análisis de la fuente · La Telaraña";
 document.body.classList.add("native-source","source-f"+code);
 if(source.evidence||code==="01")document.body.classList.add("evidence-source");
 document.getElementById("source-title").textContent=source.title;
-document.getElementById("trace-title").textContent="Transcripción y extracciones";
 document.getElementById("source-column-heading").textContent="Transcripción literal";
 document.querySelector(".column-head").classList.add("native-head");
 rows.classList.add("native-rows");
@@ -91,7 +90,6 @@ async function renderTranscript(){
    line.append(time,words,arrow,right);view.append(line);
   }
   rows.replaceChildren(view);
-  document.getElementById("trace-count").textContent=payload.captionCount+" líneas · "+payload.marks.length+" extracciones";
  }catch(error){console.error("F"+code+": no se pudo cargar la transcripción",error);failure("No se pudo cargar la transcripción. Vuelve a abrir la página.");}
 }
 async function readEvidenceJSON(url){
@@ -139,22 +137,14 @@ async function renderPublishedEvidence(transcript){
    related.get(item.id).push({item,time:item.locatorTime});
   }
  }
- if(source.referencesOnly&&!hasText)document.getElementById("trace-title").textContent="Extracciones y localizadores";
  if(source.documentary){
-  document.getElementById("trace-title").textContent=hasText?"Texto y extracciones":"Extracciones del documento";
   document.getElementById("source-column-heading").textContent="Texto literal";
  }
  if(!hasText)document.querySelector(".column-head").hidden=true;
- document.getElementById("trace-count").textContent=`${expected.entidad} entidades · ${expected.relacion} relaciones · ${expected.idea} ideas (${map.entries.filter(item=>item.type==="idea").length} referencias) · ${expected.acontecimiento} ${expected.acontecimiento===1?"acontecimiento":"acontecimientos"}`;
- const linkedItems=new Set(references.map(reference=>reference.item.id));
- const outsideItems=new Set(map.entries.filter(item=>!linkedItems.has(item.id)&&["documental","externo","ficha","archivo","pasaje-privado"].includes(item.mode)).map(item=>item.id));
- const coverage=node("span","inventory-coverage",`${linkedItems.size} con pasaje · ${outsideItems.size} con referencia externa, editorial o privada · ${total-linkedItems.size-outsideItems.size} con pasaje por delimitar`);
  if(map.passageAudit){
   const {linked,documentary}=map.passageAudit;
   if(linked+documentary!==total)throw Error("Faltan elementos de la revisión");
-  coverage.textContent=linked+(hasText?" con pasaje":" con pasaje en la copia privada")+" · "+documentary+" solo con referencia documental o editorial · "+(total-linked-documentary)+" con pasaje por delimitar";
  }
- document.getElementById("trace-count").append(document.createTextNode(" "),coverage);
  const filter=document.createElement("nav");filter.className="inventory-filter";filter.setAttribute("aria-label","Filtrar elementos del análisis");
  for(const [type,label,count] of [["todas","Todos",total],["entidad","Entidades",expected.entidad],["relacion","Relaciones",expected.relacion],["idea","Ideas",expected.idea],["acontecimiento","Acontecimientos",expected.acontecimiento]]){
   const button=node("button","inventory-button",`${label} · ${count}`);button.type="button";button.dataset.filter=type;button.setAttribute("aria-pressed",type==="todas"?"true":"false");
@@ -213,13 +203,6 @@ async function renderPublishedEvidence(transcript){
  rows.replaceChildren(view,connectors);
  const sections=[];
  const destinations=node("div","inventory-destinations");
- filter.after(destinations);
- if(source.example||code==="01"){
-  const example=node("a","","Ver un pasaje con evidencia");
-  example.href="#evidence-"+(source.example||"cv26-edge-001");
-  example.addEventListener("click",()=>{if(location.hash===example.hash)openLinkedEvidence();});
-  destinations.append(example);
- }
  for(const [mode,id,title,description] of [
   ["pasaje-privado","private-passage-locators","Pasajes localizados en los subtítulos","Los intervalos indican el texto revisado. Abre el vídeo original en el momento indicado."],
   ["archivo","documentary-references","Referencias al documento","Los rangos remiten a la copia de trabajo del texto. El sitio original se consulta desde el enlace de la fuente."],
@@ -253,6 +236,7 @@ async function renderPublishedEvidence(transcript){
   }
   context.append(cards);
   document.getElementById("trace").append(context);
+  if(!destinations.isConnected)filter.after(destinations);
   const link=node("a","","Ir a "+title.toLocaleLowerCase("es"));link.href="#"+id;destinations.append(link);
   sections.push({context,link,cards});
  }

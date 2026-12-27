@@ -33,7 +33,7 @@ Esta norma se aplica a todas las fuentes y agentes, incluidas las automatizacion
 
 ## Método para las vistas de análisis de fuentes
 
-- Tras el título de la fuente, comenzar directamente con la transcripción y las extracciones o el apartado equivalente del documento. Mantener el selector de fuentes, el acceso al original y la infografía en el listado de Fuentes. Conservar en el análisis los filtros, recuentos, enlaces de los pasajes y la vuelta al listado.
+- Tras el título de la fuente, mostrar directamente los filtros con sus cifras y el contenido. Omitir el segundo encabezado, el recuento lateral y el enlace de ejemplo. Conservar los enlaces directos a cada evidencia. Mantener el selector de fuentes, el acceso al original y la infografía en el listado de Fuentes. Mantener la vuelta al listado.
 
 - Antes de cotejar la vista con el inventario, comparar también la transcripción con el grafo. Buscar los nombres completos conocidos en todas las fuentes, incluidos los que cruzan líneas. Revisar además personas nuevas, apellidos, títulos, alias y errores de subtitulado en su contexto. Documentar la identificación o su incertidumbre. Una comparación también cuenta como mención, sin implicar participación en el hecho narrado.
 - Reutilizar la identidad canónica y registrar cada pasaje independiente con sus palabras, rango y minuto. Contar una sola entidad por identidad aunque tenga varias referencias. Verificar el catálogo y los conectores por separado. El porcentaje de texto recorrido mide lectura. La exhaustividad de la extracción y el cotejo del audio requieren comprobaciones específicas.
