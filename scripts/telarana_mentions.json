@@ -750,6 +750,118 @@
           "reason": "El nombre del dirigente y el del país se han unido en el subtítulo y tienen referencias distintas."
         }
       ]
+    },
+    "F70": {
+      "decisions": [
+        {
+          "key": "F70/71/52/71/63/b20e04482812fc1a",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F70/73/77/73/88/d9f3ebe2fefcc296",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F70/74/51/74/62/dd17cca102bd2127",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F70/74/121/74/132/dd17cca102bd2127",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F70/79/44/79/55/48a23137da179e4f",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F70/79/75/79/86/48a23137da179e4f",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F70/105/139/105/143/a5e3f555e4330265",
+          "text": "Dios",
+          "discard": true,
+          "reason": "Forma parte de una exclamación o fórmula de agradecimiento. La referencia teológica se señala por separado."
+        },
+        {
+          "key": "F70/106/29/106/33/9b222b1789fbe953",
+          "text": "Dios",
+          "discard": true,
+          "reason": "Forma parte de una exclamación o fórmula de agradecimiento. La referencia teológica se señala por separado."
+        },
+        {
+          "key": "F70/151/4/151/14/1c150d50d31b2dc3",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Alusión genérica al funcionamiento institucional sin citar el libro."
+        },
+        {
+          "key": "F70/213/10/213/18/a17b1e13c033bdc1",
+          "text": "Giovanni",
+          "entity": "f34-re",
+          "reason": "Se nombra al decano Giovanni Battista Re."
+        },
+        {
+          "key": "F70/373/50/373/57/035a1cd98e3ac63f",
+          "text": "Enrique",
+          "entity": "f70-enrique-vii-de-inglaterra",
+          "reason": "El ordinal en los subtítulos corresponde a un rey inglés. Se conserva la transcripción sin validar la numeración."
+        },
+        {
+          "key": "F70/433/68/433/75/883e4b68406ff1bf",
+          "text": "Enrique",
+          "entity": "f70-enrique-vii-de-inglaterra",
+          "reason": "El ordinal en los subtítulos corresponde a un rey inglés. Se conserva la transcripción sin validar la numeración."
+        },
+        {
+          "key": "F70/639/54/639/58/b8e7983f5e0385d2",
+          "text": "Dios",
+          "discard": true,
+          "reason": "Forma parte de una exclamación o fórmula de agradecimiento. La referencia teológica se señala por separado."
+        },
+        {
+          "key": "F70/647/21/647/26/311754bc4e05e044",
+          "text": "María",
+          "entity": "libro-conde-montecristo-santa-maria-mayor",
+          "reason": "Es parte del nombre de la basílica de Roma."
+        },
+        {
+          "key": "F70/648/61/648/66/2a79e255577727dc",
+          "text": "María",
+          "entity": "libro-conde-montecristo-santa-maria-mayor",
+          "reason": "Es parte del nombre de la basílica de Roma."
+        },
+        {
+          "key": "F70/649/18/649/23/49c81194a9b3e6e3",
+          "text": "María",
+          "entity": "libro-conde-montecristo-santa-maria-mayor",
+          "reason": "Es parte del nombre de la basílica de Roma."
+        },
+        {
+          "key": "F70/494/74/495/7/cf94d8ea6c6cf4de",
+          "text": "Balcanes Croacia",
+          "discard": true,
+          "reason": "La región y el país se identifican individualmente."
+        },
+        {
+          "key": "F70/730/93/730/116/84a5fb048ee2e557",
+          "text": "Conferencia Episcopales",
+          "discard": true,
+          "reason": "Alusión genérica a los organismos de obispos, sin identificar uno adicional."
+        }
+      ]
     }
   }
 }

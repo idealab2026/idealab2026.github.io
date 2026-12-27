@@ -1,6 +1,7 @@
 /* Registro editorial interno: inventario, controles dinámicos y privacidad. */
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import { createHash } from "node:crypto";
 const feed=JSON.parse(fs.readFileSync("la-telarana/progreso-fuentes.json","utf8"));
 const page=fs.readFileSync("la-telarana/index.html","utf8");
 const workflow=fs.readFileSync(".github/workflows/pages.yml","utf8");
@@ -199,14 +200,14 @@ for(const order of [5,15]){
  const row=rows.find(e=>e.order===order);
  assert(row.tracking.transcriptContentImported===false,"No tratar un PDF o web como transcripción de vídeo");
 }
-// Las cinco nuevas fuentes tienen documento manual vacío; no son entrevistas transcritas.
+// F70–74 conservan el Doc original. Un TXT adicional exige una lectura de vuelta independiente.
 const freshIds=["rLGs5AXE5iQ","WPW8yHSduFA","z-0I92HGceY","KxrKZU9T_6I","82W2taMMsTo"];
 for(let i=0;i<freshIds.length;i++){
  const f=rows.find(x=>x.order===70+i);
  assert(f&&f.videoId===freshIds[i]&&f.duplicateOf===null,"F"+(70+i)+": falta vídeo o identificador");
  assert(f.tracking.docTranscriptionCreated&&f.tracking.manualTranscriptTemplateCreated&&!f.tracking.manualTranscriptPending&&f.tracking.manualTranscriptReceived,"F"+f.order+": falta transcripción manual recibida");
  assert(f.tracking.transcriptContentImported&&f.tracking.manualTranscriptTimecodedInNativeDoc&&f.tracking.transcriptCharactersReadBack>100000&&f.tracking.manualTimestampMarkers>700&&f.tracking.inReview&&!f.tracking.complete,"F"+f.order+": falta lectura de vuelta de transcripción o se cerró indebidamente");
- assert(!f.tracking.audioVerified&&!f.tracking.timecodedTranscriptStoredInDrive&&!f.tracking.untimedTranscriptStoredInDrive,"F"+f.order+": no confundir Doc aportado con TXT independiente o audio verificado");
+ assert(!f.tracking.audioVerified&&!f.tracking.untimedTranscriptStoredInDrive&&Boolean(f.tracking.timecodedTranscriptStoredInDrive)===Boolean(f.timedTranscriptReview),"F"+f.order+": no confundir Doc aportado con TXT independiente o audio verificado");
  assert.equal(f.tracking.docTranscriptionUrl,null,"F"+f.order+": el enlace privado no debe figurar en el repositorio público");
  assert(!page.includes(f.videoId),"El inventario privado no debe filtrarse a la web");
 }
@@ -240,6 +241,7 @@ for(const e of recovered){
  assert.equal(t.timecodedTranscriptSegments,a.totalUnits);
  const info=JSON.parse(fs.readFileSync("la-telarana/analisis-fuente/f"+e.order+"-transcript.json","utf8"));
  const body=info.captions.map(v=>"["+v.time+"] "+v.text).join("\n");
+ assert.equal(createHash("sha256").update(body).digest("hex"),a.sha256,"F"+e.order+": la vista debe conservar el TXT comprobado");
  assert.equal(t.timecodedTranscriptBytes,Buffer.byteLength(body));
  assert.equal(t.timecodedTranscriptCharactersReadBack,body.length);
  assert.equal(t.timecodedTranscriptSegments,info.captions.length);

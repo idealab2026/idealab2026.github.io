@@ -18430,5 +18430,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "70",
+    "file": "f70-resumen-curia-y-secretos.png",
+    "title": "El poder tras los\nmuros del Vaticano",
+    "tags": "PÓDCAST  ·  F70",
+    "credit": "Eric Frattini\nTiene Sentido",
+    "accent": "50315F",
+    "tint": "F0E7EF",
+    "thesis": "Frattini distingue la fe de los fieles del gobierno de la Iglesia. Los papas cambian, pero la Curia conserva los expedientes, administra los recursos y recibe los informes de los nuncios.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Quién gobierna y cómo se sabe",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "Tras la plaza",
+            "start": "00:00:00",
+            "end": "00:07:55",
+            "icon": "building.columns",
+            "body": "La columnata de Bernini y la basílica son la cara visible del Estado. En los despachos contiguos se toman decisiones que afectan a diócesis de todo el mundo.",
+            "evidence": {
+              "idea": "00:00:04",
+              "support": "00:05:55"
+            }
+          },
+          {
+            "title": "La cafetería",
+            "start": "00:07:55",
+            "end": "00:12:37",
+            "icon": "mic",
+            "body": "En el cónclave de Francisco, periodistas acreditados iban a la cafetería de Frattini a preguntarle qué ocurría dentro. Sus contactos sobrevivían a los cambios de papa.",
+            "evidence": {
+              "idea": "00:09:18",
+              "support": "00:09:46"
+            }
+          },
+          {
+            "title": "Los dicasterios",
+            "start": "00:12:37",
+            "end": "00:20:33",
+            "icon": "doc",
+            "body": "El papa nombra a los responsables de áreas equivalentes a ministerios. Frattini cree que el personal permanente de la Curia puede frenar incluso una reforma financiera.",
+            "evidence": {
+              "idea": "00:14:13",
+              "support": "00:16:31"
+            }
+          },
+          {
+            "title": "Los abusos",
+            "start": "00:20:33",
+            "end": "00:24:07",
+            "icon": "shield",
+            "body": "Frattini reprocha a Juan Pablo II el trato que recibieron las denuncias contra sacerdotes. Atribuye a Ratzinger un cambio de criterio ante los abusos.",
+            "evidence": {
+              "idea": "00:22:08",
+              "support": "00:23:41"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De las conversaciones privadas a los documentos",
+        "icon": "scroll",
+        "blocks": [
+          {
+            "title": "Antes del voto",
+            "start": "00:24:07",
+            "end": "00:30:22",
+            "icon": "person.2",
+            "body": "Los cardenales se reúnen en casas particulares para tantear apoyos antes del cónclave. El secreto de la votación dificulta reconstruir después cómo se formaron las mayorías.",
+            "evidence": {
+              "idea": "00:27:04",
+              "support": "00:27:24"
+            }
+          },
+          {
+            "title": "Fe y práctica",
+            "start": "00:30:22",
+            "end": "00:41:06",
+            "icon": "person.2",
+            "body": "Frattini separa su relación con Dios de su juicio sobre la jerarquía. Propone comparar anuarios pontificios para ver qué queda de una multitud cuando acaba una visita papal.",
+            "evidence": {
+              "idea": "00:32:18",
+              "support": "00:37:52"
+            }
+          },
+          {
+            "title": "Acceso al archivo",
+            "start": "00:41:06",
+            "end": "00:46:58",
+            "icon": "book",
+            "body": "Acreditar una investigación permite solicitar fondos concretos. Al seguir la pista de Pío XII como nuncio en Alemania, Frattini dice que encontró documentos aún inaccesibles.",
+            "evidence": {
+              "idea": "00:42:22",
+              "support": "00:44:30"
+            }
+          },
+          {
+            "title": "Juan Pablo I",
+            "start": "00:46:58",
+            "end": "00:51:03",
+            "icon": "magnifyingglass",
+            "body": "El periodista relata que publicó un documento médico y que su autenticidad fue discutida. La controversia sobre ese papel deja abierta la cuestión de la causa de la muerte.",
+            "evidence": {
+              "idea": "00:47:16",
+              "support": "00:47:56"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Dos vías para que circule la información",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "Vatileaks",
+            "start": "00:51:03",
+            "end": "00:53:29",
+            "icon": "doc",
+            "body": "El acceso cotidiano del mayordomo Paolo Gabriele a Benedicto XVI explica cómo pudo obtener papeles privados. El periodista Gianluigi Nuzzi difundió parte del material.",
+            "evidence": {
+              "idea": "00:52:18",
+              "support": "00:53:11"
+            }
+          },
+          {
+            "title": "La pista polaca",
+            "start": "00:53:29",
+            "end": "01:00:41",
+            "icon": "globe",
+            "body": "Según Frattini, los informes de la Iglesia polaca llegaban a la Secretaría de Estado del Vaticano. Según su versión, parte de esa información llegaba a Ronald Reagan a través de la CIA.",
+            "evidence": {
+              "idea": "00:56:56",
+              "support": "00:57:03"
+            }
+          },
+          {
+            "title": "Reconocer y mediar",
+            "start": "01:00:41",
+            "end": "01:05:21",
+            "icon": "map",
+            "body": "Frattini cuestiona la rapidez con que la Santa Sede reconoció a Croacia. En Venezuela atribuye a los contactos del Vaticano un papel de mediación con Washington.",
+            "evidence": {
+              "idea": "01:01:50",
+              "support": "01:03:40"
+            }
+          },
+          {
+            "title": "Obispos en China",
+            "start": "01:05:21",
+            "end": "01:11:59",
+            "icon": "building.columns",
+            "body": "Una jerarquía respondía a Pekín y otra mantenía su vínculo con Roma. El acuerdo sobre quién puede nombrar obispos afecta a la continuidad de ambas comunidades.",
+            "evidence": {
+              "idea": "01:06:00",
+              "support": "01:07:06"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Dinero, reparación y decisiones locales",
+        "icon": "banknote",
+        "blocks": [
+          {
+            "title": "Seguir el dinero",
+            "start": "01:11:59",
+            "end": "01:17:44",
+            "icon": "banknote",
+            "body": "El Óbolo de San Pedro reúne donaciones de fieles de distintos países. Frattini pide distinguir el destino de las colectas de las denuncias sobre cuentas del banco vaticano.",
+            "evidence": {
+              "idea": "01:13:50",
+              "support": "01:16:41"
+            }
+          },
+          {
+            "title": "Reparar el daño",
+            "start": "01:17:44",
+            "end": "01:23:14",
+            "icon": "shield",
+            "body": "El periodista defiende que la Iglesia indemnice a las víctimas. La responsabilidad de la institución por el daño y la investigación penal del agresor siguen vías distintas.",
+            "evidence": {
+              "idea": "01:19:18",
+              "support": "01:20:58"
+            }
+          },
+          {
+            "title": "León XIV",
+            "start": "01:23:14",
+            "end": "01:32:43",
+            "icon": "person.2",
+            "body": "La experiencia de Prevost en Perú pesa en la valoración de Frattini. Cita la libertad que el papa deja a los obispos para resolver desacuerdos sobre la comunión.",
+            "evidence": {
+              "idea": "01:27:41",
+              "support": "01:30:53"
+            }
+          },
+          {
+            "title": "Volver a empezar",
+            "start": "01:32:43",
+            "end": "01:37:14",
+            "icon": "figure.walk",
+            "body": "Frattini recuerda la disciplina del internado de Campillo. Ahora dedica parte de sus ingresos a viajes con mayores y prepara una ruta en bicicleta por Vietnam.",
+            "evidence": {
+              "idea": "01:33:56",
+              "support": "01:35:28"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
