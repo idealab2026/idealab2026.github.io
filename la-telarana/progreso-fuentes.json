@@ -32520,7 +32520,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "ab5fbce64d430e32096ab83d559d543027d01e2750b6381dfc53c5c0fe9aece0",
+          "timecodedTranscriptSegments": 496,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 60393,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 59232
         },
         "analysisCoverage": {
           "percent": 20,
@@ -32615,6 +32624,66 @@
               "findings": "Conclusiones sobre las variantes de Éxodo 14, preguntas sobre reliquias y debate sobre Akenatón y Moisés. Se distingue el acuerdo egipcio-hitita de la representación de la batalla y el estudio de la memoria cultural de una identificación histórica. Despedida sin nuevas afirmaciones documentales."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "00iUpGp4Iko",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "ab5fbce64d430e32096ab83d559d543027d01e2750b6381dfc53c5c0fe9aece0",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 496,
+          "first": "00:01:05",
+          "last": "01:06:17",
+          "sourceTextSha256": "b40c48381ccc4b26d8375eb96918e2047aa5749badb2f7ca35c6bb1d087fe349",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "d1b4849caedfdfa21dbea51080bbe761571405eecbc53fc15c73b483cd021f16"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "d4a6cb76ba6c060c9e3444cfce06b0be1136b045724c1336f4b0693e8ef07d62"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "d84d4a82c5f063f360481eafa08162b1340b06ef994004fe32521a42de042591"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "162bc0b06da80117bc4d88c6c09528e5229b6975987f276f65955a5be2af9ce5"
+            },
+            {
+              "start": 400,
+              "end": 496,
+              "sha256": "3bd7ec80c1c96359fd1ce775ccefbc156c48eb4a6c48f16f8dc07dc439943290"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 26,
+            "relacion": 34,
+            "idea": 29,
+            "acontecimiento": 0
+          },
+          "nameCases": 2,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 28,
+            "relacion": 36,
+            "idea": 29,
+            "acontecimiento": 0
+          }
         }
       },
       {
@@ -41069,7 +41138,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 39,
+    "captionFilesWithTimecodes": 40,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,

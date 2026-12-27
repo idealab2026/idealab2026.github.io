@@ -16206,5 +16206,151 @@
         ]
       }
     ]
+  },
+  {
+    "code": "55",
+    "file": "f55-resumen-exodo-y-evidencia.png",
+    "title": "Moisés y las huellas\ndel Éxodo",
+    "tags": "DIRECTO  ·  F55",
+    "credit": "Tito Vivas\nEgiptología",
+    "accent": "784529",
+    "tint": "F4E7D7",
+    "thesis": "La estela de Merneptah menciona a Israel. Para Tito Vivas, documentar la existencia de un pueblo y demostrar que Moisés lo condujo fuera de Egipto son cuestiones distintas.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Qué se puede leer en las fuentes egipcias",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "La huella de Moisés",
+            "start": "00:01:05",
+            "end": "00:08:45",
+            "icon": "magnifyingglass",
+            "body": "Vivas encuentra a Moisés en la tradición escrita. La arqueología aún no le permite identificar al protagonista del relato.",
+            "evidence": {
+              "idea": "00:04:02",
+              "support": "00:04:17"
+            }
+          },
+          {
+            "title": "El niño del Nilo",
+            "start": "00:08:45",
+            "end": "00:16:30",
+            "icon": "water.waves",
+            "body": "Una princesa egipcia recoge al niño y lo cría en la corte. De adulto, Moisés vuelve con Aarón para pedir al faraón la salida de su pueblo.",
+            "evidence": {
+              "idea": "00:11:28",
+              "support": "00:15:22"
+            }
+          },
+          {
+            "title": "El nombre de Israel",
+            "start": "00:16:30",
+            "end": "00:20:57",
+            "icon": "scroll",
+            "body": "El faraón Merneptah incluye a Israel entre los pueblos de su inscripción. La estela guarda silencio sobre el recorrido de una huida.",
+            "evidence": {
+              "idea": "00:16:52",
+              "support": "00:17:00"
+            }
+          },
+          {
+            "title": "Viajeros en la tumba",
+            "start": "00:20:57",
+            "end": "00:30:20",
+            "icon": "person.2",
+            "body": "Una pintura de Beni Hasan muestra a familias con animales de carga. Su vestimenta ayuda a reconocer a visitantes llegados de fuera de Egipto.",
+            "evidence": {
+              "idea": "00:21:38",
+              "support": "00:22:12"
+            }
+          },
+          {
+            "title": "El delta y el Egeo",
+            "start": "00:30:20",
+            "end": "00:36:59",
+            "icon": "sailboat",
+            "body": "Los hicsos gobernaron desde Avaris, en el delta oriental. Las pinturas de estilo minoico revelan contactos con el mundo egeo.",
+            "evidence": {
+              "idea": "00:31:33",
+              "support": "00:33:13"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De la guerra al relato escrito",
+        "icon": "scroll",
+        "blocks": [
+          {
+            "title": "Una queja absurda",
+            "start": "00:36:59",
+            "end": "00:39:12",
+            "icon": "doc",
+            "body": "En el papiro Sallier, Apofis protesta porque los hipopótamos de Tebas le impiden dormir. La enorme distancia hasta Avaris delata la provocación.",
+            "evidence": {
+              "idea": "00:37:50",
+              "support": "00:38:51"
+            }
+          },
+          {
+            "title": "El vencedor cambia",
+            "start": "00:39:12",
+            "end": "00:46:34",
+            "icon": "shield",
+            "body": "Ahmose expulsó a los hicsos de Egipto. Vivas plantea que el recuerdo de una derrota pudo transformarse en una historia de liberación.",
+            "evidence": {
+              "idea": "00:40:35",
+              "support": "00:41:18"
+            }
+          },
+          {
+            "title": "Dos niños a salvo",
+            "start": "00:46:34",
+            "end": "00:49:26",
+            "icon": "book",
+            "body": "Una cesta protege a Moisés en el Nilo. En la leyenda de Sargón, un aguador recoge al futuro rey después de que su madre lo abandone en el río.",
+            "evidence": {
+              "idea": "00:46:42",
+              "support": "00:47:55"
+            }
+          },
+          {
+            "title": "Carros sumergidos",
+            "start": "00:49:26",
+            "end": "00:54:33",
+            "icon": "scope",
+            "body": "Circulan fotos de supuestas ruedas del ejército del faraón. Vivas pide la investigación que explique dónde se hallaron y cómo se identificaron.",
+            "evidence": {
+              "idea": "00:50:04",
+              "support": "00:50:38"
+            }
+          },
+          {
+            "title": "Un faraón sin nombre",
+            "start": "00:54:33",
+            "end": "01:01:27",
+            "icon": "crown",
+            "body": "Los nombres Elohim y Yahvé apuntan a tradiciones distintas. El texto menciona Pi Ramsés y deja sin nombre al faraón.",
+            "evidence": {
+              "idea": "00:55:06",
+              "support": "00:58:03"
+            }
+          },
+          {
+            "title": "¿Moisés o Akenatón?",
+            "start": "01:01:27",
+            "end": "01:06:17",
+            "icon": "sun.max",
+            "body": "Vivas cuestiona que ambos sean la misma persona. Akenatón reservó un lugar divino para sí mismo y para Nefertiti junto al dios Atón.",
+            "evidence": {
+              "idea": "01:02:03",
+              "support": "01:03:12"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
