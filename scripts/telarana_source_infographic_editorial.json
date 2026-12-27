@@ -19921,5 +19921,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "77",
+    "file": "f77-resumen-inteligencia-frattini.png",
+    "title": "El oficio de reunir\ninformación",
+    "tags": "PÓDCAST  ·  F77",
+    "credit": "Eric Frattini con Uri Sabat\nLa Fórmula del Éxito",
+    "accent": "204551",
+    "tint": "E1ECEF",
+    "thesis": "Frattini da una ventaja distinta a cada servicio. Incluso con medios técnicos, hace falta alguien que interprete lo observado. En sus ejemplos, la identidad de la fuente y el grado de certeza cambian lo que cabe concluir.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Qué mide la eficacia",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "Pasar inadvertido",
+            "start": "00:00:00",
+            "end": "00:07:39",
+            "icon": "person.2",
+            "body": "El agente que destaca como James Bond tendría difícil observar sin ser reconocido. En el caso de NVIDIA, Frattini comenta sospechas de filtración. Una investigación abierta no acredita espionaje.",
+            "evidence": {
+              "idea": "00:03:44",
+              "support": "00:06:44"
+            }
+          },
+          {
+            "title": "Tres criterios",
+            "start": "00:07:39",
+            "end": "00:09:42",
+            "icon": "globe",
+            "body": "Frattini elige a la CIA por sus recursos y tecnología, al MSS chino por la información industrial y al Mossad por el cumplimiento de objetivos. Cambiar la pregunta cambia al primero de la lista.",
+            "evidence": {
+              "idea": "00:09:04",
+              "support": "00:09:31"
+            }
+          },
+          {
+            "title": "Una condena equivocada",
+            "start": "00:09:42",
+            "end": "00:13:38",
+            "icon": "doc",
+            "body": "El fusilamiento de Meir Tobianski ilustra los riesgos de las facciones rivales. Frattini vincula el error con la centralización del espionaje. El acto formal de creación del Mossad data de 1949.",
+            "evidence": {
+              "idea": "00:12:30",
+              "support": "00:13:33"
+            }
+          },
+          {
+            "title": "Seguridad y fronteras",
+            "start": "00:13:38",
+            "end": "00:20:02",
+            "icon": "shield",
+            "body": "El Shin Bet se encarga de la seguridad interior y Aman depende del ejército. Frattini recuerda cómo los misiles iraquíes de 1991 cambiaron la rutina de los habitantes de Israel.",
+            "evidence": {
+              "idea": "00:13:52",
+              "support": "00:18:36"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Recuerdos desde Jerusalén",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "title": "Vivir en alerta",
+            "start": "00:20:02",
+            "end": "00:27:41",
+            "icon": "mic",
+            "body": "El corresponsal recuerda que le aconsejaron evitar las colas de autobús por el riesgo de atentados. Hasta en la televisión infantil dice haber encontrado mensajes sobre la defensa del país.",
+            "evidence": {
+              "idea": "00:22:47",
+              "support": "00:26:48"
+            }
+          },
+          {
+            "title": "Servicio sin armas",
+            "start": "00:27:41",
+            "end": "00:29:37",
+            "icon": "person.2",
+            "body": "Frattini cuenta que un dentista se negó a llevar armas porque su trabajo consistía en salvar vidas. La historia introduce diferencias de criterio dentro de una sociedad con servicio militar obligatorio.",
+            "evidence": {
+              "idea": "00:28:15",
+              "support": "00:29:13"
+            }
+          },
+          {
+            "title": "Jerusalén en la mesa",
+            "start": "00:29:37",
+            "end": "00:34:22",
+            "icon": "map",
+            "body": "Frattini atribuye a Arafat un rechazo a la propuesta de Clinton y Barak sobre Jerusalén. El comunicado de la Casa Blanca recoge que ambas partes aceptaron los parámetros con reservas.",
+            "evidence": {
+              "idea": "00:31:13",
+              "support": "00:32:09"
+            }
+          },
+          {
+            "title": "Hasta dónde llega la fuente",
+            "start": "00:34:22",
+            "end": "00:37:51",
+            "icon": "mic",
+            "body": "Hablar con un antiguo director del CNI permite conocer la institución. Frattini recalca que una conversación personal con Jorge Dezcallar difícilmente revelaría una operación secreta.",
+            "evidence": {
+              "idea": "00:35:03",
+              "support": "00:36:47"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Operaciones y decisiones políticas",
+        "icon": "clock",
+        "blocks": [
+          {
+            "title": "Los buscapersonas",
+            "start": "00:37:51",
+            "end": "00:42:14",
+            "icon": "exclamationmark.triangle",
+            "body": "Las explosiones de dispositivos destinados a Hezbolá alcanzaron a personas en lugares públicos. Frattini reconoce la incertidumbre sobre las víctimas. Sus cifras y la ruta que describe requieren contraste.",
+            "evidence": {
+              "idea": "00:40:59",
+              "support": "00:41:51"
+            }
+          },
+          {
+            "title": "Objetivos a largo plazo",
+            "start": "00:42:14",
+            "end": "00:45:10",
+            "icon": "clock",
+            "body": "Tras la muerte de once israelíes en los Juegos de Múnich, Israel emprendió represalias. Frattini usa ese precedente para interpretar otros ataques. La analogía no demuestra que respondan a un único plan.",
+            "evidence": {
+              "idea": "00:42:39",
+              "support": "00:44:51"
+            }
+          },
+          {
+            "title": "Lo que falta en la imagen",
+            "start": "00:45:10",
+            "end": "00:50:47",
+            "icon": "cpu",
+            "body": "Frattini atribuye un papel a la inteligencia artificial en la muerte del científico iraní Fakhrizadeh. Su argumento es que una imagen de satélite necesita contexto local para interpretar qué está ocurriendo.",
+            "evidence": {
+              "idea": "00:46:44",
+              "support": "00:49:30"
+            }
+          },
+          {
+            "title": "Quién supo qué",
+            "start": "00:50:47",
+            "end": "00:57:35",
+            "icon": "doc",
+            "body": "Frattini distingue la guerra de junio de 2025 de los ataques de febrero de 2026. Atribuye a Barnea y a Ratcliffe conversaciones cuyo contenido no puede deducirse de las fechas de los ataques.",
+            "evidence": {
+              "idea": "00:52:31",
+              "support": "00:57:10"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Diplomacia y trabajo de campo",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "Minerales y petróleo",
+            "start": "00:57:35",
+            "end": "01:04:06",
+            "icon": "banknote",
+            "body": "Frattini interpreta la reunión de Trump, Xi y Putin desde el comercio de recursos. En Groenlandia, una base estadounidense y el interés por los minerales no equivalen a un cambio de soberanía.",
+            "evidence": {
+              "idea": "00:58:58",
+              "support": "01:02:47"
+            }
+          },
+          {
+            "title": "Cinco expedicionarias",
+            "start": "01:04:06",
+            "end": "01:12:08",
+            "icon": "figure.walk",
+            "body": "Desde 2015, el Reto Pelayo Vida reúne a cinco mujeres que han superado un cáncer para afrontar una expedición. Frattini extiende la experiencia de viajar en grupo a mayores y jóvenes.",
+            "evidence": {
+              "idea": "01:04:38",
+              "support": "01:09:20"
+            }
+          },
+          {
+            "title": "El peso de Marruecos",
+            "start": "01:12:08",
+            "end": "01:28:51",
+            "icon": "map",
+            "body": "Frattini vincula el acercamiento entre Israel y Marruecos con la adquisición de tecnología militar. Al hablar de Ceuta, pide que España use su peso en la Unión Europea para negociar.",
+            "evidence": {
+              "idea": "01:19:24",
+              "support": "01:26:08"
+            }
+          },
+          {
+            "title": "Continuidad y memoria",
+            "start": "01:28:51",
+            "end": "01:50:27",
+            "icon": "book",
+            "body": "Frattini distingue el MI6 exterior del MI5 interior y defiende mantener a los profesionales cuando cambia el gobierno. Al recordar a su amigo Luís Miguel Rocha explica el origen de la subida al Kilimanjaro.",
+            "evidence": {
+              "idea": "01:34:17",
+              "support": "01:48:18"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

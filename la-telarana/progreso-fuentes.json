@@ -38044,6 +38044,23 @@
               "findings": "Expediciones y autobiografía; Ceuta, Marruecos, Israel, normalización y armamento; organización de MI6, CNI, DGSE e inteligencia italiana; cibersabotaje en Francia y atribución gubernamental iraní. Correcciones de cifras, roles, flotas, siglas y fechas. Proyectos de aventura respaldados por promotores; financiación encubierta, intenciones y anécdotas quedan expresamente pendientes."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 97,
+            "relacion": 135,
+            "idea": 41,
+            "acontecimiento": 15
+          },
+          "nameCases": 178,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 275,
+            "relacion": 313,
+            "idea": 41,
+            "acontecimiento": 15
+          }
         }
       },
       {

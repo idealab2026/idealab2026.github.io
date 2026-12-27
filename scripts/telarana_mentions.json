@@ -2518,6 +2518,154 @@
           "reason": "Es una oración en primera persona con el topónimo Miami identificado por separado."
         }
       ]
+    },
+    "F77": {
+      "decisions": [
+        {
+          "key": "F77/12/18/12/28/d025214934c13b4f",
+          "text": "bienvenido",
+          "discard": true,
+          "reason": "Saludo al invitado sin relación con el anunciante de otra fuente."
+        },
+        {
+          "key": "F77/78/0/78/5/7e03903ceb9341b2",
+          "text": "David",
+          "entity": "vf150-david-ben-gurion",
+          "reason": "El nombre forma parte de David Ben Gurión, identificado por el apellido y el cargo."
+        },
+        {
+          "key": "F77/95/97/95/102/ec1d83b9ffcbbdcd",
+          "text": "Isaac",
+          "entity": "vf150-yitzhak-shamir",
+          "reason": "Se trata del primer ministro Shamir, no de otro Isaac."
+        },
+        {
+          "key": "F77/101/22/101/27/16a69a3fd6d7d7ab",
+          "text": "David",
+          "entity": "vf150-david-ben-gurion",
+          "reason": "El nombre forma parte de David Ben Gurión, identificado por el apellido y el cargo."
+        },
+        {
+          "key": "F77/226/36/226/41/a3174b6ace214822",
+          "text": "Isaac",
+          "entity": "vf150-yitzhak-shamir",
+          "reason": "Se trata del primer ministro Shamir, no de otro Isaac."
+        },
+        {
+          "key": "F77/316/45/316/49/c79bf0fbc95b4c93",
+          "text": "Dios",
+          "entity": "f75-hezbola",
+          "reason": "Partido de Dios es aquí la traducción del nombre de la organización libanesa."
+        },
+        {
+          "key": "F77/329/150/329/154/5714b7bbb1cb005a",
+          "text": "Dios",
+          "entity": "f77-operacion-ira-dios",
+          "reason": "La palabra pertenece al nombre de la operación mencionada por Frattini."
+        },
+        {
+          "key": "F77/556/111/556/117/635d19dddda923c3",
+          "text": "Carles",
+          "entity": "f77-carles-francino",
+          "reason": "El entrevistador de radio está identificado con nombre y apellido en el pasaje anterior."
+        },
+        {
+          "key": "F77/611/69/611/76/e5c3cf2063c1880f",
+          "text": "Abraham",
+          "entity": "f62-abraham2020",
+          "reason": "Se refiere a los pactos diplomáticos que llevan su nombre."
+        },
+        {
+          "key": "F77/12/0/12/16/d025214934c13b4f",
+          "text": "Don Eric Fratini",
+          "discard": true,
+          "reason": "Fórmula de cortesía añadida al nombre del entrevistado, identificado en la misma frase."
+        },
+        {
+          "key": "F77/53/94/53/119/81b817b141a5f635",
+          "text": "Consejo de Administración",
+          "discard": true,
+          "reason": "Órgano de NVIDIA identificado por contexto, sin nombre propio autónomo."
+        },
+        {
+          "key": "F77/106/10/106/50/0775aac4d233cb33",
+          "text": "Shimbet de Servicio General de Seguridad",
+          "discard": true,
+          "reason": "Se yuxtaponen el nombre transcrito del Shin Bet y la explicación de sus siglas."
+        },
+        {
+          "key": "F77/141/96/141/113/fce03158d21207ab",
+          "text": "Emirato de Kubait",
+          "discard": true,
+          "reason": "Denominación de Kuwait con el cargo agregado y grafía del subtítulo. El país está señalado."
+        },
+        {
+          "key": "F77/261/42/261/70/5f3665fb817e10cb",
+          "text": "República Árabe de Palestina",
+          "discard": true,
+          "reason": "Es la fórmula con la que Frattini expone una propuesta de negociación. Palestina ya figura señalada."
+        },
+        {
+          "key": "F77/329/70/329/93/5714b7bbb1cb005a",
+          "text": "Stephen Spielber Munich",
+          "discard": true,
+          "reason": "El nombre del director aparece unido al título de la película por la falta de puntuación."
+        },
+        {
+          "key": "F77/396/15/396/33/cd0acb28441b4b2f",
+          "text": "República Islámica",
+          "discard": true,
+          "reason": "Designación abreviada del país mencionado en el relato sobre Irán, sin identificar otra entidad."
+        },
+        {
+          "key": "F77/466/61/466/86/ee0c152876056278",
+          "text": "Trump Tower de Nueva York",
+          "discard": true,
+          "reason": "Ya se señalan por separado el edificio y el nombre de la ciudad."
+        },
+        {
+          "key": "F77/468/0/468/32/2755cabce446807b",
+          "text": "Despacho Valal de la Casa Blanca",
+          "discard": true,
+          "reason": "El subtítulo une el Despacho Oval con la Casa Blanca, ambos identificados en el mismo pasaje."
+        },
+        {
+          "key": "F77/491/83/492/36/a21de50b9750b491",
+          "text": "Agencia de Seguridad Nacional de los Estados",
+          "discard": true,
+          "reason": "La captura termina antes de Unidos. La referencia completa a la agencia está registrada."
+        },
+        {
+          "key": "F77/556/107/556/117/635d19dddda923c3",
+          "text": "Lío Carles",
+          "discard": true,
+          "reason": "El vocativo corresponde a Carles Francino. La palabra anterior no forma parte del nombre."
+        },
+        {
+          "key": "F77/583/0/583/11/2fac20badc12d0dc",
+          "text": "Tipo España",
+          "discard": true,
+          "reason": "La expresión introduce al país a modo de ejemplo y España ya está marcada en esta línea."
+        },
+        {
+          "key": "F77/656/39/656/52/ec6deec71bcbfe4c",
+          "text": "Puras Sangres",
+          "discard": true,
+          "reason": "Clase de caballos que menciona al hablar de la cría de animales, sin nombre propio."
+        },
+        {
+          "key": "F77/684/25/684/40/d854f7b42cda5fe6",
+          "text": "Manuel Marlasca",
+          "discard": true,
+          "reason": "El invitado rectifica en la misma frase al nombrar al ministro Fernando Grande-Marlaska."
+        },
+        {
+          "key": "F77/859/75/859/87/88975498369ae3c0",
+          "text": "Irán Nuclear",
+          "discard": true,
+          "reason": "Fragmento del subtítulo de la obra de Frattini, con el libro y el país ya identificados."
+        }
+      ]
     }
   }
 }
