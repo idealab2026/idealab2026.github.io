@@ -14448,5 +14448,141 @@
       }
     ],
     "locatorLabel": "Líneas del texto sin minutaje"
+  },
+  {
+    "code": "40",
+    "file": "f40-resumen-egipto-nilo-y-faraones.png",
+    "title": "Egipto a orillas\ndel Nilo",
+    "tags": "VÍDEO  ·  F40",
+    "credit": "Academia Play\nEl Antiguo Egipto en 13 minutos",
+    "accent": "225269",
+    "tint": "DEEAE7",
+    "thesis": "Las crecidas del Nilo renovaban el suelo. Los diques ampliaron la superficie cultivable y los barcos enlazaron las dos regiones que los faraones representaban con una corona doble.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Dos reinos y tres grandes imperios",
+        "icon": "clock",
+        "blocks": [
+          {
+            "title": "Dos coronas",
+            "start": "L. 1",
+            "end": "L. 26",
+            "icon": "water.waves",
+            "body": "El blanco representaba al Alto Egipto, al sur, y el rojo al Bajo Egipto, al norte. Los canales regulaban el agua y el calendario seguía la crecida, la siembra y la cosecha.",
+            "evidence": {
+              "idea": "L. 6",
+              "support": "L. 20"
+            }
+          },
+          {
+            "title": "De Saqqara a Guiza",
+            "start": "L. 26",
+            "end": "L. 38",
+            "icon": "triangle",
+            "body": "La pirámide de Zoser superpuso varios cuerpos de piedra en escalones. Bajo la dinastía IV se levantaron en Guiza las de Keops, Kefrén y Micerino.",
+            "evidence": {
+              "idea": "L. 34",
+              "support": "L. 36"
+            }
+          },
+          {
+            "title": "Reunificación y guerra",
+            "start": "L. 38",
+            "end": "L. 60",
+            "icon": "shield",
+            "body": "La reunificación dio paso al Imperio Medio. Tras otro periodo de división, los gobernantes de Tebas expulsaron a los hicsos y abrieron el Imperio Nuevo.",
+            "evidence": {
+              "idea": "L. 40",
+              "support": "L. 53"
+            }
+          },
+          {
+            "title": "La capital de Atón",
+            "start": "L. 60",
+            "end": "L. 76",
+            "icon": "sun.max",
+            "body": "Akenatón promovió el culto solar y trasladó la capital a la actual Amarna. Tutankamón restableció el culto de Amón y devolvió poder a sus sacerdotes.",
+            "evidence": {
+              "idea": "L. 65",
+              "support": "L. 71"
+            }
+          },
+          {
+            "title": "La versión de Ramsés II",
+            "start": "L. 76",
+            "end": "L. 84",
+            "icon": "doc.text",
+            "body": "El faraón presentó Cadés como una victoria frente a los hititas. La batalla careció de un vencedor claro y los dos reinos acabaron pactando la paz.",
+            "evidence": {
+              "idea": "L. 80",
+              "support": "L. 82"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "La vida bajo los faraones",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "El fin del reino",
+            "start": "L. 84",
+            "end": "L. 91",
+            "icon": "crown",
+            "body": "Las potencias que ocuparon Egipto adoptaron parte de sus costumbres. La victoria de Octavio sobre Marco Antonio y Cleopatra en Accio abrió el camino al dominio romano.",
+            "evidence": {
+              "idea": "L. 88",
+              "support": "L. 90"
+            }
+          },
+          {
+            "title": "Tumbas contra el saqueo",
+            "start": "L. 91",
+            "end": "L. 112",
+            "icon": "building.columns",
+            "body": "Los egipcios preservaban el cuerpo y depositaban un ajuar para la vida futura. En el entorno de Tebas excavaron tumbas apartadas para protegerlas de los saqueadores.",
+            "evidence": {
+              "idea": "L. 102",
+              "support": "L. 109"
+            }
+          },
+          {
+            "title": "Dioses locales",
+            "start": "L. 112",
+            "end": "L. 121",
+            "icon": "person.2",
+            "body": "Cada provincia conservó sus divinidades protectoras. Los relatos que unían a Osiris, Isis y Horus dieron parentesco a figuras veneradas en lugares distintos.",
+            "evidence": {
+              "idea": "L. 116",
+              "support": "L. 120"
+            }
+          },
+          {
+            "title": "La piedra de Rosetta",
+            "start": "L. 121",
+            "end": "L. 132",
+            "icon": "doc.text",
+            "body": "La inscripción hallada en 1799 permitió comparar tres escrituras. Champollion logró leer signos que podían expresar tanto una idea como un sonido.",
+            "evidence": {
+              "idea": "L. 123",
+              "support": "L. 127"
+            }
+          },
+          {
+            "title": "La jerarquía social",
+            "start": "L. 132",
+            "end": "Fin L. 141",
+            "icon": "person",
+            "body": "Las donaciones dieron a los sacerdotes recursos y poder junto al faraón. Por debajo de los altos cargos, artesanos y campesinos sostenían la producción.",
+            "evidence": {
+              "idea": "L. 135",
+              "support": "L. 140"
+            }
+          }
+        ]
+      }
+    ],
+    "locatorLabel": "Líneas del texto sin minutaje"
   }
 ]
