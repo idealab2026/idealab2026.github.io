@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "92": "/la-telarana/infografias/f92-resumen-mapa-de-alianzas.png",
   "82": "/la-telarana/infografias/f82-resumen-colau-del-barrio-a-las-urnas.png",
   "81": "/la-telarana/infografias/f81-resumen-sanchez-balance-y-decisiones.png",
   "80": "/la-telarana/infografias/f80-resumen-feijoo-cuentas-y-pactos.png",
@@ -97,6 +98,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "92": "https://drive.google.com/file/d/1YxTubQylV5OZpaadW6sjGn-TaIni0w0Y/view?usp=drivesdk",
   "82": "https://drive.google.com/file/d/1snczINNbkHQ1O9CJ6e2jrHQtyMSenzgA/view?usp=drivesdk",
   "81": "https://drive.google.com/file/d/1AmaGa7e9bJgNkNwQbnGuEwWmPRzLay4B/view?usp=drivesdk",
   "80": "https://drive.google.com/file/d/10bkJz4cWucCLCHSJuIMSY9GBNA8wCyoK/view?usp=drivesdk",

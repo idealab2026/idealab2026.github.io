@@ -21166,5 +21166,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "92",
+    "file": "f92-resumen-mapa-de-alianzas.png",
+    "title": "El reparto del poder",
+    "tags": "PÓDCAST  ·  F92",
+    "credit": "César Vidal con Roberto Vaquero\nVaquero Podcast · 169",
+    "accent": "234356",
+    "tint": "DFECEA",
+    "thesis": "Vidal cree que Washington ha acercado a Moscú y Pekín al presionar a Rusia. Ve otra vía de influencia en la oferta china de construir carreteras y puertos a cambio de asegurar el suministro de materias primas.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Washington, Moscú y Pekín",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "Una foto a tres",
+            "start": "00:00:00",
+            "end": "00:02:49",
+            "icon": "person.2",
+            "body": "Vidal atribuye a Putin la iniciativa de reunir a Trump y Xi. A su juicio, sentarse con ambos le permite a Moscú exhibir que conserva interlocutores pese al aislamiento que buscaba Washington.",
+            "evidence": {
+              "idea": "00:01:44",
+              "support": "00:02:10"
+            }
+          },
+          {
+            "title": "Los honores a Trump",
+            "start": "00:02:49",
+            "end": "00:06:33",
+            "icon": "flag",
+            "body": "Vidal interpreta los honores dispensados a Trump como un modo de ganarse su favor. Cita sus palabras sobre Taiwán y las concesiones comerciales como ejemplos de lo que Pekín esperaba obtener.",
+            "evidence": {
+              "idea": "00:03:24",
+              "support": "00:04:05"
+            }
+          },
+          {
+            "title": "El giro desde Nixon",
+            "start": "00:06:33",
+            "end": "00:13:51",
+            "icon": "globe",
+            "body": "Nixon quiso separar a China de la URSS. Vidal ve hoy el efecto contrario y sostiene que Trump optó por la guerra con Irán pese a los reparos de la CIA y el Pentágono, según su versión.",
+            "evidence": {
+              "idea": "00:07:14",
+              "support": "00:11:12"
+            }
+          },
+          {
+            "title": "El coste en las urnas",
+            "start": "00:13:51",
+            "end": "00:21:54",
+            "icon": "doc",
+            "body": "Vidal atribuye el revés electoral a la guerra. Vaquero recuerda que el partido del presidente suele perder terreno a mitad de mandato. Ambos discuten cuánto influyen los donantes de las campañas.",
+            "evidence": {
+              "idea": "00:15:19",
+              "support": "00:16:34"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Israel, territorio y ayuda exterior",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "Los asentamientos",
+            "start": "00:21:54",
+            "end": "00:25:40",
+            "icon": "map",
+            "body": "Vidal duda de que un relevo de Netanyahu cambie el rumbo. A su juicio, la expansión de los asentamientos desde los acuerdos de Oslo deja cada vez menos territorio continuo para un Estado palestino.",
+            "evidence": {
+              "idea": "00:24:57",
+              "support": "00:25:20"
+            }
+          },
+          {
+            "title": "La infancia en Gaza",
+            "start": "00:25:40",
+            "end": "00:29:07",
+            "icon": "magnifyingglass",
+            "body": "Vidal cita a Save the Children al hablar de los menores palestinos. Para interpretar su cifra de uno de cada tres hay que distinguir cuántas vulneraciones se registran y a cuántos niños afectan.",
+            "evidence": {
+              "idea": "00:25:49",
+              "support": "00:27:15"
+            }
+          },
+          {
+            "title": "Herzl y las potencias",
+            "start": "00:29:07",
+            "end": "00:32:34",
+            "icon": "book",
+            "body": "Vidal interpreta el sionismo de Herzl en el marco de los proyectos coloniales de su época. Destaca la búsqueda de una potencia que respaldara el asentamiento y compara el modelo con Sudáfrica.",
+            "evidence": {
+              "idea": "00:29:55",
+              "support": "00:30:40"
+            }
+          },
+          {
+            "title": "Quién paga las armas",
+            "start": "00:32:34",
+            "end": "00:39:29",
+            "icon": "banknote",
+            "body": "Vaquero pregunta si Israel habría ganado sus guerras sin apoyo exterior. Vidal cita la ayuda militar de EE. UU. Su afirmación sobre la financiación de la sanidad requeriría desglosar otras partidas.",
+            "evidence": {
+              "idea": "00:33:45",
+              "support": "00:36:07"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "España, Europa y Venezuela",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "Los votos en Bruselas",
+            "start": "00:39:29",
+            "end": "00:43:01",
+            "icon": "building.columns",
+            "body": "Vidal ve poco margen de decisión en Madrid. Pone como ejemplo las votaciones en las que coinciden PP y PSOE en el Parlamento Europeo y critica el peso de los compromisos de la OTAN.",
+            "evidence": {
+              "idea": "00:41:42",
+              "support": "00:41:57"
+            }
+          },
+          {
+            "title": "El informe de RAND",
+            "start": "00:43:01",
+            "end": "00:49:51",
+            "icon": "doc",
+            "body": "Vidal lee las opciones de RAND para desgastar a Rusia como un plan que Biden habría adoptado. Queda por demostrar el paso entre estudiar esos escenarios y decidir provocar la guerra de Ucrania.",
+            "evidence": {
+              "idea": "00:45:37",
+              "support": "00:47:07"
+            }
+          },
+          {
+            "title": "Rusia y Europa",
+            "start": "00:49:51",
+            "end": "00:54:35",
+            "icon": "globe",
+            "body": "Vaquero critica el imperialismo ruso y a Putin. A la vez reivindica el lugar de Rusia en Europa por su herencia cultural. Vidal señala cómo cambia la percepción de la amenaza según el país.",
+            "evidence": {
+              "idea": "00:51:44",
+              "support": "00:54:01"
+            }
+          },
+          {
+            "title": "El poder tras Maduro",
+            "start": "00:54:35",
+            "end": "01:00:54",
+            "icon": "shield",
+            "body": "Vaquero señala que vender petróleo a EE. UU. y sacar del poder a Maduro deja pendiente la elección de sus sucesores. Vidal exige aceptar para el propio país la jurisdicción que se invoca contra otros.",
+            "evidence": {
+              "idea": "00:55:10",
+              "support": "00:58:54"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De las alianzas a los principios",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "Libia y Taiwán",
+            "start": "01:00:54",
+            "end": "01:07:03",
+            "icon": "map",
+            "body": "Vidal cita el caos que siguió a la caída de Gadafi para cuestionar las intervenciones militares. Sobre Taiwán, distingue quién representa a China en la ONU y quién estaría dispuesto a defender la isla.",
+            "evidence": {
+              "idea": "01:02:25",
+              "support": "01:05:28"
+            }
+          },
+          {
+            "title": "Estaño a diez años",
+            "start": "01:07:03",
+            "end": "01:11:48",
+            "icon": "banknote",
+            "body": "Vidal imagina una oferta china a un país africano. A cambio de garantizar el suministro de estaño durante diez años, Pekín construiría una carretera desde las minas y un puerto para embarcar el mineral.",
+            "evidence": {
+              "idea": "01:09:40",
+              "support": "01:10:11"
+            }
+          },
+          {
+            "title": "Una misma medida",
+            "start": "01:11:48",
+            "end": "01:18:47",
+            "icon": "shield",
+            "body": "Al hablar de los servicios secretos, Vidal critica que se excuse a los aliados por actos que se condenan en los adversarios. Aplica ese criterio tanto a la tortura como al asesinato por encargo.",
+            "evidence": {
+              "idea": "01:15:56",
+              "support": "01:18:29"
+            }
+          },
+          {
+            "title": "La carta a los Gálatas",
+            "start": "01:18:47",
+            "end": "01:23:50",
+            "icon": "book",
+            "body": "Vidal lee en la carta de Pablo una igualdad que atraviesa diferencias de origen y condición. Reconoce que los propios cristianos han discriminado a otros en contra de ese principio.",
+            "evidence": {
+              "idea": "01:20:15",
+              "support": "01:22:20"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
