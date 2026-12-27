@@ -32975,7 +32975,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "abc950b950a3af0628bfbf91ea65b3f6a29fa5b413d530c6b4d1508058bca8af",
+          "timecodedTranscriptSegments": 986,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 145478,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 142759
         },
         "analysisCoverage": {
           "percent": 20,
@@ -33142,6 +33151,91 @@
               "findings": "Cierre sobre el conflicto contemporáneo, escenarios de negociación, reconciliación europea y nacionalismos, rematado con una comparación entre Castilla y León. Las previsiones, los juicios políticos y las comparaciones de la entrevista se mantienen como opiniones. Se distingue la cronología medieval documentada de su uso argumentativo en el cierre."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "WzQL3CzV5IE",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "abc950b950a3af0628bfbf91ea65b3f6a29fa5b413d530c6b4d1508058bca8af",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 986,
+          "first": "00:00:00",
+          "last": "02:04:29",
+          "sourceTextSha256": "9cb89ef6d1bf13412bfbe116df83c031dde41ef0a4797d9a25c4046b775644be",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "7b1d614d96c3d3ab65cd88a43c2f68d1ba9d4ed1850471d9f2d159dd2a8d1874"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "81ee0ca88ab6fd7ce4a01ecb38f7aa51fe5b2ebcb55853c54e273f6735d71ce6"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "1b67099d6d61f719b05979a70a712dbfb3855d1ab4724fba62dfd3a92c3a35a6"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "df08b1111634921b15f79d7c8fdc0e05bee0efb35213c4ea4f73da4359628db0"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "15d2c1b4ab5cf58283ce1588cbb05965b734b3cf29c5470a9bfd1026b0e3893d"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "6a0edbff73e9a82ee9a1ccf6d85bc1c5ce38c5fbb3324464bb75ba317a992816"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "fda1c100120c057bfb05369ba7217a3a3040012fd4ddac4bdf526e6eb87972b4"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "8a642b077024b7ec485c6673cbd64f08399c5b7154ea1273ca406c7f640ce300"
+            },
+            {
+              "start": 800,
+              "end": 900,
+              "sha256": "0f6e0793aceb37a05a8d858c0c48c1a4f249a1a7b94d0d226f05c21ab4b60aeb"
+            },
+            {
+              "start": 900,
+              "end": 986,
+              "sha256": "830c5111e0644b5145dc4872fdc708a2444e42ba61e7bea5a805d90f9cb6cbb8"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 17,
+            "relacion": 20,
+            "idea": 50,
+            "acontecimiento": 1
+          },
+          "nameCases": 10,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 27,
+            "relacion": 30,
+            "idea": 50,
+            "acontecimiento": 1
+          }
         }
       },
       {
@@ -41222,7 +41316,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 41,
+    "captionFilesWithTimecodes": 42,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
