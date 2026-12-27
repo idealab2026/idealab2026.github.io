@@ -14051,5 +14051,141 @@
       }
     ],
     "locatorLabel": "Líneas del texto sin minutaje"
+  },
+  {
+    "code": "37",
+    "file": "f37-resumen-william-miller-relatos.png",
+    "title": "El buen salvaje y el\norigen de los relatos",
+    "tags": "PÓDCAST  ·  F37",
+    "credit": "William Miller\nConversación 108",
+    "accent": "72462E",
+    "tint": "F3E2D6",
+    "thesis": "William Miller compara los mitos antiguos con su oficio de actor. Para entender por qué alguien cuenta una historia hay que conocer qué teme, qué espera y qué explicaciones tiene a su alcance.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cómo aprendemos a convivir",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "title": "El talento de un niño",
+            "start": "L. 1",
+            "end": "L. 105",
+            "icon": "graduationcap",
+            "body": "Un suspenso en matemáticas puede ocultar una gran habilidad artística. Miller pide que la educación ayude a descubrir qué sabe hacer cada niño.",
+            "evidence": {
+              "idea": "L. 90",
+              "support": "L. 93"
+            }
+          },
+          {
+            "title": "Un reparto desigual",
+            "start": "L. 105",
+            "end": "L. 156",
+            "icon": "person",
+            "body": "Si un mono acapara todos los plátanos, nos extraña que deje al resto sin comer. Miller pregunta por qué aceptamos una acumulación semejante entre personas.",
+            "evidence": {
+              "idea": "L. 120",
+              "support": "L. 124"
+            }
+          },
+          {
+            "title": "Piedra antes de las ciudades",
+            "start": "L. 156",
+            "end": "L. 195",
+            "icon": "building.columns",
+            "body": "En Göbekli Tepe ya se levantaban pilares con figuras de animales hace milenios. El trabajo colectivo obliga a revisar cuánto podían organizarse los cazadores y recolectores.",
+            "evidence": {
+              "idea": "L. 177",
+              "support": "L. 184"
+            }
+          },
+          {
+            "title": "Un recuerdo de inundación",
+            "start": "L. 195",
+            "end": "L. 212",
+            "icon": "water.waves",
+            "body": "La entrada de agua del Mediterráneo en el mar Negro podría haber alimentado relatos de catástrofes. Las semejanzas entre mitos dejan abierta la fecha de cada inundación.",
+            "evidence": {
+              "idea": "L. 206",
+              "support": "L. 209"
+            }
+          },
+          {
+            "title": "El relato cambia de manos",
+            "start": "L. 212",
+            "end": "L. 301",
+            "icon": "globe",
+            "body": "Miller propone que la subida del mar se recordara como un diluvio. Lo compara con el mensaje que se susurra de oído en oído y se transforma al circular.",
+            "evidence": {
+              "idea": "L. 271",
+              "support": "L. 288"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Creencias, poder e imaginación",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "El culto solar",
+            "start": "L. 301",
+            "end": "L. 416",
+            "icon": "sun.max",
+            "body": "El faraón Akenatón dio prioridad al culto de Atón y trasladó la capital. Miller relaciona el cambio religioso con una nueva forma de representar la autoridad del faraón.",
+            "evidence": {
+              "idea": "L. 363",
+              "support": "L. 366"
+            }
+          },
+          {
+            "title": "Reglas de convivencia",
+            "start": "L. 416",
+            "end": "L. 532",
+            "icon": "building",
+            "body": "La palabra de la Iglesia tuvo un peso que Miller reconoce en sus abuelos. El premio y el castigo ayudan a explicar cómo una creencia se convierte en norma social.",
+            "evidence": {
+              "idea": "L. 437",
+              "support": "L. 443"
+            }
+          },
+          {
+            "title": "Algo baja del cielo",
+            "start": "L. 532",
+            "end": "L. 587",
+            "icon": "eye",
+            "body": "Dos personas de épocas distintas pueden describir de manera diferente la misma luz. Sus creencias influyen al elegir entre una explicación religiosa y otra tecnológica.",
+            "evidence": {
+              "idea": "L. 539",
+              "support": "L. 541"
+            }
+          },
+          {
+            "title": "Ponerse en otro lugar",
+            "start": "L. 587",
+            "end": "L. 619",
+            "icon": "person.3",
+            "body": "Al interpretar personajes, Miller tuvo que entender por qué alguien hace daño o ayuda. Esa experiencia alimenta su confianza en la capacidad de actuar bien.",
+            "evidence": {
+              "idea": "L. 604",
+              "support": "L. 606"
+            }
+          },
+          {
+            "title": "Del papel a la prueba",
+            "start": "L. 619",
+            "end": "Fin L. 660",
+            "icon": "doc.text",
+            "body": "Miller cita solicitudes de patentes de motores extraordinarios. Para saber si un motor alcanza la velocidad prometida harían falta un prototipo y mediciones reproducibles.",
+            "evidence": {
+              "idea": "L. 643",
+              "support": "L. 649"
+            }
+          }
+        ]
+      }
+    ],
+    "locatorLabel": "Líneas del texto sin minutaje"
   }
 ]
