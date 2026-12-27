@@ -25,7 +25,7 @@ import {loadPassageReviews} from "./telarana_passages.mjs";
 const additions=loadPassageReviews(context);
 const config=window.IDEA_TELARANA_SOURCE_VISUALS;
 assert(!("privateVisual" in config["95"]),"La vista F95 ya no depende de la previsualización PDF de Drive");
-const archiveReadings=["11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31"];
+const archiveReadings=["11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32"];
 const newPublicSources=["104","103","102","101","100","99","107","108","106","98","105",];
 assert.deepEqual(Object.keys(config).sort(),["01","02","03","04","05","06","07","08","09","10","95","96","97",...archiveReadings,...newPublicSources].sort());
 const graphIdeas=new Map(window.IDEALAB_IDEAS_GRAPH.nodes.map(item=>[item.id,item]));
@@ -436,6 +436,7 @@ assert(createReader>=0,"Falta crear el directorio de análisis de fuentes");
 // Fijar por separado el inicio y la huella de la parte visible del primer lote.
 // Los demás lotes se validan directamente contra las huellas del catálogo.
 const untimedText = {
+ "32":[325,"a84db0335aecb2e6893e8aebec696cef9fbca971156bf08e9efb7b83d9937e07"],
  "25":[304,"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"],
 };
 for(const code of archiveReadings){

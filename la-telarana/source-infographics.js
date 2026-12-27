@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "32": "/la-telarana/infografias/f32-resumen-ucrania-y-taiwan.png",
   "31": "/la-telarana/infografias/f31-resumen-poder-industrial-y-defensa.png",
   "30": "/la-telarana/infografias/f30-resumen-rusia-china-y-ucrania.png",
   "29": "/la-telarana/infografias/f29-resumen-banos-reputacion-y-fuentes.png",
@@ -50,6 +51,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "32": "https://drive.google.com/file/d/17O8VaTstL6iowufq3AFLiylY3ePlBN2G/view?usp=drivesdk",
   "31": "https://drive.google.com/file/d/1Qp8WzsQ4vMAIDtsrT3qVE1V2nPPRUiVp/view?usp=drivesdk",
   "30": "https://drive.google.com/file/d/1X3cXoKv6lihjCEJ2TDOOsEYLT1dRAYoF/view?usp=drivesdk",
   "29": "https://drive.google.com/file/d/1Rsh8M8e92w2mGlwIavFqFUweM1AqWGDo/view?usp=drivesdk",
