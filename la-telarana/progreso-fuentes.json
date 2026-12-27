@@ -31593,7 +31593,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "dd07d201f5e58c3260c5b53fe738edb717fa02d0d1bbebb03d0c6d6435b09c90",
+          "timecodedTranscriptSegments": 1924,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 270504,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 264715
         },
         "analysisCoverage": {
           "percent": 20,
@@ -31820,6 +31829,141 @@
               "findings": "Fin de la anécdota de Mecio Fufecio, referencias editoriales y discusión de supersticiones romanas, tablillas de maldición y digresión de Livio sobre Alejandro. Se conserva el carácter literario de las comparaciones de épocas y se cierra con la despedida del episodio."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "vh7fQnbLAmA",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "dd07d201f5e58c3260c5b53fe738edb717fa02d0d1bbebb03d0c6d6435b09c90",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 1924,
+          "first": "00:00:00",
+          "last": "03:35:53",
+          "sourceTextSha256": "48b40fc65451c5e0862485772f929e65d97158022905656c28a176555a0687b1",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "57a4f3b59cd853dd6bf48b25ffd38caf7bfbfe0f8b1fe67a918294c57a4e405f"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "69c44ec049f51856632caa753da525d4b530235daab1ba354c7b3da061705566"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "d2a1db8af7c86f78aa126cd2315b821b17114aa92ca5a3c40c3768cb25f844a4"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "58258b60af37d53e993171d1fd9d5402c370e9b11e7b8ac56ee7fbd87c4af053"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "8e17360e7cb7d99a19376d9f5b5b4e7bb2c84cce7e2e7696cb3ae086a196e153"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "0834f966132bf794b41652d6145c8d4e5046f0356cc7de142fe373118fc0d169"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "e7cb220275ac9f030edc41c5e1ceb6bc3793f9ed4b7eec054a923f0215065e6f"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "240cd588050ae2c7a1dd3357247a6230c91ed818a87e68de99d6c4ea327771e5"
+            },
+            {
+              "start": 800,
+              "end": 900,
+              "sha256": "2806bd25fe4065dcc63f0fc131b0af05ee78a44e031d4b699aafccbf9512eea2"
+            },
+            {
+              "start": 900,
+              "end": 1000,
+              "sha256": "c2f253ca3e6f4756ce961aec8084c434b73425b74501de6097164580691e9107"
+            },
+            {
+              "start": 1000,
+              "end": 1100,
+              "sha256": "ed16940a1427fec7a65d8cb440b09a80ab8ca17aead267fbf05ae352db52378a"
+            },
+            {
+              "start": 1100,
+              "end": 1200,
+              "sha256": "e953a23dd650ff733ff524783f29196f81ad90b72d8305face538c96c4ad1231"
+            },
+            {
+              "start": 1200,
+              "end": 1300,
+              "sha256": "e6ec5f694bb4207637ec658b02bd6aa6616743e1cd4d33653060361ae5a62a97"
+            },
+            {
+              "start": 1300,
+              "end": 1400,
+              "sha256": "edfdf384aa23be844ed5508f2fafd39cce0026617af9a5397f9bd7e7470dc6ab"
+            },
+            {
+              "start": 1400,
+              "end": 1500,
+              "sha256": "fc8313f9618957c2235f1d20b8d8792ec746065876b9c1be69b348bb2d54d0d7"
+            },
+            {
+              "start": 1500,
+              "end": 1600,
+              "sha256": "a72a02ced8be43690b735c59152a166b62be6b7334150ffd966f620d0dc59c57"
+            },
+            {
+              "start": 1600,
+              "end": 1700,
+              "sha256": "f2c52eaa7e7c35709b83ad2cbbfe48f3ec7ca6a571c0543ca461a00765273394"
+            },
+            {
+              "start": 1700,
+              "end": 1800,
+              "sha256": "694eec84ddba5a0eaca7d3a27fc6a1f0616b371a42e5501ef65b1b2555415d49"
+            },
+            {
+              "start": 1800,
+              "end": 1900,
+              "sha256": "ac7f1f7d6c7bed475923ef9bfd2b8a60f90eca47f618b6c332c499ae73b71bca"
+            },
+            {
+              "start": 1900,
+              "end": 1924,
+              "sha256": "5666f3ccee13d6cfcfef11168370fcb38990ce3ffbff09b266bbcbcdcd62c7b7"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 118,
+            "relacion": 134,
+            "idea": 87,
+            "acontecimiento": 13
+          },
+          "nameCases": 12,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 130,
+            "relacion": 146,
+            "idea": 87,
+            "acontecimiento": 13
+          }
         }
       },
       {
@@ -40757,7 +40901,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 36,
+    "captionFilesWithTimecodes": 37,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
