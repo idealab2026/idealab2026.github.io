@@ -1,3 +1,4 @@
+import {verifyDriveBindings} from "./telarana-drive-png.mjs";
 import {checkBackground} from "./telarana-watermark.mjs";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -5,6 +6,7 @@ import vm from "node:vm";
 import {createHash} from "node:crypto";
 import {inflateSync} from "node:zlib";
 import "./test_telarana_manual_infographics.mjs";
+import "./test_telarana_drive_png.mjs";
 import {cleanImage, protectManuals} from "./telarana-manual-infographics.mjs";
 import {execFileSync} from "node:child_process";
 
@@ -199,6 +201,8 @@ for (const poster of posters) {
     verifySummary(verifyOutline(poster), code);
 }
 
+// --archivo permite comprobar la imagen antes de compartirla por primera vez.
+if (!single) verifyDriveBindings(window);
 const hashes = new Set();
 for (const [code, href] of Object.entries(registry)) {
     assert(/^\d{2,3}$/.test(code) && String(Number(code)).padStart(2, "0") === code && Number(code) > 0);
