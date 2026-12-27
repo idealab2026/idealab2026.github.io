@@ -20,18 +20,10 @@ document.title="F"+code+" · Análisis de la fuente · La Telaraña";
 document.body.classList.add("native-source","source-f"+code);
 if(source.evidence||code==="01")document.body.classList.add("evidence-source");
 document.getElementById("source-title").textContent=source.title;
-document.getElementById("source-lead").textContent="Texto literal completo a la izquierda; frases resaltadas y extracciones del grafo a la derecha, en la misma línea.";
-document.getElementById("method").textContent=source.method||"Transcripción automática original en inglés, sin corregir. Las declaraciones se mantienen atribuidas; el audio sigue pendiente de cotejo.";
 document.getElementById("trace-title").textContent="Transcripción y extracciones";
 document.getElementById("source-column-heading").textContent="Transcripción literal";
 document.querySelector(".column-head").classList.add("native-head");
 rows.classList.add("native-rows");
-const video=document.getElementById("video-link");video.href=originalUrl;
-if(source.documentary)video.textContent=source.publicDocument?"Abrir PDF original":"Abrir sitio original";
-const infographic=document.getElementById("infographic-link");
-if(source.infographic)infographic.href=window.ideaLabPublicInfographic?.(code)||source.infographic;
-else infographic.hidden=true;
-for(const tab of document.querySelectorAll("[data-source]"))if(tab.dataset.source===code)tab.setAttribute("aria-current","page");
 renderTranscript();
 
 async function renderTranscript(){
@@ -147,9 +139,6 @@ async function renderPublishedEvidence(transcript){
    related.get(item.id).push({item,time:item.locatorTime});
   }
  }
- document.getElementById("source-lead").textContent=hasText?`${source.publicDocument?"Texto íntegro del documento":source.documentary?"Copia documental privada":"Subtítulos completos"} y ${total} elementos del análisis publicado.`:`${total} elementos del análisis publicado, con localizadores, fuentes y contrastes.`;
- document.getElementById("method").textContent=hasText?`${source.method||"Subtítulos automáticos. Audio pendiente de cotejo."} La flecha marca una línea y la llave abarca un pasaje. Turquesa para entidades, violeta para ideas y ámbar para relaciones.`:
-  source.referencesOnly?"La vista pública reúne las extracciones y enlaza al momento correspondiente del vídeo. El texto íntegro con las marcas se conserva en Drive institucional.":source.method;
  if(source.referencesOnly&&!hasText)document.getElementById("trace-title").textContent="Extracciones y localizadores";
  if(source.documentary){
   document.getElementById("trace-title").textContent=hasText?"Texto y extracciones":"Extracciones del documento";
