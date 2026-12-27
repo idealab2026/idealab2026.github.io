@@ -16644,5 +16644,140 @@
         ]
       }
     ]
+  },
+  {
+    "code": "58",
+    "file": "f58-resumen-familia-en-egipto.png",
+    "title": "El camino de la\nSagrada Familia",
+    "tags": "CHARLA  ·  F58",
+    "credit": "De Belén al valle del Nilo\nTradición y patrimonio copto",
+    "accent": "88492D",
+    "tint": "F7E8D8",
+    "thesis": "Mateo relata la marcha a Egipto y el regreso. Las comunidades coptas situaron los descansos de la familia junto a pozos, árboles y cuevas que hoy reciben peregrinos.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Del relato de Mateo al arte",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "Una salida nocturna",
+            "start": "00:00:05",
+            "end": "00:03:40",
+            "icon": "moon.stars",
+            "body": "Un ángel advierte a José de que Herodes busca al niño. En Mateo, José parte con María y Jesús esa misma noche.",
+            "evidence": {
+              "idea": "00:02:53",
+              "support": "00:03:33"
+            }
+          },
+          {
+            "title": "Sueños y regreso",
+            "start": "00:03:40",
+            "end": "00:05:57",
+            "icon": "scroll",
+            "body": "Mateo aplica a Jesús la frase de Oseas sobre el hijo llamado desde Egipto. Tras la muerte de Herodes, el temor a Arquelao orienta la vuelta hacia Galilea.",
+            "evidence": {
+              "idea": "00:03:48",
+              "support": "00:05:17"
+            }
+          },
+          {
+            "title": "Tres escenas",
+            "start": "00:05:57",
+            "end": "00:09:53",
+            "icon": "eye",
+            "body": "Los artistas representan la huida, el descanso y la vuelta. La sombra de un árbol y el agua de una fuente permiten reconocer el descanso.",
+            "evidence": {
+              "idea": "00:07:22",
+              "support": "00:07:49"
+            }
+          },
+          {
+            "title": "El silencio de Josefo",
+            "start": "00:09:53",
+            "end": "00:13:49",
+            "icon": "book",
+            "body": "Flavio Josefo describió la violencia de Herodes. No dejó constancia de la matanza de niños que Mateo sitúa en Belén.",
+            "evidence": {
+              "idea": "00:12:37",
+              "support": "00:12:53"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Los lugares de la peregrinación",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "El delta oriental",
+            "start": "00:13:49",
+            "end": "00:19:44",
+            "icon": "sailboat",
+            "body": "La ruta actual pasa por el antiguo puerto de Farma. En Bubastis una tradición atribuye a Jesús el nacimiento de un manantial.",
+            "evidence": {
+              "idea": "00:15:48",
+              "support": "00:18:07"
+            }
+          },
+          {
+            "title": "El baño del niño",
+            "start": "00:19:44",
+            "end": "00:24:33",
+            "icon": "drop",
+            "body": "En Mostorod se cuenta que María bañó a Jesús y lavó su ropa. Todavía se visita el pozo asociado al relato.",
+            "evidence": {
+              "idea": "00:20:01",
+              "support": "00:20:35"
+            }
+          },
+          {
+            "title": "El valle del natrón",
+            "start": "00:24:33",
+            "end": "00:26:33",
+            "icon": "building.columns",
+            "body": "Los egipcios extraían sales del valle. Mucho después, las comunidades monásticas levantaron allí una de las mayores concentraciones de monasterios de Egipto.",
+            "evidence": {
+              "idea": "00:24:49",
+              "support": "00:25:28"
+            }
+          },
+          {
+            "title": "El árbol de María",
+            "start": "00:26:33",
+            "end": "00:30:58",
+            "icon": "sun.max",
+            "body": "La tradición de Matariya ofrece a la familia una sombra bajo la que descansar. Viajeros y fotógrafos dejaron imágenes del árbol venerado.",
+            "evidence": {
+              "idea": "00:27:20",
+              "support": "00:28:24"
+            }
+          },
+          {
+            "title": "Del Cairo al Nilo",
+            "start": "00:30:58",
+            "end": "00:37:11",
+            "icon": "water.waves",
+            "body": "La cripta de Abu Serga recuerda un refugio de la familia. En Maadi, una iglesia señala el lugar donde la tradición sitúa el embarque hacia el sur.",
+            "evidence": {
+              "idea": "00:32:10",
+              "support": "00:34:34"
+            }
+          },
+          {
+            "title": "La vuelta a casa",
+            "start": "00:37:11",
+            "end": "00:45:40",
+            "icon": "house",
+            "body": "Una versión sitúa en Al Muharraq el sueño que anuncia el regreso. Las distintas paradas dan testimonio de la devoción y el recorrido histórico sigue sin confirmación.",
+            "evidence": {
+              "idea": "00:38:03",
+              "support": "00:41:13"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
