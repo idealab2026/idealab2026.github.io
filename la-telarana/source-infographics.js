@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "69": "/la-telarana/infografias/f69-resumen-mossad-y-limites.png",
   "68": "/la-telarana/infografias/f68-resumen-la-vida-y-la-pasion.png",
   "67": "/la-telarana/infografias/f67-resumen-textos-y-lienzo.png",
   "66": "/la-telarana/infografias/f66-resumen-jesus-testigos-y-restos.png",
@@ -83,6 +84,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "69": "https://drive.google.com/file/d/1rIgZaJDNjabZt5YabJJQKwDEkJiHpNz9/view?usp=drivesdk",
   "68": "https://drive.google.com/file/d/1xegxf5mtYfpLq2QQbmHUvxtfBwvVN3PX/view?usp=drivesdk",
   "67": "https://drive.google.com/file/d/1s-UjNvi6V67GaqsElrtMwrolBiAr4vHa/view?usp=drivesdk",
   "66": "https://drive.google.com/file/d/1UqCCMnw_Avs11HSuh1a777bkYs79PoNq/view?usp=drivesdk",

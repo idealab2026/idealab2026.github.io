@@ -548,6 +548,208 @@
           "reason": "La transcripción interrumpe el relato de las burlas con una secuencia ininteligible que no permite identificar otro referente."
         }
       ]
+    },
+    "F69": {
+      "decisions": [
+        {
+          "key": "F69/12/89/12/94/3940fa5c5ac3d52e",
+          "text": "David",
+          "entity": "vf150-david-ben-gurion",
+          "reason": "Es el nombre de Ben Gurión en el relato de los orígenes del Mossad."
+        },
+        {
+          "key": "F69/22/66/22/71/2d49eab982c0abc4",
+          "text": "David",
+          "entity": "vf150-david-ben-gurion",
+          "reason": "Es el nombre de Ben Gurión en el relato de los orígenes del Mossad."
+        },
+        {
+          "key": "F69/66/73/66/80/16069203e91f5158",
+          "text": "Salomón",
+          "entity": "vf150-op-salomon",
+          "reason": "Se refiere al puente aéreo, no al monarca bíblico."
+        },
+        {
+          "key": "F69/66/95/66/102/16069203e91f5158",
+          "text": "Salomón",
+          "entity": "vf150-op-salomon",
+          "reason": "Se refiere al puente aéreo, no al monarca bíblico."
+        },
+        {
+          "key": "F69/66/118/66/124/16069203e91f5158",
+          "text": "Moisés",
+          "entity": "vf150-op-moises",
+          "reason": "Nombre de la operación de evacuación."
+        },
+        {
+          "key": "F69/68/53/68/60/de8222bfae181e7f",
+          "text": "Salomón",
+          "entity": "vf150-op-salomon",
+          "reason": "Se refiere al puente aéreo, no al monarca bíblico."
+        },
+        {
+          "key": "F69/68/76/68/82/de8222bfae181e7f",
+          "text": "Moisés",
+          "entity": "vf150-op-moises",
+          "reason": "Nombre de la operación de evacuación."
+        },
+        {
+          "key": "F69/69/24/69/32/e59f92f31ac9fd21",
+          "text": "Hércules",
+          "entity": "f69-hercules-c-130",
+          "reason": "Se trata del avión de transporte."
+        },
+        {
+          "key": "F69/143/66/143/70/0d256f66ad14c53f",
+          "text": "José",
+          "entity": "f69-gran-via-de-madrid",
+          "reason": "Se habla de la avenida madrileña que entonces llevaba el nombre de José Antonio."
+        },
+        {
+          "key": "F69/144/11/144/15/32d020060d0fed80",
+          "text": "José",
+          "entity": "f69-gran-via-de-madrid",
+          "reason": "Se habla de la avenida madrileña que entonces llevaba el nombre de José Antonio."
+        },
+        {
+          "key": "F69/144/49/144/53/32d020060d0fed80",
+          "text": "José",
+          "entity": "f69-gran-via-de-madrid",
+          "reason": "Se habla de la avenida madrileña que entonces llevaba el nombre de José Antonio."
+        },
+        {
+          "key": "F69/157/101/157/105/a0a0aa2c647cc4c9",
+          "text": "José",
+          "entity": "f69-gran-via-de-madrid",
+          "reason": "Se habla de la avenida madrileña que entonces llevaba el nombre de José Antonio."
+        },
+        {
+          "key": "F69/177/29/177/33/e7766a024b737697",
+          "text": "Dios",
+          "entity": "f77-operacion-ira-dios",
+          "reason": "La palabra forma parte del nombre de la operación sobre Múnich."
+        },
+        {
+          "key": "F69/178/7/178/11/119b97caa5ef3c47",
+          "text": "Dios",
+          "entity": "f77-operacion-ira-dios",
+          "reason": "La palabra forma parte del nombre de la operación sobre Múnich."
+        },
+        {
+          "key": "F69/251/123/251/130/596c4048601f322c",
+          "text": "Abraham",
+          "entity": "f69-acuerdos-de-abraham",
+          "reason": "Se están nombrando los acuerdos diplomáticos."
+        },
+        {
+          "key": "F69/270/40/270/51/ac68cac02cebaec5",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Designa a los profesionales de la prensa, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F69/271/73/271/84/c408cc39a2f607e0",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Designa a los profesionales de la prensa, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F69/276/6/276/11/3ae545e72ef15c1a",
+          "text": "Isaac",
+          "entity": "vf150-yitzhak-shamir",
+          "reason": "El subtítulo usa la forma Isaac del nombre de Shamir."
+        },
+        {
+          "key": "F69/282/51/282/62/703ceca7bca9a662",
+          "text": "Juan Carlos",
+          "entity": "vf150-juan-carlos-gumucio",
+          "reason": "Es el nombre compuesto del corresponsal."
+        },
+        {
+          "key": "F69/330/28/330/36/cae7adcff0bb2246",
+          "text": "Mercedes",
+          "entity": "f69-mercedes-benz",
+          "reason": "El referente es el automóvil que describe el invitado."
+        },
+        {
+          "key": "F69/333/57/333/68/211537689ece91c8",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Designa a los profesionales de la prensa, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F69/581/4/581/14/b52a557c55f0a500",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Es una referencia genérica al funcionamiento de equipos, sin mención del libro de Mario Conde."
+        },
+        {
+          "key": "F69/582/14/582/24/137b33fe88df8036",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Es una referencia genérica al funcionamiento de equipos, sin mención del libro de Mario Conde."
+        },
+        {
+          "key": "F69/716/31/716/41/d047913f650cfc9e",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Es una referencia genérica al funcionamiento de equipos, sin mención del libro de Mario Conde."
+        },
+        {
+          "key": "F69/734/65/734/69/e70ca0aeed3b7405",
+          "text": "José",
+          "entity": "vf150-ali-khamenei",
+          "reason": "Es la transcripción del supuesto nombre del padre en la referencia al líder iraní. La identificación es contextual."
+        },
+        {
+          "key": "F69/884/91/884/100/e6b0888d02bb26bc",
+          "text": "Sebastián",
+          "discard": true,
+          "reason": "El hablante compara el peso de los votos entre localidades, sin nombrar al exministro."
+        },
+        {
+          "key": "F69/98/45/98/60/13eb8620bbb653c6",
+          "text": "Egipto de Naser",
+          "discard": true,
+          "reason": "El país y su gobernante tienen menciones propias."
+        },
+        {
+          "key": "F69/243/34/243/45/441aab17df3e366b",
+          "text": "Hasta Libia",
+          "discard": true,
+          "reason": "La preposición expresa el alcance geográfico. El país se identifica por separado."
+        },
+        {
+          "key": "F69/282/51/282/90/703ceca7bca9a662",
+          "text": "Juan Carlos Gumucio del Daily Telegraph",
+          "discard": true,
+          "reason": "Corresponsal y periódico se anotan por separado."
+        },
+        {
+          "key": "F69/352/137/353/27/08e602074fe8b912",
+          "text": "Asuntas Exteriores de Ángela Merkel",
+          "discard": true,
+          "reason": "La mención a la cooperación exterior y a Merkel no nombra una entidad adicional con ese título."
+        },
+        {
+          "key": "F69/553/9/553/42/426aa73b67955446",
+          "text": "Donald Trump del Estado de Israel",
+          "discard": true,
+          "reason": "El subtítulo une al destinatario y a quien hace el regalo, señalados por separado."
+        },
+        {
+          "key": "F69/763/17/763/26/7c925ed2b931e74a",
+          "text": "Pertenece",
+          "discard": true,
+          "reason": "El verbo abre una frase sobre la adscripción a una unidad."
+        },
+        {
+          "key": "F69/785/135/785/146/2a481b623fc70b08",
+          "text": "Jamene Irán",
+          "discard": true,
+          "reason": "El nombre del dirigente y el del país se han unido en el subtítulo y tienen referencias distintas."
+        }
+      ]
     }
   }
 }
