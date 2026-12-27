@@ -13281,5 +13281,129 @@
         ]
       }
     ]
+  },
+  {
+    "code": "30",
+    "file": "f30-resumen-rusia-china-y-ucrania.png",
+    "title": "Antes de la invasión\nde Ucrania",
+    "tags": "PÓDCAST  ·  F30",
+    "credit": "Pedro Baños con Jordi Wild\nThe Wild Project · 116",
+    "accent": "2F475D",
+    "tint": "DEE8F1",
+    "thesis": "Baños creía que una larga resistencia ucraniana disuadiría a Moscú de invadir todo el país. Siete días después de publicarse la entrevista, Rusia atacó a gran escala.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "La crisis vista en febrero de 2022",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "La factura eléctrica",
+            "start": "00:00:00",
+            "end": "00:11:14",
+            "icon": "mic",
+            "body": "El precio del gas conecta la frontera de Ucrania con los hogares españoles. Una subida del combustible encarece producir electricidad y puede elevar la factura.",
+            "evidence": {
+              "idea": "00:01:35",
+              "support": "00:01:46"
+            }
+          },
+          {
+            "title": "El acuerdo de Minsk",
+            "start": "00:11:14",
+            "end": "00:21:24",
+            "icon": "map",
+            "body": "El alto el fuego de 2015 debía frenar los combates en el Donbás. Baños sitúa otro punto de fricción en el grado de autonomía de esas regiones.",
+            "evidence": {
+              "idea": "00:18:09",
+              "support": "00:18:36"
+            }
+          },
+          {
+            "title": "Gas por barco",
+            "start": "00:21:24",
+            "end": "00:32:00",
+            "icon": "shippingbox",
+            "body": "Los compradores europeos buscan proveedores alternativos al gas por tubería. Baños identifica a Estados Unidos como beneficiario por su capacidad para exportar gas licuado.",
+            "evidence": {
+              "idea": "00:22:29",
+              "support": "00:22:47"
+            }
+          },
+          {
+            "title": "Un pronóstico fallido",
+            "start": "00:32:00",
+            "end": "00:49:40",
+            "icon": "shield",
+            "body": "Baños ve más plausible un choque local que una ocupación extensa. Calcula que una guerra de guerrillas atraparía al invasor durante años.",
+            "evidence": {
+              "idea": "00:36:17",
+              "support": "00:36:31"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Las herramientas del poder",
+        "icon": "network",
+        "blocks": [
+          {
+            "title": "El coste del aislamiento",
+            "start": "00:49:40",
+            "end": "01:19:07",
+            "icon": "banknote",
+            "body": "Un banco puede preferir pagar una multa a perder acceso a la mensajería financiera. Baños explica por qué Rusia buscó una red propia.",
+            "evidence": {
+              "idea": "01:07:28",
+              "support": "01:07:47"
+            }
+          },
+          {
+            "title": "La carrera china",
+            "start": "01:19:07",
+            "end": "01:54:59",
+            "icon": "cpu",
+            "body": "Baños recurre a las solicitudes de patentes para ilustrar el salto de China. Distinguir una patente de un producto comercial permite valorar mejor ese avance.",
+            "evidence": {
+              "idea": "01:37:20",
+              "support": "01:37:45"
+            }
+          },
+          {
+            "title": "Soros y las fundaciones",
+            "start": "01:54:59",
+            "end": "02:16:41",
+            "icon": "person.2",
+            "body": "Baños atribuye influencia política a la financiación de medios e instituciones por Open Society. Una donación por sí sola deja abierta la cuestión de quién toma las decisiones.",
+            "evidence": {
+              "idea": "02:00:22",
+              "support": "02:01:06"
+            }
+          },
+          {
+            "title": "El rastro del móvil",
+            "start": "02:16:41",
+            "end": "02:31:32",
+            "icon": "lock",
+            "body": "El usuario entrega datos al usar servicios cotidianos. Baños pone el ejemplo de la ubicación, que permite reconstruir rutinas y desplazamientos.",
+            "evidence": {
+              "idea": "02:17:15",
+              "support": "02:18:50"
+            }
+          },
+          {
+            "title": "La duda de Jordi Wild",
+            "start": "02:31:32",
+            "end": "02:39:57",
+            "icon": "newspaper",
+            "body": "Tras oír numerosas alertas de invasión, Wild expresa su escepticismo al despedirse. La distancia entre esas dudas y el ataque posterior permite revisar el pronóstico.",
+            "evidence": {
+              "idea": "02:37:00",
+              "support": "02:37:14"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
