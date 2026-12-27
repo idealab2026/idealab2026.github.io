@@ -271,18 +271,22 @@ const first=opts.body.children[0];assert.equal(first.children.length,8);
 const infographicRow=opts.body.children.find(row=>row.children[0].children[0].textContent==="F94");
 assert.equal(infographicRow.children.length,8);
 const infographicLink=infographicRow.children[6].children[0];
-assert.equal(infographicLink.href,"/la-telarana/infografias/f94-obama-ia-confianza-democratica.png");
+const pngLinks=context.window.IDEA_TELARANA_PUBLIC_PNG;
+assert.equal(infographicLink.href,pngLinks["94"]);
+assert.equal(context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"],"/la-telarana/infografias/f94-obama-ia-confianza-democratica.png");
 assert.equal(infographicLink.textContent,"Ver infografía ↗");
 assert.equal(infographicLink.target,"_blank");
 assert.equal(infographicLink.rel,"noopener noreferrer");
 assert.equal(infographicLink.attrs["aria-label"],"Ver infografía de F94");
-assert(fs.existsSync("."+infographicLink.href));
-assert.equal(fs.readFileSync("."+infographicLink.href).subarray(0,8).toString("hex"),"89504e470d0a1a0a");
+assert.equal(context.window.ideaLabPublicInfographic("00"),null);
+assert.equal(context.window.ideaLabPublicInfographic("constructor"),null);
+assert.equal(context.window.ideaLabPublicInfographic("105?f=01"),null);
 for(const [code,href] of Object.entries(context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS)){
  const row=[...opts.body.children,...booksBody.children].find(item=>item.children[0].children[0].textContent==="F"+code);
  assert(row,`F${code}: la infografía debe aparecer en una fila del catálogo`);
  const infographic=row.children[6].children[0];
- assert.equal(infographic.href,href);
+ assert.equal(infographic.href,pngLinks[code]||href);
+ assert.equal(fs.readFileSync("."+href).subarray(0,8).toString("hex"),"89504e470d0a1a0a");
  assert.equal(infographic.attrs["aria-label"],"Ver infografía de F"+code);
 }
 const f01Analysis=context.window.IdeaLabSourceAnalysis.cell({order:1,book:false});
@@ -299,7 +303,7 @@ for(const code of ["02","03","04","05"]){
   const order=String(item.order);
   const row=opts.body.children.find(e=>e.children[0].children[0].textContent==="F"+order);
   assert.equal(row.children[7].children[0].href,"/la-telarana/analisis-fuente/?f="+order+"&v="+(order==="108"?"teilhard-108":"lectura-f"+order));
-  assert.equal(row.children[6].children[0].href,context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[order]);
+  assert.equal(row.children[6].children[0].href,pngLinks[order]||context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[order]);
  }
 for(const code of [95,96,97]){
  const row=opts.body.children.find(item=>item.children[0].children[0].textContent==="F"+code);
@@ -310,10 +314,20 @@ for(const code of [95,96,97]){
 }
 assert(directory.includes('<th scope="col">Infografía</th>'));
 const helper=context.window.IdeaLabSourceFilters;
+// Las fichas y el catálogo usan la misma copia pública. Al faltar el registro se conserva el PNG local.
+const visualHTML=fs.readFileSync(root+"analisis-fuente/index.html","utf8");
+const visualJS=fs.readFileSync(root+"analisis-fuente/visual.js","utf8");
+assert.match(visualHTML,/src="\.\.\/source-infographics\.js\?v=[^"]+"[\s\S]*src="\.\/visual\.js\?v=/);
+assert(visualJS.includes("window.ideaLabPublicInfographic?.(code)||source.infographic"));
+const resolvePng=context.window.ideaLabPublicInfographic;
 const originalPath=context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"];
+context.window.ideaLabPublicInfographic=undefined;
+assert.equal(helper.infographicCell(94).children[0].href,originalPath);
+context.window.ideaLabPublicInfographic=resolvePng;
 const versioned = originalPath + "?v=0123456789abcdef";
 context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"]=versioned;
 assert.equal(helper.infographicPath(94),versioned);
+assert.equal(helper.infographicCell(94).children[0].href,pngLinks["94"]);
 delete context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"];
 assert.equal(helper.infographicPath(94),null);
 for(const invalid of [versioned + "&redir=otro",originalPath + "?v=0", "https://example.org/f94.png","/la-telarana/infografias/f93-incorrecta.png","/la-telarana/infografias/f94-../a.png"]){
