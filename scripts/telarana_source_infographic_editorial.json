@@ -15790,5 +15790,162 @@
         ]
       }
     ]
+  },
+  {
+    "code": "52",
+    "file": "f52-resumen-roma-martin.png",
+    "title": "Quién mandaba en Roma",
+    "tags": "PÓDCAST  ·  F52",
+    "credit": "Iban Martín y Jordi Wild\nThe Wild Project · 342",
+    "accent": "832D31",
+    "tint": "F3E2D6",
+    "thesis": "Los romanos repartieron el mando entre cónsules, tribunos y asambleas. El acceso desigual al voto, la deuda y el control de los ejércitos determinaron quién podía imponer sus decisiones.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Fundar la ciudad y sostener la República",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "¿Siete reyes?",
+            "start": "00:00:00",
+            "end": "00:19:22",
+            "icon": "book",
+            "body": "Una inscripción del comicio y unas sepulturas acreditan una Roma arcaica poblada. La arqueología deja abierta la cifra tradicional de siete reyes y la identidad de Rómulo.",
+            "evidence": {
+              "idea": "00:07:57",
+              "support": "00:18:49"
+            }
+          },
+          {
+            "title": "De la obra al abuso",
+            "start": "00:19:22",
+            "end": "00:36:17",
+            "icon": "house",
+            "body": "La tradición atribuye grandes obras de saneamiento a la monarquía. El ultraje de Lucrecia da forma al relato político que explica por qué los romanos expulsaron a los reyes.",
+            "evidence": {
+              "idea": "00:22:12",
+              "support": "00:33:10"
+            }
+          },
+          {
+            "title": "Frenar al colega",
+            "start": "00:36:17",
+            "end": "00:44:59",
+            "icon": "person.2",
+            "body": "Bruto y Colatino comparten el primer consulado según la tradición. La plebe consigue sus propios tribunos, capaces de vetar decisiones que perjudiquen a sus representados.",
+            "evidence": {
+              "idea": "00:37:06",
+              "support": "00:42:34"
+            }
+          },
+          {
+            "title": "Votos y defensa",
+            "start": "00:44:59",
+            "end": "00:54:26",
+            "icon": "shield",
+            "body": "Los grupos más ricos votaban primero y podían decidir antes de que intervinieran los demás. Cuando los galos asediaron Roma, el Capitolio se convirtió en el último refugio.",
+            "evidence": {
+              "idea": "00:45:03",
+              "support": "00:50:02"
+            }
+          },
+          {
+            "title": "El precio de la deuda",
+            "start": "00:54:26",
+            "end": "01:06:45",
+            "icon": "banknote",
+            "body": "El nexum comprometía la libertad personal del deudor. También el Estado podía incumplir sus pagos. Los soldados del Sucro se amotinaron al quedarse sin cobrar.",
+            "evidence": {
+              "idea": "00:58:31",
+              "support": "01:01:55"
+            }
+          },
+          {
+            "title": "Cortar el suministro",
+            "start": "01:06:45",
+            "end": "01:19:26",
+            "icon": "sailboat",
+            "body": "Tras perder la primera guerra púnica, Cartago tuvo que pagar a Roma y afrontar a sus mercenarios. Cuando Aníbal entró en Italia, los Escipiones respondieron en Hispania.",
+            "evidence": {
+              "idea": "01:10:28",
+              "support": "01:13:49"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Espectáculo, dinero y poder personal",
+        "icon": "crown",
+        "blocks": [
+          {
+            "title": "Servir y combatir",
+            "start": "01:19:26",
+            "end": "01:45:32",
+            "icon": "person.2",
+            "body": "Dentro de una misma casa, un esclavo podía administrar bienes y otro atender al dueño. También el combate cambió de contexto al pasar del funeral al espectáculo de masas.",
+            "evidence": {
+              "idea": "01:34:13",
+              "support": "01:38:25"
+            }
+          },
+          {
+            "title": "De lago a anfiteatro",
+            "start": "01:45:32",
+            "end": "01:58:18",
+            "icon": "building.columns",
+            "body": "El Coliseo ocupó terrenos del complejo de Nerón. La maquinaria subterránea añadida en época de Domiciano dificultó repetir los primeros espectáculos navales.",
+            "evidence": {
+              "idea": "01:45:46",
+              "support": "01:46:23"
+            }
+          },
+          {
+            "title": "Pactos con distinta fuerza",
+            "start": "01:58:18",
+            "end": "02:36:22",
+            "icon": "scroll",
+            "body": "Craso aportó dinero a su pacto privado con César y Pompeyo. El triunvirato posterior de Octavio, Marco Antonio y Lépido recibió poderes mediante una ley.",
+            "evidence": {
+              "idea": "02:24:16",
+              "support": "02:24:59"
+            }
+          },
+          {
+            "title": "Ganar la herencia",
+            "start": "02:36:22",
+            "end": "03:01:40",
+            "icon": "crown",
+            "body": "César designó heredero a Octavio. En su lucha con Marco Antonio, a Octavio le convenía presentar la alianza del rival con Cleopatra como una amenaza extranjera.",
+            "evidence": {
+              "idea": "02:41:24",
+              "support": "02:56:34"
+            }
+          },
+          {
+            "title": "El incendio de Roma",
+            "start": "03:01:40",
+            "end": "03:20:22",
+            "icon": "flame",
+            "body": "La mala fama imperial explica la fortuna de episodios como el caballo de Calígula. Los edificios precarios hacían frecuentes los incendios mucho antes del gran fuego de Nerón.",
+            "evidence": {
+              "idea": "03:06:56",
+              "support": "03:15:20"
+            }
+          },
+          {
+            "title": "Quién elige emperador",
+            "start": "03:20:22",
+            "end": "03:35:53",
+            "icon": "flag",
+            "body": "Los pretorianos llegaron a ofrecer el trono a cambio de dinero. Los ejércitos provinciales respondieron con sus candidatos y Septimio Severo acabó imponiendo una nueva dinastía.",
+            "evidence": {
+              "idea": "03:24:20",
+              "support": "03:24:37"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
