@@ -6276,5 +6276,229 @@
         ]
       }
     ]
+  },
+  {
+    "code": "13",
+    "file": "f13-resumen-hernandez-dictadura-y-guerra.png",
+    "tags": "PÓDCAST  ·  F13",
+    "title": "Hitler y la guerra\ntras los mitos",
+    "credit": "Jesús Hernández y Jordi Wild\nThe Wild Project · 293",
+    "accent": "314F4A",
+    "tint": "DEEAE4",
+    "thesis": "La persecución pudo crecer a la vista de todos. Hernández conecta el boicot a los comercios judíos con la presión del grupo que llevó a policías corrientes a participar en asesinatos.",
+    "outline": [
+      {
+        "heading": "El ascenso nazi",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "start": "00:00:01",
+            "end": "00:15:07",
+            "title": "Del recuerdo al rencor",
+            "body": "Hernández evoca una recreación del desembarco en Omaha. Para explicar el camino hacia la guerra vuelve a la inflación alemana y a las pérdidas territoriales de 1919.",
+            "icon": "clock",
+            "evidence": {
+              "idea": "00:02:10",
+              "support": "00:09:33"
+            }
+          },
+          {
+            "start": "00:15:07",
+            "end": "00:29:48",
+            "title": "El cambio de táctica",
+            "body": "Tras el fracaso del golpe de Múnich, Hitler buscó el poder por la vía electoral. Los éxitos en las urnas le permitieron negociar desde una posición de fuerza.",
+            "icon": "chart.bar",
+            "evidence": {
+              "idea": "00:22:12",
+              "support": "00:22:36"
+            }
+          },
+          {
+            "start": "00:29:48",
+            "end": "00:34:37",
+            "title": "El boicot",
+            "body": "Militantes nazis impedían entrar en negocios judíos. Según Hernández, las reacciones adversas hicieron que Goebbels frenara la campaña y graduara la persecución.",
+            "icon": "storefront",
+            "evidence": {
+              "idea": "00:31:24",
+              "support": "00:31:35"
+            }
+          },
+          {
+            "start": "00:34:37",
+            "end": "00:47:22",
+            "title": "Las autopistas",
+            "body": "El régimen convirtió las obras públicas en propaganda. Hernández recuerda el impacto que produjo en los visitantes la red de autopistas.",
+            "icon": "car",
+            "evidence": {
+              "idea": "00:35:14",
+              "support": "00:35:59"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Una guerra mundial",
+        "icon": "globe",
+        "blocks": [
+          {
+            "start": "00:47:22",
+            "end": "00:57:22",
+            "title": "Un pacto de conveniencia",
+            "body": "Hitler y Stalin pactaron no agredirse pese a su enemistad ideológica. El 1 de septiembre de 1939 Alemania invadió Polonia.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "00:47:57",
+              "support": "00:50:37"
+            }
+          },
+          {
+            "start": "00:57:22",
+            "end": "01:20:23",
+            "title": "De Francia a la URSS",
+            "body": "La retirada de Dunkerque salvó a numerosos soldados aliados. Con el Reino Unido aún en guerra, Hitler abrió un nuevo frente al atacar a la URSS.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "01:02:36",
+              "support": "01:10:18"
+            }
+          },
+          {
+            "start": "01:20:23",
+            "end": "01:32:30",
+            "title": "El peso de la industria",
+            "body": "Hernández ilustra la capacidad industrial de EE. UU. con los convoyes que cruzaban el Atlántico. Atribuye al frente oriental un peso decisivo en el desgaste alemán.",
+            "icon": "shippingbox",
+            "evidence": {
+              "idea": "01:27:05",
+              "support": "01:31:14"
+            }
+          },
+          {
+            "start": "01:32:30",
+            "end": "01:45:25",
+            "title": "De Dieppe a Omaha",
+            "body": "La incursión de Dieppe acabó en desastre. El Día D tampoco tuvo un resultado uniforme y Omaha concentró las mayores dificultades del desembarco.",
+            "icon": "water.waves",
+            "evidence": {
+              "idea": "01:32:34",
+              "support": "01:36:09"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Dictadura y exterminio",
+        "icon": "doc",
+        "blocks": [
+          {
+            "start": "01:45:25",
+            "end": "01:57:49",
+            "title": "El final en Berlín",
+            "body": "Hernández reconstruye los últimos días del búnker a partir de testimonios de quienes estuvieron allí. Rechaza la historia de una fuga de Hitler a Argentina.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "01:50:37",
+              "support": "01:53:13"
+            }
+          },
+          {
+            "start": "01:57:49",
+            "end": "02:11:09",
+            "title": "El castillo de las SS",
+            "body": "Los símbolos del castillo alimentaron teorías sobre las creencias de Himmler. Hernández distingue los objetos conservados de las conjeturas sobre su uso ritual.",
+            "icon": "building.columns",
+            "evidence": {
+              "idea": "02:03:16",
+              "support": "02:04:24"
+            }
+          },
+          {
+            "start": "02:11:09",
+            "end": "02:26:37",
+            "title": "El maletín de Stauffenberg",
+            "body": "El coronel dejó la bomba cerca de Hitler. Según el relato, otro asistente movió el maletín y el soporte de madera de la mesa amortiguó la explosión.",
+            "icon": "briefcase",
+            "evidence": {
+              "idea": "02:22:19",
+              "support": "02:23:55"
+            }
+          },
+          {
+            "start": "02:26:37",
+            "end": "02:50:30",
+            "title": "El Batallón 101",
+            "body": "Algunos policías se apartaron sin sufrir el castigo que temían. Hernández destaca la presión de los compañeros para explicar por qué tantos participaron en las matanzas.",
+            "icon": "person.3",
+            "evidence": {
+              "idea": "02:36:11",
+              "support": "02:37:35"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Mitos y testimonios",
+        "icon": "book",
+        "blocks": [
+          {
+            "start": "02:50:30",
+            "end": "03:06:19",
+            "title": "Decidir bajo coacción",
+            "body": "Los ocupantes imponían a los consejos judíos cuotas de deportación. El poder para decidir quién figuraba en las listas coexistía con la amenaza de los verdugos.",
+            "icon": "list.bullet",
+            "evidence": {
+              "idea": "03:00:23",
+              "support": "03:01:11"
+            }
+          },
+          {
+            "start": "03:06:19",
+            "end": "03:20:35",
+            "title": "La lanza de Longinos",
+            "body": "Hernández admite que dio crédito a una leyenda sobre Hitler y la reliquia. Al revisar la documentación, perdió la confianza en el relato que había publicado.",
+            "icon": "magnifyingglass",
+            "evidence": {
+              "idea": "03:09:41",
+              "support": "03:10:09"
+            }
+          },
+          {
+            "start": "03:20:35",
+            "end": "03:42:32",
+            "title": "De los aliados al cine",
+            "body": "Las anécdotas de Churchill y Roosevelt dan paso a Patton. Hernández recuerda que reclutas españoles hicieron de extras en la película sobre el general.",
+            "icon": "film",
+            "evidence": {
+              "idea": "03:40:11",
+              "support": "03:40:36"
+            }
+          },
+          {
+            "start": "03:42:32",
+            "end": "04:34:15",
+            "title": "Una voz sin tribuna",
+            "body": "Una grabación en Finlandia conserva a Hitler conversando con Mannerheim, lejos del tono de sus discursos. Hernández ve en su ascenso una advertencia sobre la fragilidad democrática.",
+            "icon": "mic",
+            "evidence": {
+              "idea": "04:24:25",
+              "support": "04:33:22"
+            }
+          },
+          {
+            "start": "04:34:15",
+            "end": "04:43:13",
+            "title": "Del ejército al aperitivo",
+            "body": "Hernández atribuye el origen de un aperitivo al excedente de queso deshidratado de guerra. El polvo sirvió para recubrir una masa de maíz frita.",
+            "icon": "shippingbox",
+            "evidence": {
+              "idea": "04:38:41",
+              "support": "04:39:25"
+            }
+          }
+        ]
+      }
+    ],
+    "orientation": "horizontal"
   }
 ]
