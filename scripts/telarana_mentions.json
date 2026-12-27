@@ -400,6 +400,154 @@
           "reason": "La palabra inicial es un adverbio que introduce a la Iglesia ya marcada."
         }
       ]
+    },
+    "F68": {
+      "decisions": [
+        {
+          "key": "F68/14/67/14/72/3338adb1b4b4e292",
+          "text": "María",
+          "entity": "f68-radio-maria",
+          "reason": "La cadena de radio es el referente de la mención."
+        },
+        {
+          "key": "F68/99/19/99/23/322ea0bd197b637b",
+          "text": "José",
+          "entity": "f58-jose",
+          "reason": "El nombre forma parte de la familia de Nazaret en las tradiciones sobre la infancia."
+        },
+        {
+          "key": "F68/99/25/99/29/322ea0bd197b637b",
+          "text": "José",
+          "entity": "f58-jose",
+          "reason": "El nombre forma parte de la familia de Nazaret en las tradiciones sobre la infancia."
+        },
+        {
+          "key": "F68/146/148/146/152/697b49f5b398feeb",
+          "text": "José",
+          "entity": "f42-josefo",
+          "reason": "La transcripción divide el nombre del historiador Flavio Josefo."
+        },
+        {
+          "key": "F68/290/69/290/73/8a116a8c9a4d60cf",
+          "text": "José",
+          "entity": "f58-jose",
+          "reason": "El nombre forma parte de la familia de Nazaret en las tradiciones sobre la infancia."
+        },
+        {
+          "key": "F68/292/15/292/19/1de2cbd454c6655d",
+          "text": "José",
+          "entity": "f58-jose",
+          "reason": "El nombre forma parte de la familia de Nazaret en las tradiciones sobre la infancia."
+        },
+        {
+          "key": "F68/292/67/292/82/1de2cbd454c6655d",
+          "text": "Sagrada Familia",
+          "entity": "f105-familia",
+          "reason": "Son los viajeros del relato de Mateo y no la basílica de Barcelona."
+        },
+        {
+          "key": "F68/300/40/300/55/d97bdb9068cbcd89",
+          "text": "Sagrada Familia",
+          "entity": "f105-familia",
+          "reason": "Son los viajeros del relato de Mateo y no la basílica de Barcelona."
+        },
+        {
+          "key": "F68/849/79/849/101/7b274c2263fa5890",
+          "text": "la Revolución Francesa",
+          "entity": "libro-conde-montecristo-revolucion-francesa",
+          "reason": "La comparación concierne a las ejecuciones en la revolución, no al programa de Garín y Díaz Villanueva."
+        },
+        {
+          "key": "F68/900/91/900/95/2962acb15ef013c7",
+          "text": "José",
+          "entity": "f58-jose",
+          "reason": "El nombre forma parte de la familia de Nazaret en las tradiciones sobre la infancia."
+        },
+        {
+          "key": "F68/901/35/901/39/255af97dbd75fea6",
+          "text": "José",
+          "entity": "f58-jose",
+          "reason": "El nombre forma parte de la familia de Nazaret en las tradiciones sobre la infancia."
+        },
+        {
+          "key": "F68/902/15/902/20/49cb2e14a7ea5663",
+          "text": "María",
+          "entity": "f100-vir",
+          "reason": "El pasaje sobre los hijos de José se refiere a María, la madre de Jesús."
+        },
+        {
+          "key": "F68/902/79/902/83/49cb2e14a7ea5663",
+          "text": "José",
+          "entity": "f58-jose",
+          "reason": "El nombre forma parte de la familia de Nazaret en las tradiciones sobre la infancia."
+        },
+        {
+          "key": "F68/903/45/903/50/b603c04b434cc5d8",
+          "text": "María",
+          "entity": "f100-vir",
+          "reason": "El pasaje sobre los hijos de José se refiere a María, la madre de Jesús."
+        },
+        {
+          "key": "F68/904/83/904/87/8f2ec83b0ef94f4d",
+          "text": "José",
+          "entity": "f58-jose",
+          "reason": "El nombre forma parte de la familia de Nazaret en las tradiciones sobre la infancia."
+        },
+        {
+          "key": "F68/906/4/906/8/e371ad4f17298379",
+          "text": "José",
+          "entity": "f58-jose",
+          "reason": "El nombre forma parte de la familia de Nazaret en las tradiciones sobre la infancia."
+        },
+        {
+          "key": "F68/908/47/908/51/1627e408bddfac5a",
+          "text": "José",
+          "entity": "f58-jose",
+          "reason": "El nombre forma parte de la familia de Nazaret en las tradiciones sobre la infancia."
+        },
+        {
+          "key": "F68/909/0/909/5/cc1263592984e625",
+          "text": "María",
+          "entity": "f100-vir",
+          "reason": "El pasaje sobre los hijos de José se refiere a María, la madre de Jesús."
+        },
+        {
+          "key": "F68/927/62/927/67/5c3382f50c678c12",
+          "text": "María",
+          "entity": "f100-vir",
+          "reason": "El pasaje sobre los hijos de José se refiere a María, la madre de Jesús."
+        },
+        {
+          "key": "F68/15/64/15/75/4c74687a7aa17b7a",
+          "text": "Luis Tocayo",
+          "discard": true,
+          "reason": "Dos interlocutores comparten nombre. Tocayo es un tratamiento familiar y no un apellido."
+        },
+        {
+          "key": "F68/345/69/345/98/6b95782c21f7bdc6",
+          "text": "Sábana Santa Jesús de Nazaret",
+          "discard": true,
+          "reason": "El subtítulo yuxtapone dos referentes identificados individualmente, el lienzo y Jesús."
+        },
+        {
+          "key": "F68/389/1/389/8/1383952c0fd5c5d6",
+          "text": "Cuántos",
+          "discard": true,
+          "reason": "Interrogativo al inicio de una pregunta."
+        },
+        {
+          "key": "F68/404/33/404/48/544dfc640f8cf2ef",
+          "text": "Jesús de Mahoma",
+          "discard": true,
+          "reason": "La sintaxis «diferencia a Jesús de Mahoma» contrapone dos personas ya identificadas."
+        },
+        {
+          "key": "F68/735/17/735/29/e4437da4b119e423",
+          "text": "Een Lealajay",
+          "discard": true,
+          "reason": "La transcripción interrumpe el relato de las burlas con una secuencia ininteligible que no permite identificar otro referente."
+        }
+      ]
     }
   }
 }

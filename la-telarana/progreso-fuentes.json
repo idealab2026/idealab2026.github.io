@@ -35065,7 +35065,16 @@
           "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
           "verifiedMinuteReferences": 0,
           "audioMatched": false,
-          "automaticYouTubeCaptionsAvailable": true
+          "automaticYouTubeCaptionsAvailable": true,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "81ff701cce8ecc5d86c512169ed1d0bbcbe5e61fad91f943b6e14492d18ac9f2",
+          "timecodedTranscriptSegments": 990,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 141599,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 138921
         },
         "analysisCoverage": {
           "percent": 23,
@@ -35232,6 +35241,91 @@
               "findings": "Cierre sobre apócrifos, recepción de la cronología de la era común y difusión del cristianismo. Se conserva el papel que atribuye el entrevistado a Pablo y se distingue la tradición sobre Tomás de los hechos documentados. El cierre promocional se ha incluido en la lectura."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "vPaUnI8nhfU",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "81ff701cce8ecc5d86c512169ed1d0bbcbe5e61fad91f943b6e14492d18ac9f2",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 990,
+          "first": "00:00:00",
+          "last": "02:10:33",
+          "sourceTextSha256": "1d7abfc5927c3a33ccf0dcb539dfa4acc12d2123329c74fd0da713c9d9e65bd9",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "53f94a5bd2bec5667fb10d244a78cef49a8ec99885e1147ba401e98710a75e3e"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "e8dc9607a3ddb179c7fec4919ed0340ac8c0d526af086ed6d7ac361fc70f33e9"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "de2161ab3815af7be996db996db3fe2834e1dc6d8fa77bd27eeeb34f14c02e2c"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "53c773fd0df2f8ee4b92263e4102aeb0c4c23ea7bf67f5ad3035c715dfd6b231"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "d1dc2f36f0e4681d3d3742acd0b145d4bee963238d73d4d7c5b78c6c9e87cdbc"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "fa6e924ae47a953a1684fbf5334de141a1e6ab39562a654fcdcf09440e7674a5"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "226b209226c3be94ab34e918382aae747d4f89d9d9e52b990d61443a5ffda54c"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "a8d8c2347e64ba8b9ee30c20c4264b7cc91ff9f06eceeb107a34ea906fa0a240"
+            },
+            {
+              "start": 800,
+              "end": 900,
+              "sha256": "4e99e08a773f0c1b199ba93c6776e943e6ac02ecbe5afc9d68bbbd980b283101"
+            },
+            {
+              "start": 900,
+              "end": 990,
+              "sha256": "7243ad34a9d2fe8bbb4798298647631f1a5900e01c941dd98e333fbf9bcecd0c"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 105,
+            "relacion": 151,
+            "idea": 49,
+            "acontecimiento": 0
+          },
+          "nameCases": 70,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 175,
+            "relacion": 221,
+            "idea": 49,
+            "acontecimiento": 0
+          }
         }
       },
       {
@@ -41899,7 +41993,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 51,
+    "captionFilesWithTimecodes": 52,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
