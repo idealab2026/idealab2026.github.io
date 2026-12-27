@@ -16779,5 +16779,129 @@
         ]
       }
     ]
+  },
+  {
+    "code": "59",
+    "file": "f59-resumen-moises-y-la-arqueologia.png",
+    "title": "¿Qué huellas dejó\nel Éxodo?",
+    "tags": "FRAGMENTO  ·  F59",
+    "credit": "Jordi Wild\nThe Wild Project",
+    "accent": "905224",
+    "tint": "F2E6DC",
+    "thesis": "Hay testimonios de comunidades judías en Egipto. Falta la evidencia de una marcha multitudinaria por el Sinaí y esa ausencia tampoco resuelve por sí sola si existió Moisés.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "El Sinaí y la guerra del delta",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "Cuarenta años",
+            "start": "00:00:04",
+            "end": "00:01:46",
+            "icon": "figure.walk",
+            "body": "El Éxodo omite el nombre del faraón. El invitado señala que los arqueólogos no hallaron las huellas que cabría esperar de una larga migración de esa escala.",
+            "evidence": {
+              "idea": "00:00:52",
+              "support": "00:01:28"
+            }
+          },
+          {
+            "title": "Poblaciones distintas",
+            "start": "00:01:46",
+            "end": "00:03:55",
+            "icon": "map",
+            "body": "Elefantina albergó una comunidad judía. El movimiento de pastores hacia los pastos del delta pertenece a una historia y a una época diferentes.",
+            "evidence": {
+              "idea": "00:02:18",
+              "support": "00:03:20"
+            }
+          },
+          {
+            "title": "Una carta provocadora",
+            "start": "00:03:55",
+            "end": "00:05:10",
+            "icon": "scroll",
+            "body": "Un rey de Avaris se queja de los hipopótamos de Tebas. Cientos de kilómetros separan las dos ciudades y dan a la queja un sentido político.",
+            "evidence": {
+              "idea": "00:04:37",
+              "support": "00:04:45"
+            }
+          },
+          {
+            "title": "La derrota hicsa",
+            "start": "00:05:10",
+            "end": "00:06:26",
+            "icon": "shield",
+            "body": "El papiro se interrumpe antes de la respuesta del rey. Las heridas de Seqenenra y la victoria posterior de Ahmose permiten reconstruir parte de la guerra.",
+            "evidence": {
+              "idea": "00:05:47",
+              "support": "00:06:10"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De la inscripción a la interpretación",
+        "icon": "scroll",
+        "blocks": [
+          {
+            "title": "Una estela y un nombre",
+            "start": "00:06:26",
+            "end": "00:07:42",
+            "icon": "building.columns",
+            "body": "La inscripción de Merneptah menciona a Israel. Identificar a los hicsos con los hebreos exige otras pruebas.",
+            "evidence": {
+              "idea": "00:07:27",
+              "support": "00:07:36"
+            }
+          },
+          {
+            "title": "Memoria del exilio",
+            "start": "00:07:42",
+            "end": "00:08:55",
+            "icon": "book",
+            "body": "El invitado propone que un relato de expulsión pudo convertirse en una historia de liberación. Sitúa esa reelaboración en el exilio babilónico.",
+            "evidence": {
+              "idea": "00:08:13",
+              "support": "00:08:38"
+            }
+          },
+          {
+            "title": "Entre dos regiones",
+            "start": "00:08:55",
+            "end": "00:13:03",
+            "icon": "water.waves",
+            "body": "El valle del Nilo concentraba población y recursos en torno al río. El invitado contrasta esa geografía con el relevo de poderes entre el Tigris y el Éufrates.",
+            "evidence": {
+              "idea": "00:10:38",
+              "support": "00:12:35"
+            }
+          },
+          {
+            "title": "El juicio de Osiris",
+            "start": "00:13:03",
+            "end": "00:15:11",
+            "icon": "person.2",
+            "body": "El difunto declara que nunca mató ni robó. El parecido con las prohibiciones del Decálogo permite comparar las fórmulas, aunque queda por demostrar una copia directa.",
+            "evidence": {
+              "idea": "00:13:46",
+              "support": "00:14:28"
+            }
+          },
+          {
+            "title": "La pista de Ramsés",
+            "start": "00:15:11",
+            "end": "00:16:11",
+            "icon": "crown",
+            "body": "La ciudad de Pi Ramsés llevaba el nombre del rey. La presencia del topónimo pudo inspirar la elección de Ramsés II en el cine.",
+            "evidence": {
+              "idea": "00:15:36",
+              "support": "00:16:04"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
