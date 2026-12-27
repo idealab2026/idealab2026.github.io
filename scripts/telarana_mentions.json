@@ -860,6 +860,478 @@
           "text": "Conferencia Episcopales",
           "discard": true,
           "reason": "Alusión genérica a los organismos de obispos, sin identificar uno adicional."
+        },
+        {
+          "key": "F70/66/4/66/12/cff22d3dfdf7a872",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/66/104/66/112/cff22d3dfdf7a872",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/69/51/69/59/a3363faab6036109",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/69/115/69/123/a3363faab6036109",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/76/49/76/57/9ce55b742c74b632",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/87/142/87/150/b378b7643c55c0f0",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/111/0/111/8/c87114ed5ca723b9",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/199/42/199/50/e55704e58ac29e12",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/200/29/200/37/9ca5089675ff1987",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/205/76/205/84/1a50586b52d5690e",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/207/125/207/133/7367918c86c49ce4",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/211/103/211/111/7ea42180ac506641",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/216/92/216/100/506bdc83a806df59",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/217/18/217/26/3edecf8b10b38dd4",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/228/40/228/48/571b18323ec65368",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/228/140/228/148/571b18323ec65368",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/230/48/230/56/0c5fa26bf42f7138",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/230/68/230/76/0c5fa26bf42f7138",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/232/3/232/11/436bb17c77bdeada",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/521/53/521/61/4e3e977ac4b9a923",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/524/87/524/95/bc6f4ce899c7cbe3",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/525/49/525/57/df84accc2f044536",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/535/32/535/40/a31ac4ed53855ff5",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        },
+        {
+          "key": "F70/537/0/537/8/274cac90941ca36d",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La votación de los cardenales se identifica por separado de la película homónima."
+        }
+      ]
+    },
+    "F71": {
+      "decisions": [
+        {
+          "key": "F71/39/94/39/102/4296d67be332c0d8",
+          "text": "conclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La mención se refiere al proceso de elección pontificia. La película se marca en sus propias apariciones."
+        },
+        {
+          "key": "F71/41/41/41/49/4eb75fba72563341",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La mención se refiere al proceso de elección pontificia. La película se marca en sus propias apariciones."
+        },
+        {
+          "key": "F71/44/58/44/66/66b8c887207106a9",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La mención se refiere al proceso de elección pontificia. La película se marca en sus propias apariciones."
+        },
+        {
+          "key": "F71/44/155/44/163/66b8c887207106a9",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La mención se refiere al proceso de elección pontificia. La película se marca en sus propias apariciones."
+        },
+        {
+          "key": "F71/48/55/48/63/893d536ae0791311",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La mención se refiere al proceso de elección pontificia. La película se marca en sus propias apariciones."
+        },
+        {
+          "key": "F71/48/74/48/82/893d536ae0791311",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La mención se refiere al proceso de elección pontificia. La película se marca en sus propias apariciones."
+        },
+        {
+          "key": "F71/72/33/72/41/ddbecc4e491d7fdb",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La mención se refiere al proceso de elección pontificia. La película se marca en sus propias apariciones."
+        },
+        {
+          "key": "F71/79/53/79/61/5e9002ff7e01a35e",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La mención se refiere al proceso de elección pontificia. La película se marca en sus propias apariciones."
+        },
+        {
+          "key": "F71/102/50/102/61/9e720904745ba1fc",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Se habla de la profesión. Falta cualquier alusión al libro del catálogo."
+        },
+        {
+          "key": "F71/104/112/104/120/a66dd8859ff24aae",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La mención se refiere al proceso de elección pontificia. La película se marca en sus propias apariciones."
+        },
+        {
+          "key": "F71/119/39/119/47/69345ae361711006",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "La mención se refiere al proceso de elección pontificia. La película se marca en sus propias apariciones."
+        },
+        {
+          "key": "F71/214/67/214/70/1f145414f80f1930",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "La persona mencionada junto a Hitler es Eva Braun."
+        },
+        {
+          "key": "F71/214/118/214/121/1f145414f80f1930",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "La persona mencionada junto a Hitler es Eva Braun."
+        },
+        {
+          "key": "F71/226/103/226/109/98456235dfcaccc4",
+          "text": "Albert",
+          "entity": "sf1821-albert-speer",
+          "reason": "El apellido y las memorias permiten distinguir a Speer del personaje literario."
+        },
+        {
+          "key": "F71/234/95/234/98/63908acdf21e9f6c",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "La persona mencionada junto a Hitler es Eva Braun."
+        },
+        {
+          "key": "F71/236/14/236/17/e3d56f911e006bca",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "La persona mencionada junto a Hitler es Eva Braun."
+        },
+        {
+          "key": "F71/285/0/285/3/6a4b872342a63448",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "La persona mencionada junto a Hitler es Eva Braun."
+        },
+        {
+          "key": "F71/408/72/408/83/36c5a5465f72bc38",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Se habla de la profesión. Falta cualquier alusión al libro del catálogo."
+        },
+        {
+          "key": "F71/409/36/409/47/4fd073e90e5afd15",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Se habla de la profesión. Falta cualquier alusión al libro del catálogo."
+        },
+        {
+          "key": "F71/449/93/449/99/81e47d41708f6547",
+          "text": "solana",
+          "entity": "f71-javier-solana",
+          "reason": "La referencia a Sarajevo y a la Unión Europea identifica a Javier Solana."
+        },
+        {
+          "key": "F71/564/118/564/121/bd48167056973798",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "La persona mencionada junto a Hitler es Eva Braun."
+        },
+        {
+          "key": "F71/650/68/650/73/4a11471341d2ff5f",
+          "text": "María",
+          "entity": "f71-maria-reiter",
+          "reason": "Las variantes del apellido aluden a Maria Reiter."
+        },
+        {
+          "key": "F71/681/70/681/75/d14a67f1bccb8522",
+          "text": "María",
+          "entity": "f71-maria-reiter",
+          "reason": "Las variantes del apellido aluden a Maria Reiter."
+        },
+        {
+          "key": "F71/681/116/681/121/d14a67f1bccb8522",
+          "text": "María",
+          "entity": "f71-maria-reiter",
+          "reason": "Las variantes del apellido aluden a Maria Reiter."
+        },
+        {
+          "key": "F71/735/0/735/5/4d5643926b1fae5e",
+          "text": "María",
+          "entity": "f71-maria-reiter",
+          "reason": "Las variantes del apellido aluden a Maria Reiter."
+        },
+        {
+          "key": "F71/818/89/818/92/23342f3c49d2de0a",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "La persona mencionada junto a Hitler es Eva Braun."
+        },
+        {
+          "key": "F71/845/72/845/75/99f615c92f4717f7",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "La persona mencionada junto a Hitler es Eva Braun."
+        },
+        {
+          "key": "F71/908/60/908/63/e5afd4a30c2cd806",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "La persona mencionada junto a Hitler es Eva Braun."
+        },
+        {
+          "key": "F71/932/16/932/19/ba85e34dc63d8a18",
+          "text": "Ali",
+          "discard": true,
+          "reason": "Sonido incompleto de los subtítulos, sin relación con el personaje de ficción."
+        },
+        {
+          "key": "F71/961/28/961/34/8b6e5e022d6fa18e",
+          "text": "Albert",
+          "entity": "sf1821-albert-speer",
+          "reason": "El apellido y las memorias permiten distinguir a Speer del personaje literario."
+        },
+        {
+          "key": "F71/962/20/962/26/7067bf31abcc0b7c",
+          "text": "Albert",
+          "entity": "sf1821-albert-speer",
+          "reason": "El apellido y las memorias permiten distinguir a Speer del personaje literario."
+        },
+        {
+          "key": "F71/1002/110/1002/114/88418442032bf3b6",
+          "text": "José",
+          "entity": "f71-jose-luis-sampedro",
+          "reason": "Corresponde al escritor citado en el cierre."
+        },
+        {
+          "key": "F71/40/37/40/50/fbeb08ea75f4f0f8",
+          "text": "Vaticano Allí",
+          "discard": true,
+          "reason": "El nombre ya marcado aparece junto a una expresión del diálogo que no forma parte del nombre."
+        },
+        {
+          "key": "F71/42/97/43/10/b49df20a055bb105",
+          "text": "Cardenales de Cardenales",
+          "discard": true,
+          "reason": "Título eclesiástico genérico, sin nombre propio."
+        },
+        {
+          "key": "F71/49/86/49/96/5d34347ab7b6a644",
+          "text": "Cardenales",
+          "discard": true,
+          "reason": "Título eclesiástico genérico, sin nombre propio."
+        },
+        {
+          "key": "F71/55/27/55/46/cdc5b689f1b12fdd",
+          "text": "México de Argentina",
+          "discard": true,
+          "reason": "La sucesión une nombres que aparecen señalados de forma individual."
+        },
+        {
+          "key": "F71/127/28/127/49/ff10b96e68af8dff",
+          "text": "Juan Pablo Juan Pablo",
+          "discard": true,
+          "reason": "Repetición o palabra común sin un referente autónomo adicional."
+        },
+        {
+          "key": "F71/151/19/151/34/ab06c7538fedaa22",
+          "text": "Wikileaks Sabes",
+          "discard": true,
+          "reason": "El nombre ya marcado aparece junto a una expresión del diálogo que no forma parte del nombre."
+        },
+        {
+          "key": "F71/263/63/263/85/30b749f461d36336",
+          "text": "Guerras de Las Guerras",
+          "discard": true,
+          "reason": "Repetición o palabra común sin un referente autónomo adicional."
+        },
+        {
+          "key": "F71/314/49/314/59/7788d6a01319f0cc",
+          "text": "Morel Oiga",
+          "discard": true,
+          "reason": "El nombre ya marcado aparece junto a una expresión del diálogo que no forma parte del nombre."
+        },
+        {
+          "key": "F71/316/103/316/112/19ebef5e818ff1f4",
+          "text": "Hitler Ah",
+          "discard": true,
+          "reason": "El nombre ya marcado aparece junto a una expresión del diálogo que no forma parte del nombre."
+        },
+        {
+          "key": "F71/409/131/409/153/4fd073e90e5afd15",
+          "text": "Jiménez Díaz de Madrid",
+          "discard": true,
+          "reason": "Es el hospital que ya figura con su nombre y su ubicación en Madrid."
+        },
+        {
+          "key": "F71/461/93/461/107/79c489fb2da8259f",
+          "text": "John Smith Uta",
+          "discard": true,
+          "reason": "Ejemplo de una inscripción de cementerio sin datos para identificar a una persona concreta."
+        },
+        {
+          "key": "F71/542/21/542/37/cd2adc4d21966b83",
+          "text": "Derechos Humanos",
+          "discard": true,
+          "reason": "Materia de un capítulo, sin identificar un tratado o entidad concreta."
+        },
+        {
+          "key": "F71/609/82/609/92/9ae7ea2e7f04f681",
+          "text": "Europa Oye",
+          "discard": true,
+          "reason": "El nombre ya marcado aparece junto a una expresión del diálogo que no forma parte del nombre."
+        },
+        {
+          "key": "F71/610/105/611/28/7493868c14096e02",
+          "text": "Noruega Dinamarca Luxemburgo Bélgica",
+          "discard": true,
+          "reason": "La sucesión une nombres que aparecen señalados de forma individual."
+        },
+        {
+          "key": "F71/638/36/638/50/629873896bfe69b1",
+          "text": "Viena la Viena",
+          "discard": true,
+          "reason": "Repetición o palabra común sin un referente autónomo adicional."
+        },
+        {
+          "key": "F71/730/91/730/107/a3df927d4167d90c",
+          "text": "Intocable Hitler",
+          "discard": true,
+          "reason": "El nombre ya marcado aparece junto a una expresión del diálogo que no forma parte del nombre."
+        },
+        {
+          "key": "F71/781/85/781/92/8ffa8ef5006c2695",
+          "text": "Capital",
+          "discard": true,
+          "reason": "Sustantivo económico que describe la propiedad de una fábrica."
+        },
+        {
+          "key": "F71/797/94/798/5/79fe24f6674c802f",
+          "text": "Morel Spear",
+          "discard": true,
+          "reason": "La sucesión une nombres que aparecen señalados de forma individual."
+        },
+        {
+          "key": "F71/803/40/803/54/9e84edc203bee2f8",
+          "text": "Hitler Pía Paz",
+          "discard": true,
+          "reason": "El nombre ya marcado aparece junto a una expresión del diálogo que no forma parte del nombre."
+        },
+        {
+          "key": "F71/807/0/807/9/bb29d2b2044af8f6",
+          "text": "Solamente",
+          "discard": true,
+          "reason": "Repetición o palabra común sin un referente autónomo adicional."
+        },
+        {
+          "key": "F71/911/77/911/93/2ee0dc526aa38246",
+          "text": "Alemania Noruega",
+          "discard": true,
+          "reason": "La sucesión une nombres que aparecen señalados de forma individual."
+        },
+        {
+          "key": "F71/986/52/986/63/af3a15fc5e616928",
+          "text": "Nieto de Ho",
+          "discard": true,
+          "reason": "Alusión familiar al comandante de Auschwitz ya marcado. No identifica al nieto por nombre."
         }
       ]
     }

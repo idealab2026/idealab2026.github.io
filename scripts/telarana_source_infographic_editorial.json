@@ -18643,5 +18643,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "71",
+    "file": "f71-resumen-medico-y-propaganda.png",
+    "title": "El médico de Hitler\ny la propaganda nazi",
+    "tags": "PÓDCAST  ·  F71",
+    "credit": "Eric Frattini y Álex Fidalgo\nLo que tú digas",
+    "accent": "613C33",
+    "tint": "F3E9D9",
+    "thesis": "El cuaderno de Theodor Morell permite seguir qué recetaba el médico de Hitler. Para atribuir una decisión de guerra a un fármaco haría falta probar cuándo lo tomó y qué efecto tuvo.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Entre fuentes confidenciales y archivos",
+        "icon": "mic",
+        "blocks": [
+          {
+            "title": "El relevo papal",
+            "start": "00:00:00",
+            "end": "00:07:15",
+            "icon": "building.columns",
+            "body": "La reserva de los partes de salud de Francisco alimenta las conjeturas sobre la sucesión. Al cumplir 80 años, un cardenal pierde su voto en el cónclave.",
+            "evidence": {
+              "idea": "00:04:18",
+              "support": "00:05:57"
+            }
+          },
+          {
+            "title": "Cine y protocolo",
+            "start": "00:07:15",
+            "end": "00:13:55",
+            "icon": "person.2",
+            "body": "Frattini asesoró al equipo de Cónclave. Discutió escenas en las que los electores conversan durante la votación, una licencia para hacer visible la intriga.",
+            "evidence": {
+              "idea": "00:09:52",
+              "support": "00:10:47"
+            }
+          },
+          {
+            "title": "Publicar con límites",
+            "start": "00:13:55",
+            "end": "00:24:27",
+            "icon": "doc",
+            "body": "Las filtraciones del Vaticano dieron acceso a documentos privados. Frattini contrasta su uso de esos papeles con el peligro que supone divulgar nombres de colaboradores.",
+            "evidence": {
+              "idea": "00:17:40",
+              "support": "00:20:28"
+            }
+          },
+          {
+            "title": "El diario de Morell",
+            "start": "00:24:27",
+            "end": "00:30:03",
+            "icon": "book",
+            "body": "Un aviso sobre documentos desclasificados llevó a Frattini al cuaderno del médico. Cruzó las anotaciones con el calendario de la guerra, incluido el desembarco de Normandía.",
+            "evidence": {
+              "idea": "00:25:39",
+              "support": "00:27:58"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Qué se puede deducir de un expediente",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "Un perfil a distancia",
+            "start": "00:30:03",
+            "end": "00:33:56",
+            "icon": "doc",
+            "body": "Walter Langer reunió testimonios para anticipar la conducta de Hitler. En 1943 ya consideraba probable que se suicidara si la guerra acababa en derrota.",
+            "evidence": {
+              "idea": "00:31:58",
+              "support": "00:32:39"
+            }
+          },
+          {
+            "title": "El temblor y la pose",
+            "start": "00:33:56",
+            "end": "00:39:45",
+            "icon": "person.2",
+            "body": "Los temblores descritos por Morell contrastan con la autoridad que proyectaban las imágenes de Leni Riefenstahl. Un gesto aislado resulta insuficiente para emitir un diagnóstico.",
+            "evidence": {
+              "idea": "00:34:05",
+              "support": "00:35:29"
+            }
+          },
+          {
+            "title": "Los estimulantes",
+            "start": "00:39:45",
+            "end": "00:45:49",
+            "icon": "exclamationmark.triangle",
+            "body": "La venta de Pervitin en farmacias muestra hasta qué punto se extendió el uso de metanfetamina. La disponibilidad del producto por sí sola no indica cuánto tomó Hitler.",
+            "evidence": {
+              "idea": "00:40:47",
+              "support": "00:43:56"
+            }
+          },
+          {
+            "title": "Protesta selectiva",
+            "start": "00:45:49",
+            "end": "00:54:47",
+            "icon": "mic",
+            "body": "Frattini compara las protestas por la factura eléctrica con la respuesta política ante la emergencia en Valencia. Cree que la afinidad partidista cambia lo que se exige al Gobierno.",
+            "evidence": {
+              "idea": "00:47:09",
+              "support": "00:51:18"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "La fabricación de una imagen pública",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "title": "De la radio a Bosnia",
+            "start": "00:54:47",
+            "end": "01:01:46",
+            "icon": "globe",
+            "body": "Una grabación le sirve para explicar el efecto de la oratoria. Como corresponsal en Sarajevo, Frattini vio cómo los mensajes de paz convivían con el bombardeo del mercado.",
+            "evidence": {
+              "idea": "00:56:23",
+              "support": "01:00:01"
+            }
+          },
+          {
+            "title": "Las analogías",
+            "start": "01:01:46",
+            "end": "01:13:19",
+            "icon": "map",
+            "body": "Frattini compara la reacción a la anexión de Crimea con las concesiones a Hitler. Para explicar el respaldo interno, recuerda cómo la cámara de Riefenstahl realzaba al líder.",
+            "evidence": {
+              "idea": "01:02:57",
+              "support": "01:09:16"
+            }
+          },
+          {
+            "title": "Un pasado a medida",
+            "start": "01:13:19",
+            "end": "01:24:02",
+            "icon": "doc",
+            "body": "Las fotos del intento de golpe de Múnich alimentaron una imagen heroica. El rechazo en Bellas Artes y las estrecheces de Viena pertenecían a otra etapa de su biografía.",
+            "evidence": {
+              "idea": "01:16:07",
+              "support": "01:19:33"
+            }
+          },
+          {
+            "title": "El círculo íntimo",
+            "start": "01:24:02",
+            "end": "01:34:25",
+            "icon": "shield",
+            "body": "Frattini recurre a testimonios indirectos sobre Geli Raubal y Eva Braun. Cuestiona cómo el afecto selectivo de Hitler por su entorno pudo convivir con el exterminio de millones.",
+            "evidence": {
+              "idea": "01:26:10",
+              "support": "01:33:22"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De los testigos a la memoria familiar",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "Apariencias y rumores",
+            "start": "01:34:25",
+            "end": "01:42:39",
+            "icon": "person.2",
+            "body": "La persecución nazi de los homosexuales convivió con rumores sobre los dirigentes. El perfil de Langer recoge versiones de terceros que exigen distinguir testimonio y conjetura.",
+            "evidence": {
+              "idea": "01:35:06",
+              "support": "01:41:02"
+            }
+          },
+          {
+            "title": "El negocio del médico",
+            "start": "01:42:39",
+            "end": "01:54:18",
+            "icon": "banknote",
+            "body": "Según el relato, Morell se benefició de la incautación de una fábrica en Hungría. Su acceso al dictador le dio protección frente a médicos rivales que criticaban sus inyecciones.",
+            "evidence": {
+              "idea": "01:44:15",
+              "support": "01:46:18"
+            }
+          },
+          {
+            "title": "Dos investigaciones",
+            "start": "01:54:18",
+            "end": "02:00:44",
+            "icon": "doc",
+            "body": "El servicio soviético preparó un informe para Stalin. Los británicos encargaron a Trevor-Roper entrevistar a testigos de Berlín para reconstruir los últimos días de Hitler.",
+            "evidence": {
+              "idea": "01:55:29",
+              "support": "01:59:13"
+            }
+          },
+          {
+            "title": "La pista argentina",
+            "start": "02:00:44",
+            "end": "02:14:02",
+            "icon": "book",
+            "body": "El refugio de nazis en Argentina alimentó rumores de fuga sin probar que Hitler escapara. La familia del comandante de Auschwitz ilustra la dificultad de preguntar por el pasado.",
+            "evidence": {
+              "idea": "02:04:58",
+              "support": "02:11:28"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

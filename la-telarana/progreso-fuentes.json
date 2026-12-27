@@ -35893,11 +35893,11 @@
             "idea": 40,
             "acontecimiento": 4
           },
-          "nameCases": 106,
+          "nameCases": 109,
           "audioVerified": false,
           "inventory": {
-            "entidad": 211,
-            "relacion": 281,
+            "entidad": 214,
+            "relacion": 284,
             "idea": 40,
             "acontecimiento": 4
           }
@@ -35928,7 +35928,7 @@
           "manualTranscriptTemplateCreated": true,
           "manualTranscriptPending": false,
           "transcriptCharactersReadBack": 157543,
-          "timecodedTranscriptStoredInDrive": false,
+          "timecodedTranscriptStoredInDrive": true,
           "untimedTranscriptStoredInDrive": false,
           "audioVerified": false,
           "verifiedMinuteReferences": 0,
@@ -35948,7 +35948,15 @@
             13,
             69
           ],
-          "documentaryContradictionReview": "Medicación/diarios Morell, salida del búnker 22–23/04/1945, suicidio 30/04, estudios odontológicos 2018, cráneo 2009 y propaganda 1935. Sin prueba suficiente de huida, causalidad farmacológica del Holocausto o identidad sexual atribuida."
+          "documentaryContradictionReview": "Medicación/diarios Morell, salida del búnker 22–23/04/1945, suicidio 30/04, estudios odontológicos 2018, cráneo 2009 y propaganda 1935. Sin prueba suficiente de huida, causalidad farmacológica del Holocausto o identidad sexual atribuida.",
+          "timecodedTranscriptSha256": "6304f85e0c7f959d09cd489d6b65069f96be71d7f2305f0bc6a036b36ac9ffcc",
+          "timecodedTranscriptSegments": 1006,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 136356,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 133655
         },
         "analysisCoverage": {
           "percent": 28,
@@ -36158,6 +36166,96 @@
             "sha256": "cbf4e87c61538dad4b02113d894d6c4175c35603104f6a1ab81f7bb154f4d1ab",
             "totalCharacters": 158239,
             "textualTimestampMarkers": 1006
+          }
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "WPW8yHSduFA",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "6304f85e0c7f959d09cd489d6b65069f96be71d7f2305f0bc6a036b36ac9ffcc",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 1006,
+          "first": "00:00:00",
+          "last": "02:14:02",
+          "sourceTextSha256": "e7ec6654b6aee89b9d7cd1a7730f580f8f2b1842335a797a86da33aea2af04ba",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "f2b7edb95be672e474dfcb20a20b7c5494a60054513fa60afd55d9e18e08b133"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "6fc5c4a2596d1fc8b0ccea3b84d9b15befb9a8a3c8b61282bf4e825f71c00161"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "23290f0b5096f42710e15bd7d421bc6aebd9f9c2362d4744f760aedbd696e0de"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "746751ac57d95060ee1114cfe37c3ff1a1f4260f481d526a28bbf5f8fcda4393"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "69cee6ea6320fd7b4f5320af2f009184f97c553ebc9a50ff73a9f5ad108d48f1"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "215590d949583eb02bfef76cbd39705b928ac15e8f66bfbda681efa6af5ccd99"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "daa2b64dbfadba61851242bea88ef5326a9b12942f1d76367fdd253c63643c05"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "e52d037290936e6670b2785544c08e91e3be641faac88291ade7c191223dfcb7"
+            },
+            {
+              "start": 800,
+              "end": 900,
+              "sha256": "9862ed1a48761057b5dd1fa0af192138bf5a8c08e46579474b62d26419e9fd85"
+            },
+            {
+              "start": 900,
+              "end": 1000,
+              "sha256": "7517fc792e01ceec259c6aea35080552fc1bb658bddf2a8aa5b34f080b1c69d4"
+            },
+            {
+              "start": 1000,
+              "end": 1006,
+              "sha256": "3eda4c728e2734eb626b622beb1d2a00114bb095afc7a3f58f4211fb9dba93e4"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 28,
+            "relacion": 36,
+            "idea": 46,
+            "acontecimiento": 2
+          },
+          "nameCases": 124,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 152,
+            "relacion": 160,
+            "idea": 46,
+            "acontecimiento": 2
           }
         }
       },
@@ -42170,7 +42268,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 54,
+    "captionFilesWithTimecodes": 55,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
