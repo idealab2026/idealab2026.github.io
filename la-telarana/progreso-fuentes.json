@@ -34407,7 +34407,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": true,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "9b9451292eb4d81fcfa6e48ea79a2bdf736e158cd769d35739768b6fe5d78c5b",
+          "timecodedTranscriptSegments": 127,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 15342,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 15089
         },
         "analysisCoverage": {
           "percent": 20,
@@ -34466,6 +34475,51 @@
               "findings": "Lectura directa del segundo tramo: regreso bajo dominio persa, Segundo Templo, conflictos helenísticos y sucesión asmonea. Se preserva la cronología contrastada del módulo, incluida la intervención de Pompeyo y la llegada al poder de Herodes. El texto se completa con el contraste sobre Salomé Alejandra y el puerto de Sebastos. El cierre comercial se leyó como parte de la fuente y queda fuera de las notas históricas."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "TNTf1wtPaCs",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "9b9451292eb4d81fcfa6e48ea79a2bdf736e158cd769d35739768b6fe5d78c5b",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 127,
+          "first": "00:00:05",
+          "last": "00:17:04",
+          "sourceTextSha256": "995b0a44729fb9fc8c272930c07817b22a2530e2d2d0464cc6551bed9aed2979",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "6171fd0964bb70f9ce5c914573662947356fac2d43fdc9fd49afe37202be616e"
+            },
+            {
+              "start": 100,
+              "end": 127,
+              "sha256": "c324be259cf200f5b1b27479979f0dce6637b674e6cce41ba021feb842aaa6f3"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 45,
+            "relacion": 62,
+            "idea": 18,
+            "acontecimiento": 0
+          },
+          "nameCases": 27,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 72,
+            "relacion": 89,
+            "idea": 18,
+            "acontecimiento": 0
+          }
         }
       },
       {
@@ -41697,7 +41751,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 48,
+    "captionFilesWithTimecodes": 49,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,

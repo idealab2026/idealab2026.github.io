@@ -184,6 +184,88 @@
         "f68-hadrian": 3,
         "f76-mahoma": 1
       }
+    },
+    "F64": {
+      "decisions": [
+        {
+          "key": "F64/118/7/118/25/55e5ff8c7a0ff461",
+          "text": "historia de España",
+          "discard": true,
+          "reason": "Se refiere a la historia del país en general, sin citar una obra llamada así. El anuncio identifica otro título."
+        },
+        {
+          "key": "F64/4/74/4/90/fd59cfb27b2e46ae",
+          "text": "Salto del Tercer",
+          "discard": true,
+          "reason": "La mayúscula automática inicia la expresión temporal sobre el cambio de milenio."
+        },
+        {
+          "key": "F64/7/44/7/58/66686148450eb16a",
+          "text": "Tercer Milenio",
+          "discard": true,
+          "reason": "El ordinal data los movimientos migratorios y no designa a una persona ni a una obra."
+        },
+        {
+          "key": "F64/10/34/10/48/f85d7b7988fadbec",
+          "text": "Abraham Podría",
+          "discard": true,
+          "reason": "El verbo de la hipótesis quedó en mayúscula junto al nombre de Abraham."
+        },
+        {
+          "key": "F64/13/18/13/32/02d93dd1cd77d7cd",
+          "text": "Tercer Milenio",
+          "discard": true,
+          "reason": "El ordinal data los movimientos migratorios y no designa a una persona ni a una obra."
+        },
+        {
+          "key": "F64/20/112/20/133/2e64a19c6291e08f",
+          "text": "Valle del Nilo Aunque",
+          "discard": true,
+          "reason": "El topónimo termina en Nilo. La conjunción introduce otra proposición."
+        },
+        {
+          "key": "F64/29/19/29/38/54a482b487174233",
+          "text": "Oriental del Jordán",
+          "discard": true,
+          "reason": "Oriental califica a la margen del río. El conjunto no es un nombre personal."
+        },
+        {
+          "key": "F64/44/27/44/36/9ef816418dd5c3d1",
+          "text": "Rey David",
+          "discard": true,
+          "reason": "Rey es el tratamiento de David, quien tiene ficha propia."
+        },
+        {
+          "key": "F64/73/82/73/104/d65660252d0d398e",
+          "text": "Cristo Alejandro Magno",
+          "discard": true,
+          "reason": "Cristo pertenece a la datación anterior al nombre de Alejandro Magno."
+        },
+        {
+          "key": "F64/97/57/97/76/62e6b86c9719bc04",
+          "text": "Oriental del Jordán",
+          "discard": true,
+          "reason": "Oriental califica a la margen del río. El conjunto no es un nombre personal."
+        },
+        {
+          "key": "F64/111/124/114/7/4773a095e73d789d",
+          "text": "Jesús de Nazaret Música Música",
+          "discard": true,
+          "reason": "Los dos rótulos musicales siguen al nombre ya identificado y no son parte de él."
+        },
+        {
+          "key": "F64/122/57/122/68/5a489c4070da9f60",
+          "text": "Rosa España",
+          "discard": true,
+          "reason": "La referencia a la leyenda rosa acaba antes del título España contra su leyenda negra."
+        },
+        {
+          "key": "F64/123/89/125/7/8f260ad1fb446d51",
+          "text": "Fernando Díaz Villanueva Música",
+          "discard": true,
+          "reason": "El nombre del prologuista termina antes de la indicación musical."
+        }
+      ]
     }
   }
 }
