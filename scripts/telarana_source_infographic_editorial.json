@@ -15249,5 +15249,129 @@
         ]
       }
     ]
+  },
+  {
+    "code": "47",
+    "file": "f47-resumen-piedras-y-rutas.png",
+    "title": "Tumbas, templos\ny caminos en el desierto",
+    "tags": "PÓDCAST  ·  F47",
+    "credit": "Tito Vivas\nMCL · 36",
+    "accent": "305D51",
+    "tint": "DFEDE4",
+    "thesis": "Una línea de Nazca cambia de sentido si se recorre a pie o se compara con el agua del subsuelo. Vivas propone leer cada vestigio en relación con el paisaje y con quienes lo usaron.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Quién paga, quién gobierna y quién construye",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "El precio de viajar",
+            "start": "00:00:01",
+            "end": "00:13:42",
+            "icon": "globe",
+            "body": "La curiosidad de Vivas lo llevó de los libros a las expediciones. El patrocinio hace posible el viaje, pero añade compromisos a las decisiones sobre el terreno.",
+            "evidence": {
+              "idea": "00:04:36",
+              "support": "00:09:58"
+            }
+          },
+          {
+            "title": "Permiso para excavar",
+            "start": "00:13:42",
+            "end": "00:19:13",
+            "icon": "person.2",
+            "body": "Carnarvon puso fondos para que Carter buscara una tumba real. Hoy una institución debe respaldar un proyecto académico con especialistas de varias disciplinas.",
+            "evidence": {
+              "idea": "00:15:35",
+              "support": "00:15:43"
+            }
+          },
+          {
+            "title": "Cleopatra ante Roma",
+            "start": "00:19:13",
+            "end": "00:28:18",
+            "icon": "crown",
+            "body": "La sucesión egipcia se cruzó con una guerra civil romana. Las decisiones de Cleopatra dejaron rastros políticos más fáciles de seguir que sus sentimientos por Marco Antonio.",
+            "evidence": {
+              "idea": "00:21:13",
+              "support": "00:24:27"
+            }
+          },
+          {
+            "title": "Distintas pirámides",
+            "start": "00:28:18",
+            "end": "00:47:57",
+            "icon": "triangle",
+            "body": "Las pirámides nubias son más estrechas y apuntadas que las de Guiza. En América hubo construcciones con funciones distintas. En Palenque una de ellas alberga la tumba del rey Pakal.",
+            "evidence": {
+              "idea": "00:33:26",
+              "support": "00:44:00"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Las pistas que quedan al ampliar el mapa",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "Agua bajo la arena",
+            "start": "00:47:57",
+            "end": "00:55:49",
+            "icon": "drop",
+            "body": "Däniken imaginó pistas para naves extraterrestres. Vivas distingue líneas que apuntan a salidas del Sol y otras que podrían seguir las aguas subterráneas de los Andes.",
+            "evidence": {
+              "idea": "00:53:26",
+              "support": "00:55:41"
+            }
+          },
+          {
+            "title": "Caminar la araña",
+            "start": "00:55:49",
+            "end": "00:59:06",
+            "icon": "figure.walk",
+            "body": "Se puede entrar por un extremo del dibujo y salir por el otro. La cercanía del centro ceremonial de Cahuachi sugiere que algunas figuras pudieron recorrerse en procesión.",
+            "evidence": {
+              "idea": "00:58:25",
+              "support": "00:58:47"
+            }
+          },
+          {
+            "title": "Una señal breve",
+            "start": "00:59:06",
+            "end": "01:14:41",
+            "icon": "antenna.radiowaves.left.and.right",
+            "body": "Un radiotelescopio registró la señal conocida como Wow! El registro permite estudiar sus propiedades. Atribuirle un emisor inteligente requiere indicios adicionales.",
+            "evidence": {
+              "idea": "01:06:28",
+              "support": "01:06:38"
+            }
+          },
+          {
+            "title": "Tallar sin margen",
+            "start": "01:14:41",
+            "end": "01:20:11",
+            "icon": "sun.max",
+            "body": "En Abu Simbel, un eje mal trazado en la montaña era mucho más difícil de corregir que una hilada de piedra. Las iglesias excavadas en Lalibela plantean otro reto de talla directa.",
+            "evidence": {
+              "idea": "01:14:57",
+              "support": "01:15:33"
+            }
+          },
+          {
+            "title": "Una maldición rentable",
+            "start": "01:20:11",
+            "end": "01:26:47",
+            "icon": "newspaper",
+            "body": "Carnarvon vendió la exclusiva al Times. Vivas vincula el relato de la maldición a los periódicos que quedaron fuera del acuerdo. Carter sobrevivió muchos años a la apertura.",
+            "evidence": {
+              "idea": "01:23:56",
+              "support": "01:25:11"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
