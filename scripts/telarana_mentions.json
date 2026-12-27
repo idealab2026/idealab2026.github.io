@@ -266,6 +266,58 @@
           "reason": "El nombre del prologuista termina antes de la indicación musical."
         }
       ]
+    },
+    "F66": {
+      "decisions": [
+        {
+          "key": "F66/40/85/40/89/1ce6f64a2c2067be",
+          "text": "dios",
+          "discard": true,
+          "reason": "La palabra se usa como sustantivo común en un símil o en una alusión a dioses paganos. No identifica al referente de la ficha."
+        },
+        {
+          "key": "F66/115/3/115/7/badaf2bf825c379c",
+          "text": "dios",
+          "discard": true,
+          "reason": "La palabra se usa como sustantivo común en un símil o en una alusión a dioses paganos. No identifica al referente de la ficha."
+        },
+        {
+          "key": "F66/118/88/118/92/0dc5d218db378d3e",
+          "text": "dios",
+          "discard": true,
+          "reason": "La palabra se usa como sustantivo común en un símil o en una alusión a dioses paganos. No identifica al referente de la ficha."
+        },
+        {
+          "key": "F66/128/89/128/93/0e0dba7686c11ede",
+          "text": "José",
+          "discard": true,
+          "reason": "La inscripción da el nombre José, hijo de Caifás, distinto del José bíblico hijo de Jacob."
+        },
+        {
+          "key": "F66/142/79/142/83/4d5cab658eae27f8",
+          "text": "Dios",
+          "discard": true,
+          "reason": "La expresión «perdida de la mano de Dios» describe el aislamiento de la aldea."
+        },
+        {
+          "key": "F66/160/12/160/16/d004417f8b0746ba",
+          "text": "dios",
+          "discard": true,
+          "reason": "La palabra se usa como sustantivo común en un símil o en una alusión a dioses paganos. No identifica al referente de la ficha."
+        },
+        {
+          "key": "F66/161/25/161/29/9590c7144803ff5c",
+          "text": "dios",
+          "discard": true,
+          "reason": "La palabra se usa como sustantivo común en un símil o en una alusión a dioses paganos. No identifica al referente de la ficha."
+        },
+        {
+          "key": "F66/94/27/94/33/3b9644dc4b30a730",
+          "text": "Israel",
+          "discard": true,
+          "reason": "Se alude al pueblo de Israel en una tradición rabínica antigua. La entidad propuesta corresponde al Estado moderno."
+        }
+      ]
     }
   }
 }

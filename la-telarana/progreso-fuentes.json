@@ -34589,7 +34589,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "caabd602a7b4c89656510279101ed0b64d52e21dbe71e19392bc2899d12ad74a",
+          "timecodedTranscriptSegments": 226,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 27744,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 27172
         },
         "analysisCoverage": {
           "percent": 20,
@@ -34684,6 +34693,56 @@
               "findings": "Se revisan la cronología literaria medieval del Grial, la recapitulación y el listado de lugares. Se documentan dos sinagogas del periodo del Segundo Templo en Migdal. Se distingue la verificación de un entorno arqueológico de una identificación personal. Se lee el cierre íntegro."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "VeZ7tAlczk0",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "caabd602a7b4c89656510279101ed0b64d52e21dbe71e19392bc2899d12ad74a",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 226,
+          "first": "00:00:00",
+          "last": "00:30:09",
+          "sourceTextSha256": "bf6ddf2bdae9867807a4544b902c2262afeef367a7c111b16eb3390e2c8448d2",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "b0ceb18178acd1dc94e357f99b57a144f7f37ee089479ec7bbdccb4cac80ba62"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "edace8e9688923bbd3cc2deccfaf77f019d6a47f9b8ea9b1202117642cd8e7af"
+            },
+            {
+              "start": 200,
+              "end": 226,
+              "sha256": "9ef422f967f40350e6c037ece011c270bb5334597c25324b5703c5c380725f92"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 41,
+            "relacion": 56,
+            "idea": 24,
+            "acontecimiento": 0
+          },
+          "nameCases": 27,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 68,
+            "relacion": 83,
+            "idea": 24,
+            "acontecimiento": 0
+          }
         }
       },
       {
@@ -41751,7 +41810,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 49,
+    "captionFilesWithTimecodes": 50,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
