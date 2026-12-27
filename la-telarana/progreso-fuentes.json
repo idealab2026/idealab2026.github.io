@@ -29363,7 +29363,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "52671b0763ef73d005e98f70f6194ca8d7c60b6f659d32fc85372db9e389387b",
+          "timecodedTranscriptSegments": 892,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 133794,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 131286
         },
         "analysisCoverage": {
           "percent": 20,
@@ -29566,6 +29575,86 @@
               "findings": "Despedida y llamada a seguir el programa. Se confirma la lectura del final y el cierre exacto del archivo."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "Hxt6RX-6uVk",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "52671b0763ef73d005e98f70f6194ca8d7c60b6f659d32fc85372db9e389387b",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 892,
+          "first": "00:00:00",
+          "last": "01:45:11",
+          "sourceTextSha256": "a69923e9b111b25c820b98a5ec90622dbf8c3fea7c0e196a444d2aec7c75573d",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "8cb6d148fa2b5e4fa4ac2525574f9ae2878c2dd0bc91816328cbbe46e8d3205b"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "df350c6e556aa41f9e8fb2ab485924975644f6ef29178395e7d24195390ca2b0"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "5cc7bc27edc3e9f945c663e91cc302e009b42e1dba92dba2a345e5e452a59380"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "705fcc65baf6d56cd48bc09401706452b501ed3ffb9c6ebd92dc873f1a2ac17d"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "1da9a6f2d3d8ebfb9f385f3dfba631607ef94fc57dea5da38b2fbf6ffe71296a"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "8a7b82057b4e4abc2de96125fd9f51b62734e3dfe3e5d575093d7a8df4d59786"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "7f6ff70178a39a1d9d6bc99566026ac8c97b2349c0694a1d45af92c7899dca54"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "04e8d7da6fecdd2928145e4eba50a76ba67b5fed75de84fc6bed68c1d64b7084"
+            },
+            {
+              "start": 800,
+              "end": 892,
+              "sha256": "45c0edd86672aa107faa0024c1afe723c0306723d53dec5c3389e1bba1957bcc"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 34,
+            "relacion": 51,
+            "idea": 54,
+            "acontecimiento": 2
+          },
+          "nameCases": 5,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 39,
+            "relacion": 56,
+            "idea": 54,
+            "acontecimiento": 2
+          }
         }
       },
       {
@@ -40202,7 +40291,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 31,
+    "captionFilesWithTimecodes": 32,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
