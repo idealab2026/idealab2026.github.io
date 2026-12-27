@@ -33900,7 +33900,16 @@
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
           "audioMatched": false,
-          "automaticYouTubeCaptionsAvailable": true
+          "automaticYouTubeCaptionsAvailable": true,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "f560005fcc853510ce8c53e0182840475c795a9b46be0967df1f62affae7541b",
+          "timecodedTranscriptSegments": 100,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 11502,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 11319
         },
         "analysisCoverage": {
           "percent": 20,
@@ -33960,6 +33969,46 @@
               "findings": "Opiniones sobre la alianza bilateral, el Holocausto, experiencias de discriminación y la cobertura de Gaza. Se conservan los contrastes anteriores sobre financiación, diversidad de opiniones, Alemania y el caso de Melissa Barrera. El TXT de Drive termina con una frase inconclusa; no se atribuye al episodio de origen completo."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "ej2RrEljROE",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "f560005fcc853510ce8c53e0182840475c795a9b46be0967df1f62affae7541b",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 100,
+          "first": "00:00:00",
+          "last": "00:12:57",
+          "sourceTextSha256": "63a92d98adb55f044c8ddba7a4908a87ac159415c97e9406b6739ce01cda416f",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "f560005fcc853510ce8c53e0182840475c795a9b46be0967df1f62affae7541b"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 58,
+            "relacion": 75,
+            "idea": 14,
+            "acontecimiento": 0
+          },
+          "nameCases": 10,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 68,
+            "relacion": 85,
+            "idea": 14,
+            "acontecimiento": 0
+          }
         }
       },
       {
@@ -41506,7 +41555,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 45,
+    "captionFilesWithTimecodes": 46,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,

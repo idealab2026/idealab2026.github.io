@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "61": "/la-telarana/infografias/f61-resumen-libertad-y-presiones.png",
   "60": "/la-telarana/infografias/f60-resumen-promesas-y-fronteras.png",
   "59": "/la-telarana/infografias/f59-resumen-moises-y-la-arqueologia.png",
   "58": "/la-telarana/infografias/f58-resumen-familia-en-egipto.png",
@@ -76,6 +77,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "61": "https://drive.google.com/file/d/1TRI58It4_hfFWdaJCHo5MAyvzxXHWAi_/view?usp=drivesdk",
   "60": "https://drive.google.com/file/d/1HclM1ubcSAV8Fph607E3BkKVxi3S9HdY/view?usp=drivesdk",
   "59": "https://drive.google.com/file/d/1J09SWhmUWnQ6nQDLr--pBlzmVC-5q0A9/view?usp=drivesdk",
   "58": "https://drive.google.com/file/d/1ctvb7VBWYo6dQMyJf1S8sE5siGOC2lNj/view?usp=drivesdk",

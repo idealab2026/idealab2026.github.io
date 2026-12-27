@@ -17049,5 +17049,129 @@
         ]
       }
     ]
+  },
+  {
+    "code": "61",
+    "file": "f61-resumen-libertad-y-presiones.png",
+    "title": "La crítica política\ny la libertad de prensa",
+    "tags": "FRAGMENTO  ·  F61",
+    "credit": "David Jiménez y Jordi Wild\nThe Wild Project",
+    "accent": "285671",
+    "tint": "E3ECF4",
+    "thesis": "Jiménez dice que perdió una colaboración tras criticar a Netanyahu. El relato permite examinar una presión que denuncia el periodista. Atribuirla a toda una comunidad carece de fundamento.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Una colaboración que nunca empezó",
+        "icon": "mic",
+        "blocks": [
+          {
+            "title": "Apoyo a Israel",
+            "start": "00:00:00",
+            "end": "00:01:17",
+            "icon": "flag",
+            "body": "Wild observa que candidatos estadounidenses enfrentados coinciden en apoyar a Israel. Pregunta de dónde procede ese respaldo político.",
+            "evidence": {
+              "idea": "00:00:20",
+              "support": "00:00:45"
+            }
+          },
+          {
+            "title": "Cuatro días antes",
+            "start": "00:01:17",
+            "end": "00:02:29",
+            "icon": "doc",
+            "body": "Jiménez cuenta que un medio europeo canceló su contrato a raíz de un mensaje sobre Netanyahu. El trabajo iba a empezar cuatro días después.",
+            "evidence": {
+              "idea": "00:01:30",
+              "support": "00:02:21"
+            }
+          },
+          {
+            "title": "El precio de opinar",
+            "start": "00:02:29",
+            "end": "00:04:24",
+            "icon": "book",
+            "body": "Para Jiménez, la libertad de un periodista alcanza también a sus redes personales. Prefiere perder una colaboración a aceptar ese límite.",
+            "evidence": {
+              "idea": "00:03:12",
+              "support": "00:03:53"
+            }
+          },
+          {
+            "title": "La llamada",
+            "start": "00:04:24",
+            "end": "00:06:02",
+            "icon": "person.2",
+            "body": "El periodista atribuye lo sucedido a un grupo de presión sin decir quién lo integra. A los propietarios les preguntó en qué mensaje había atacado a los judíos.",
+            "evidence": {
+              "idea": "00:04:32",
+              "support": "00:05:01"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Qué se puede deducir de un caso",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "Influencia y control",
+            "start": "00:06:02",
+            "end": "00:06:46",
+            "icon": "building.columns",
+            "body": "Jiménez habla de empresas, universidades y gobiernos de ambos partidos. El clip no identifica qué personas tomaron cada decisión ni cómo lo hicieron.",
+            "evidence": {
+              "idea": "00:06:17",
+              "support": "00:06:31"
+            }
+          },
+          {
+            "title": "Alemania y la memoria",
+            "start": "00:06:46",
+            "end": "00:08:19",
+            "icon": "globe",
+            "body": "Jiménez relaciona la postura alemana con la memoria del Holocausto. Sostiene que recordar a las víctimas también exige proteger a los civiles de Gaza.",
+            "evidence": {
+              "idea": "00:07:01",
+              "support": "00:07:50"
+            }
+          },
+          {
+            "title": "Empresas y exilio",
+            "start": "00:08:19",
+            "end": "00:09:58",
+            "icon": "house",
+            "body": "El invitado menciona a familias que levantaron negocios tras emigrar. Esos casos no demuestran una capacidad comercial innata en ningún pueblo.",
+            "evidence": {
+              "idea": "00:09:08",
+              "support": "00:09:50"
+            }
+          },
+          {
+            "title": "Gobierno y población",
+            "start": "00:09:58",
+            "end": "00:11:38",
+            "icon": "shield",
+            "body": "Jiménez interpreta algunas asociaciones como una respuesta al temor a la persecución. Distingue las decisiones del gobierno de Israel de las opiniones de cada ciudadano.",
+            "evidence": {
+              "idea": "00:10:12",
+              "support": "00:11:22"
+            }
+          },
+          {
+            "title": "La última comparación",
+            "start": "00:11:38",
+            "end": "00:12:57",
+            "icon": "mic",
+            "body": "Jiménez condena tanto los ataques de Hamás como la muerte de niños en Gaza. El ejemplo de una actriz de Scream queda al final del clip, que se corta en plena respuesta.",
+            "evidence": {
+              "idea": "00:11:54",
+              "support": "00:12:44"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
