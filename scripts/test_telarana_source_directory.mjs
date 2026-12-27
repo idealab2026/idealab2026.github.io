@@ -285,7 +285,7 @@ for(const [code,href] of Object.entries(context.window.IDEA_TELARANA_SOURCE_INFO
  const row=[...opts.body.children,...booksBody.children].find(item=>item.children[0].children[0].textContent==="F"+code);
  assert(row,`F${code}: la infografía debe aparecer en una fila del catálogo`);
  const infographic=row.children[6].children[0];
- assert.equal(infographic.href,pngLinks[code]||href);
+ assert.equal(infographic.href,pngLinks[code]);
  assert.equal(fs.readFileSync("."+href).subarray(0,8).toString("hex"),"89504e470d0a1a0a");
  assert.equal(infographic.attrs["aria-label"],"Ver infografía de F"+code);
 }
@@ -303,7 +303,7 @@ for(const code of ["02","03","04","05"]){
   const order=String(item.order);
   const row=opts.body.children.find(e=>e.children[0].children[0].textContent==="F"+order);
   assert.equal(row.children[7].children[0].href,"/la-telarana/analisis-fuente/?f="+order+"&v="+(order==="108"?"teilhard-108":"lectura-f"+order));
-  assert.equal(row.children[6].children[0].href,pngLinks[order]||context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[order]);
+  assert.equal(row.children[6].children[0].href,pngLinks[order]);
  }
 for(const code of [95,96,97]){
  const row=opts.body.children.find(item=>item.children[0].children[0].textContent==="F"+code);

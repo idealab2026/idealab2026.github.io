@@ -7,6 +7,9 @@ on:
       - 'scripts/package-telarana.mjs'
       - 'scripts/test_telarana_themes.mjs'
       - 'scripts/test_telarana_infographics.mjs'
+      - 'scripts/telarana-drive-png.*'
+      - 'scripts/test_telarana_drive_png.mjs'
+      - 'scripts/test_telarana_public_privacy.mjs'
       - 'scripts/test_telarana_source_directory.mjs'
       - 'scripts/test_telarana_source_visuals.mjs'
       - 'scripts/build_telarana_f01_analysis_map.mjs'
@@ -69,6 +72,7 @@ jobs:
         run: |
           node scripts/test_telarana_infographics.mjs "$BASE_SHA"
           node scripts/test_telarana_source_directory.mjs
+          node scripts/test_telarana_public_privacy.mjs
       - name: Validar inventarios y pasajes de las vistas de análisis
         run: node scripts/test_telarana_source_visuals.mjs
       - name: Verificar búsqueda y eje mensual de la cronología

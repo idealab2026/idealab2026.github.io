@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
-import {createHash} from "node:crypto";
+import {verifyDriveBindings} from "./telarana-drive-png.mjs";
 import vm from "node:vm";
 
 const dir = "la-telarana";
@@ -17,15 +17,7 @@ const approvedPrivateView = "https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKE
 // La huella incluye el número de fuente para detectar también los intercambios.
 const window = {};
 vm.runInNewContext(fs.readFileSync(path.join(dir,"source-infographics.js"),"utf8"),{window},{timeout:1000});
-const links = Object.entries(window.IDEA_TELARANA_PUBLIC_PNG).sort(([a],[b])=>a.localeCompare(b));
-assert(links.length && new Set(links.map(([,href])=>href)).size===links.length);
-assert.equal(createHash("sha256").update(JSON.stringify(links)).digest("hex"),
-  "f672a22b7bf35bb5c654223dfca68f1ead251d85693139af8e51ddf0322185ef", "Revisar el acceso de lectura de los PNG públicos y su asignación a cada fuente");
-for(const [code, href] of links){
-  assert(window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[code]);
-  assert.match(href,/^https:\/\/drive\.google\.com\/file\/d\/[a-zA-Z0-9_-]+\/view(?:\?usp=drivesdk)?$/);
-  assert.equal(window.ideaLabPublicInfographic(code), href);
-}
+const links = verifyDriveBindings(window);
 for (const file of ["index.html", ...scripts]) {
   const content = fs.readFileSync(path.join(dir, file), "utf8");
   const analysisModule = path.basename(file) === "source-analysis-links.js";
