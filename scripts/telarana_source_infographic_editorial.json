@@ -17791,5 +17791,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "67",
+    "file": "f67-resumen-textos-y-lienzo.png",
+    "title": "Jesús entre los textos\ny el lienzo de Turín",
+    "tags": "PÓDCAST  ·  F67",
+    "credit": "Jorge Manuel Rodríguez Almenar\ncon Roberto Vaquero",
+    "accent": "36564A",
+    "tint": "E5EDE2",
+    "thesis": "Rodríguez Almenar defiende la autenticidad del lienzo. Para valorar su argumento hay que distinguir la edad del lino, el origen de la imagen y la identidad de la persona que envolvió.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "De las reliquias a la biografía",
+        "icon": "scroll",
+        "blocks": [
+          {
+            "title": "El trabajo del equipo",
+            "start": "00:00:00",
+            "end": "00:06:08",
+            "icon": "magnifyingglass",
+            "body": "El invitado contrapone la datación por carbono 14 a las horas de laboratorio dedicadas a la imagen. Cada ensayo mide una propiedad distinta de la tela.",
+            "evidence": {
+              "idea": "00:03:26",
+              "support": "00:04:03"
+            }
+          },
+          {
+            "title": "El rostro en la moneda",
+            "start": "00:06:08",
+            "end": "00:08:38",
+            "icon": "banknote",
+            "body": "El invitado cree reconocer las arrugas del lienzo en retratos bizantinos de Cristo. La semejanza permite comparar las imágenes, pero por sí sola deja abierta la dirección de la copia.",
+            "evidence": {
+              "idea": "00:07:49",
+              "support": "00:08:09"
+            }
+          },
+          {
+            "title": "Un texto a examen",
+            "start": "00:08:38",
+            "end": "00:17:12",
+            "icon": "book",
+            "body": "Messori buscó fundamentos históricos para su fe. Reimarus reservó para después de su muerte una crítica de los relatos de Jesús. Los dos parten de preguntas diferentes.",
+            "evidence": {
+              "idea": "00:13:13",
+              "support": "00:14:46"
+            }
+          },
+          {
+            "title": "Un Jesús a medida",
+            "start": "00:17:12",
+            "end": "00:24:12",
+            "icon": "person.2",
+            "body": "Rodríguez Almenar recuerda el intento de borrar el origen judío de Jesús en la Alemania nazi. Una interpretación puede revelar los intereses de quien la propone.",
+            "evidence": {
+              "idea": "00:21:28",
+              "support": "00:23:08"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Cómo se transmitió la memoria",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "Pedro reniega de Jesús",
+            "start": "00:24:12",
+            "end": "00:31:24",
+            "icon": "person.2",
+            "body": "La negación de Pedro y la muerte en cruz comprometían la imagen del grupo. Para el invitado, que se conservaran esos episodios da peso a la tradición.",
+            "evidence": {
+              "idea": "00:25:15",
+              "support": "00:26:18"
+            }
+          },
+          {
+            "title": "Trabajo y ayuda mutua",
+            "start": "00:31:24",
+            "end": "00:35:25",
+            "icon": "banknote",
+            "body": "Pablo reprende a quien rehúsa trabajar. Al mismo tiempo impulsa una colecta para la comunidad de Jerusalén. El invitado distingue entre la negativa y la necesidad.",
+            "evidence": {
+              "idea": "00:32:14",
+              "support": "00:35:10"
+            }
+          },
+          {
+            "title": "Cinco pórticos",
+            "start": "00:35:25",
+            "end": "00:48:30",
+            "icon": "map",
+            "body": "El camello y la aguja se recuerdan por la fuerza de la imagen. Otro detalle se contrasta sobre el terreno. Una piscina dividida en dos explica cómo pudo tener cinco pórticos.",
+            "evidence": {
+              "idea": "00:41:36",
+              "support": "00:44:59"
+            }
+          },
+          {
+            "title": "Qué copias sobrevivieron",
+            "start": "00:48:30",
+            "end": "01:00:02",
+            "icon": "doc",
+            "body": "Origen, antigüedad y difusión influyeron en la recepción de los evangelios. Las versiones de Josefo transmitidas por distintas vías permiten comparar cómo cambió un pasaje.",
+            "evidence": {
+              "idea": "00:49:27",
+              "support": "00:55:56"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Creencias, instituciones y objetos",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "Cambiar un pacto",
+            "start": "01:00:02",
+            "end": "01:03:27",
+            "icon": "scroll",
+            "body": "Rodríguez Almenar compara las alianzas bíblicas con la novación de un contrato. Para cambiar lo acordado importa quién estaba facultado para pactar desde el principio.",
+            "evidence": {
+              "idea": "01:01:21",
+              "support": "01:02:05"
+            }
+          },
+          {
+            "title": "Los cambios en la misa",
+            "start": "01:03:27",
+            "end": "01:11:35",
+            "icon": "building.columns",
+            "body": "El invitado echa de menos la continuidad ritual que aprecia en las iglesias ortodoxas. Atribuye parte de la pérdida de fieles a decisiones pastorales, sin aislar otras causas.",
+            "evidence": {
+              "idea": "01:04:33",
+              "support": "01:09:58"
+            }
+          },
+          {
+            "title": "El riesgo del prejuicio",
+            "start": "01:11:35",
+            "end": "01:16:38",
+            "icon": "book",
+            "body": "Vaquero cuestiona las modas académicas. Su invitado reprocha que se descarte de entrada el estudio de un objeto por el hecho de que los creyentes lo veneren.",
+            "evidence": {
+              "idea": "01:14:51",
+              "support": "01:16:04"
+            }
+          },
+          {
+            "title": "Huella y fotografía",
+            "start": "01:16:38",
+            "end": "01:23:20",
+            "icon": "magnifyingglass",
+            "body": "El invitado distingue las manchas laterales por contacto de una figura frontal aparentemente plana. La ausencia de sombras lo lleva a cuestionar una explicación fotográfica.",
+            "evidence": {
+              "idea": "01:17:54",
+              "support": "01:22:17"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "La muestra y su procedencia",
+        "icon": "clock",
+        "blocks": [
+          {
+            "title": "Luz y manchas",
+            "start": "01:23:20",
+            "end": "01:27:20",
+            "icon": "magnifyingglass",
+            "body": "Una hipótesis intenta explicar la alteración de las fibras por radiación. Otra comparación busca coincidencias entre las manchas de Turín y las del sudario de Oviedo.",
+            "evidence": {
+              "idea": "01:23:36",
+              "support": "01:26:43"
+            }
+          },
+          {
+            "title": "Una sola esquina",
+            "start": "01:27:20",
+            "end": "01:33:32",
+            "icon": "clock",
+            "body": "Los laboratorios analizaron porciones de una misma zona. El invitado sospecha contaminación por el manejo. Para cambiar la fecha habría que medir el efecto de esos residuos.",
+            "evidence": {
+              "idea": "01:29:51",
+              "support": "01:30:42"
+            }
+          },
+          {
+            "title": "Una copia y un entierro",
+            "start": "01:33:32",
+            "end": "01:38:31",
+            "icon": "doc",
+            "body": "Una copia se atribuye a un regalo de Pío V a Juan de Austria. Para explicar el coste de la tela del entierro, el invitado recurre a los recursos de José de Arimatea y Nicodemo.",
+            "evidence": {
+              "idea": "01:34:56",
+              "support": "01:37:52"
+            }
+          },
+          {
+            "title": "Oficio y lugar",
+            "start": "01:38:31",
+            "end": "01:46:10",
+            "icon": "map",
+            "body": "El término griego téktōn admite una lectura más amplia que carpintero. Al volver al Calvario, el invitado emplea los restos de un templo de Venus para defender la ubicación tradicional.",
+            "evidence": {
+              "idea": "01:39:36",
+              "support": "01:45:02"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

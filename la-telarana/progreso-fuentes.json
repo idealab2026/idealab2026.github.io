@@ -34782,7 +34782,16 @@
           "untimedTranscriptNext": "Extract entities with attributed claims; seek timed transcription independently",
           "verifiedMinuteReferences": 0,
           "audioMatched": false,
-          "automaticYouTubeCaptionsAvailable": true
+          "automaticYouTubeCaptionsAvailable": true,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "618d74742ace1b6838468099cbd1f9f5573a6acf5eac07cd7d65d0d1f4afd2b9",
+          "timecodedTranscriptSegments": 849,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 127780,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 125366
         },
         "analysisCoverage": {
           "percent": 20,
@@ -34937,6 +34946,86 @@
               "findings": "Se revisan hasta el final las inferencias sobre el entierro, las lesiones y la identidad de la figura. Se mantienen atribuidas y se conservan los contrastes previos sobre la datación del soporte y la formación de la imagen. Se evita publicar detalles de violencia. Se coteja la reiteración de téktōn con los análisis y fuentes primarias existentes. Se añaden anclajes para el manuscrito de Isaías y el emplazamiento de la iglesia del Santo Sepulcro, distinguiendo historia material y tradiciones confesionales. Se incluye la despedida en la cobertura y se mantienen las afirmaciones individuales y comparaciones religiosas atribuidas a los interlocutores."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "RTXTbYvbn9Q",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "618d74742ace1b6838468099cbd1f9f5573a6acf5eac07cd7d65d0d1f4afd2b9",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 849,
+          "first": "00:00:00",
+          "last": "01:46:10",
+          "sourceTextSha256": "cdf9015ec0a539510a05cb46f3a6b0f837bf203553426deec815e3618bbc548e",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "a45063a96b8ffa8a5ab3ea9b0601b77cd315b433dfa688b616a399ae602fe1f9"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "ff49098d058e6d660232e0503380c18333b02c736f5380c8db4d90e62071f7c5"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "ada3fcca3346711093d12103f8953845399012fca94d93e7026d885dda17a1f3"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "35cd526a81d6a1f61bc739c546aaf1262bc7b333b2d8f9a96f978c234d562405"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "38e290b133287591f3e47a24c5ff47e8c99e0b6d3ac553b2116bc3e8f71c0481"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "d8105967e50b85ffea95fbd603e31c27d1b1580a6ea6b3494ff472a82f33f17b"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "4f26c4eaea81911ce617196590e4ccd1934f8854817d305194e3d5d96f40e857"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "b2b31fc47af7b4c92693af8cdab776d9924ad1b6e1d87a935d550f4260be3dc7"
+            },
+            {
+              "start": 800,
+              "end": 849,
+              "sha256": "1be6300e569b2699ca096c74fad061e7c3112f8c1f8fd92fd8593e8b321a338c"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 160,
+            "relacion": 232,
+            "idea": 38,
+            "acontecimiento": 0
+          },
+          "nameCases": 69,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 229,
+            "relacion": 301,
+            "idea": 38,
+            "acontecimiento": 0
+          }
         }
       },
       {
@@ -41810,7 +41899,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 50,
+    "captionFilesWithTimecodes": 51,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
