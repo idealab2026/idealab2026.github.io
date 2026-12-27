@@ -15655,5 +15655,140 @@
         ]
       }
     ]
+  },
+  {
+    "code": "51",
+    "file": "f51-resumen-atlantida-cadiz.png",
+    "title": "¿Una ciudad bajo\nel agua de Cádiz?",
+    "tags": "PÓDCAST  ·  F51",
+    "credit": "Michael Donnellan y Jordi Wild\nThe Wild Project · 316",
+    "accent": "195675",
+    "tint": "DBECF5",
+    "thesis": "Donnellan interpreta un trazado circular como la capital de la Atlántida. Para demostrarlo habría que identificar construcciones humanas, fecharlas y establecer un vínculo independiente con el relato de Platón.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Qué puede identificar un escaneo",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "Bajo Hawara",
+            "start": "00:00:00",
+            "end": "00:21:52",
+            "icon": "scope",
+            "body": "Un estudio geofísico detectó anomalías cerca de la pirámide. La descripción antigua de un laberinto orienta la búsqueda, pero la señal por sí sola no identifica las salas.",
+            "evidence": {
+              "idea": "00:10:20",
+              "support": "00:12:20"
+            }
+          },
+          {
+            "title": "El desgaste de la roca",
+            "start": "00:21:52",
+            "end": "00:36:44",
+            "icon": "drop",
+            "body": "Donnellan invoca la erosión de la Esfinge para proponer mayor antigüedad. Distinguir lluvia, sales y otros procesos exige reconstruir cómo estuvo expuesta cada superficie.",
+            "evidence": {
+              "idea": "00:28:10",
+              "support": "00:34:03"
+            }
+          },
+          {
+            "title": "Un clima distinto",
+            "start": "00:36:44",
+            "end": "01:05:38",
+            "icon": "globe",
+            "body": "El invitado propone un cometa para explicar un cambio brusco de clima. También imagina antiguos pasos de agua junto al estrecho. Ambas hipótesis necesitan mediciones locales.",
+            "evidence": {
+              "idea": "00:37:09",
+              "support": "00:49:19"
+            }
+          },
+          {
+            "title": "El ataúd perdido",
+            "start": "01:05:38",
+            "end": "01:15:18",
+            "icon": "sailboat",
+            "body": "El Beatrice transportaba el sarcófago de Micerinos. Donnellan señala una forma rectangular cerca de Tarifa. Identificar la carga exigiría confirmar primero a qué barco pertenecen los restos.",
+            "evidence": {
+              "idea": "01:06:26",
+              "support": "01:07:32"
+            }
+          },
+          {
+            "title": "El nombre del objeto",
+            "start": "01:15:18",
+            "end": "01:37:42",
+            "icon": "archivebox",
+            "body": "Cañones y munición ayudan a clasificar un pecio. También en los objetos atribuidos a Bugatti importa reconstruir quién los hizo y cómo llegaron a su ubicación actual.",
+            "evidence": {
+              "idea": "01:15:40",
+              "support": "01:25:32"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "La hipótesis atlante",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "Fuera del estrecho",
+            "start": "01:37:42",
+            "end": "01:54:53",
+            "icon": "book",
+            "body": "Donnellan lee el Timeo y el Critias como indicaciones geográficas. La mención de las columnas de Heracles dirige la búsqueda hacia la costa atlántica de Cádiz.",
+            "evidence": {
+              "idea": "01:47:18",
+              "support": "01:48:25"
+            }
+          },
+          {
+            "title": "Dos kilómetros",
+            "start": "01:54:53",
+            "end": "02:04:33",
+            "icon": "circle",
+            "body": "A unos veinte metros de profundidad, el equipo interpreta un círculo de dos kilómetros de diámetro como una ciudad. Esa geometría admite también explicaciones naturales.",
+            "evidence": {
+              "idea": "02:00:41",
+              "support": "02:01:38"
+            }
+          },
+          {
+            "title": "Una costa cambiante",
+            "start": "02:04:33",
+            "end": "02:21:04",
+            "icon": "water.waves",
+            "body": "La extensión del antiguo golfo tartésico obliga a reconstruir la línea de costa. La profundidad actual de una estructura sumergida no proporciona su fecha de construcción.",
+            "evidence": {
+              "idea": "02:06:31",
+              "support": "02:07:06"
+            }
+          },
+          {
+            "title": "Entre dos fechas",
+            "start": "02:21:04",
+            "end": "02:50:22",
+            "icon": "clock",
+            "body": "El enfriamiento del Dryas Reciente permite plantear una cronología. Aún faltan materiales datados que asocien el supuesto asentamiento al cambio de clima.",
+            "evidence": {
+              "idea": "02:23:36",
+              "support": "02:38:18"
+            }
+          },
+          {
+            "title": "Navegar más lejos",
+            "start": "02:50:22",
+            "end": "03:23:52",
+            "icon": "sailboat",
+            "body": "Donnellan plantea que antiguos navegantes pudieron llegar a América. La capacidad para cruzar un océano y las huellas arqueológicas de un viaje concreto son preguntas distintas.",
+            "evidence": {
+              "idea": "03:03:01",
+              "support": "03:03:33"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

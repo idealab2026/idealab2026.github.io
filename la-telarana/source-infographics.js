@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "51": "/la-telarana/infografias/f51-resumen-atlantida-cadiz.png",
   "50": "/la-telarana/infografias/f50-resumen-mitos-en-la-historia.png",
   "49": "/la-telarana/infografias/f49-resumen-platon-atlantida.png",
   "47": "/la-telarana/infografias/f47-resumen-piedras-y-rutas.png",
@@ -66,6 +67,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "51": "https://drive.google.com/file/d/18Sr84lKTvcUXJ3jZPVxpMzR-apd2imbQ/view?usp=drivesdk",
   "50": "https://drive.google.com/file/d/1NuXADXJMcZq7Id4xDE-lj4t11idPXvK7/view?usp=drivesdk",
   "49": "https://drive.google.com/file/d/1emFjxTeEs_tw8ldvV4EYV8ntmCbORZWm/view?usp=drivesdk",
   "47": "https://drive.google.com/file/d/1LIb6sVcNAn1ZE8Pqi7u2BkPE5DkjBLnG/view?usp=drivesdk",

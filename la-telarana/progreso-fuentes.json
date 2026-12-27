@@ -31204,7 +31204,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "bb7310fb0b9185065e5010cb30f81d21d240ff63281cfb1a826a26f8157feffb",
+          "timecodedTranscriptSegments": 1531,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 155908,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 152815
         },
         "analysisCoverage": {
           "percent": 20,
@@ -31431,6 +31440,121 @@
               "findings": "Se verifica íntegramente la despedida, los agradecimientos y el cierre exacto del archivo."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "RZg6BX-TZss",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "bb7310fb0b9185065e5010cb30f81d21d240ff63281cfb1a826a26f8157feffb",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 1531,
+          "first": "00:00:00",
+          "last": "03:23:52",
+          "sourceTextSha256": "68a62a24b65b2df1ee2cfc92533e3355adcaed680d9dba202970088829774959",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "b52eddaab9745acf06f174e97f62c7b90ac9254feb99a9f7d51a280f0b63a3ec"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "64458541d76e6106c2ababd49f265241f813a9be7f9eda5357f52001b303dd7c"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "a744d1003150627596f5942b461fab4c7841370aae3d048bab38aba3e62bbbf0"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "25bbda4c1cdd4327326fc670237df581dd3315bb0e7b1562bde56b0b4f8b1373"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "f0160231655cee7107c87669c6ba602e875a74d5963e425e37ecd3cfb2bd3ec4"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "329b3ba50d30c2d35ad2ea486f689fa9464ab03de295b828b22f90ff8892e9d9"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "d120b64c0ae0cf5d30fbe978e8c0eac86b8dcf83bc67a3550b290f8884c652af"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "1c905927afafe92ef307643ee9957aa13c062f5900349a6e5b59a8bd021d5dca"
+            },
+            {
+              "start": 800,
+              "end": 900,
+              "sha256": "a48d279ff49bb090a03ce730050ce86b474d16958e9f49b50228308870023a7e"
+            },
+            {
+              "start": 900,
+              "end": 1000,
+              "sha256": "8c0e098996915d9446cbeafe6813f9db91a10f180f7c360b4dbc34413debc62b"
+            },
+            {
+              "start": 1000,
+              "end": 1100,
+              "sha256": "1cf52d0f94c3de27ecf8e83942697f5a415764b08e6237f2c7dd340a2378ec45"
+            },
+            {
+              "start": 1100,
+              "end": 1200,
+              "sha256": "2160b1021b3537abd640b08b29786de7f6e296124538b27aac2863ff0783d391"
+            },
+            {
+              "start": 1200,
+              "end": 1300,
+              "sha256": "82259d9ff3610c0a8b7b950736da71b005301573b1fd66565d05c171d5ec2beb"
+            },
+            {
+              "start": 1300,
+              "end": 1400,
+              "sha256": "e843616e6324814233dad9bc2fd7c8a45ee7903f24e3abeb7ae88ad3ee7f5249"
+            },
+            {
+              "start": 1400,
+              "end": 1500,
+              "sha256": "ac1e64ed3335ae491d7321cd03f1109755595730facf68b358c96482ace6b2a3"
+            },
+            {
+              "start": 1500,
+              "end": 1531,
+              "sha256": "95b5015c5c4f6c6d66d5fea4a274aa57e703cd112ec07988bba757d8a7370bfe"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 24,
+            "relacion": 30,
+            "idea": 51,
+            "acontecimiento": 1
+          },
+          "nameCases": 1,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 25,
+            "relacion": 31,
+            "idea": 51,
+            "acontecimiento": 1
+          }
         }
       },
       {
@@ -40633,7 +40757,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 35,
+    "captionFilesWithTimecodes": 36,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
