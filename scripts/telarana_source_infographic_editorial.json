@@ -13790,5 +13790,141 @@
       }
     ],
     "locatorLabel": "Líneas del texto sin minutaje"
+  },
+  {
+    "code": "34",
+    "file": "f34-resumen-francisco-y-la-curia.png",
+    "title": "Francisco y el poder\nen el Vaticano",
+    "tags": "PÓDCAST  ·  F34",
+    "credit": "Eric Frattini\nLuces y sombras del papa Francisco",
+    "accent": "623B50",
+    "tint": "EFE3EC",
+    "thesis": "Francisco cambió su residencia y abrió a una mujer la presidencia del Governatorato. Para Frattini, resultó mucho más difícil conseguir que cada oficina del Vaticano rindiera cuentas.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "La autoridad del papa y sus límites",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "Una casa con vecinos",
+            "start": "L. 1",
+            "end": "L. 199",
+            "icon": "person",
+            "body": "Francisco dejó de lado las habitaciones del Palacio Apostólico y eligió Santa Marta. En la residencia podía convivir con otras personas fuera del protocolo de una audiencia.",
+            "evidence": {
+              "idea": "L. 27",
+              "support": "L. 29"
+            }
+          },
+          {
+            "title": "Los libros de cuentas",
+            "start": "L. 199",
+            "end": "L. 310",
+            "icon": "doc.text",
+            "body": "Francisco creó en 2013 una comisión con expertos laicos. Según Frattini, algunas oficinas se resistieron a entregar la información financiera que les reclamaba.",
+            "evidence": {
+              "idea": "L. 243",
+              "support": "L. 248"
+            }
+          },
+          {
+            "title": "El peso de un cargo",
+            "start": "L. 310",
+            "end": "L. 377",
+            "icon": "briefcase",
+            "body": "Dirigir un departamento de la Curia da acceso a decisiones que se pierden al salir de Roma. Frattini interpreta algunos traslados diplomáticos como una forma de restar influencia.",
+            "evidence": {
+              "idea": "L. 327",
+              "support": "L. 336"
+            }
+          },
+          {
+            "title": "Un tercio que bloquea",
+            "start": "L. 377",
+            "end": "L. 538",
+            "icon": "person.3",
+            "body": "El cónclave exige dos tercios de los votos. Un grupo algo mayor de un tercio puede frenar al favorito y forzar la búsqueda de otro nombre.",
+            "evidence": {
+              "idea": "L. 402",
+              "support": "L. 407"
+            }
+          },
+          {
+            "title": "El silencio diplomático",
+            "start": "L. 538",
+            "end": "L. 634",
+            "icon": "globe",
+            "body": "Frattini cuestiona la cautela ante Maduro y Ortega. La razón que atribuye al Vaticano es conservar un canal de negociación con sus gobiernos.",
+            "evidence": {
+              "idea": "L. 569",
+              "support": "L. 572"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Responsabilidades y sucesión",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "Los avisos en Boston",
+            "start": "L. 634",
+            "end": "L. 730",
+            "icon": "newspaper",
+            "body": "La investigación del Boston Globe sacó a la luz denuncias de abusos. Los traslados de sacerdotes dejaron a otras comunidades expuestas y plantearon quién conocía los avisos.",
+            "evidence": {
+              "idea": "L. 639",
+              "support": "L. 649"
+            }
+          },
+          {
+            "title": "Una mujer al frente",
+            "start": "L. 730",
+            "end": "L. 962",
+            "icon": "building",
+            "body": "Raffaella Petrini asumió la presidencia del Governatorato. Frattini compara el cargo con una alcaldía por la responsabilidad de gestionar los servicios de la Ciudad del Vaticano.",
+            "evidence": {
+              "idea": "L. 734",
+              "support": "L. 736"
+            }
+          },
+          {
+            "title": "Dos papas en Roma",
+            "start": "L. 962",
+            "end": "L. 1161",
+            "icon": "doc.text",
+            "body": "La renuncia de Benedicto XVI dejó a un papa emérito junto al nuevo pontífice. Frattini distingue esa decisión de la carta que Francisco dejó preparada para una eventual incapacidad.",
+            "evidence": {
+              "idea": "L. 1021",
+              "support": "L. 1052"
+            }
+          },
+          {
+            "title": "Cruzar el cabo de Hornos",
+            "start": "L. 1161",
+            "end": "L. 1379",
+            "icon": "sailboat",
+            "body": "Frattini navegó a la Antártida con mujeres que habían superado un cáncer. Al escuchar cómo afrontaban el viaje, empezó a dar menos importancia a sus propias quejas.",
+            "evidence": {
+              "idea": "L. 1250",
+              "support": "L. 1255"
+            }
+          },
+          {
+            "title": "Hablar con franqueza",
+            "start": "L. 1379",
+            "end": "Fin L. 1418",
+            "icon": "mic",
+            "body": "El presentador prefiere invitados que digan lo que piensan aun a riesgo de incomodar. Los comentarios de los oyentes le sirven para medir cuánto aprecian esa franqueza.",
+            "evidence": {
+              "idea": "L. 1381",
+              "support": "L. 1386"
+            }
+          }
+        ]
+      }
+    ],
+    "locatorLabel": "Líneas del texto sin minutaje"
   }
 ]
