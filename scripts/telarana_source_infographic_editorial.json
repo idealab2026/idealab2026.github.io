@@ -15373,5 +15373,130 @@
         ]
       }
     ]
+  },
+  {
+    "code": "49",
+    "file": "f49-resumen-platon-atlantida.png",
+    "title": "Platón y la Atlántida",
+    "tags": "DOCUMENTO  ·  F49",
+    "credit": "Síntesis documental\nTimeo, Critias y República",
+    "accent": "24576B",
+    "tint": "E0EDF1",
+    "thesis": "El Timeo cuenta que la isla se hundió. El Critias describe sus leyes y su capital, pero termina cuando Zeus va a hablar. Esa diferencia permite localizar qué dice cada texto.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cómo leer los diálogos",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "La voz de Solón",
+            "start": "§ 1",
+            "end": "§ 3",
+            "icon": "scroll",
+            "body": "Critias atribuye a Solón una historia escuchada en Sais. La cadena de testimonios da autoridad a la narración. Situar el diálogo hacia 360 a. C. sigue siendo una aproximación.",
+            "evidence": {
+              "idea": "§ 1",
+              "support": "§ 2"
+            }
+          },
+          {
+            "title": "Atenas y la isla",
+            "start": "§ 3",
+            "end": "§ 5",
+            "icon": "water.waves",
+            "body": "La antigua Atenas frena la expansión de la Atlántida. El contraste político entre moderación y ambición explica la función del relato aunque la isla carezca de localización demostrada.",
+            "evidence": {
+              "idea": "§ 3",
+              "support": "§ 4"
+            }
+          },
+          {
+            "title": "Una autoría en disputa",
+            "start": "§ 5",
+            "end": "§ 8",
+            "icon": "doc",
+            "body": "La tradición agrupa las obras en nueve conjuntos de cuatro. La Carta VII figura entre las atribuidas a Platón. Su autenticidad condiciona lo que permite inferir sobre su vida en Sicilia.",
+            "evidence": {
+              "idea": "§ 5",
+              "support": "§ 7"
+            }
+          },
+          {
+            "title": "Quién lleva la voz",
+            "start": "§ 8",
+            "end": "§ 10",
+            "icon": "person.2",
+            "body": "El Filebo debe el título a un personaje que cede a Protarco gran parte de la conversación. Los títulos temáticos antiguos ofrecían otra pista sobre el argumento de cada diálogo.",
+            "evidence": {
+              "idea": "§ 8",
+              "support": "§ 9"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De las sombras al gobierno de los reyes",
+        "icon": "sun.max",
+        "blocks": [
+          {
+            "title": "El regreso a la cueva",
+            "start": "§ 10",
+            "end": "§ 12",
+            "icon": "sun.max",
+            "body": "El prisionero necesita tiempo para soportar la luz. Cuando regresa a la oscuridad, tropieza de nuevo y sus compañeros toman esa torpeza por una razón para quedarse.",
+            "evidence": {
+              "idea": "§ 10",
+              "support": "§ 11"
+            }
+          },
+          {
+            "title": "Ver y conocer",
+            "start": "§ 12",
+            "end": "§ 14",
+            "icon": "lightbulb",
+            "body": "El sol permite ver las cosas y el bien las hace inteligibles. La línea dividida ordena grados de conocimiento. Otros diálogos abordan las Formas desde el recuerdo o la belleza.",
+            "evidence": {
+              "idea": "§ 12",
+              "support": "§ 13"
+            }
+          },
+          {
+            "title": "Nueve mil años",
+            "start": "§ 14",
+            "end": "§ 16",
+            "icon": "clock",
+            "body": "Las referencias de Stephanus permiten encontrar el mismo pasaje en varias ediciones. Los nueve mil años del relato no bastan para identificar un cataclismo real.",
+            "evidence": {
+              "idea": "§ 14",
+              "support": "§ 15"
+            }
+          },
+          {
+            "title": "El centro de la ciudad",
+            "start": "§ 16",
+            "end": "§ 18",
+            "icon": "building.columns",
+            "body": "Un canal une la capital con el mar. Puentes y guardias controlan el paso entre anillos de agua y tierra. Los metales de las murallas distinguen unos recintos de otros.",
+            "evidence": {
+              "idea": "§ 16",
+              "support": "§ 17"
+            }
+          },
+          {
+            "title": "Los límites del poder",
+            "start": "§ 18",
+            "end": "Fin § 19",
+            "icon": "crown",
+            "body": "Los diez reyes deben auxiliarse y rendir cuentas ante sus iguales. Al ver su ambición, Zeus reúne a los dioses. El texto se corta antes de que conozcamos su discurso.",
+            "evidence": {
+              "idea": "§ 18",
+              "support": "§ 19"
+            }
+          }
+        ]
+      }
+    ],
+    "locatorLabel": "Apartados de la síntesis documental"
   }
 ]
