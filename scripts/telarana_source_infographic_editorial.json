@@ -14979,5 +14979,140 @@
         ]
       }
     ]
+  },
+  {
+    "code": "44",
+    "file": "f44-resumen-poder-roma.png",
+    "title": "Roma entre el Senado\ny la arena",
+    "tags": "PÓDCAST  ·  F44",
+    "credit": "De la República al Imperio\nVida cotidiana y poder",
+    "accent": "84392E",
+    "tint": "F6E3DB",
+    "thesis": "El servicio militar y el botín ataron las legiones a sus generales. Mientras Augusto conservaba los cargos de la República, el mando efectivo quedaba en manos de un solo hombre.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "De una ciudad a un imperio",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "El pasado ejemplar",
+            "start": "00:00:00",
+            "end": "00:11:24",
+            "icon": "book",
+            "body": "Las sabinas explican la unión de dos pueblos en el relato de los orígenes. La tradición convierte a Camilo en salvador de Roma frente a los galos de Breno.",
+            "evidence": {
+              "idea": "00:07:14",
+              "support": "00:10:36"
+            }
+          },
+          {
+            "title": "La entrada en Iberia",
+            "start": "00:11:24",
+            "end": "00:19:18",
+            "icon": "map",
+            "body": "Aníbal cruzó los Alpes y derrotó a Roma en Cannas. Para cortarle los suministros, Roma combatió en la península ibérica. La ocupación sobrevivió a la guerra.",
+            "evidence": {
+              "idea": "00:16:21",
+              "support": "00:18:12"
+            }
+          },
+          {
+            "title": "El negocio del impuesto",
+            "start": "00:19:18",
+            "end": "00:24:00",
+            "icon": "building.columns",
+            "body": "Los publicanos contrataban la recaudación. El dinero sostenía vías y seguridad, pero la diferencia entre lo pagado al Estado y lo cobrado en la provincia incentivaba los abusos.",
+            "evidence": {
+              "idea": "00:21:46",
+              "support": "00:22:17"
+            }
+          },
+          {
+            "title": "Votar y obedecer",
+            "start": "00:24:00",
+            "end": "00:35:41",
+            "icon": "person.2",
+            "body": "Los votos se agrupaban en unidades de peso desigual según la riqueza. Entre las personas esclavizadas también variaban las tareas, desde el trabajo físico hasta la administración de la casa.",
+            "evidence": {
+              "idea": "00:31:24",
+              "support": "00:32:47"
+            }
+          },
+          {
+            "title": "El poder del mando",
+            "start": "00:35:41",
+            "end": "00:45:03",
+            "icon": "shield",
+            "body": "El Senado rechazó el acuerdo que Graco negoció para salvar soldados en Numancia. César aprovechó años de mando en las Galias para construir su propia fuerza política.",
+            "evidence": {
+              "idea": "00:38:46",
+              "support": "00:44:41"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "La imagen del poder y la ciudad real",
+        "icon": "crown",
+        "blocks": [
+          {
+            "title": "La victoria de Octavio",
+            "start": "00:45:03",
+            "end": "00:56:57",
+            "icon": "crown",
+            "body": "Octavio presentó a Marco Antonio como sometido a Cleopatra. Tras vencer, concentró el poder bajo el título de Augusto sin suprimir las instituciones republicanas.",
+            "evidence": {
+              "idea": "00:53:03",
+              "support": "00:56:13"
+            }
+          },
+          {
+            "title": "Incendio y deber",
+            "start": "00:56:57",
+            "end": "01:05:53",
+            "icon": "flame",
+            "body": "La imagen de Nerón como incendiario oculta sus medidas de socorro. Para Marco Aurelio, la disciplina estoica exigía cumplir con la comunidad incluso en circunstancias adversas.",
+            "evidence": {
+              "idea": "00:59:46",
+              "support": "01:01:21"
+            }
+          },
+          {
+            "title": "Religión y ciudadanía",
+            "start": "01:05:53",
+            "end": "01:16:37",
+            "icon": "book",
+            "body": "El patrocinio imperial facilitó la expansión del cristianismo. Cuando desapareció la corte occidental, los habitantes del Imperio de Oriente siguieron considerándose romanos.",
+            "evidence": {
+              "idea": "01:09:53",
+              "support": "01:14:43"
+            }
+          },
+          {
+            "title": "El precio del espectáculo",
+            "start": "01:16:37",
+            "end": "01:27:39",
+            "icon": "flag",
+            "body": "El auriga Diocles acumuló una fortuna en las carreras. Formar a un gladiador también costaba dinero. Su muerte suponía perder la inversión realizada en el entrenamiento.",
+            "evidence": {
+              "idea": "01:21:03",
+              "support": "01:24:47"
+            }
+          },
+          {
+            "title": "Bajo la arena",
+            "start": "01:27:39",
+            "end": "01:45:11",
+            "icon": "building.columns",
+            "body": "El hipogeo del Coliseo permitió mover animales y tramoya bajo la pista y dificultó inundarla. Fuera del anfiteatro, las callejuelas estrechas contrastaban con la Roma monumental.",
+            "evidence": {
+              "idea": "01:32:42",
+              "support": "01:41:20"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
