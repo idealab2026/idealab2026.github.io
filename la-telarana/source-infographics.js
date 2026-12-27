@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "23": "/la-telarana/infografias/f23-resumen-europa-moneda-y-soberania.png",
   "22": "/la-telarana/infografias/f22-resumen-ceuta-sahara-y-gibraltar.png",
   "21": "/la-telarana/infografias/f21-resumen-poder-energia-y-dinero.png",
   "20": "/la-telarana/infografias/f20-resumen-identidad-datos-y-control.png",
@@ -41,6 +42,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "23": "https://drive.google.com/file/d/1XiGwjswARabY0bLcC-09D1OLjOXNfHzi/view?usp=drivesdk",
   "22": "https://drive.google.com/file/d/1rM2gBOHamOZb2gvDJLadVUG9UZA1Fzbo/view?usp=drivesdk",
   "21": "https://drive.google.com/file/d/1DoknoPaVTjbbUm9JJdcMQfVCgnxLEe9y/view?usp=drivesdk",
   "01": "https://drive.google.com/file/d/1Z5HnYdR7j5crcZQ7HFphpt7Ql508fYXq/view?usp=drivesdk",
