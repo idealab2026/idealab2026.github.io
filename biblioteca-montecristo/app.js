@@ -20,6 +20,7 @@ const editorialBookGraphics = new Set([
   'la-ola-que-viene', 'psicologia-dinero', '1984', 'espana-solucion'
 ]);
 const editorialEpisodeGraphics = new Set([
+  'RWUw8_EesLI',
   'JlTwwRoI2jc',
   'IvHKCY7hbhU', 'q3UfI9HIEQo',
   'MiTqjuWl_K4', 'zuldEQ8KKxE', 'M2N-pgtVofM', 'GYt4BSQxYh4', 'KQ4cw1KRLF4',
