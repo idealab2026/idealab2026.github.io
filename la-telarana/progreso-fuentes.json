@@ -35664,7 +35664,7 @@
           "manualTranscriptTemplateCreated": true,
           "manualTranscriptPending": false,
           "transcriptCharactersReadBack": 113341,
-          "timecodedTranscriptStoredInDrive": false,
+          "timecodedTranscriptStoredInDrive": true,
           "untimedTranscriptStoredInDrive": false,
           "audioVerified": false,
           "verifiedMinuteReferences": 0,
@@ -35679,7 +35679,15 @@
           "transcriptAudioMatched": false,
           "publisher": "Tiene Sentido Pódcast",
           "publicationDate": "2026-04-02",
-          "documentaryContradictionReview": "Reglas 2025 del Archivo Apostólico (acceso acreditado); Pío XII abierto en 2020; constitución Praedicate Evangelium 2022; informes IOR 2025 publicados en 2026. Se archivan los juicios atribuidos a F70 como tales."
+          "documentaryContradictionReview": "Reglas 2025 del Archivo Apostólico (acceso acreditado); Pío XII abierto en 2020; constitución Praedicate Evangelium 2022; informes IOR 2025 publicados en 2026. Se archivan los juicios atribuidos a F70 como tales.",
+          "timecodedTranscriptSha256": "f1aa3a86605d9cc29070ded9f41d4b4d221c37cfbe4cf544919e670de771e428",
+          "timecodedTranscriptSegments": 777,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 97729,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 95898
         },
         "analysisCoverage": {
           "percent": 29,
@@ -35817,6 +35825,81 @@
             "sha256": "60407c05f5ff3366a6a253dae5f23ed4c7eef9e5ed63707b81db265edeff6bce",
             "totalCharacters": 114045,
             "textualTimestampMarkers": 777
+          }
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "rLGs5AXE5iQ",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "f1aa3a86605d9cc29070ded9f41d4b4d221c37cfbe4cf544919e670de771e428",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 777,
+          "first": "00:00:00",
+          "last": "01:37:14",
+          "sourceTextSha256": "a0c17dcd99f03ace093c3f3cb58599c99c1430c23f208cb5dd763d7713096d9a",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "30b6b45a72195888fc85b8c7f287b692f46779bebc1350cd1469a649dcf87c2a"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "c0e0f68bc3cc512bff0930da2987034524d5223fb5913e9014b4d4716c088663"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "950eaccc7df4388f477d2345ad0f11ece7e1a95e0d3b1fd47f610e749bca0c2f"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "4229a17f57f6e82eec4b9af8d538d8b4b597ac077885b2b00c604c5919a2b89e"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "05bac0ef9e70b03c747d4dcdd21c4aed95ff0fa17458dd2358d6d26dc32da171"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "04c5982518c9a85194e1b0ef7af5e64a9026ccc19bacd7c28cada7d33782e851"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "7ce5b66665763dd3ec543c31b7204b84ef56560c04efce2290844a5c6fc79c97"
+            },
+            {
+              "start": 700,
+              "end": 777,
+              "sha256": "ebd3c47bcf6cc3a35d58d2f64f64f70f49f6744290ffdadeb9458519c346e593"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 105,
+            "relacion": 175,
+            "idea": 40,
+            "acontecimiento": 4
+          },
+          "nameCases": 106,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 211,
+            "relacion": 281,
+            "idea": 40,
+            "acontecimiento": 4
           }
         }
       },
@@ -42087,7 +42170,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 53,
+    "captionFilesWithTimecodes": 54,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
