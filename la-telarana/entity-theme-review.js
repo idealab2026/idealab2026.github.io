@@ -1,6 +1,13 @@
 // Revisión temática por ID canónico. Cada entrada contiene [tema, criterio].
 // Se edita junto con las fuentes; scripts/test_telarana_themes.mjs valida el inventario real.
 window.IDEA_TELARANA_THEME_REVIEW = {
+  // Escritores y figuras citadas en las fuentes F11 y F16
+  "f11-azorin": ["cultura","actividad"],
+  "f11-baroja": ["cultura","actividad"],
+  "f11-manuel-machado": ["cultura","actividad"],
+  "f16-postol": ["ciencia","disciplina"],
+  "f16-jorge-rodriguez": ["global","fuente_geopolitica: dirigente venezolano citado en la discusión sobre el acuerdo energético"],
+  "f16-maria-corina-machado": ["global","fuente_geopolitica: opositora venezolana cuya reacción al acuerdo petrolero se cita en F16"],
   // F104 · Altas con tema revisado
   "f104-adham": ["sociedad","actividad"],
   "f104-ag": ["historia","contexto_historico"],

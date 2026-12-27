@@ -332,9 +332,9 @@ const nameBatch=["01","02","03","04","05","06","07","08","09","10"].map(code=>{
 });
 assert.deepEqual(nameBatch,[[2,2],[1,2],[8,15],[0,0],[9,32],[9,20],[21,41],[8,19],[3,7],[0,0]],"61 incidencias y 138 apariciones revisadas");
 // Cruce de las transcripciones F11–F20 con los perfiles existentes.
-// Cada persona cuenta una sola vez. Las apariciones en una misma línea pueden compartir conector.
-const reconciledPeople={"11":6,"12":4,"13":2,"14":12,"16":3,"17":7,"18":2,"19":1,"20":2};
-for(const [code,minimum] of Object.entries(reconciledPeople)){
+// Cada entidad cuenta una sola vez. Las apariciones en una misma línea pueden compartir conector.
+const reconciledNames={"11":12,"12":4,"13":3,"14":16,"16":10,"17":12,"18":12,"19":4,"20":7};
+for(const [code,minimum] of Object.entries(reconciledNames)){
  const review=additions[code], decisions=review.decisions;
  const lines=JSON.parse(fs.readFileSync(root+"analisis-fuente/f"+code+"-transcript.json","utf8")).captions;
  assert(new Set(decisions.map(d=>d.id)).size===decisions.length&&decisions.length>=minimum, "Identidades revisadas en F"+code);
@@ -354,9 +354,16 @@ for(const [code,minimum] of Object.entries(reconciledPeople)){
 }
 assert(!additions["11"].decisions.some(d=>d.id==="f13-hernandez"),"El ministro y el historiador son personas distintas");
 assert(additions["16"].passages[additions["16"].decisions.find(d=>d.name==="Elon Musk").id].some(p=>p.range[1]===p.range[0]+2),"F16 · nombre partido entre dos subtítulos");
-for(const name of ["Juan Manuel de Prada","María Calvo"]){
+for(const name of ["Juan Manuel de Prada","María Calvo","Marcelo Gullo","Jacques Philippe","Higinio Marín"]){
  const {id}=additions["17"].decisions.find(d=>d.name===name);
  assert(additions["17"].edges.some(e=>e.b===id&&e.type==="Mención publicitaria"),"F17 · cuña de "+name);
+}
+// En F11 se menciona tanto al responsable del golpe de 1923 como al fundador de Falange.
+const coup=additions["11"].decisions.find(d=>d.name==="Miguel Primo de Rivera");
+assert.deepEqual(Array.from(additions["11"].passages[coup.id],p=>p.range[0]),[669,671,673,676]);
+for(const [code,label,spelling] of [["14","Alex Karp","Alex Carp"],["16","Larry Ellison","Larry Elison"],["20","Winston Churchill","Wiston Churchill"]]){
+ const match=additions[code].decisions.find(d=>d.name===label);
+ assert(additions[code].passages[match.id].some(p=>p.observation.includes("«"+spelling+"»")), "F"+code+" · grafía del subtítulo de "+label);
 }
 for(const [code,review] of Object.entries(additions)){
  const source="F"+code;

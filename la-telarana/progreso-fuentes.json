@@ -21559,11 +21559,11 @@
             "idea": 98,
             "acontecimiento": 1
           },
-          "nameCases": 6,
+          "nameCases": 12,
           "audioVerified": false,
           "inventory": {
-            "entidad": 37,
-            "relacion": 36,
+            "entidad": 43,
+            "relacion": 42,
             "idea": 98,
             "acontecimiento": 1
           }
@@ -22001,11 +22001,11 @@
             "idea": 106,
             "acontecimiento": 4
           },
-          "nameCases": 2,
+          "nameCases": 3,
           "audioVerified": false,
           "inventory": {
-            "entidad": 25,
-            "relacion": 24,
+            "entidad": 26,
+            "relacion": 25,
             "idea": 106,
             "acontecimiento": 4
           }
@@ -22268,11 +22268,11 @@
             "idea": 44,
             "acontecimiento": 2
           },
-          "nameCases": 12,
+          "nameCases": 16,
           "audioVerified": false,
           "inventory": {
-            "entidad": 34,
-            "relacion": 33,
+            "entidad": 38,
+            "relacion": 37,
             "idea": 44,
             "acontecimiento": 2
           }
@@ -22651,11 +22651,11 @@
             "idea": 36,
             "acontecimiento": 0
           },
-          "nameCases": 3,
+          "nameCases": 10,
           "audioVerified": false,
           "inventory": {
-            "entidad": 31,
-            "relacion": 30,
+            "entidad": 38,
+            "relacion": 37,
             "idea": 36,
             "acontecimiento": 0
           }
@@ -22792,11 +22792,11 @@
             "idea": 32,
             "acontecimiento": 1
           },
-          "nameCases": 7,
+          "nameCases": 12,
           "audioVerified": false,
           "inventory": {
-            "entidad": 29,
-            "relacion": 28,
+            "entidad": 34,
+            "relacion": 33,
             "idea": 32,
             "acontecimiento": 1
           }
@@ -23580,11 +23580,11 @@
             "idea": 37,
             "acontecimiento": 3
           },
-          "nameCases": 2,
+          "nameCases": 12,
           "audioVerified": false,
           "inventory": {
-            "entidad": 48,
-            "relacion": 47,
+            "entidad": 58,
+            "relacion": 57,
             "idea": 37,
             "acontecimiento": 3
           }
@@ -23798,11 +23798,11 @@
             "idea": 34,
             "acontecimiento": 2
           },
-          "nameCases": 1,
+          "nameCases": 4,
           "audioVerified": false,
           "inventory": {
-            "entidad": 30,
-            "relacion": 29,
+            "entidad": 33,
+            "relacion": 32,
             "idea": 34,
             "acontecimiento": 2
           }
@@ -23984,11 +23984,11 @@
             "idea": 41,
             "acontecimiento": 1
           },
-          "nameCases": 2,
+          "nameCases": 7,
           "audioVerified": false,
           "inventory": {
-            "entidad": 35,
-            "relacion": 38,
+            "entidad": 40,
+            "relacion": 43,
             "idea": 41,
             "acontecimiento": 1
           }

@@ -37897,6 +37897,63 @@ Object.assign(reviews, {
         "note": "Paz incluye a Unamuno entre los autores del 98 al comentar sus posiciones al comienzo de la guerra.",
         "claimStatus": "mencion_en_la_transcripcion",
         "referenceOnly": true
+      },
+      {
+        "id": "libro-espana-solucion-c04-miguel-primo-de-rivera",
+        "name": "Miguel Primo de Rivera",
+        "kind": "Persona",
+        "subtitle": "Persona · F11",
+        "note": "La referencia al golpe de septiembre de 1923 identifica a Miguel Primo de Rivera. En la parte dedicada a los escritores de Falange se habla de su hijo José Antonio.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "rv145-alfonso-xiii",
+        "name": "Alfonso XIII",
+        "kind": "Persona",
+        "subtitle": "Persona · F11",
+        "note": "Identificación probable por la época y por la alusión a la boda de Franco. Se conserva «Alfonso xi» tal y como figura en los subtítulos.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-joseph-goebbels",
+        "name": "Joseph Goebbels",
+        "kind": "Persona",
+        "subtitle": "Persona · F11",
+        "note": "La cartera de Propaganda alemana y la anécdota de la canción permiten reconocer a Goebbels en el subtítulo «Joseph gevels».",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f11-manuel-machado",
+        "name": "Manuel Machado",
+        "kind": "Persona",
+        "subtitle": "Escritor · Hermano de Antonio Machado",
+        "note": "Paz sitúa a Manuel Machado del lado de los sublevados y a su hermano Antonio del lado republicano.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": false,
+        "topic3d": "cultura"
+      },
+      {
+        "id": "f11-azorin",
+        "name": "Azorín",
+        "kind": "Persona",
+        "subtitle": "Escritor · Generación del 98",
+        "note": "Paz cita a Azorín junto a Baroja y Unamuno al abordar las posiciones de los escritores del 98.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": false,
+        "topic3d": "cultura"
+      },
+      {
+        "id": "f11-baroja",
+        "name": "Pío Baroja",
+        "kind": "Persona",
+        "subtitle": "Escritor · Generación del 98",
+        "note": "La enumeración de autores de la generación del 98 junto a Unamuno y Azorín permite identificar a Pío Baroja. El subtítulo solo recoge el apellido.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": false,
+        "topic3d": "cultura"
       }
     ],
     "edges": [
@@ -37951,6 +38008,60 @@ Object.assign(reviews, {
         "b": "libro-espana-solucion-c04-miguel-de-unamuno",
         "type": "Mención en el episodio",
         "note": "Paz incluye a Unamuno entre los autores del 98 al comentar sus posiciones al comienzo de la guerra.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f11-rev-libro-espana-solucion-c04-miguel-primo-de-rivera",
+        "a": "f11-episodio",
+        "b": "libro-espana-solucion-c04-miguel-primo-de-rivera",
+        "type": "Mención en el episodio",
+        "note": "La referencia al golpe de septiembre de 1923 identifica a Miguel Primo de Rivera. En la parte dedicada a los escritores de Falange se habla de su hijo José Antonio.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f11-rev-rv145-alfonso-xiii",
+        "a": "f11-episodio",
+        "b": "rv145-alfonso-xiii",
+        "type": "Mención en el episodio",
+        "note": "Identificación probable por la época y por la alusión a la boda de Franco. Se conserva «Alfonso xi» tal y como figura en los subtítulos.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f11-rev-sf1821-joseph-goebbels",
+        "a": "f11-episodio",
+        "b": "sf1821-joseph-goebbels",
+        "type": "Mención en el episodio",
+        "note": "La cartera de Propaganda alemana y la anécdota de la canción permiten reconocer a Goebbels en el subtítulo «Joseph gevels».",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f11-rev-f11-manuel-machado",
+        "a": "f11-episodio",
+        "b": "f11-manuel-machado",
+        "type": "Mención en el episodio",
+        "note": "Paz sitúa a Manuel Machado del lado de los sublevados y a su hermano Antonio del lado republicano.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f11-rev-f11-azorin",
+        "a": "f11-episodio",
+        "b": "f11-azorin",
+        "type": "Mención en el episodio",
+        "note": "Paz cita a Azorín junto a Baroja y Unamuno al abordar las posiciones de los escritores del 98.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f11-rev-f11-baroja",
+        "a": "f11-episodio",
+        "b": "f11-baroja",
+        "type": "Mención en el episodio",
+        "note": "La enumeración de autores de la generación del 98 junto a Unamuno y Azorín permite identificar a Pío Baroja. El subtítulo solo recoge el apellido.",
         "confidence": "documentado",
         "claimStatus": "mencion_en_la_transcripcion"
       }
@@ -38649,6 +38760,300 @@ Object.assign(reviews, {
           ],
           "observation": "«unamuno» · Paz incluye a Unamuno entre los autores del 98 al comentar sus posiciones al comienzo de la guerra."
         }
+      ],
+      "libro-espana-solucion-c04-miguel-primo-de-rivera": [
+        {
+          "range": [
+            669,
+            670
+          ],
+          "time": "00:24:49",
+          "spans": [
+            {
+              "index": 669,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "«Primo de Rivera» · La referencia al golpe de septiembre de 1923 identifica a Miguel Primo de Rivera. En la parte dedicada a los escritores de Falange se habla de su hijo José Antonio."
+        },
+        {
+          "range": [
+            671,
+            672
+          ],
+          "time": "00:24:55",
+          "spans": [
+            {
+              "index": 671,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "«Primo de Rivera» · La referencia al golpe de septiembre de 1923 identifica a Miguel Primo de Rivera. En la parte dedicada a los escritores de Falange se habla de su hijo José Antonio."
+        },
+        {
+          "range": [
+            673,
+            674
+          ],
+          "time": "00:24:58",
+          "spans": [
+            {
+              "index": 673,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "«Primo de Rivera» · La referencia al golpe de septiembre de 1923 identifica a Miguel Primo de Rivera. En la parte dedicada a los escritores de Falange se habla de su hijo José Antonio."
+        },
+        {
+          "range": [
+            676,
+            677
+          ],
+          "time": "00:25:05",
+          "spans": [
+            {
+              "index": 676,
+              "start": 25,
+              "end": 40
+            }
+          ],
+          "observation": "«Primo de Rivera» · La referencia al golpe de septiembre de 1923 identifica a Miguel Primo de Rivera. En la parte dedicada a los escritores de Falange se habla de su hijo José Antonio."
+        }
+      ],
+      "f11-rev-libro-espana-solucion-c04-miguel-primo-de-rivera": [
+        {
+          "range": [
+            669,
+            670
+          ],
+          "time": "00:24:49",
+          "spans": [
+            {
+              "index": 669,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "«Primo de Rivera» · La referencia al golpe de septiembre de 1923 identifica a Miguel Primo de Rivera. En la parte dedicada a los escritores de Falange se habla de su hijo José Antonio."
+        },
+        {
+          "range": [
+            671,
+            672
+          ],
+          "time": "00:24:55",
+          "spans": [
+            {
+              "index": 671,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "«Primo de Rivera» · La referencia al golpe de septiembre de 1923 identifica a Miguel Primo de Rivera. En la parte dedicada a los escritores de Falange se habla de su hijo José Antonio."
+        },
+        {
+          "range": [
+            673,
+            674
+          ],
+          "time": "00:24:58",
+          "spans": [
+            {
+              "index": 673,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "«Primo de Rivera» · La referencia al golpe de septiembre de 1923 identifica a Miguel Primo de Rivera. En la parte dedicada a los escritores de Falange se habla de su hijo José Antonio."
+        },
+        {
+          "range": [
+            676,
+            677
+          ],
+          "time": "00:25:05",
+          "spans": [
+            {
+              "index": 676,
+              "start": 25,
+              "end": 40
+            }
+          ],
+          "observation": "«Primo de Rivera» · La referencia al golpe de septiembre de 1923 identifica a Miguel Primo de Rivera. En la parte dedicada a los escritores de Falange se habla de su hijo José Antonio."
+        }
+      ],
+      "rv145-alfonso-xiii": [
+        {
+          "range": [
+            1075,
+            1076
+          ],
+          "time": "00:39:34",
+          "spans": [
+            {
+              "index": 1075,
+              "start": 0,
+              "end": 10
+            }
+          ],
+          "observation": "«Alfonso xi» · Identificación probable por la época y por la alusión a la boda de Franco. Se conserva «Alfonso xi» tal y como figura en los subtítulos."
+        }
+      ],
+      "f11-rev-rv145-alfonso-xiii": [
+        {
+          "range": [
+            1075,
+            1076
+          ],
+          "time": "00:39:34",
+          "spans": [
+            {
+              "index": 1075,
+              "start": 0,
+              "end": 10
+            }
+          ],
+          "observation": "«Alfonso xi» · Identificación probable por la época y por la alusión a la boda de Franco. Se conserva «Alfonso xi» tal y como figura en los subtítulos."
+        }
+      ],
+      "sf1821-joseph-goebbels": [
+        {
+          "range": [
+            3115,
+            3116
+          ],
+          "time": "01:57:39",
+          "spans": [
+            {
+              "index": 3115,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "«Joseph gevels» · La cartera de Propaganda alemana y la anécdota de la canción permiten reconocer a Goebbels en el subtítulo «Joseph gevels»."
+        }
+      ],
+      "f11-rev-sf1821-joseph-goebbels": [
+        {
+          "range": [
+            3115,
+            3116
+          ],
+          "time": "01:57:39",
+          "spans": [
+            {
+              "index": 3115,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "«Joseph gevels» · La cartera de Propaganda alemana y la anécdota de la canción permiten reconocer a Goebbels en el subtítulo «Joseph gevels»."
+        }
+      ],
+      "f11-manuel-machado": [
+        {
+          "range": [
+            1715,
+            1716
+          ],
+          "time": "01:04:55",
+          "spans": [
+            {
+              "index": 1715,
+              "start": 10,
+              "end": 24
+            }
+          ],
+          "observation": "«Manuel Machado» · Paz sitúa a Manuel Machado del lado de los sublevados y a su hermano Antonio del lado republicano."
+        }
+      ],
+      "f11-rev-f11-manuel-machado": [
+        {
+          "range": [
+            1715,
+            1716
+          ],
+          "time": "01:04:55",
+          "spans": [
+            {
+              "index": 1715,
+              "start": 10,
+              "end": 24
+            }
+          ],
+          "observation": "«Manuel Machado» · Paz sitúa a Manuel Machado del lado de los sublevados y a su hermano Antonio del lado republicano."
+        }
+      ],
+      "f11-azorin": [
+        {
+          "range": [
+            1648,
+            1649
+          ],
+          "time": "01:02:14",
+          "spans": [
+            {
+              "index": 1648,
+              "start": 17,
+              "end": 23
+            }
+          ],
+          "observation": "«azorín» · Paz cita a Azorín junto a Baroja y Unamuno al abordar las posiciones de los escritores del 98."
+        }
+      ],
+      "f11-rev-f11-azorin": [
+        {
+          "range": [
+            1648,
+            1649
+          ],
+          "time": "01:02:14",
+          "spans": [
+            {
+              "index": 1648,
+              "start": 17,
+              "end": 23
+            }
+          ],
+          "observation": "«azorín» · Paz cita a Azorín junto a Baroja y Unamuno al abordar las posiciones de los escritores del 98."
+        }
+      ],
+      "f11-baroja": [
+        {
+          "range": [
+            1648,
+            1649
+          ],
+          "time": "01:02:14",
+          "spans": [
+            {
+              "index": 1648,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "«baroja» · La enumeración de autores de la generación del 98 junto a Unamuno y Azorín permite identificar a Pío Baroja. El subtítulo solo recoge el apellido."
+        }
+      ],
+      "f11-rev-f11-baroja": [
+        {
+          "range": [
+            1648,
+            1649
+          ],
+          "time": "01:02:14",
+          "spans": [
+            {
+              "index": 1648,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "«baroja» · La enumeración de autores de la generación del 98 junto a Unamuno y Azorín permite identificar a Pío Baroja. El subtítulo solo recoge el apellido."
+        }
       ]
     },
     "ideas": [],
@@ -38682,6 +39087,36 @@ Object.assign(reviews, {
       {
         "id": "libro-espana-solucion-c04-miguel-de-unamuno",
         "name": "Miguel de Unamuno",
+        "occurrences": 1
+      },
+      {
+        "id": "libro-espana-solucion-c04-miguel-primo-de-rivera",
+        "name": "Miguel Primo de Rivera",
+        "occurrences": 4
+      },
+      {
+        "id": "rv145-alfonso-xiii",
+        "name": "Alfonso XIII",
+        "occurrences": 1
+      },
+      {
+        "id": "sf1821-joseph-goebbels",
+        "name": "Joseph Goebbels",
+        "occurrences": 1
+      },
+      {
+        "id": "f11-manuel-machado",
+        "name": "Manuel Machado",
+        "occurrences": 1
+      },
+      {
+        "id": "f11-azorin",
+        "name": "Azorín",
+        "occurrences": 1
+      },
+      {
+        "id": "f11-baroja",
+        "name": "Pío Baroja",
         "occurrences": 1
       }
     ]
@@ -39587,6 +40022,15 @@ Object.assign(reviews, {
         "note": "La referencia a Nixon delimita la serie de presidentes estadounidenses incluida en una estadística citada de memoria.",
         "claimStatus": "mencion_en_la_transcripcion",
         "referenceOnly": true
+      },
+      {
+        "id": "f102-jung",
+        "name": "Carl Gustav Jung",
+        "kind": "Persona",
+        "subtitle": "Persona · F13",
+        "note": "El subtítulo dice «Carl gusta jung». Las alusiones a Freud y al inconsciente colectivo permiten identificar al autor.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
       }
     ],
     "edges": [
@@ -39605,6 +40049,15 @@ Object.assign(reviews, {
         "b": "sf1821-richard-nixon",
         "type": "Mención en el episodio",
         "note": "La referencia a Nixon delimita la serie de presidentes estadounidenses incluida en una estadística citada de memoria.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f13-rev-f102-jung",
+        "a": "f13-episodio",
+        "b": "f102-jung",
+        "type": "Mención en el episodio",
+        "note": "El subtítulo dice «Carl gusta jung». Las alusiones a Freud y al inconsciente colectivo permiten identificar al autor.",
         "confidence": "documentado",
         "claimStatus": "mencion_en_la_transcripcion"
       }
@@ -39707,6 +40160,40 @@ Object.assign(reviews, {
           ],
           "observation": "«Nixon» · La referencia a Nixon delimita la serie de presidentes estadounidenses incluida en una estadística citada de memoria."
         }
+      ],
+      "f102-jung": [
+        {
+          "range": [
+            4956,
+            4957
+          ],
+          "time": "03:11:21",
+          "spans": [
+            {
+              "index": 4956,
+              "start": 7,
+              "end": 22
+            }
+          ],
+          "observation": "«Carl gusta jung» · El subtítulo dice «Carl gusta jung». Las alusiones a Freud y al inconsciente colectivo permiten identificar al autor."
+        }
+      ],
+      "f13-rev-f102-jung": [
+        {
+          "range": [
+            4956,
+            4957
+          ],
+          "time": "03:11:21",
+          "spans": [
+            {
+              "index": 4956,
+              "start": 7,
+              "end": 22
+            }
+          ],
+          "observation": "«Carl gusta jung» · El subtítulo dice «Carl gusta jung». Las alusiones a Freud y al inconsciente colectivo permiten identificar al autor."
+        }
       ]
     },
     "ideas": [],
@@ -39721,6 +40208,11 @@ Object.assign(reviews, {
         "id": "sf1821-richard-nixon",
         "name": "Richard Nixon",
         "occurrences": 2
+      },
+      {
+        "id": "f102-jung",
+        "name": "Carl Gustav Jung",
+        "occurrences": 1
       }
     ]
   },
@@ -39839,6 +40331,42 @@ Object.assign(reviews, {
         "note": "Ramírez alude a una serie de Carlson sobre el 11-S. El subtítulo escribe «tacker Carlson».",
         "claimStatus": "mencion_en_la_transcripcion",
         "referenceOnly": true
+      },
+      {
+        "id": "on-howard-lutnick",
+        "name": "Howard Lutnick",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "El apellido figura como «Ludnick». La referencia al titular de Comercio y a su empresa en las torres permite proponer esta identificación.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-ghislaine-maxwell",
+        "name": "Ghislaine Maxwell",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "Identificación probable por la mención a su padre y al entorno de Epstein. El subtítulo escribe «Jisle Maswell».",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-alex-karp",
+        "name": "Alex Karp",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "La alusión a Palantir y a su libro permite reconocer a Karp en la grafía «Alex Carp».",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "rv145-powell",
+        "name": "Colin Powell",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "El subtítulo escribe «Colin Power». La referencia al discurso que precedió a la guerra de Irak apunta a Powell.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
       }
     ],
     "edges": [
@@ -39947,6 +40475,42 @@ Object.assign(reviews, {
         "b": "f29-tucker-carlson",
         "type": "Mención en el episodio",
         "note": "Ramírez alude a una serie de Carlson sobre el 11-S. El subtítulo escribe «tacker Carlson».",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-on-howard-lutnick",
+        "a": "f14-episodio",
+        "b": "on-howard-lutnick",
+        "type": "Mención en el episodio",
+        "note": "El apellido figura como «Ludnick». La referencia al titular de Comercio y a su empresa en las torres permite proponer esta identificación.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-on-ghislaine-maxwell",
+        "a": "f14-episodio",
+        "b": "on-ghislaine-maxwell",
+        "type": "Mención en el episodio",
+        "note": "Identificación probable por la mención a su padre y al entorno de Epstein. El subtítulo escribe «Jisle Maswell».",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-on-alex-karp",
+        "a": "f14-episodio",
+        "b": "on-alex-karp",
+        "type": "Mención en el episodio",
+        "note": "La alusión a Palantir y a su libro permite reconocer a Karp en la grafía «Alex Carp».",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-rv145-powell",
+        "a": "f14-episodio",
+        "b": "rv145-powell",
+        "type": "Mención en el episodio",
+        "note": "El subtítulo escribe «Colin Power». La referencia al discurso que precedió a la guerra de Irak apunta a Powell.",
         "confidence": "documentado",
         "claimStatus": "mencion_en_la_transcripcion"
       }
@@ -40649,6 +41213,142 @@ Object.assign(reviews, {
           ],
           "observation": "«tacker Carlson» · Ramírez alude a una serie de Carlson sobre el 11-S. El subtítulo escribe «tacker Carlson»."
         }
+      ],
+      "on-howard-lutnick": [
+        {
+          "range": [
+            3431,
+            3432
+          ],
+          "time": "02:16:52",
+          "spans": [
+            {
+              "index": 3431,
+              "start": 24,
+              "end": 38
+            }
+          ],
+          "observation": "«Howard Ludnick» · El apellido figura como «Ludnick». La referencia al titular de Comercio y a su empresa en las torres permite proponer esta identificación."
+        }
+      ],
+      "f14-rev-on-howard-lutnick": [
+        {
+          "range": [
+            3431,
+            3432
+          ],
+          "time": "02:16:52",
+          "spans": [
+            {
+              "index": 3431,
+              "start": 24,
+              "end": 38
+            }
+          ],
+          "observation": "«Howard Ludnick» · El apellido figura como «Ludnick». La referencia al titular de Comercio y a su empresa en las torres permite proponer esta identificación."
+        }
+      ],
+      "on-ghislaine-maxwell": [
+        {
+          "range": [
+            3516,
+            3517
+          ],
+          "time": "02:19:49",
+          "spans": [
+            {
+              "index": 3516,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "«Jisle Maswell» · Identificación probable por la mención a su padre y al entorno de Epstein. El subtítulo escribe «Jisle Maswell»."
+        }
+      ],
+      "f14-rev-on-ghislaine-maxwell": [
+        {
+          "range": [
+            3516,
+            3517
+          ],
+          "time": "02:19:49",
+          "spans": [
+            {
+              "index": 3516,
+              "start": 0,
+              "end": 13
+            }
+          ],
+          "observation": "«Jisle Maswell» · Identificación probable por la mención a su padre y al entorno de Epstein. El subtítulo escribe «Jisle Maswell»."
+        }
+      ],
+      "on-alex-karp": [
+        {
+          "range": [
+            4090,
+            4091
+          ],
+          "time": "02:37:37",
+          "spans": [
+            {
+              "index": 4090,
+              "start": 5,
+              "end": 14
+            }
+          ],
+          "observation": "«Alex Carp» · La alusión a Palantir y a su libro permite reconocer a Karp en la grafía «Alex Carp»."
+        }
+      ],
+      "f14-rev-on-alex-karp": [
+        {
+          "range": [
+            4090,
+            4091
+          ],
+          "time": "02:37:37",
+          "spans": [
+            {
+              "index": 4090,
+              "start": 5,
+              "end": 14
+            }
+          ],
+          "observation": "«Alex Carp» · La alusión a Palantir y a su libro permite reconocer a Karp en la grafía «Alex Carp»."
+        }
+      ],
+      "rv145-powell": [
+        {
+          "range": [
+            4008,
+            4009
+          ],
+          "time": "02:35:05",
+          "spans": [
+            {
+              "index": 4008,
+              "start": 12,
+              "end": 23
+            }
+          ],
+          "observation": "«Colin Power» · El subtítulo escribe «Colin Power». La referencia al discurso que precedió a la guerra de Irak apunta a Powell."
+        }
+      ],
+      "f14-rev-rv145-powell": [
+        {
+          "range": [
+            4008,
+            4009
+          ],
+          "time": "02:35:05",
+          "spans": [
+            {
+              "index": 4008,
+              "start": 12,
+              "end": 23
+            }
+          ],
+          "observation": "«Colin Power» · El subtítulo escribe «Colin Power». La referencia al discurso que precedió a la guerra de Irak apunta a Powell."
+        }
       ]
     },
     "ideas": [],
@@ -40713,6 +41413,26 @@ Object.assign(reviews, {
         "id": "f29-tucker-carlson",
         "name": "Tucker Carlson",
         "occurrences": 1
+      },
+      {
+        "id": "on-howard-lutnick",
+        "name": "Howard Lutnick",
+        "occurrences": 1
+      },
+      {
+        "id": "on-ghislaine-maxwell",
+        "name": "Ghislaine Maxwell",
+        "occurrences": 1
+      },
+      {
+        "id": "on-alex-karp",
+        "name": "Alex Karp",
+        "occurrences": 1
+      },
+      {
+        "id": "rv145-powell",
+        "name": "Colin Powell",
+        "occurrences": 1
       }
     ]
   },
@@ -40750,6 +41470,72 @@ Object.assign(reviews, {
         "note": "García-Trevijano aparece como referente de la crítica a la representatividad de los partidos españoles.",
         "claimStatus": "mencion_en_la_transcripcion",
         "referenceOnly": true
+      },
+      {
+        "id": "on-delcy-rodriguez",
+        "name": "Delcy Rodríguez",
+        "kind": "Persona",
+        "subtitle": "Persona · F16",
+        "note": "Las distintas grafías del nombre se identifican por las referencias al Gobierno de Venezuela y a Jorge Rodríguez. Se recoge la valoración del interlocutor.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f20-ellison",
+        "name": "Larry Ellison",
+        "kind": "Persona",
+        "subtitle": "Persona · F16",
+        "note": "El interlocutor atribuye a Ellison una defensa de la vigilancia continua. El subtítulo omite una ele del apellido.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "vf150-adolf-hitler",
+        "name": "Adolf Hitler",
+        "kind": "Persona",
+        "subtitle": "Persona · F16",
+        "note": "La mención de Hitler aparece en una comparación que rechaza el genocidio con independencia de quién lo cometa.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-nicolas-maduro",
+        "name": "Nicolás Maduro",
+        "kind": "Persona",
+        "subtitle": "Persona · F16",
+        "note": "Iturralde menciona a Maduro al comentar el papel de distintas figuras políticas venezolanas.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f16-maria-corina-machado",
+        "name": "María Corina Machado",
+        "kind": "Persona",
+        "subtitle": "Oposición venezolana",
+        "note": "Se cita a Machado al discutir el papel de la oposición venezolana y la relación de Estados Unidos con el Gobierno de Venezuela.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": false,
+        "topic3d": "global"
+      },
+      {
+        "id": "f16-jorge-rodriguez",
+        "name": "Jorge Rodríguez",
+        "kind": "Persona",
+        "subtitle": "Política venezolana",
+        "note": "El interlocutor nombra a Jorge Rodríguez junto a Delcy Rodríguez en su crítica a los dirigentes venezolanos.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": false,
+        "topic3d": "global"
+      },
+      {
+        "id": "f16-postol",
+        "name": "Ted Postol",
+        "kind": "Persona",
+        "subtitle": "Experto militar citado en el episodio",
+        "note": "Se presenta a Postol como experto militar y se le atribuyen objeciones sobre la viabilidad física de un proyecto armamentístico estadounidense.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": false,
+        "topic3d": "ciencia"
       }
     ],
     "edges": [
@@ -40777,6 +41563,69 @@ Object.assign(reviews, {
         "b": "f78-trevijano",
         "type": "Mención en el episodio",
         "note": "García-Trevijano aparece como referente de la crítica a la representatividad de los partidos españoles.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f16-rev-on-delcy-rodriguez",
+        "a": "f16-episodio",
+        "b": "on-delcy-rodriguez",
+        "type": "Mención en el episodio",
+        "note": "Las distintas grafías del nombre se identifican por las referencias al Gobierno de Venezuela y a Jorge Rodríguez. Se recoge la valoración del interlocutor.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f16-rev-f20-ellison",
+        "a": "f16-episodio",
+        "b": "f20-ellison",
+        "type": "Mención en el episodio",
+        "note": "El interlocutor atribuye a Ellison una defensa de la vigilancia continua. El subtítulo omite una ele del apellido.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f16-rev-vf150-adolf-hitler",
+        "a": "f16-episodio",
+        "b": "vf150-adolf-hitler",
+        "type": "Mención en el episodio",
+        "note": "La mención de Hitler aparece en una comparación que rechaza el genocidio con independencia de quién lo cometa.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f16-rev-on-nicolas-maduro",
+        "a": "f16-episodio",
+        "b": "on-nicolas-maduro",
+        "type": "Mención en el episodio",
+        "note": "Iturralde menciona a Maduro al comentar el papel de distintas figuras políticas venezolanas.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f16-rev-f16-maria-corina-machado",
+        "a": "f16-episodio",
+        "b": "f16-maria-corina-machado",
+        "type": "Mención en el episodio",
+        "note": "Se cita a Machado al discutir el papel de la oposición venezolana y la relación de Estados Unidos con el Gobierno de Venezuela.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f16-rev-f16-jorge-rodriguez",
+        "a": "f16-episodio",
+        "b": "f16-jorge-rodriguez",
+        "type": "Mención en el episodio",
+        "note": "El interlocutor nombra a Jorge Rodríguez junto a Delcy Rodríguez en su crítica a los dirigentes venezolanos.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f16-rev-f16-postol",
+        "a": "f16-episodio",
+        "b": "f16-postol",
+        "type": "Mención en el episodio",
+        "note": "Se presenta a Postol como experto militar y se le atribuyen objeciones sobre la viabilidad física de un proyecto armamentístico estadounidense.",
         "confidence": "documentado",
         "claimStatus": "mencion_en_la_transcripcion"
       }
@@ -40933,6 +41782,534 @@ Object.assign(reviews, {
           ],
           "observation": "«Antonio García Trevijano» · García-Trevijano aparece como referente de la crítica a la representatividad de los partidos españoles."
         }
+      ],
+      "on-delcy-rodriguez": [
+        {
+          "range": [
+            1460,
+            1461
+          ],
+          "time": "00:55:14",
+          "spans": [
+            {
+              "index": 1460,
+              "start": 11,
+              "end": 27
+            }
+          ],
+          "observation": "«Delfis Rodríguez» · Las distintas grafías del nombre se identifican por las referencias al Gobierno de Venezuela y a Jorge Rodríguez. Se recoge la valoración del interlocutor."
+        },
+        {
+          "range": [
+            1495,
+            1496
+          ],
+          "time": "00:56:22",
+          "spans": [
+            {
+              "index": 1495,
+              "start": 25,
+              "end": 38
+            }
+          ],
+          "observation": "«Des Rodríguez» · Las distintas grafías del nombre se identifican por las referencias al Gobierno de Venezuela y a Jorge Rodríguez. Se recoge la valoración del interlocutor."
+        },
+        {
+          "range": [
+            1503,
+            1504
+          ],
+          "time": "00:56:43",
+          "spans": [
+            {
+              "index": 1503,
+              "start": 12,
+              "end": 27
+            }
+          ],
+          "observation": "«Delsy Rodríguez» · Las distintas grafías del nombre se identifican por las referencias al Gobierno de Venezuela y a Jorge Rodríguez. Se recoge la valoración del interlocutor."
+        },
+        {
+          "range": [
+            1510,
+            1511
+          ],
+          "time": "00:57:00",
+          "spans": [
+            {
+              "index": 1510,
+              "start": 20,
+              "end": 34
+            }
+          ],
+          "observation": "«Dels Rodríguez» · Las distintas grafías del nombre se identifican por las referencias al Gobierno de Venezuela y a Jorge Rodríguez. Se recoge la valoración del interlocutor."
+        },
+        {
+          "range": [
+            1515,
+            1516
+          ],
+          "time": "00:57:16",
+          "spans": [
+            {
+              "index": 1515,
+              "start": 18,
+              "end": 33
+            }
+          ],
+          "observation": "«Delsy Rodríguez» · Las distintas grafías del nombre se identifican por las referencias al Gobierno de Venezuela y a Jorge Rodríguez. Se recoge la valoración del interlocutor."
+        }
+      ],
+      "f16-rev-on-delcy-rodriguez": [
+        {
+          "range": [
+            1460,
+            1461
+          ],
+          "time": "00:55:14",
+          "spans": [
+            {
+              "index": 1460,
+              "start": 11,
+              "end": 27
+            }
+          ],
+          "observation": "«Delfis Rodríguez» · Las distintas grafías del nombre se identifican por las referencias al Gobierno de Venezuela y a Jorge Rodríguez. Se recoge la valoración del interlocutor."
+        },
+        {
+          "range": [
+            1495,
+            1496
+          ],
+          "time": "00:56:22",
+          "spans": [
+            {
+              "index": 1495,
+              "start": 25,
+              "end": 38
+            }
+          ],
+          "observation": "«Des Rodríguez» · Las distintas grafías del nombre se identifican por las referencias al Gobierno de Venezuela y a Jorge Rodríguez. Se recoge la valoración del interlocutor."
+        },
+        {
+          "range": [
+            1503,
+            1504
+          ],
+          "time": "00:56:43",
+          "spans": [
+            {
+              "index": 1503,
+              "start": 12,
+              "end": 27
+            }
+          ],
+          "observation": "«Delsy Rodríguez» · Las distintas grafías del nombre se identifican por las referencias al Gobierno de Venezuela y a Jorge Rodríguez. Se recoge la valoración del interlocutor."
+        },
+        {
+          "range": [
+            1510,
+            1511
+          ],
+          "time": "00:57:00",
+          "spans": [
+            {
+              "index": 1510,
+              "start": 20,
+              "end": 34
+            }
+          ],
+          "observation": "«Dels Rodríguez» · Las distintas grafías del nombre se identifican por las referencias al Gobierno de Venezuela y a Jorge Rodríguez. Se recoge la valoración del interlocutor."
+        },
+        {
+          "range": [
+            1515,
+            1516
+          ],
+          "time": "00:57:16",
+          "spans": [
+            {
+              "index": 1515,
+              "start": 18,
+              "end": 33
+            }
+          ],
+          "observation": "«Delsy Rodríguez» · Las distintas grafías del nombre se identifican por las referencias al Gobierno de Venezuela y a Jorge Rodríguez. Se recoge la valoración del interlocutor."
+        }
+      ],
+      "f20-ellison": [
+        {
+          "range": [
+            2754,
+            2755
+          ],
+          "time": "01:43:16",
+          "spans": [
+            {
+              "index": 2754,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "«Larry Elison» · El interlocutor atribuye a Ellison una defensa de la vigilancia continua. El subtítulo omite una ele del apellido."
+        },
+        {
+          "range": [
+            2809,
+            2810
+          ],
+          "time": "01:45:16",
+          "spans": [
+            {
+              "index": 2809,
+              "start": 27,
+              "end": 39
+            }
+          ],
+          "observation": "«Larry Elison» · El interlocutor atribuye a Ellison una defensa de la vigilancia continua. El subtítulo omite una ele del apellido."
+        }
+      ],
+      "f16-rev-f20-ellison": [
+        {
+          "range": [
+            2754,
+            2755
+          ],
+          "time": "01:43:16",
+          "spans": [
+            {
+              "index": 2754,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "«Larry Elison» · El interlocutor atribuye a Ellison una defensa de la vigilancia continua. El subtítulo omite una ele del apellido."
+        },
+        {
+          "range": [
+            2809,
+            2810
+          ],
+          "time": "01:45:16",
+          "spans": [
+            {
+              "index": 2809,
+              "start": 27,
+              "end": 39
+            }
+          ],
+          "observation": "«Larry Elison» · El interlocutor atribuye a Ellison una defensa de la vigilancia continua. El subtítulo omite una ele del apellido."
+        }
+      ],
+      "vf150-adolf-hitler": [
+        {
+          "range": [
+            1291,
+            1292
+          ],
+          "time": "00:49:06",
+          "spans": [
+            {
+              "index": 1291,
+              "start": 5,
+              "end": 11
+            }
+          ],
+          "observation": "«Hitler» · La mención de Hitler aparece en una comparación que rechaza el genocidio con independencia de quién lo cometa."
+        }
+      ],
+      "f16-rev-vf150-adolf-hitler": [
+        {
+          "range": [
+            1291,
+            1292
+          ],
+          "time": "00:49:06",
+          "spans": [
+            {
+              "index": 1291,
+              "start": 5,
+              "end": 11
+            }
+          ],
+          "observation": "«Hitler» · La mención de Hitler aparece en una comparación que rechaza el genocidio con independencia de quién lo cometa."
+        }
+      ],
+      "on-nicolas-maduro": [
+        {
+          "range": [
+            1511,
+            1512
+          ],
+          "time": "00:57:03",
+          "spans": [
+            {
+              "index": 1511,
+              "start": 26,
+              "end": 32
+            }
+          ],
+          "observation": "«Maduro» · Iturralde menciona a Maduro al comentar el papel de distintas figuras políticas venezolanas."
+        }
+      ],
+      "f16-rev-on-nicolas-maduro": [
+        {
+          "range": [
+            1511,
+            1512
+          ],
+          "time": "00:57:03",
+          "spans": [
+            {
+              "index": 1511,
+              "start": 26,
+              "end": 32
+            }
+          ],
+          "observation": "«Maduro» · Iturralde menciona a Maduro al comentar el papel de distintas figuras políticas venezolanas."
+        }
+      ],
+      "f16-maria-corina-machado": [
+        {
+          "range": [
+            1447,
+            1448
+          ],
+          "time": "00:54:49",
+          "spans": [
+            {
+              "index": 1447,
+              "start": 6,
+              "end": 26
+            }
+          ],
+          "observation": "«María Corina Machado» · Se cita a Machado al discutir el papel de la oposición venezolana y la relación de Estados Unidos con el Gobierno de Venezuela."
+        },
+        {
+          "range": [
+            1451,
+            1452
+          ],
+          "time": "00:54:56",
+          "spans": [
+            {
+              "index": 1451,
+              "start": 10,
+              "end": 30
+            }
+          ],
+          "observation": "«María Corina Machado» · Se cita a Machado al discutir el papel de la oposición venezolana y la relación de Estados Unidos con el Gobierno de Venezuela."
+        },
+        {
+          "range": [
+            1496,
+            1498
+          ],
+          "time": "00:56:25",
+          "spans": [
+            {
+              "index": 1496,
+              "start": 26,
+              "end": 32
+            },
+            {
+              "index": 1497,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Corina Machado» · Se cita a Machado al discutir el papel de la oposición venezolana y la relación de Estados Unidos con el Gobierno de Venezuela."
+        },
+        {
+          "range": [
+            1510,
+            1511
+          ],
+          "time": "00:57:00",
+          "spans": [
+            {
+              "index": 1510,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "«Corina Machado» · Se cita a Machado al discutir el papel de la oposición venezolana y la relación de Estados Unidos con el Gobierno de Venezuela."
+        },
+        {
+          "range": [
+            1512,
+            1514
+          ],
+          "time": "00:57:07",
+          "spans": [
+            {
+              "index": 1512,
+              "start": 24,
+              "end": 33
+            },
+            {
+              "index": 1513,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«María Gon Machado» · Se cita a Machado al discutir el papel de la oposición venezolana y la relación de Estados Unidos con el Gobierno de Venezuela."
+        }
+      ],
+      "f16-rev-f16-maria-corina-machado": [
+        {
+          "range": [
+            1447,
+            1448
+          ],
+          "time": "00:54:49",
+          "spans": [
+            {
+              "index": 1447,
+              "start": 6,
+              "end": 26
+            }
+          ],
+          "observation": "«María Corina Machado» · Se cita a Machado al discutir el papel de la oposición venezolana y la relación de Estados Unidos con el Gobierno de Venezuela."
+        },
+        {
+          "range": [
+            1451,
+            1452
+          ],
+          "time": "00:54:56",
+          "spans": [
+            {
+              "index": 1451,
+              "start": 10,
+              "end": 30
+            }
+          ],
+          "observation": "«María Corina Machado» · Se cita a Machado al discutir el papel de la oposición venezolana y la relación de Estados Unidos con el Gobierno de Venezuela."
+        },
+        {
+          "range": [
+            1496,
+            1498
+          ],
+          "time": "00:56:25",
+          "spans": [
+            {
+              "index": 1496,
+              "start": 26,
+              "end": 32
+            },
+            {
+              "index": 1497,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Corina Machado» · Se cita a Machado al discutir el papel de la oposición venezolana y la relación de Estados Unidos con el Gobierno de Venezuela."
+        },
+        {
+          "range": [
+            1510,
+            1511
+          ],
+          "time": "00:57:00",
+          "spans": [
+            {
+              "index": 1510,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "«Corina Machado» · Se cita a Machado al discutir el papel de la oposición venezolana y la relación de Estados Unidos con el Gobierno de Venezuela."
+        },
+        {
+          "range": [
+            1512,
+            1514
+          ],
+          "time": "00:57:07",
+          "spans": [
+            {
+              "index": 1512,
+              "start": 24,
+              "end": 33
+            },
+            {
+              "index": 1513,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«María Gon Machado» · Se cita a Machado al discutir el papel de la oposición venezolana y la relación de Estados Unidos con el Gobierno de Venezuela."
+        }
+      ],
+      "f16-jorge-rodriguez": [
+        {
+          "range": [
+            1515,
+            1516
+          ],
+          "time": "00:57:16",
+          "spans": [
+            {
+              "index": 1515,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "«Jorge Rodríguez» · El interlocutor nombra a Jorge Rodríguez junto a Delcy Rodríguez en su crítica a los dirigentes venezolanos."
+        }
+      ],
+      "f16-rev-f16-jorge-rodriguez": [
+        {
+          "range": [
+            1515,
+            1516
+          ],
+          "time": "00:57:16",
+          "spans": [
+            {
+              "index": 1515,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "«Jorge Rodríguez» · El interlocutor nombra a Jorge Rodríguez junto a Delcy Rodríguez en su crítica a los dirigentes venezolanos."
+        }
+      ],
+      "f16-postol": [
+        {
+          "range": [
+            1639,
+            1640
+          ],
+          "time": "01:01:46",
+          "spans": [
+            {
+              "index": 1639,
+              "start": 8,
+              "end": 18
+            }
+          ],
+          "observation": "«Ted Postol» · Se presenta a Postol como experto militar y se le atribuyen objeciones sobre la viabilidad física de un proyecto armamentístico estadounidense."
+        }
+      ],
+      "f16-rev-f16-postol": [
+        {
+          "range": [
+            1639,
+            1640
+          ],
+          "time": "01:01:46",
+          "spans": [
+            {
+              "index": 1639,
+              "start": 8,
+              "end": 18
+            }
+          ],
+          "observation": "«Ted Postol» · Se presenta a Postol como experto militar y se le atribuyen objeciones sobre la viabilidad física de un proyecto armamentístico estadounidense."
+        }
       ]
     },
     "ideas": [],
@@ -40951,6 +42328,41 @@ Object.assign(reviews, {
       {
         "id": "f78-trevijano",
         "name": "Antonio García-Trevijano",
+        "occurrences": 1
+      },
+      {
+        "id": "on-delcy-rodriguez",
+        "name": "Delcy Rodríguez",
+        "occurrences": 5
+      },
+      {
+        "id": "f20-ellison",
+        "name": "Larry Ellison",
+        "occurrences": 2
+      },
+      {
+        "id": "vf150-adolf-hitler",
+        "name": "Adolf Hitler",
+        "occurrences": 1
+      },
+      {
+        "id": "on-nicolas-maduro",
+        "name": "Nicolás Maduro",
+        "occurrences": 1
+      },
+      {
+        "id": "f16-maria-corina-machado",
+        "name": "María Corina Machado",
+        "occurrences": 5
+      },
+      {
+        "id": "f16-jorge-rodriguez",
+        "name": "Jorge Rodríguez",
+        "occurrences": 1
+      },
+      {
+        "id": "f16-postol",
+        "name": "Ted Postol",
         "occurrences": 1
       }
     ]
@@ -41025,6 +42437,51 @@ Object.assign(reviews, {
         "note": "García-Margallo atribuye a Unamuno una reflexión sobre la posición de España ante la guerra.",
         "claimStatus": "mencion_en_la_transcripcion",
         "referenceOnly": true
+      },
+      {
+        "id": "cv26-rubalcaba",
+        "name": "Alfredo Pérez Rubalcaba",
+        "kind": "Persona",
+        "subtitle": "Persona · F17",
+        "note": "García-Margallo recuerda una llamada a un político identificado como «Alfredo Pérez Gualcaba» en los subtítulos. La lectura del apellido es contextual.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f100-gul",
+        "name": "Marcelo Gullo",
+        "kind": "Persona",
+        "subtitle": "Persona · F17",
+        "note": "Identificación probable de Gullo en la grafía «Marcelo Guyo». Figura en el anuncio de un curso.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f100-phi",
+        "name": "Jacques Philippe",
+        "kind": "Persona",
+        "subtitle": "Persona · F17",
+        "note": "El anuncio enumera a los docentes y el subtítulo escribe «Jaqu Philip». La identificación por semejanza fonética es provisional.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f100-mar",
+        "name": "Higinio Marín",
+        "kind": "Persona",
+        "subtitle": "Persona · F17",
+        "note": "El anuncio del curso menciona a Marín entre sus docentes. El subtítulo escribe «Iginio Marín».",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "libro-espana-solucion-francisco-vitoria",
+        "name": "Francisco de Vitoria",
+        "kind": "Persona",
+        "subtitle": "Persona · F17",
+        "note": "La referencia a la Escuela de Salamanca y a la dignidad humana permite reconocer a Francisco de Vitoria en la grafía «Francisco y Victoria».",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
       }
     ],
     "edges": [
@@ -41088,6 +42545,51 @@ Object.assign(reviews, {
         "b": "libro-espana-solucion-c04-miguel-de-unamuno",
         "type": "Mención en el episodio",
         "note": "García-Margallo atribuye a Unamuno una reflexión sobre la posición de España ante la guerra.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f17-rev-cv26-rubalcaba",
+        "a": "f17-episodio",
+        "b": "cv26-rubalcaba",
+        "type": "Mención en el episodio",
+        "note": "García-Margallo recuerda una llamada a un político identificado como «Alfredo Pérez Gualcaba» en los subtítulos. La lectura del apellido es contextual.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f17-rev-f100-gul",
+        "a": "f17-episodio",
+        "b": "f100-gul",
+        "type": "Mención publicitaria",
+        "note": "Identificación probable de Gullo en la grafía «Marcelo Guyo». Figura en el anuncio de un curso.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f17-rev-f100-phi",
+        "a": "f17-episodio",
+        "b": "f100-phi",
+        "type": "Mención publicitaria",
+        "note": "El anuncio enumera a los docentes y el subtítulo escribe «Jaqu Philip». La identificación por semejanza fonética es provisional.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f17-rev-f100-mar",
+        "a": "f17-episodio",
+        "b": "f100-mar",
+        "type": "Mención publicitaria",
+        "note": "El anuncio del curso menciona a Marín entre sus docentes. El subtítulo escribe «Iginio Marín».",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f17-rev-libro-espana-solucion-francisco-vitoria",
+        "a": "f17-episodio",
+        "b": "libro-espana-solucion-francisco-vitoria",
+        "type": "Mención en el episodio",
+        "note": "La referencia a la Escuela de Salamanca y a la dignidad humana permite reconocer a Francisco de Vitoria en la grafía «Francisco y Victoria».",
         "confidence": "documentado",
         "claimStatus": "mencion_en_la_transcripcion"
       }
@@ -41420,6 +42922,186 @@ Object.assign(reviews, {
           ],
           "observation": "«Miguel de Unamuno» · García-Margallo atribuye a Unamuno una reflexión sobre la posición de España ante la guerra."
         }
+      ],
+      "cv26-rubalcaba": [
+        {
+          "range": [
+            1105,
+            1107
+          ],
+          "time": "00:45:40",
+          "spans": [
+            {
+              "index": 1105,
+              "start": 24,
+              "end": 37
+            },
+            {
+              "index": 1106,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "«Alfredo Pérez Gualcaba» · García-Margallo recuerda una llamada a un político identificado como «Alfredo Pérez Gualcaba» en los subtítulos. La lectura del apellido es contextual."
+        }
+      ],
+      "f17-rev-cv26-rubalcaba": [
+        {
+          "range": [
+            1105,
+            1107
+          ],
+          "time": "00:45:40",
+          "spans": [
+            {
+              "index": 1105,
+              "start": 24,
+              "end": 37
+            },
+            {
+              "index": 1106,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "observation": "«Alfredo Pérez Gualcaba» · García-Margallo recuerda una llamada a un político identificado como «Alfredo Pérez Gualcaba» en los subtítulos. La lectura del apellido es contextual."
+        }
+      ],
+      "f100-gul": [
+        {
+          "range": [
+            369,
+            370
+          ],
+          "time": "00:14:58",
+          "spans": [
+            {
+              "index": 369,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "«Marcelo Guyo» · Identificación probable de Gullo en la grafía «Marcelo Guyo». Figura en el anuncio de un curso."
+        }
+      ],
+      "f17-rev-f100-gul": [
+        {
+          "range": [
+            369,
+            370
+          ],
+          "time": "00:14:58",
+          "spans": [
+            {
+              "index": 369,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "«Marcelo Guyo» · Identificación probable de Gullo en la grafía «Marcelo Guyo». Figura en el anuncio de un curso."
+        }
+      ],
+      "f100-phi": [
+        {
+          "range": [
+            369,
+            370
+          ],
+          "time": "00:14:58",
+          "spans": [
+            {
+              "index": 369,
+              "start": 14,
+              "end": 25
+            }
+          ],
+          "observation": "«Jaqu Philip» · El anuncio enumera a los docentes y el subtítulo escribe «Jaqu Philip». La identificación por semejanza fonética es provisional."
+        }
+      ],
+      "f17-rev-f100-phi": [
+        {
+          "range": [
+            369,
+            370
+          ],
+          "time": "00:14:58",
+          "spans": [
+            {
+              "index": 369,
+              "start": 14,
+              "end": 25
+            }
+          ],
+          "observation": "«Jaqu Philip» · El anuncio enumera a los docentes y el subtítulo escribe «Jaqu Philip». La identificación por semejanza fonética es provisional."
+        }
+      ],
+      "f100-mar": [
+        {
+          "range": [
+            369,
+            370
+          ],
+          "time": "00:14:58",
+          "spans": [
+            {
+              "index": 369,
+              "start": 27,
+              "end": 39
+            }
+          ],
+          "observation": "«Iginio Marín» · El anuncio del curso menciona a Marín entre sus docentes. El subtítulo escribe «Iginio Marín»."
+        }
+      ],
+      "f17-rev-f100-mar": [
+        {
+          "range": [
+            369,
+            370
+          ],
+          "time": "00:14:58",
+          "spans": [
+            {
+              "index": 369,
+              "start": 27,
+              "end": 39
+            }
+          ],
+          "observation": "«Iginio Marín» · El anuncio del curso menciona a Marín entre sus docentes. El subtítulo escribe «Iginio Marín»."
+        }
+      ],
+      "libro-espana-solucion-francisco-vitoria": [
+        {
+          "range": [
+            1621,
+            1622
+          ],
+          "time": "01:07:08",
+          "spans": [
+            {
+              "index": 1621,
+              "start": 8,
+              "end": 28
+            }
+          ],
+          "observation": "«Francisco y Victoria» · La referencia a la Escuela de Salamanca y a la dignidad humana permite reconocer a Francisco de Vitoria en la grafía «Francisco y Victoria»."
+        }
+      ],
+      "f17-rev-libro-espana-solucion-francisco-vitoria": [
+        {
+          "range": [
+            1621,
+            1622
+          ],
+          "time": "01:07:08",
+          "spans": [
+            {
+              "index": 1621,
+              "start": 8,
+              "end": 28
+            }
+          ],
+          "observation": "«Francisco y Victoria» · La referencia a la Escuela de Salamanca y a la dignidad humana permite reconocer a Francisco de Vitoria en la grafía «Francisco y Victoria»."
+        }
       ]
     },
     "ideas": [],
@@ -41459,6 +43141,31 @@ Object.assign(reviews, {
         "id": "libro-espana-solucion-c04-miguel-de-unamuno",
         "name": "Miguel de Unamuno",
         "occurrences": 1
+      },
+      {
+        "id": "cv26-rubalcaba",
+        "name": "Alfredo Pérez Rubalcaba",
+        "occurrences": 1
+      },
+      {
+        "id": "f100-gul",
+        "name": "Marcelo Gullo",
+        "occurrences": 1
+      },
+      {
+        "id": "f100-phi",
+        "name": "Jacques Philippe",
+        "occurrences": 1
+      },
+      {
+        "id": "f100-mar",
+        "name": "Higinio Marín",
+        "occurrences": 1
+      },
+      {
+        "id": "libro-espana-solucion-francisco-vitoria",
+        "name": "Francisco de Vitoria",
+        "occurrences": 1
       }
     ]
   },
@@ -41488,6 +43195,96 @@ Object.assign(reviews, {
         "note": "Ramírez cuestiona las declaraciones de Díaz sobre su oposición a las grandes tecnológicas.",
         "claimStatus": "mencion_en_la_transcripcion",
         "referenceOnly": true
+      },
+      {
+        "id": "on-robert-maxwell",
+        "name": "Robert Maxwell",
+        "kind": "Persona",
+        "subtitle": "Persona · F18",
+        "note": "El subtítulo escribe «Robert Maswell» al identificar al padre de Ghislaine en el relato de Ramírez.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-ghislaine-maxwell",
+        "name": "Ghislaine Maxwell",
+        "kind": "Persona",
+        "subtitle": "Persona · F18",
+        "note": "Ramírez menciona a Ghislaine al presentar a su padre. La transcripción recoge «Gisl Maswell».",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f20-ellison",
+        "name": "Larry Ellison",
+        "kind": "Persona",
+        "subtitle": "Persona · F18",
+        "note": "La referencia a Oracle permite reconocer a Ellison. El subtítulo escribe su apellido con una sola ele.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f75-nuland",
+        "name": "Victoria Nuland",
+        "kind": "Persona",
+        "subtitle": "Persona · F18",
+        "note": "El apellido se transcribe como «Nulan». Ramírez le atribuye unas palabras sobre Ucrania que el pasaje por sí solo no permite verificar.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-leo-strauss",
+        "name": "Leo Strauss",
+        "kind": "Persona",
+        "subtitle": "Persona · F18",
+        "note": "Identificación contextual de Strauss por la alusión a sus seguidores y a la lectura de los clásicos.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f39-platon",
+        "name": "Platón",
+        "kind": "Persona",
+        "subtitle": "Persona · F18",
+        "note": "Se cita a Platón al discutir cómo se han interpretado las ideas políticas de los filósofos griegos.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "libro-sapiens-aristoteles",
+        "name": "Aristóteles",
+        "kind": "Persona",
+        "subtitle": "Persona · F18",
+        "note": "Ramírez cuestiona la lectura que atribuye a otros autores de los textos de Aristóteles y Platón.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "libro-espana-solucion-c03-petro",
+        "name": "Gustavo Petro",
+        "kind": "Persona",
+        "subtitle": "Persona · F18",
+        "note": "El apellido se cita en el repaso de las relaciones de Washington con los gobiernos latinoamericanos.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f20-google",
+        "name": "Google",
+        "kind": "Organización",
+        "subtitle": "Organización · F18",
+        "note": "El interlocutor menciona los servicios que presta Google en el debate sobre la dependencia de los proveedores tecnológicos.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f20-oracle",
+        "name": "Oracle",
+        "kind": "Organización",
+        "subtitle": "Organización · F18",
+        "note": "La referencia a las bases de datos y a Larry Ellison permite identificar como Oracle la empresa que el subtítulo transcribe como «Oraquel».",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
       }
     ],
     "edges": [
@@ -41506,6 +43303,96 @@ Object.assign(reviews, {
         "b": "f82-yolanda-diaz",
         "type": "Mención en el episodio",
         "note": "Ramírez cuestiona las declaraciones de Díaz sobre su oposición a las grandes tecnológicas.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f18-rev-on-robert-maxwell",
+        "a": "f18-episodio",
+        "b": "on-robert-maxwell",
+        "type": "Mención en el episodio",
+        "note": "El subtítulo escribe «Robert Maswell» al identificar al padre de Ghislaine en el relato de Ramírez.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f18-rev-on-ghislaine-maxwell",
+        "a": "f18-episodio",
+        "b": "on-ghislaine-maxwell",
+        "type": "Mención en el episodio",
+        "note": "Ramírez menciona a Ghislaine al presentar a su padre. La transcripción recoge «Gisl Maswell».",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f18-rev-f20-ellison",
+        "a": "f18-episodio",
+        "b": "f20-ellison",
+        "type": "Mención en el episodio",
+        "note": "La referencia a Oracle permite reconocer a Ellison. El subtítulo escribe su apellido con una sola ele.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f18-rev-f75-nuland",
+        "a": "f18-episodio",
+        "b": "f75-nuland",
+        "type": "Mención en el episodio",
+        "note": "El apellido se transcribe como «Nulan». Ramírez le atribuye unas palabras sobre Ucrania que el pasaje por sí solo no permite verificar.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f18-rev-sf1821-leo-strauss",
+        "a": "f18-episodio",
+        "b": "sf1821-leo-strauss",
+        "type": "Mención en el episodio",
+        "note": "Identificación contextual de Strauss por la alusión a sus seguidores y a la lectura de los clásicos.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f18-rev-f39-platon",
+        "a": "f18-episodio",
+        "b": "f39-platon",
+        "type": "Mención en el episodio",
+        "note": "Se cita a Platón al discutir cómo se han interpretado las ideas políticas de los filósofos griegos.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f18-rev-libro-sapiens-aristoteles",
+        "a": "f18-episodio",
+        "b": "libro-sapiens-aristoteles",
+        "type": "Mención en el episodio",
+        "note": "Ramírez cuestiona la lectura que atribuye a otros autores de los textos de Aristóteles y Platón.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f18-rev-libro-espana-solucion-c03-petro",
+        "a": "f18-episodio",
+        "b": "libro-espana-solucion-c03-petro",
+        "type": "Mención en el episodio",
+        "note": "El apellido se cita en el repaso de las relaciones de Washington con los gobiernos latinoamericanos.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f18-rev-f20-google",
+        "a": "f18-episodio",
+        "b": "f20-google",
+        "type": "Mención en el episodio",
+        "note": "El interlocutor menciona los servicios que presta Google en el debate sobre la dependencia de los proveedores tecnológicos.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f18-rev-f20-oracle",
+        "a": "f18-episodio",
+        "b": "f20-oracle",
+        "type": "Mención en el episodio",
+        "note": "La referencia a las bases de datos y a Larry Ellison permite identificar como Oracle la empresa que el subtítulo transcribe como «Oraquel».",
         "confidence": "documentado",
         "claimStatus": "mencion_en_la_transcripcion"
       }
@@ -41618,6 +43505,466 @@ Object.assign(reviews, {
           ],
           "observation": "«Yolanda Díaz» · Ramírez cuestiona las declaraciones de Díaz sobre su oposición a las grandes tecnológicas."
         }
+      ],
+      "on-robert-maxwell": [
+        {
+          "range": [
+            584,
+            585
+          ],
+          "time": "00:18:22",
+          "spans": [
+            {
+              "index": 584,
+              "start": 25,
+              "end": 39
+            }
+          ],
+          "observation": "«Robert Maswell» · El subtítulo escribe «Robert Maswell» al identificar al padre de Ghislaine en el relato de Ramírez."
+        }
+      ],
+      "f18-rev-on-robert-maxwell": [
+        {
+          "range": [
+            584,
+            585
+          ],
+          "time": "00:18:22",
+          "spans": [
+            {
+              "index": 584,
+              "start": 25,
+              "end": 39
+            }
+          ],
+          "observation": "«Robert Maswell» · El subtítulo escribe «Robert Maswell» al identificar al padre de Ghislaine en el relato de Ramírez."
+        }
+      ],
+      "on-ghislaine-maxwell": [
+        {
+          "range": [
+            582,
+            584
+          ],
+          "time": "00:18:19",
+          "spans": [
+            {
+              "index": 582,
+              "start": 30,
+              "end": 34
+            },
+            {
+              "index": 583,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Gisl Maswell» · Ramírez menciona a Ghislaine al presentar a su padre. La transcripción recoge «Gisl Maswell»."
+        }
+      ],
+      "f18-rev-on-ghislaine-maxwell": [
+        {
+          "range": [
+            582,
+            584
+          ],
+          "time": "00:18:19",
+          "spans": [
+            {
+              "index": 582,
+              "start": 30,
+              "end": 34
+            },
+            {
+              "index": 583,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Gisl Maswell» · Ramírez menciona a Ghislaine al presentar a su padre. La transcripción recoge «Gisl Maswell»."
+        }
+      ],
+      "f20-ellison": [
+        {
+          "range": [
+            2783,
+            2785
+          ],
+          "time": "01:28:05",
+          "spans": [
+            {
+              "index": 2783,
+              "start": 29,
+              "end": 34
+            },
+            {
+              "index": 2784,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "«Larry Elison» · La referencia a Oracle permite reconocer a Ellison. El subtítulo escribe su apellido con una sola ele."
+        }
+      ],
+      "f18-rev-f20-ellison": [
+        {
+          "range": [
+            2783,
+            2785
+          ],
+          "time": "01:28:05",
+          "spans": [
+            {
+              "index": 2783,
+              "start": 29,
+              "end": 34
+            },
+            {
+              "index": 2784,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "«Larry Elison» · La referencia a Oracle permite reconocer a Ellison. El subtítulo escribe su apellido con una sola ele."
+        }
+      ],
+      "f75-nuland": [
+        {
+          "range": [
+            2446,
+            2447
+          ],
+          "time": "01:17:14",
+          "spans": [
+            {
+              "index": 2446,
+              "start": 12,
+              "end": 26
+            }
+          ],
+          "observation": "«Victoria Nulan» · El apellido se transcribe como «Nulan». Ramírez le atribuye unas palabras sobre Ucrania que el pasaje por sí solo no permite verificar."
+        }
+      ],
+      "f18-rev-f75-nuland": [
+        {
+          "range": [
+            2446,
+            2447
+          ],
+          "time": "01:17:14",
+          "spans": [
+            {
+              "index": 2446,
+              "start": 12,
+              "end": 26
+            }
+          ],
+          "observation": "«Victoria Nulan» · El apellido se transcribe como «Nulan». Ramírez le atribuye unas palabras sobre Ucrania que el pasaje por sí solo no permite verificar."
+        }
+      ],
+      "sf1821-leo-strauss": [
+        {
+          "range": [
+            2559,
+            2560
+          ],
+          "time": "01:21:02",
+          "spans": [
+            {
+              "index": 2559,
+              "start": 9,
+              "end": 19
+            }
+          ],
+          "observation": "«Leo Straus» · Identificación contextual de Strauss por la alusión a sus seguidores y a la lectura de los clásicos."
+        }
+      ],
+      "f18-rev-sf1821-leo-strauss": [
+        {
+          "range": [
+            2559,
+            2560
+          ],
+          "time": "01:21:02",
+          "spans": [
+            {
+              "index": 2559,
+              "start": 9,
+              "end": 19
+            }
+          ],
+          "observation": "«Leo Straus» · Identificación contextual de Strauss por la alusión a sus seguidores y a la lectura de los clásicos."
+        }
+      ],
+      "f39-platon": [
+        {
+          "range": [
+            2561,
+            2562
+          ],
+          "time": "01:21:06",
+          "spans": [
+            {
+              "index": 2561,
+              "start": 2,
+              "end": 8
+            }
+          ],
+          "observation": "«Platón» · Se cita a Platón al discutir cómo se han interpretado las ideas políticas de los filósofos griegos."
+        }
+      ],
+      "f18-rev-f39-platon": [
+        {
+          "range": [
+            2561,
+            2562
+          ],
+          "time": "01:21:06",
+          "spans": [
+            {
+              "index": 2561,
+              "start": 2,
+              "end": 8
+            }
+          ],
+          "observation": "«Platón» · Se cita a Platón al discutir cómo se han interpretado las ideas políticas de los filósofos griegos."
+        }
+      ],
+      "libro-sapiens-aristoteles": [
+        {
+          "range": [
+            2561,
+            2562
+          ],
+          "time": "01:21:06",
+          "spans": [
+            {
+              "index": 2561,
+              "start": 11,
+              "end": 22
+            }
+          ],
+          "observation": "«Aristóteles» · Ramírez cuestiona la lectura que atribuye a otros autores de los textos de Aristóteles y Platón."
+        }
+      ],
+      "f18-rev-libro-sapiens-aristoteles": [
+        {
+          "range": [
+            2561,
+            2562
+          ],
+          "time": "01:21:06",
+          "spans": [
+            {
+              "index": 2561,
+              "start": 11,
+              "end": 22
+            }
+          ],
+          "observation": "«Aristóteles» · Ramírez cuestiona la lectura que atribuye a otros autores de los textos de Aristóteles y Platón."
+        }
+      ],
+      "libro-espana-solucion-c03-petro": [
+        {
+          "range": [
+            2146,
+            2147
+          ],
+          "time": "01:08:18",
+          "spans": [
+            {
+              "index": 2146,
+              "start": 11,
+              "end": 16
+            },
+            {
+              "index": 2146,
+              "start": 25,
+              "end": 30
+            }
+          ],
+          "observation": "«Petro Petro» · El apellido se cita en el repaso de las relaciones de Washington con los gobiernos latinoamericanos."
+        },
+        {
+          "range": [
+            2154,
+            2155
+          ],
+          "time": "01:08:32",
+          "spans": [
+            {
+              "index": 2154,
+              "start": 2,
+              "end": 7
+            }
+          ],
+          "observation": "«Petro» · El apellido se cita en el repaso de las relaciones de Washington con los gobiernos latinoamericanos."
+        },
+        {
+          "range": [
+            2166,
+            2167
+          ],
+          "time": "01:08:50",
+          "spans": [
+            {
+              "index": 2166,
+              "start": 24,
+              "end": 29
+            }
+          ],
+          "observation": "«Petro» · El apellido se cita en el repaso de las relaciones de Washington con los gobiernos latinoamericanos."
+        }
+      ],
+      "f18-rev-libro-espana-solucion-c03-petro": [
+        {
+          "range": [
+            2146,
+            2147
+          ],
+          "time": "01:08:18",
+          "spans": [
+            {
+              "index": 2146,
+              "start": 11,
+              "end": 16
+            },
+            {
+              "index": 2146,
+              "start": 25,
+              "end": 30
+            }
+          ],
+          "observation": "«Petro Petro» · El apellido se cita en el repaso de las relaciones de Washington con los gobiernos latinoamericanos."
+        },
+        {
+          "range": [
+            2154,
+            2155
+          ],
+          "time": "01:08:32",
+          "spans": [
+            {
+              "index": 2154,
+              "start": 2,
+              "end": 7
+            }
+          ],
+          "observation": "«Petro» · El apellido se cita en el repaso de las relaciones de Washington con los gobiernos latinoamericanos."
+        },
+        {
+          "range": [
+            2166,
+            2167
+          ],
+          "time": "01:08:50",
+          "spans": [
+            {
+              "index": 2166,
+              "start": 24,
+              "end": 29
+            }
+          ],
+          "observation": "«Petro» · El apellido se cita en el repaso de las relaciones de Washington con los gobiernos latinoamericanos."
+        }
+      ],
+      "f20-google": [
+        {
+          "range": [
+            2782,
+            2783
+          ],
+          "time": "01:28:04",
+          "spans": [
+            {
+              "index": 2782,
+              "start": 4,
+              "end": 10
+            }
+          ],
+          "observation": "«Google» · El interlocutor menciona los servicios que presta Google en el debate sobre la dependencia de los proveedores tecnológicos."
+        }
+      ],
+      "f18-rev-f20-google": [
+        {
+          "range": [
+            2782,
+            2783
+          ],
+          "time": "01:28:04",
+          "spans": [
+            {
+              "index": 2782,
+              "start": 4,
+              "end": 10
+            }
+          ],
+          "observation": "«Google» · El interlocutor menciona los servicios que presta Google en el debate sobre la dependencia de los proveedores tecnológicos."
+        }
+      ],
+      "f20-oracle": [
+        {
+          "range": [
+            2783,
+            2784
+          ],
+          "time": "01:28:05",
+          "spans": [
+            {
+              "index": 2783,
+              "start": 18,
+              "end": 25
+            }
+          ],
+          "observation": "«Oraquel» · La referencia a las bases de datos y a Larry Ellison permite identificar como Oracle la empresa que el subtítulo transcribe como «Oraquel»."
+        },
+        {
+          "range": [
+            2787,
+            2788
+          ],
+          "time": "01:28:13",
+          "spans": [
+            {
+              "index": 2787,
+              "start": 30,
+              "end": 37
+            }
+          ],
+          "observation": "«Oraquel» · La referencia a las bases de datos y a Larry Ellison permite identificar como Oracle la empresa que el subtítulo transcribe como «Oraquel»."
+        }
+      ],
+      "f18-rev-f20-oracle": [
+        {
+          "range": [
+            2783,
+            2784
+          ],
+          "time": "01:28:05",
+          "spans": [
+            {
+              "index": 2783,
+              "start": 18,
+              "end": 25
+            }
+          ],
+          "observation": "«Oraquel» · La referencia a las bases de datos y a Larry Ellison permite identificar como Oracle la empresa que el subtítulo transcribe como «Oraquel»."
+        },
+        {
+          "range": [
+            2787,
+            2788
+          ],
+          "time": "01:28:13",
+          "spans": [
+            {
+              "index": 2787,
+              "start": 30,
+              "end": 37
+            }
+          ],
+          "observation": "«Oraquel» · La referencia a las bases de datos y a Larry Ellison permite identificar como Oracle la empresa que el subtítulo transcribe como «Oraquel»."
+        }
       ]
     },
     "ideas": [],
@@ -41632,6 +43979,56 @@ Object.assign(reviews, {
         "id": "f82-yolanda-diaz",
         "name": "Yolanda Díaz",
         "occurrences": 1
+      },
+      {
+        "id": "on-robert-maxwell",
+        "name": "Robert Maxwell",
+        "occurrences": 1
+      },
+      {
+        "id": "on-ghislaine-maxwell",
+        "name": "Ghislaine Maxwell",
+        "occurrences": 1
+      },
+      {
+        "id": "f20-ellison",
+        "name": "Larry Ellison",
+        "occurrences": 1
+      },
+      {
+        "id": "f75-nuland",
+        "name": "Victoria Nuland",
+        "occurrences": 1
+      },
+      {
+        "id": "sf1821-leo-strauss",
+        "name": "Leo Strauss",
+        "occurrences": 1
+      },
+      {
+        "id": "f39-platon",
+        "name": "Platón",
+        "occurrences": 1
+      },
+      {
+        "id": "libro-sapiens-aristoteles",
+        "name": "Aristóteles",
+        "occurrences": 1
+      },
+      {
+        "id": "libro-espana-solucion-c03-petro",
+        "name": "Gustavo Petro",
+        "occurrences": 4
+      },
+      {
+        "id": "f20-google",
+        "name": "Google",
+        "occurrences": 1
+      },
+      {
+        "id": "f20-oracle",
+        "name": "Oracle",
+        "occurrences": 2
       }
     ]
   },
@@ -41651,6 +44048,33 @@ Object.assign(reviews, {
         "note": "El interlocutor atribuye con dudas a González la comparación entre las señales de deterioro de una democracia y las grietas de un edificio.",
         "claimStatus": "mencion_en_la_transcripcion",
         "referenceOnly": true
+      },
+      {
+        "id": "on-jamie-dimon",
+        "name": "Jamie Dimon",
+        "kind": "Persona",
+        "subtitle": "Persona · F19",
+        "note": "La referencia a la dirección de un gran banco estadounidense y a la crisis bancaria apunta a Dimon. El subtítulo recoge «Jamie Dion».",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f75-mario-draghi",
+        "name": "Mario Draghi",
+        "kind": "Persona",
+        "subtitle": "Persona · F19",
+        "note": "La alusión al papel de Draghi en el diseño de sanciones a Rusia incluye el juego de palabras «mago Mario».",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f21-vonderleyen",
+        "name": "Ursula von der Leyen",
+        "kind": "Persona",
+        "subtitle": "Persona · F19",
+        "note": "El subtítulo escribe «ursula Wonder leger». La discusión sobre las sanciones europeas y el encargo a Draghi orienta la identificación.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
       }
     ],
     "edges": [
@@ -41660,6 +44084,33 @@ Object.assign(reviews, {
         "b": "on-felipe-gonzalez",
         "type": "Mención en el episodio",
         "note": "El interlocutor atribuye con dudas a González la comparación entre las señales de deterioro de una democracia y las grietas de un edificio.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f19-rev-on-jamie-dimon",
+        "a": "f19-episodio",
+        "b": "on-jamie-dimon",
+        "type": "Mención en el episodio",
+        "note": "La referencia a la dirección de un gran banco estadounidense y a la crisis bancaria apunta a Dimon. El subtítulo recoge «Jamie Dion».",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f19-rev-f75-mario-draghi",
+        "a": "f19-episodio",
+        "b": "f75-mario-draghi",
+        "type": "Mención en el episodio",
+        "note": "La alusión al papel de Draghi en el diseño de sanciones a Rusia incluye el juego de palabras «mago Mario».",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f19-rev-f21-vonderleyen",
+        "a": "f19-episodio",
+        "b": "f21-vonderleyen",
+        "type": "Mención en el episodio",
+        "note": "El subtítulo escribe «ursula Wonder leger». La discusión sobre las sanciones europeas y el encargo a Draghi orienta la identificación.",
         "confidence": "documentado",
         "claimStatus": "mencion_en_la_transcripcion"
       }
@@ -41698,6 +44149,178 @@ Object.assign(reviews, {
           ],
           "observation": "«Felipe González» · El interlocutor atribuye con dudas a González la comparación entre las señales de deterioro de una democracia y las grietas de un edificio."
         }
+      ],
+      "on-jamie-dimon": [
+        {
+          "range": [
+            536,
+            537
+          ],
+          "time": "00:18:54",
+          "spans": [
+            {
+              "index": 536,
+              "start": 14,
+              "end": 24
+            }
+          ],
+          "observation": "«Jamie Dion» · La referencia a la dirección de un gran banco estadounidense y a la crisis bancaria apunta a Dimon. El subtítulo recoge «Jamie Dion»."
+        }
+      ],
+      "f19-rev-on-jamie-dimon": [
+        {
+          "range": [
+            536,
+            537
+          ],
+          "time": "00:18:54",
+          "spans": [
+            {
+              "index": 536,
+              "start": 14,
+              "end": 24
+            }
+          ],
+          "observation": "«Jamie Dion» · La referencia a la dirección de un gran banco estadounidense y a la crisis bancaria apunta a Dimon. El subtítulo recoge «Jamie Dion»."
+        }
+      ],
+      "f75-mario-draghi": [
+        {
+          "range": [
+            1193,
+            1194
+          ],
+          "time": "00:42:07",
+          "spans": [
+            {
+              "index": 1193,
+              "start": 17,
+              "end": 28
+            }
+          ],
+          "observation": "«Mario dragi» · La alusión al papel de Draghi en el diseño de sanciones a Rusia incluye el juego de palabras «mago Mario»."
+        },
+        {
+          "range": [
+            1195,
+            1196
+          ],
+          "time": "00:42:10",
+          "spans": [
+            {
+              "index": 1195,
+              "start": 21,
+              "end": 26
+            }
+          ],
+          "observation": "«Mario» · La alusión al papel de Draghi en el diseño de sanciones a Rusia incluye el juego de palabras «mago Mario»."
+        },
+        {
+          "range": [
+            1196,
+            1197
+          ],
+          "time": "00:42:12",
+          "spans": [
+            {
+              "index": 1196,
+              "start": 21,
+              "end": 26
+            }
+          ],
+          "observation": "«Mario» · La alusión al papel de Draghi en el diseño de sanciones a Rusia incluye el juego de palabras «mago Mario»."
+        }
+      ],
+      "f19-rev-f75-mario-draghi": [
+        {
+          "range": [
+            1193,
+            1194
+          ],
+          "time": "00:42:07",
+          "spans": [
+            {
+              "index": 1193,
+              "start": 17,
+              "end": 28
+            }
+          ],
+          "observation": "«Mario dragi» · La alusión al papel de Draghi en el diseño de sanciones a Rusia incluye el juego de palabras «mago Mario»."
+        },
+        {
+          "range": [
+            1195,
+            1196
+          ],
+          "time": "00:42:10",
+          "spans": [
+            {
+              "index": 1195,
+              "start": 21,
+              "end": 26
+            }
+          ],
+          "observation": "«Mario» · La alusión al papel de Draghi en el diseño de sanciones a Rusia incluye el juego de palabras «mago Mario»."
+        },
+        {
+          "range": [
+            1196,
+            1197
+          ],
+          "time": "00:42:12",
+          "spans": [
+            {
+              "index": 1196,
+              "start": 21,
+              "end": 26
+            }
+          ],
+          "observation": "«Mario» · La alusión al papel de Draghi en el diseño de sanciones a Rusia incluye el juego de palabras «mago Mario»."
+        }
+      ],
+      "f21-vonderleyen": [
+        {
+          "range": [
+            1194,
+            1196
+          ],
+          "time": "00:42:08",
+          "spans": [
+            {
+              "index": 1194,
+              "start": 32,
+              "end": 38
+            },
+            {
+              "index": 1195,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "«ursula Wonder leger» · El subtítulo escribe «ursula Wonder leger». La discusión sobre las sanciones europeas y el encargo a Draghi orienta la identificación."
+        }
+      ],
+      "f19-rev-f21-vonderleyen": [
+        {
+          "range": [
+            1194,
+            1196
+          ],
+          "time": "00:42:08",
+          "spans": [
+            {
+              "index": 1194,
+              "start": 32,
+              "end": 38
+            },
+            {
+              "index": 1195,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "«ursula Wonder leger» · El subtítulo escribe «ursula Wonder leger». La discusión sobre las sanciones europeas y el encargo a Draghi orienta la identificación."
+        }
       ]
     },
     "ideas": [],
@@ -41706,6 +44329,21 @@ Object.assign(reviews, {
       {
         "id": "on-felipe-gonzalez",
         "name": "Felipe González",
+        "occurrences": 1
+      },
+      {
+        "id": "on-jamie-dimon",
+        "name": "Jamie Dimon",
+        "occurrences": 1
+      },
+      {
+        "id": "f75-mario-draghi",
+        "name": "Mario Draghi",
+        "occurrences": 3
+      },
+      {
+        "id": "f21-vonderleyen",
+        "name": "Ursula von der Leyen",
         "occurrences": 1
       }
     ]
@@ -41735,6 +44373,51 @@ Object.assign(reviews, {
         "note": "Ramírez atribuye a Vidal la imagen de quien ve gigantes porque los mira de rodillas.",
         "claimStatus": "mencion_en_la_transcripcion",
         "referenceOnly": true
+      },
+      {
+        "id": "cv26-aznar",
+        "name": "José María Aznar",
+        "kind": "Persona",
+        "subtitle": "Persona · F20",
+        "note": "Ramírez cuenta que respondió en redes a unas declaraciones de Aznar sobre Israel. El apellido figura como «Adnar».",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-alex-karp",
+        "name": "Alex Karp",
+        "kind": "Persona",
+        "subtitle": "Persona · F20",
+        "note": "El subtítulo recoge «Alex Carp». El contexto de Palantir, Peter Thiel y Ucrania permite reconocer a Karp.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f13-churchill",
+        "name": "Winston Churchill",
+        "kind": "Persona",
+        "subtitle": "Persona · F20",
+        "note": "Los interlocutores mencionan a Churchill al debatir la imagen de los dirigentes de la Segunda Guerra Mundial y quién escribe su historia.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "vf150-adolf-hitler",
+        "name": "Adolf Hitler",
+        "kind": "Persona",
+        "subtitle": "Persona · F20",
+        "note": "El entrevistador recuerda una conversación anterior sobre los inicios de Hitler en el contexto de la Segunda Guerra Mundial.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f21-vonderleyen",
+        "name": "Ursula von der Leyen",
+        "kind": "Persona",
+        "subtitle": "Persona · F20",
+        "note": "Identificación probable por la pronunciación del nombre y la referencia a los responsables políticos europeos. El subtítulo dice «Ursula Vereyen».",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
       }
     ],
     "edges": [
@@ -41753,6 +44436,51 @@ Object.assign(reviews, {
         "b": "f75-cesar-vidal",
         "type": "Mención en el episodio",
         "note": "Ramírez atribuye a Vidal la imagen de quien ve gigantes porque los mira de rodillas.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f20-rev-cv26-aznar",
+        "a": "f20-episodio",
+        "b": "cv26-aznar",
+        "type": "Mención en el episodio",
+        "note": "Ramírez cuenta que respondió en redes a unas declaraciones de Aznar sobre Israel. El apellido figura como «Adnar».",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f20-rev-on-alex-karp",
+        "a": "f20-episodio",
+        "b": "on-alex-karp",
+        "type": "Mención en el episodio",
+        "note": "El subtítulo recoge «Alex Carp». El contexto de Palantir, Peter Thiel y Ucrania permite reconocer a Karp.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f20-rev-f13-churchill",
+        "a": "f20-episodio",
+        "b": "f13-churchill",
+        "type": "Mención en el episodio",
+        "note": "Los interlocutores mencionan a Churchill al debatir la imagen de los dirigentes de la Segunda Guerra Mundial y quién escribe su historia.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f20-rev-vf150-adolf-hitler",
+        "a": "f20-episodio",
+        "b": "vf150-adolf-hitler",
+        "type": "Mención en el episodio",
+        "note": "El entrevistador recuerda una conversación anterior sobre los inicios de Hitler en el contexto de la Segunda Guerra Mundial.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f20-rev-f21-vonderleyen",
+        "a": "f20-episodio",
+        "b": "f21-vonderleyen",
+        "type": "Mención en el episodio",
+        "note": "Identificación probable por la pronunciación del nombre y la referencia a los responsables políticos europeos. El subtítulo dice «Ursula Vereyen».",
         "confidence": "documentado",
         "claimStatus": "mencion_en_la_transcripcion"
       }
@@ -41895,6 +44623,296 @@ Object.assign(reviews, {
           ],
           "observation": "«César Vidal» · Ramírez atribuye a Vidal la imagen de quien ve gigantes porque los mira de rodillas."
         }
+      ],
+      "cv26-aznar": [
+        {
+          "range": [
+            867,
+            868
+          ],
+          "time": "00:28:26",
+          "spans": [
+            {
+              "index": 867,
+              "start": 14,
+              "end": 30
+            }
+          ],
+          "observation": "«José María Adnar» · Ramírez cuenta que respondió en redes a unas declaraciones de Aznar sobre Israel. El apellido figura como «Adnar»."
+        },
+        {
+          "range": [
+            869,
+            871
+          ],
+          "time": "00:28:30",
+          "spans": [
+            {
+              "index": 869,
+              "start": 26,
+              "end": 36
+            },
+            {
+              "index": 870,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "«José María Adnar» · Ramírez cuenta que respondió en redes a unas declaraciones de Aznar sobre Israel. El apellido figura como «Adnar»."
+        }
+      ],
+      "f20-rev-cv26-aznar": [
+        {
+          "range": [
+            867,
+            868
+          ],
+          "time": "00:28:26",
+          "spans": [
+            {
+              "index": 867,
+              "start": 14,
+              "end": 30
+            }
+          ],
+          "observation": "«José María Adnar» · Ramírez cuenta que respondió en redes a unas declaraciones de Aznar sobre Israel. El apellido figura como «Adnar»."
+        },
+        {
+          "range": [
+            869,
+            871
+          ],
+          "time": "00:28:30",
+          "spans": [
+            {
+              "index": 869,
+              "start": 26,
+              "end": 36
+            },
+            {
+              "index": 870,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "«José María Adnar» · Ramírez cuenta que respondió en redes a unas declaraciones de Aznar sobre Israel. El apellido figura como «Adnar»."
+        }
+      ],
+      "on-alex-karp": [
+        {
+          "range": [
+            1203,
+            1204
+          ],
+          "time": "00:39:47",
+          "spans": [
+            {
+              "index": 1203,
+              "start": 22,
+              "end": 31
+            }
+          ],
+          "observation": "«Alex Carp» · El subtítulo recoge «Alex Carp». El contexto de Palantir, Peter Thiel y Ucrania permite reconocer a Karp."
+        }
+      ],
+      "f20-rev-on-alex-karp": [
+        {
+          "range": [
+            1203,
+            1204
+          ],
+          "time": "00:39:47",
+          "spans": [
+            {
+              "index": 1203,
+              "start": 22,
+              "end": 31
+            }
+          ],
+          "observation": "«Alex Carp» · El subtítulo recoge «Alex Carp». El contexto de Palantir, Peter Thiel y Ucrania permite reconocer a Karp."
+        }
+      ],
+      "f13-churchill": [
+        {
+          "range": [
+            2881,
+            2883
+          ],
+          "time": "01:34:37",
+          "spans": [
+            {
+              "index": 2881,
+              "start": 27,
+              "end": 33
+            },
+            {
+              "index": 2882,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "«Wiston Churchill» · Los interlocutores mencionan a Churchill al debatir la imagen de los dirigentes de la Segunda Guerra Mundial y quién escribe su historia."
+        },
+        {
+          "range": [
+            2905,
+            2906
+          ],
+          "time": "01:35:28",
+          "spans": [
+            {
+              "index": 2905,
+              "start": 13,
+              "end": 22
+            },
+            {
+              "index": 2905,
+              "start": 24,
+              "end": 31
+            }
+          ],
+          "observation": "«Churchill Churtil» · Los interlocutores mencionan a Churchill al debatir la imagen de los dirigentes de la Segunda Guerra Mundial y quién escribe su historia."
+        },
+        {
+          "range": [
+            2922,
+            2923
+          ],
+          "time": "01:35:57",
+          "spans": [
+            {
+              "index": 2922,
+              "start": 27,
+              "end": 36
+            }
+          ],
+          "observation": "«churchill» · Los interlocutores mencionan a Churchill al debatir la imagen de los dirigentes de la Segunda Guerra Mundial y quién escribe su historia."
+        }
+      ],
+      "f20-rev-f13-churchill": [
+        {
+          "range": [
+            2881,
+            2883
+          ],
+          "time": "01:34:37",
+          "spans": [
+            {
+              "index": 2881,
+              "start": 27,
+              "end": 33
+            },
+            {
+              "index": 2882,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "«Wiston Churchill» · Los interlocutores mencionan a Churchill al debatir la imagen de los dirigentes de la Segunda Guerra Mundial y quién escribe su historia."
+        },
+        {
+          "range": [
+            2905,
+            2906
+          ],
+          "time": "01:35:28",
+          "spans": [
+            {
+              "index": 2905,
+              "start": 13,
+              "end": 22
+            },
+            {
+              "index": 2905,
+              "start": 24,
+              "end": 31
+            }
+          ],
+          "observation": "«Churchill Churtil» · Los interlocutores mencionan a Churchill al debatir la imagen de los dirigentes de la Segunda Guerra Mundial y quién escribe su historia."
+        },
+        {
+          "range": [
+            2922,
+            2923
+          ],
+          "time": "01:35:57",
+          "spans": [
+            {
+              "index": 2922,
+              "start": 27,
+              "end": 36
+            }
+          ],
+          "observation": "«churchill» · Los interlocutores mencionan a Churchill al debatir la imagen de los dirigentes de la Segunda Guerra Mundial y quién escribe su historia."
+        }
+      ],
+      "vf150-adolf-hitler": [
+        {
+          "range": [
+            2883,
+            2884
+          ],
+          "time": "01:34:41",
+          "spans": [
+            {
+              "index": 2883,
+              "start": 7,
+              "end": 13
+            }
+          ],
+          "observation": "«Hitler» · El entrevistador recuerda una conversación anterior sobre los inicios de Hitler en el contexto de la Segunda Guerra Mundial."
+        }
+      ],
+      "f20-rev-vf150-adolf-hitler": [
+        {
+          "range": [
+            2883,
+            2884
+          ],
+          "time": "01:34:41",
+          "spans": [
+            {
+              "index": 2883,
+              "start": 7,
+              "end": 13
+            }
+          ],
+          "observation": "«Hitler» · El entrevistador recuerda una conversación anterior sobre los inicios de Hitler en el contexto de la Segunda Guerra Mundial."
+        }
+      ],
+      "f21-vonderleyen": [
+        {
+          "range": [
+            3645,
+            3646
+          ],
+          "time": "01:59:10",
+          "spans": [
+            {
+              "index": 3645,
+              "start": 25,
+              "end": 39
+            }
+          ],
+          "observation": "«Ursula Vereyen» · Identificación probable por la pronunciación del nombre y la referencia a los responsables políticos europeos. El subtítulo dice «Ursula Vereyen»."
+        }
+      ],
+      "f20-rev-f21-vonderleyen": [
+        {
+          "range": [
+            3645,
+            3646
+          ],
+          "time": "01:59:10",
+          "spans": [
+            {
+              "index": 3645,
+              "start": 25,
+              "end": 39
+            }
+          ],
+          "observation": "«Ursula Vereyen» · Identificación probable por la pronunciación del nombre y la referencia a los responsables políticos europeos. El subtítulo dice «Ursula Vereyen»."
+        }
       ]
     },
     "ideas": [],
@@ -41908,6 +44926,31 @@ Object.assign(reviews, {
       {
         "id": "f75-cesar-vidal",
         "name": "César Vidal",
+        "occurrences": 1
+      },
+      {
+        "id": "cv26-aznar",
+        "name": "José María Aznar",
+        "occurrences": 2
+      },
+      {
+        "id": "on-alex-karp",
+        "name": "Alex Karp",
+        "occurrences": 1
+      },
+      {
+        "id": "f13-churchill",
+        "name": "Winston Churchill",
+        "occurrences": 4
+      },
+      {
+        "id": "vf150-adolf-hitler",
+        "name": "Adolf Hitler",
+        "occurrences": 1
+      },
+      {
+        "id": "f21-vonderleyen",
+        "name": "Ursula von der Leyen",
         "occurrences": 1
       }
     ]
