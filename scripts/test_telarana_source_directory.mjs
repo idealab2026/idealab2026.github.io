@@ -273,7 +273,7 @@ assert.equal(infographicRow.children.length,8);
 const infographicLink=infographicRow.children[6].children[0];
 const pngLinks=context.window.IDEA_TELARANA_PUBLIC_PNG;
 assert.equal(infographicLink.href,pngLinks["94"]);
-assert.equal(context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"],"/la-telarana/infografias/f94-obama-ia-confianza-democratica.png");
+assert.equal(context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"],"/la-telarana/infografias/f94-obama-ia-y-democracia-a4.png");
 assert.equal(infographicLink.textContent,"Ver infografía ↗");
 assert.equal(infographicLink.target,"_blank");
 assert.equal(infographicLink.rel,"noopener noreferrer");

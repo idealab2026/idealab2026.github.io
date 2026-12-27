@@ -1,5 +1,6 @@
 // La copia editorial queda intacta. Solo se permite sustituir PNG registrados
 // y la única entrada a Pages es una imagen normalizada, sin metadatos de origen.
+import {checkBackground} from "./telarana-watermark.mjs";
 import assert from "node:assert/strict";
 import {createHash} from "node:crypto";
 import {execFileSync} from "node:child_process";
@@ -64,6 +65,7 @@ export function cleanImage(data) {
     const decoded = inflateSync(compressed,{maxOutputLength:stride*height,info:true});
     assert(decoded.buffer.length === stride*height && decoded.engine.bytesWritten === compressed.length, "Tamaño de imagen inconsistente");
     for (let i=0; i<decoded.buffer.length; i+=stride) assert(decoded.buffer[i] <= 4,"Filtro de imagen inválido");
+    checkBackground(decoded.buffer, width, height, header[9] === 2 ? 3 : 4, "Edición manual");
     return Buffer.concat([magic,chunk("IHDR",header),chunk("tEXt",Buffer.from("Author\0@IdeaLabES")),
         chunk("IDAT",compressed),chunk("IEND",Buffer.alloc(0))]);
 }
@@ -125,7 +127,7 @@ export function packageInfographics(base, {originals=source, publish=false}={}) 
             assert(cleanImage(data).equals(data), "F"+code+" · Limpiar la edición manual antes de registrarla");
             if (publish) {
                 for (const alias of fs.readdirSync(path.dirname(target))) {
-                    if (alias.startsWith("f"+code+"-") && alias.endsWith(".png")) {
+                    if (alias !== "f94-obama-ia-confianza-democratica.png" && alias.startsWith("f"+code+"-") && alias.endsWith(".png")) {
                         fs.writeFileSync(path.join(path.dirname(target),alias),data);
                     }
                 }
