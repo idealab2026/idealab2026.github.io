@@ -35373,7 +35373,16 @@
             "https://www.regjeringen.no/no/dokumenter/nou-2000-6/id142668/?ch=3",
             "https://mossad.gov.il/en/history"
           ],
-          "methodologicalStatus": "Texto completo del TXT de NotebookLM leído de vuelta; 99.744 caracteres, sin minutajes fiables. El documento manual F69 está creado y vacío. En el grafo se retiraron 80 tiempos no verificables y 259 referencias de URL temporizadas. Biografías ampliadas con primarias y 8 vínculos reclasificados como hechos documentados; el resto del relato no está verificado automáticamente."
+          "methodologicalStatus": "Texto completo del TXT de NotebookLM leído de vuelta; 99.744 caracteres, sin minutajes fiables. El documento manual F69 está creado y vacío. En el grafo se retiraron 80 tiempos no verificables y 259 referencias de URL temporizadas. Biografías ampliadas con primarias y 8 vínculos reclasificados como hechos documentados; el resto del relato no está verificado automáticamente.",
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "a09110c2e49c4bff38d04f861c0422d418e0a2d0bbaf3cf8e35b25bdc506c147",
+          "timecodedTranscriptSegments": 910,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 114890,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 112420
         },
         "analysisCoverage": {
           "percent": 61,
@@ -35543,6 +35552,91 @@
               "findings": "Cierre sobre España, Marruecos, Sáhara y Pegasus. Se conservan las distinciones entre documentación judicial, proyecciones políticas y rumores sobre personas. Cierre del episodio. Anclas previas coincidentes en el original: 8."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "REHYGPW0c8k",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "a09110c2e49c4bff38d04f861c0422d418e0a2d0bbaf3cf8e35b25bdc506c147",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 910,
+          "first": "00:00:00",
+          "last": "01:50:55",
+          "sourceTextSha256": "2e1f648f769aabdbb941d8d29ac54c3ef88ef7ce10aac812cd285d3b5043eb1f",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "ac686b164844b375f377fa0dfc3fa21066fc86e9068c8cb77804cdaa7e9beeba"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "a53b2f62bc98bf47806daea04ca2e92fb2cf3a9440a74aa33adbb14ea6bde899"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "8813c8b03e6fdbc25dc9371dbf58608ecf959d7668d5b24a2a837769553b4ebb"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "d1ec0bb7019b5f07a3776e4a72b4b75c73c0048ec50d68fb4b0929afe4eef817"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "3b25eb5109a5e93e6ddfb59bbabb5ddcd70da3501f33b94302c6feb7e8cb1fec"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "c5254794623f1a6117671978f6643de05de535009e25649b68bbb104f5ea36b7"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "eb43baf0e53bbff1aede9bcb387c43cb3025da98bba009b10523c773d6be40b6"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "fda4852b4f4f1b5ca94a85be7468a01afcae5e79b8fffb673465db43719e7a3d"
+            },
+            {
+              "start": 800,
+              "end": 900,
+              "sha256": "9c16399e1c48e74b7aaaf2b8724c9d25b59c2c373024f544fcb4d8424423877c"
+            },
+            {
+              "start": 900,
+              "end": 910,
+              "sha256": "67ae9263b21e776fb8940685cf3f7bb372ede3cac0261c0284bd4ab9306907b7"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 116,
+            "relacion": 161,
+            "idea": 37,
+            "acontecimiento": 7
+          },
+          "nameCases": 84,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 200,
+            "relacion": 244,
+            "idea": 37,
+            "acontecimiento": 7
+          }
         }
       },
       {
@@ -41993,7 +42087,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 52,
+    "captionFilesWithTimecodes": 53,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
