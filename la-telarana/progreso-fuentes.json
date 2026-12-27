@@ -29693,7 +29693,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "831b7dc3331c0297d40b12b37f055cd29e1a92099f14a052022c75d4dde5795c",
+          "timecodedTranscriptSegments": 1399,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 195702,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 192088
         },
         "analysisCoverage": {
           "percent": 20,
@@ -29812,6 +29821,111 @@
               "findings": "Cuestiones abiertas sobre tumbas, Tutankamón, lectura del relato platónico sobre la Atlántida, circulación de hipótesis del misterio e historia de las religiones. El cierre compara respuestas arquitectónicas y calendáricas entre culturas y examina posibles contactos del Pacífico. Se distingue asociación formal y contacto histórico. Se reutiliza el contraste F40 sobre la tumba KV62 y se añade evidencia independiente de contacto en Rapa Nui."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "zYmH-59KakM",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "831b7dc3331c0297d40b12b37f055cd29e1a92099f14a052022c75d4dde5795c",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 1399,
+          "first": "00:00:00",
+          "last": "02:58:08",
+          "sourceTextSha256": "05bce7d21ca943ff5a8cfc8578b155bc32ee145f3859297bb9fd05ed9b818164",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "f1be44eda8bda960e9d2a37f50810ce9d21e7ab7bc20dd6b01e080739dff3313"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "fdff0e5dc21089b8d3fa0ca3f13b08509e439ff708c45efaea915b5e94a859ae"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "1d1ee9f8f0e7106e86e34ed05f79cba9b4ea4e2db59ce52ad78f9287218a39b8"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "f2eb34af8b367877207cfd8e7c5f2e7ef0a9be5a7c338a2d3b763023fac302a8"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "76b964ec68065a9d66d286ef565e9f864a5568a3b69bedf82551ab07f6738054"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "1968c8e6379b2936a5dbd718e8e748ca0a457aa93d590113af2824d2a608a62e"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "51a0e33f002d35f6f6246d77ba4bda86fa8fd39655a971b50752b83b74f2457f"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "ef6ccf228d0ccb2dc4e6954ff76dc64dc417f1171ab0b8ef78d60c7a4f3ecd09"
+            },
+            {
+              "start": 800,
+              "end": 900,
+              "sha256": "237613bd11d6ba70af6b40e71de4a53598c935f6458c90e66f88120575e1ae6d"
+            },
+            {
+              "start": 900,
+              "end": 1000,
+              "sha256": "3e561f2a6c9d42c2b3cdbc4922c746a483d9a253bac4ee42d4ae116c8bc18aa7"
+            },
+            {
+              "start": 1000,
+              "end": 1100,
+              "sha256": "bf78ddc193cace90b41a4eed1d8dadbd4571d6ad73b6767954c58b669bc72b17"
+            },
+            {
+              "start": 1100,
+              "end": 1200,
+              "sha256": "0aa4be015fd55827209c3da5c41975db6d4755cad9c4517133c704789cdcab8e"
+            },
+            {
+              "start": 1200,
+              "end": 1300,
+              "sha256": "68328ce6783921dc47d0928b55945fd11809db324949b23d8425d2ebafb30c20"
+            },
+            {
+              "start": 1300,
+              "end": 1399,
+              "sha256": "2521270b14b17c00ca8924a31e9f0fe6a593edf7c60d0d7fd805282d89c6a9db"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 41,
+            "relacion": 63,
+            "idea": 65,
+            "acontecimiento": 3
+          },
+          "nameCases": 10,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 51,
+            "relacion": 73,
+            "idea": 65,
+            "acontecimiento": 3
+          }
         }
       },
       {
@@ -40291,7 +40405,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 32,
+    "captionFilesWithTimecodes": 33,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,

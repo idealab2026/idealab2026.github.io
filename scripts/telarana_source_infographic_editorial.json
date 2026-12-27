@@ -15114,5 +15114,140 @@
         ]
       }
     ]
+  },
+  {
+    "code": "45",
+    "file": "f45-resumen-piramides-obras.png",
+    "title": "Egipto a pie de obra",
+    "tags": "PÓDCAST  ·  F45",
+    "credit": "Tito Vivas\nPiedra, ritos y tecnología",
+    "accent": "794322",
+    "tint": "F2E6CE",
+    "thesis": "Un capataz registró el traslado de piedra para Keops. Ese diario permite seguir una parte de la obra, aunque todavía se discute cómo se elevaron los bloques.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Una obra para el rey y sus dioses",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "Saber y audiencia",
+            "start": "00:00:00",
+            "end": "00:20:14",
+            "icon": "lightbulb",
+            "body": "Vivas recuerda que aprender abre nuevas preguntas. En las redes, una polémica puede multiplicar las visitas de un vídeo aunque no añada una sola prueba.",
+            "evidence": {
+              "idea": "00:04:47",
+              "support": "00:14:52"
+            }
+          },
+          {
+            "title": "La primera colina",
+            "start": "00:20:14",
+            "end": "00:38:22",
+            "icon": "pyramid",
+            "body": "Para los egipcios la tierra surgía de las aguas al comienzo de la creación. Vivas relaciona esa imagen con la tumba real y sigue el paso de la pirámide escalonada a las de caras lisas.",
+            "evidence": {
+              "idea": "00:23:32",
+              "support": "00:32:45"
+            }
+          },
+          {
+            "title": "Corazón y estrellas",
+            "start": "00:38:22",
+            "end": "01:06:32",
+            "icon": "sun.max",
+            "body": "El juicio del corazón valoraba la conducta del difunto. En la vida cotidiana, seguir el movimiento del cielo ayudaba a medir horas y ordenar el calendario.",
+            "evidence": {
+              "idea": "00:40:18",
+              "support": "00:55:52"
+            }
+          },
+          {
+            "title": "Muchas cuadrillas",
+            "start": "01:06:32",
+            "end": "01:19:08",
+            "icon": "hammer",
+            "body": "Varias cuadrillas podían trabajar en paralelo sobre caras distintas. Calcular un único bloque tras otro para encajar en los veinte años recogidos por Heródoto distorsiona el esfuerzo.",
+            "evidence": {
+              "idea": "01:10:25",
+              "support": "01:16:22"
+            }
+          },
+          {
+            "title": "El diario del capataz",
+            "start": "01:19:08",
+            "end": "01:21:57",
+            "icon": "sailboat",
+            "body": "Los papiros del mar Rojo identifican al equipo y la obra de Keops. Registran el transporte desde la cantera y dejan abierta la forma de elevar la piedra.",
+            "evidence": {
+              "idea": "01:19:47",
+              "support": "01:20:03"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Cuándo una explicación resiste la prueba",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "Dos pendientes",
+            "start": "01:21:57",
+            "end": "01:33:53",
+            "icon": "triangle",
+            "body": "La pirámide acodada cambia de ángulo a media altura. Frente a la explicación por riesgo de derrumbe, Belmonte y Magli exploran una relación con el calendario.",
+            "evidence": {
+              "idea": "01:23:14",
+              "support": "01:25:07"
+            }
+          },
+          {
+            "title": "Ocho supuestos túneles",
+            "start": "01:33:53",
+            "end": "01:44:16",
+            "icon": "scope",
+            "body": "ScanPyramids empleó muones para estudiar la pirámide de Keops. El anuncio de túneles bajo Kefrén partió de otra técnica y carece de confirmación sobre el terreno.",
+            "evidence": {
+              "idea": "01:37:11",
+              "support": "01:38:17"
+            }
+          },
+          {
+            "title": "Leer las huellas",
+            "start": "01:44:16",
+            "end": "02:06:53",
+            "icon": "eye",
+            "body": "Dos jeroglíficos superpuestos pueden crear el dibujo aparente de una máquina. En las prótesis de madera, las sujeciones y las señales de uso ayudan a evaluar su función.",
+            "evidence": {
+              "idea": "01:54:18",
+              "support": "02:00:29"
+            }
+          },
+          {
+            "title": "Servir y gobernar",
+            "start": "02:06:53",
+            "end": "02:29:34",
+            "icon": "crown",
+            "body": "En los campos del más allá, las figurillas funerarias debían responder al trabajo en lugar del difunto. La imagen seductora de Cleopatra también oculta una función concreta, gobernar.",
+            "evidence": {
+              "idea": "02:13:10",
+              "support": "02:21:13"
+            }
+          },
+          {
+            "title": "Un viaje posible",
+            "start": "02:29:34",
+            "end": "02:58:08",
+            "icon": "globe",
+            "body": "Platón da autoridad a la Atlántida al remontar la tradición a Egipto. Cruzar el Atlántico en una réplica prueba que la travesía es posible. Queda por documentar que se hiciera.",
+            "evidence": {
+              "idea": "02:34:53",
+              "support": "02:55:24"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

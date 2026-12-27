@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "45": "/la-telarana/infografias/f45-resumen-piramides-obras.png",
   "44": "/la-telarana/infografias/f44-resumen-poder-roma.png",
   "42": "/la-telarana/infografias/f42-resumen-jesus-arqueologia.png",
   "43": "/la-telarana/infografias/f43-resumen-caida-constantinopla.png",
@@ -62,6 +63,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "45": "https://drive.google.com/file/d/1OHnx2iQf5S6MDg7cURWH_cu6UffK1aUk/view?usp=drivesdk",
   "44": "https://drive.google.com/file/d/19kzcyhOOdwyEewJJKMFv681XmM6n5ZmE/view?usp=drivesdk",
   "42": "https://drive.google.com/file/d/1fGozQmrWf1sNkMh3rbpms8eSuarjfPgj/view?usp=drivesdk",
   "43": "https://drive.google.com/file/d/1MeZyKvW3oN2PiHBYj9derOcNuC-Pr5FR/view?usp=drivesdk",
