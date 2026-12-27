@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "38": "/la-telarana/infografias/f38-resumen-arqueologia-y-misterio.png",
   "37": "/la-telarana/infografias/f37-resumen-william-miller-relatos.png",
   "35": "/la-telarana/infografias/f35-resumen-estados-unidos-iran.png",
   "34": "/la-telarana/infografias/f34-resumen-francisco-y-la-curia.png",
@@ -55,6 +56,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "38": "https://drive.google.com/file/d/1hdMmrzFdiiDifKRa2f0ylyKeXeaaAGs6/view?usp=drivesdk",
   "37": "https://drive.google.com/file/d/1-N-9nWJHaDnpNIVC2gd8yZnhn0RarEsa/view?usp=drivesdk",
   "35": "https://drive.google.com/file/d/13kbU8S2daw8vBvtfJlzTsAQDE6xxtwA4/view?usp=drivesdk",
   "34": "https://drive.google.com/file/d/13mK1DRU5AopprsrHMbqxEUXi2YrUrTWS/view?usp=drivesdk",

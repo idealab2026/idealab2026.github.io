@@ -14187,5 +14187,130 @@
       }
     ],
     "locatorLabel": "Líneas del texto sin minutaje"
+  },
+  {
+    "code": "38",
+    "file": "f38-resumen-arqueologia-y-misterio.png",
+    "title": "¿Quién levantó\nlas pirámides?",
+    "tags": "PÓDCAST  ·  F38",
+    "credit": "Jordi Wild con Tito Vivas, Juan José Sánchez-Oro, William Miller e Iván Martínez",
+    "accent": "155266",
+    "tint": "DCEDEB",
+    "thesis": "El diario de Merer registra entregas de piedra durante el reinado de Keops. El desacuerdo empieza al preguntar cómo se elevaron los bloques y qué pruebas tendría que aportar una explicación alternativa.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cómo interpretar una pista",
+        "icon": "eye",
+        "blocks": [
+          {
+            "title": "La luz en Stonehenge",
+            "start": "L. 1",
+            "end": "L. 191",
+            "icon": "sun.max",
+            "body": "La salida del sol en el solsticio permite observar una alineación de las piedras. Para atribuirle una finalidad concreta hay que reconstruir cómo usaban el lugar sus constructores.",
+            "evidence": {
+              "idea": "L. 139",
+              "support": "L. 140"
+            }
+          },
+          {
+            "title": "Seres que bajan del cielo",
+            "start": "L. 191",
+            "end": "L. 448",
+            "icon": "book",
+            "body": "Iván compara relatos antiguos con testimonios de ovnis. Sus interlocutores piden distinguir el lenguaje religioso de Enoc y Ezequiel de las palabras que usaría hoy un testigo.",
+            "evidence": {
+              "idea": "L. 247",
+              "support": "L. 249"
+            }
+          },
+          {
+            "title": "Los supuestos astronautas",
+            "start": "L. 448",
+            "end": "L. 752",
+            "icon": "magnifyingglass",
+            "body": "Las pinturas de Tassili adquirieron una lectura espacial en el siglo XX. Quien busca un casco puede pasar por alto otros motivos del mismo conjunto que ayudan a interpretar la figura.",
+            "evidence": {
+              "idea": "L. 593",
+              "support": "L. 687"
+            }
+          },
+          {
+            "title": "Nazca y White Sands",
+            "start": "L. 752",
+            "end": "L. 938",
+            "icon": "map",
+            "body": "En Nazca, fijarse solo en las líneas deja fuera las figuras y los centros ceremoniales. En Norteamérica, la datación de huellas abrió de nuevo el debate sobre la llegada de población.",
+            "evidence": {
+              "idea": "L. 765",
+              "support": "L. 831"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Obras, documentos y preguntas abiertas",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "La caliza de Tura",
+            "start": "L. 938",
+            "end": "L. 1127",
+            "icon": "doc.text",
+            "body": "Los papiros de Merer describen el traslado de piedra para la Gran Pirámide. El diario permite reconstruir la logística aunque deje sin detallar cómo se izaron los bloques.",
+            "evidence": {
+              "idea": "L. 1017",
+              "support": "L. 1020"
+            }
+          },
+          {
+            "title": "El orden de las obras",
+            "start": "L. 1127",
+            "end": "L. 1463",
+            "icon": "clock",
+            "body": "Las distintas pendientes de las pirámides egipcias permiten seguir cambios de diseño. Vivas pide la misma atención a las fechas antes de reunir construcciones andinas bajo un único origen.",
+            "evidence": {
+              "idea": "L. 1202",
+              "support": "L. 1356"
+            }
+          },
+          {
+            "title": "La fecha de la Atlántida",
+            "start": "L. 1463",
+            "end": "L. 1719",
+            "icon": "book",
+            "body": "Los nueve mil años que menciona Platón se comparan con un cambio climático remoto. Una coincidencia de fechas aún deja por localizar los restos de la ciudad del relato.",
+            "evidence": {
+              "idea": "L. 1602",
+              "support": "L. 1611"
+            }
+          },
+          {
+            "title": "Dos lugares en discusión",
+            "start": "L. 1719",
+            "end": "L. 1911",
+            "icon": "globe",
+            "body": "Los pilares de Göbekli Tepe muestran una organización temprana. En Doñana, el debate distingue una posible relación con Tartessos de la identificación con la isla de Platón.",
+            "evidence": {
+              "idea": "L. 1750",
+              "support": "L. 1802"
+            }
+          },
+          {
+            "title": "Túneles bajo Kefrén",
+            "start": "L. 1911",
+            "end": "Fin L. 2119",
+            "icon": "scope",
+            "body": "Biondi interpreta señales de radar como estructuras profundas. Comprobar el método en espacios conocidos ayudaría a probar esa lectura. Una señal sin explicar tampoco acredita una obra extraterrestre.",
+            "evidence": {
+              "idea": "L. 1928",
+              "support": "L. 2056"
+            }
+          }
+        ]
+      }
+    ],
+    "locatorLabel": "Líneas del texto sin minutaje"
   }
 ]
