@@ -18856,5 +18856,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "72",
+    "file": "f72-resumen-decisiones-y-errores.png",
+    "title": "Quién decide en el Mossad\ny qué cuesta equivocarse",
+    "tags": "PÓDCAST  ·  F72",
+    "credit": "Eric Frattini\nTiene Sentido",
+    "accent": "244A60",
+    "tint": "E3EFF0",
+    "thesis": "Frattini atribuye la autorización final de las operaciones al primer ministro israelí. Los casos de Jordania y Noruega ilustran dos costes de un error de identificación o de cálculo.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cómo se reparte la responsabilidad",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "title": "El sesgo del secreto",
+            "start": "00:00:00",
+            "end": "00:14:36",
+            "icon": "mic",
+            "body": "Los éxitos pueden quedar ocultos durante décadas. Frattini recuerda que un fracaso deja detenciones y titulares, lo que distorsiona la imagen pública de un servicio.",
+            "evidence": {
+              "idea": "00:05:23",
+              "support": "00:08:30"
+            }
+          },
+          {
+            "title": "Tres servicios",
+            "start": "00:14:36",
+            "end": "00:24:31",
+            "icon": "globe",
+            "body": "El Mossad actúa en el exterior, el Shin Bet se encarga de la seguridad interior y Aman de la inteligencia militar. Sus responsables coordinan las prioridades.",
+            "evidence": {
+              "idea": "00:18:57",
+              "support": "00:24:06"
+            }
+          },
+          {
+            "title": "La autorización",
+            "start": "00:24:31",
+            "end": "00:33:18",
+            "icon": "doc",
+            "body": "Según Frattini, la decisión sobre un objetivo pasa por una revisión interna y llega al primer ministro. Los datos sobre una persona también pueden exponer a terceros.",
+            "evidence": {
+              "idea": "00:26:56",
+              "support": "00:31:24"
+            }
+          },
+          {
+            "title": "Informantes y riesgo",
+            "start": "00:33:18",
+            "end": "00:50:00",
+            "icon": "person.2",
+            "body": "El recuerdo de un atentado junto a un café de Jerusalén ilustra la exposición civil. Frattini llama sayanim a colaboradores ocasionales. La religión no acredita esa colaboración.",
+            "evidence": {
+              "idea": "00:36:33",
+              "support": "00:45:14"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Cuatro casos y sus consecuencias",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "Los buscas",
+            "start": "00:50:00",
+            "end": "01:03:51",
+            "icon": "exclamationmark.triangle",
+            "body": "Frattini vincula la explosión de aparatos de Hizbulá con la cadena de suministro. La lesión del embajador iraní ilustra la dificultad de prever quién llevaría cada dispositivo.",
+            "evidence": {
+              "idea": "00:57:22",
+              "support": "01:01:57"
+            }
+          },
+          {
+            "title": "La unidad 8200",
+            "start": "01:03:51",
+            "end": "01:15:04",
+            "icon": "doc",
+            "body": "El invitado sitúa la unidad en la inteligencia militar. Cita el caso de Stuxnet en Natanz para explicar cómo los efectos de una intervención pueden traspasar fronteras.",
+            "evidence": {
+              "idea": "01:07:27",
+              "support": "01:13:28"
+            }
+          },
+          {
+            "title": "Eichmann",
+            "start": "01:15:04",
+            "end": "01:20:46",
+            "icon": "person.2",
+            "body": "Una pista familiar condujo hasta el trabajador de Mercedes-Benz que usaba el nombre de Ricardo Klement. Frattini recuerda su encuentro con Peter Malkin, uno de los agentes.",
+            "evidence": {
+              "idea": "01:16:22",
+              "support": "01:19:09"
+            }
+          },
+          {
+            "title": "Los archivos iraníes",
+            "start": "01:20:46",
+            "end": "01:32:04",
+            "icon": "book",
+            "body": "Para Frattini, conservar los expedientes tenía más valor que destruir el almacén. Exhibir los documentos permitió hacer pública la acusación y someterla a examen.",
+            "evidence": {
+              "idea": "01:25:32",
+              "support": "01:30:26"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Decisiones políticas y daños a terceros",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "Las dos varas",
+            "start": "01:32:04",
+            "end": "01:42:15",
+            "icon": "doc",
+            "body": "Según Frattini, Obama objetaba al asesinato de científicos iraníes. El periodista contrasta esa postura con el programa de selección de objetivos de su gobierno, Disposition Matrix.",
+            "evidence": {
+              "idea": "01:37:03",
+              "support": "01:37:53"
+            }
+          },
+          {
+            "title": "Cambio de director",
+            "start": "01:42:15",
+            "end": "01:54:46",
+            "icon": "person.2",
+            "body": "La colaboración con Washington puede variar de un caso a otro. La sucesión de Meir Dagan por Tamir Pardo ilustra cómo los objetivos persisten al cambiar el mando.",
+            "evidence": {
+              "idea": "01:48:17",
+              "support": "01:53:40"
+            }
+          },
+          {
+            "title": "Crisis en Jordania",
+            "start": "01:54:46",
+            "end": "02:03:45",
+            "icon": "shield",
+            "body": "El intento de matar a Jaled Mesal derivó en una crisis con el rey Hussein. Israel entregó el antídoto y liberó al dirigente de Hamás Ahmed Yassin, según el relato.",
+            "evidence": {
+              "idea": "02:00:46",
+              "support": "02:02:22"
+            }
+          },
+          {
+            "title": "Lillehammer",
+            "start": "02:03:45",
+            "end": "02:08:03",
+            "icon": "exclamationmark.triangle",
+            "body": "Un camarero marroquí, Ahmed Bouchiki, fue confundido con Ali Hassan Salameh y asesinado. La policía noruega identificó y detuvo a varios integrantes del grupo.",
+            "evidence": {
+              "idea": "02:05:02",
+              "support": "02:05:49"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De la memoria de los agentes al control público",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "En Sudán",
+            "start": "02:08:03",
+            "end": "02:16:10",
+            "icon": "map",
+            "body": "Frattini recuerda el monumento al espía Eli Cohen. Otro tipo de operación movilizó aviones de transporte para evacuar a judíos etíopes que habían llegado a Sudán.",
+            "evidence": {
+              "idea": "02:12:37",
+              "support": "02:13:59"
+            }
+          },
+          {
+            "title": "Alertas y civiles",
+            "start": "02:16:10",
+            "end": "02:32:32",
+            "icon": "shield",
+            "body": "El invitado cuestiona la respuesta a los avisos previos al 7 de octubre. En Gaza, la protección de hospitales y el reparto de ayuda importan para valorar el daño civil.",
+            "evidence": {
+              "idea": "02:18:53",
+              "support": "02:29:20"
+            }
+          },
+          {
+            "title": "La mediación",
+            "start": "02:32:32",
+            "end": "02:45:03",
+            "icon": "globe",
+            "body": "Frattini recuerda la conferencia de Madrid, que reunió a israelíes y delegaciones árabes. Los Acuerdos de Abraham abrieron después relaciones bilaterales en la región.",
+            "evidence": {
+              "idea": "02:38:55",
+              "support": "02:43:39"
+            }
+          },
+          {
+            "title": "La rendición de cuentas",
+            "start": "02:45:03",
+            "end": "03:07:18",
+            "icon": "building.columns",
+            "body": "Frattini califica de rumor una versión sobre Marruecos. Al hablar de España reclama que los responsables públicos comparezcan y expliquen sus decisiones en el Parlamento.",
+            "evidence": {
+              "idea": "02:52:18",
+              "support": "03:04:33"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

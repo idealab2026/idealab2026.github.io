@@ -546,6 +546,30 @@
           "text": "Een Lealajay",
           "discard": true,
           "reason": "La transcripción interrumpe el relato de las burlas con una secuencia ininteligible que no permite identificar otro referente."
+        },
+        {
+          "key": "F68/315/22/315/25/dd54327aa97aa21a",
+          "text": "Elí",
+          "discard": true,
+          "reason": "En la cita evangélica significa «Dios mío». Coincide al quitar la tilde con el nombre de una presentadora de otra fuente."
+        },
+        {
+          "key": "F68/315/27/315/30/dd54327aa97aa21a",
+          "text": "elí",
+          "discard": true,
+          "reason": "Repetición de la invocación traducida inmediatamente como «Dios mío». La otra fuente nombra a una presentadora."
+        },
+        {
+          "key": "F68/315/66/315/69/dd54327aa97aa21a",
+          "text": "elí",
+          "discard": true,
+          "reason": "Repetición de la invocación traducida inmediatamente como «Dios mío». La otra fuente nombra a una presentadora."
+        },
+        {
+          "key": "F68/315/71/315/74/dd54327aa97aa21a",
+          "text": "elí",
+          "discard": true,
+          "reason": "Repetición de la invocación traducida inmediatamente como «Dios mío». La otra fuente nombra a una presentadora."
         }
       ]
     },
@@ -1332,6 +1356,358 @@
           "text": "Nieto de Ho",
           "discard": true,
           "reason": "Alusión familiar al comandante de Auschwitz ya marcado. No identifica al nieto por nombre."
+        }
+      ]
+    },
+    "F72": {
+      "decisions": [
+        {
+          "key": "F72/130/52/130/57/4cac370ab2ae8b2e",
+          "text": "David",
+          "entity": "f72-david-en-el-recuerdo-de-frattini",
+          "reason": "El interlocutor de la anécdota infantil solo está identificado por su nombre de pila."
+        },
+        {
+          "key": "F72/243/142/243/146/e57cab984926999d",
+          "text": "Dios",
+          "discard": true,
+          "reason": "Interjección o fórmula de deseo, sin desarrollo teológico."
+        },
+        {
+          "key": "F72/267/17/267/35/e440eee649750985",
+          "text": "historia de España",
+          "discard": true,
+          "reason": "Expresión genérica dentro del razonamiento. No hay una referencia a la obra homónima."
+        },
+        {
+          "key": "F72/327/4/327/8/cade624f08f2f38e",
+          "text": "Dios",
+          "discard": true,
+          "reason": "Interjección o fórmula de deseo, sin desarrollo teológico."
+        },
+        {
+          "key": "F72/327/17/327/21/cade624f08f2f38e",
+          "text": "Dios",
+          "discard": true,
+          "reason": "Interjección o fórmula de deseo, sin desarrollo teológico."
+        },
+        {
+          "key": "F72/361/64/361/75/b6a4ef416efc582c",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Expresión genérica dentro del razonamiento. No hay una referencia a la obra homónima."
+        },
+        {
+          "key": "F72/370/20/370/26/36f571fa567d9acd",
+          "text": "franco",
+          "discard": true,
+          "reason": "Forma parte de la expresión piso franco, empleada como sustantivo común."
+        },
+        {
+          "key": "F72/370/43/370/49/36f571fa567d9acd",
+          "text": "franco",
+          "discard": true,
+          "reason": "Forma parte de la expresión piso franco, empleada como sustantivo común."
+        },
+        {
+          "key": "F72/541/49/541/59/fb87ea8fed00d3d2",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Expresión genérica dentro del razonamiento. No hay una referencia a la obra homónima."
+        },
+        {
+          "key": "F72/554/20/554/30/1040a9c065d448dd",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Expresión genérica dentro del razonamiento. No hay una referencia a la obra homónima."
+        },
+        {
+          "key": "F72/572/109/573/7/eedaeb98dd9b4a4b",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Expresión genérica dentro del razonamiento. No hay una referencia a la obra homónima."
+        },
+        {
+          "key": "F72/577/108/577/118/8f5640f7dfb81df4",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Expresión genérica dentro del razonamiento. No hay una referencia a la obra homónima."
+        },
+        {
+          "key": "F72/609/32/609/40/8a51a82c5ae9052a",
+          "text": "Mercedes",
+          "entity": "f69-mercedes-benz",
+          "reason": "El pasaje identifica a la empresa automovilística en Argentina."
+        },
+        {
+          "key": "F72/623/30/623/35/6850cce1375c22cf",
+          "text": "David",
+          "entity": "vf150-david-ben-gurion",
+          "reason": "El apellido que sigue identifica a Ben-Gurión."
+        },
+        {
+          "key": "F72/760/19/760/27/cf4e65c02153a9f5",
+          "text": "la clave",
+          "discard": true,
+          "reason": "Expresión genérica dentro del razonamiento. No hay una referencia a la obra homónima."
+        },
+        {
+          "key": "F72/762/43/762/53/5461c4e1e98747ee",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Expresión genérica dentro del razonamiento. No hay una referencia a la obra homónima."
+        },
+        {
+          "key": "F72/776/55/776/61/d0c12f175ea57eae",
+          "text": "Matrix",
+          "entity": "f72-disposition-matrix",
+          "reason": "Es la denominación de una política estadounidense en el relato sobre Obama."
+        },
+        {
+          "key": "F72/776/78/776/84/d0c12f175ea57eae",
+          "text": "Matrix",
+          "entity": "f72-disposition-matrix",
+          "reason": "Es la denominación de una política estadounidense en el relato sobre Obama."
+        },
+        {
+          "key": "F72/778/59/778/65/f18606483f4c9b86",
+          "text": "Matrix",
+          "entity": "f72-disposition-matrix",
+          "reason": "Es la denominación de una política estadounidense en el relato sobre Obama."
+        },
+        {
+          "key": "F72/783/75/783/81/11c1e55c0d56ad9b",
+          "text": "Matrix",
+          "entity": "f72-disposition-matrix",
+          "reason": "Es la denominación de una política estadounidense en el relato sobre Obama."
+        },
+        {
+          "key": "F72/792/25/792/31/9f5a1df514bec6ae",
+          "text": "Matrix",
+          "entity": "f72-disposition-matrix",
+          "reason": "Es la denominación de una política estadounidense en el relato sobre Obama."
+        },
+        {
+          "key": "F72/870/7/870/10/30a383a9d456439a",
+          "text": "Eva",
+          "discard": true,
+          "reason": "Error de segmentación en la frase sobre el viaje en avión, sin referente personal Eva."
+        },
+        {
+          "key": "F72/896/0/896/5/7a361f580b137e84",
+          "text": "David",
+          "entity": "vf150-david-barnea",
+          "reason": "El contexto y el apellido deformado identifican al director del Mossad."
+        },
+        {
+          "key": "F72/905/72/905/81/c567b4ebd07c5ae2",
+          "text": "la misión",
+          "discard": true,
+          "reason": "Expresión genérica dentro del razonamiento. No hay una referencia a la obra homónima."
+        },
+        {
+          "key": "F72/956/9/956/14/6badd46d2ba2af53",
+          "text": "Isaac",
+          "entity": "vf150-yitzhak-shamir",
+          "reason": "Es la forma que emplean para el primer nombre de Shamir."
+        },
+        {
+          "key": "F72/956/23/956/28/6badd46d2ba2af53",
+          "text": "Isaac",
+          "entity": "vf150-yitzhak-shamir",
+          "reason": "Es la forma que emplean para el primer nombre de Shamir."
+        },
+        {
+          "key": "F72/975/62/975/66/1205ec18479a5cbd",
+          "text": "José",
+          "discard": true,
+          "reason": "Error de transcripción dentro del relato sobre el monarca jordano."
+        },
+        {
+          "key": "F72/981/36/981/40/1672c97715be9ac4",
+          "text": "Dios",
+          "entity": "f77-operacion-ira-dios",
+          "reason": "Parte del nombre de la operación tras los Juegos de Múnich."
+        },
+        {
+          "key": "F72/1057/47/1057/55/e67e6e05db892a3e",
+          "text": "Hércules",
+          "entity": "f69-hercules-c-130",
+          "reason": "Se menciona el avión de transporte."
+        },
+        {
+          "key": "F72/1062/75/1062/81/22e4bc9d5bf74b99",
+          "text": "Moisés",
+          "entity": "f72-operacion-moises",
+          "reason": "Es parte del nombre de una operación de evacuación."
+        },
+        {
+          "key": "F72/1210/50/1210/53/cfedcc3a31020531",
+          "text": "Alí",
+          "entity": "vf150-ali-khamenei",
+          "reason": "Se refiere en el relato a Jameneí y a su sucesión."
+        },
+        {
+          "key": "F72/1291/33/1291/40/e614e04957734a16",
+          "text": "Abraham",
+          "entity": "f69-acuerdos-de-abraham",
+          "reason": "Se citan los acuerdos de normalización diplomática."
+        },
+        {
+          "key": "F72/1375/0/1375/7/2498da00e70dcbba",
+          "text": "Abraham",
+          "entity": "f69-acuerdos-de-abraham",
+          "reason": "Se citan los acuerdos de normalización diplomática."
+        },
+        {
+          "key": "F72/10/32/10/50/08cc26671acc7534",
+          "text": "Agentes del Mossad",
+          "discard": true,
+          "reason": "El subtítulo amplía o distorsiona un nombre que ya queda identificado en este lugar."
+        },
+        {
+          "key": "F72/101/68/101/95/b70d3557c92efd92",
+          "text": "Robin Hood de Kevin Costner",
+          "discard": true,
+          "reason": "La expresión enlaza dos nombres ya marcados en el mismo pasaje."
+        },
+        {
+          "key": "F72/141/32/141/39/2ada3c892481417b",
+          "text": "Estaban",
+          "discard": true,
+          "reason": "Palabra ordinaria que aparece con inicial mayúscula en los subtítulos."
+        },
+        {
+          "key": "F72/174/0/174/39/75cad8687aedf140",
+          "text": "Nuestro Centro Nacional de Inteligencia",
+          "discard": true,
+          "reason": "El subtítulo amplía o distorsiona un nombre que ya queda identificado en este lugar."
+        },
+        {
+          "key": "F72/470/50/470/89/ab219c4ac355ea1b",
+          "text": "Estado de la República Islámica de Irán",
+          "discard": true,
+          "reason": "El subtítulo amplía o distorsiona un nombre que ya queda identificado en este lugar."
+        },
+        {
+          "key": "F72/609/32/609/58/8a51a82c5ae9052a",
+          "text": "Mercedes Benz de Argentina",
+          "discard": true,
+          "reason": "El subtítulo amplía o distorsiona un nombre que ya queda identificado en este lugar."
+        },
+        {
+          "key": "F72/668/78/668/85/5feae5d1ca3c15dc",
+          "text": "Mohamed",
+          "discard": true,
+          "reason": "Son nombres de ejemplo en una hipótesis de selección de personal."
+        },
+        {
+          "key": "F72/668/106/668/112/5feae5d1ca3c15dc",
+          "text": "Fátima",
+          "discard": true,
+          "reason": "Son nombres de ejemplo en una hipótesis de selección de personal."
+        },
+        {
+          "key": "F72/725/32/725/50/f1a5e3c04c61dd3d",
+          "text": "Seguridad Nacional",
+          "discard": true,
+          "reason": "Referencia al cargo de asesor de la Casa Blanca, sin nombre propio."
+        },
+        {
+          "key": "F72/754/106/754/112/0063a96f20a228a6",
+          "text": "Neviot",
+          "discard": true,
+          "reason": "La grafía no permite confirmar a cuál de las localidades se refiere."
+        },
+        {
+          "key": "F72/791/89/791/105/e7d523760a418dfa",
+          "text": "Valde Casablanca",
+          "discard": true,
+          "reason": "Deformación del despacho de la Casa Blanca en la conversación sobre Obama."
+        },
+        {
+          "key": "F72/820/65/820/77/3191b7d7051db9b1",
+          "text": "Bolenet Head",
+          "discard": true,
+          "reason": "El subtítulo está deformado en el relato sobre la escala en Abu Dabi. No permite identificar otra entidad con seguridad."
+        },
+        {
+          "key": "F72/840/7/840/29/c5ce967796024f91",
+          "text": "Irak de Saddam Hussein",
+          "discard": true,
+          "reason": "La expresión enlaza dos nombres ya marcados en el mismo pasaje."
+        },
+        {
+          "key": "F72/852/0/852/34/c07039861ae42ea3",
+          "text": "Fuerzas Aéreas Israelíes de la Yaz",
+          "discard": true,
+          "reason": "El subtítulo amplía o distorsiona un nombre que ya queda identificado en este lugar."
+        },
+        {
+          "key": "F72/967/106/967/122/77d95a1cab5dec1c",
+          "text": "Namán Dani Yatón",
+          "discard": true,
+          "reason": "El subtítulo amplía o distorsiona un nombre que ya queda identificado en este lugar."
+        },
+        {
+          "key": "F72/975/62/975/75/1205ec18479a5cbd",
+          "text": "José Jordania",
+          "discard": true,
+          "reason": "El subtítulo amplía o distorsiona un nombre que ya queda identificado en este lugar."
+        },
+        {
+          "key": "F72/975/138/976/8/224e7be8858ea8bd",
+          "text": "Nombraron Arantisi",
+          "discard": true,
+          "reason": "El subtítulo amplía o distorsiona un nombre que ya queda identificado en este lugar."
+        },
+        {
+          "key": "F72/1013/94/1013/103/03bb864af8411259",
+          "text": "Rajatabla",
+          "discard": true,
+          "reason": "Palabra ordinaria que aparece con inicial mayúscula en los subtítulos."
+        },
+        {
+          "key": "F72/1020/77/1021/4/ac9ccd74ffb7df01",
+          "text": "Israel Masv",
+          "discard": true,
+          "reason": "El subtítulo amplía o distorsiona un nombre que ya queda identificado en este lugar."
+        },
+        {
+          "key": "F72/1051/38/1051/55/97e8911e13eb2d0b",
+          "text": "Catsas del Mossad",
+          "discard": true,
+          "reason": "El subtítulo amplía o distorsiona un nombre que ya queda identificado en este lugar."
+        },
+        {
+          "key": "F72/1057/47/1057/80/e67e6e05db892a3e",
+          "text": "Hércules de la Fuerza Aéa Israelí",
+          "discard": true,
+          "reason": "La expresión enlaza dos nombres ya marcados en el mismo pasaje."
+        },
+        {
+          "key": "F72/1115/0/1115/9/2b769b4687322d0b",
+          "text": "Lady Gaza",
+          "discard": true,
+          "reason": "Juego de palabras del invitado sin una identificación inequívoca adicional."
+        },
+        {
+          "key": "F72/1115/12/1115/21/2b769b4687322d0b",
+          "text": "Baby Gaza",
+          "discard": true,
+          "reason": "Juego de palabras del invitado sin una identificación inequívoca adicional."
+        },
+        {
+          "key": "F72/1286/27/1286/38/19acac1c73332100",
+          "text": "Sidoni Tiro",
+          "discard": true,
+          "reason": "Se encadenan Sidón y Tiro, topónimos identificados por separado."
+        },
+        {
+          "key": "F72/1455/36/1455/61/517c2ae4b309c864",
+          "text": "Partido Socialista Actual",
+          "discard": true,
+          "reason": "El subtítulo amplía o distorsiona un nombre que ya queda identificado en este lugar."
         }
       ]
     }
