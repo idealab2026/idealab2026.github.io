@@ -13157,5 +13157,129 @@
         ]
       }
     ]
+  },
+  {
+    "code": "29",
+    "file": "f29-resumen-banos-reputacion-y-fuentes.png",
+    "title": "Pedro Baños\ny su reputación",
+    "tags": "VÍDEO  ·  F29",
+    "credit": "Operación: Destruir a Pedro Baños · 1\nEl Canal del Coronel",
+    "accent": "304B61",
+    "tint": "E1E9EB",
+    "thesis": "Baños interpreta varios artículos y la cancelación de invitaciones como una campaña contra él. Aporta su testimonio y una entrevista ajena. La financiación pública de un programa británico, por sí sola, no demuestra esa coordinación.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "La acusación y sus fuentes",
+        "icon": "mic",
+        "blocks": [
+          {
+            "title": "El riesgo personal",
+            "start": "00:00:00",
+            "end": "00:07:59",
+            "icon": "person",
+            "body": "Baños teme que publicar la serie lo aísle profesionalmente. Explica que le preocupa el efecto de los ataques en su familia y que ha decidido hablar pese a ello.",
+            "evidence": {
+              "idea": "00:00:51",
+              "support": "00:03:41"
+            }
+          },
+          {
+            "title": "Intereses que se cruzan",
+            "start": "00:07:59",
+            "end": "00:21:45",
+            "icon": "network",
+            "body": "Baños propone cuatro grupos de poder que colaboran o rivalizan según el asunto. Atribuye a las fundaciones de Soros capacidad de influir sobre medios concretos.",
+            "evidence": {
+              "idea": "00:08:48",
+              "support": "00:15:36"
+            }
+          },
+          {
+            "title": "Un nombre inesperado",
+            "start": "00:21:45",
+            "end": "00:27:36",
+            "icon": "video",
+            "body": "Baños reproduce parte de la entrevista de Tucker Carlson a Elizabeth Lane. En el fragmento se alude a su posible candidatura a un puesto de seguridad nacional.",
+            "evidence": {
+              "idea": "00:22:04",
+              "support": "00:25:47"
+            }
+          },
+          {
+            "title": "El programa británico",
+            "start": "00:27:36",
+            "end": "00:29:19",
+            "icon": "banknote",
+            "body": "El relato vincula Integrity Initiative con la lucha contra la desinformación rusa. El Gobierno británico financió el programa y declaró dos subvenciones al Parlamento.",
+            "evidence": {
+              "idea": "00:27:46",
+              "support": "00:28:13"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Del artículo a la cancelación",
+        "icon": "newspaper",
+        "blocks": [
+          {
+            "title": "Fuentes repetidas",
+            "start": "00:29:19",
+            "end": "00:33:26",
+            "icon": "doc.text",
+            "body": "Lane cuenta que buscó periodistas independientes en Finlandia. Al seguir sus referencias, se preguntó si relatos aparentemente distintos dependían de una misma fuente.",
+            "evidence": {
+              "idea": "00:29:27",
+              "support": "00:29:50"
+            }
+          },
+          {
+            "title": "Invitaciones retiradas",
+            "start": "00:33:26",
+            "end": "00:44:21",
+            "icon": "graduationcap",
+            "body": "Baños cuenta que solía abrir el curso de Estado Mayor con una conferencia. Atribuye a presiones que ese año dejaran de contar con él.",
+            "evidence": {
+              "idea": "00:37:56",
+              "support": "00:40:15"
+            }
+          },
+          {
+            "title": "La etiqueta de prorruso",
+            "start": "00:44:21",
+            "end": "00:52:15",
+            "icon": "magnifyingglass",
+            "body": "Un informe citado en el programa pide examinar su relación con Rusia. Baños replica que criticar decisiones de los aliados tampoco prueba que trabaje para Moscú.",
+            "evidence": {
+              "idea": "00:45:44",
+              "support": "00:45:56"
+            }
+          },
+          {
+            "title": "Una crítica al rey",
+            "start": "00:52:15",
+            "end": "00:56:16",
+            "icon": "crown",
+            "body": "Baños recuerda que pidió al rey visitar Ceuta en plena crisis. Vincula sus críticas a la ausencia del monarca con la pérdida de invitaciones a actos militares.",
+            "evidence": {
+              "idea": "00:52:29",
+              "support": "00:52:38"
+            }
+          },
+          {
+            "title": "Discrepar por lealtad",
+            "start": "00:56:16",
+            "end": "00:59:46",
+            "icon": "shield",
+            "body": "Un superior le reprochó que le llevara la contraria. Baños sostiene que advertir al jefe de un error forma parte del deber de un oficial.",
+            "evidence": {
+              "idea": "00:56:35",
+              "support": "00:58:05"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
