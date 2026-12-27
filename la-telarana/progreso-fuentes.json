@@ -28892,7 +28892,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "dc747239e80292635dd62df87f2104d2c0da865dd770bbee3815f80fe3d58a8a",
+          "timecodedTranscriptSegments": 660,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 174898,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 171234
         },
         "analysisCoverage": {
           "percent": 20,
@@ -29095,6 +29104,76 @@
               "findings": "El cierre vuelve a separar la historia de Jesús y las convicciones religiosas, anuncia una posible conversación posterior sobre Egipto y recoge el cierre promocional. El último tramo se ha leído completo."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "ANZlHZ3SjKk",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "dc747239e80292635dd62df87f2104d2c0da865dd770bbee3815f80fe3d58a8a",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 660,
+          "first": "00:00:00",
+          "last": "02:58:35",
+          "sourceTextSha256": "c2b3c30e97fa1708730c0d403834c07f82090729f95ea2d049e1fd4efcda7997",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "ad4ab8bcc8d5c8f9267c62aa0328c9e495335e17cf65e1f6a70a97c10e8dfadd"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "d29755c402e655fe7c18c3572e0e29357b806514a20881272c743b9ca8cf1108"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "cc813a22eecd52910b717995f43fc68395dc6d0e26c0f536ce8b19e6f4d4907d"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "0f65ec9ea667ca60feef91e9df6a091cfafdb84c9f5ee7473a1076d1fd160ac7"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "8839c70179f5554cb2a14988f33814c825a3ed8252f199425b0d205c6da8f53b"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "4269f6fb19ff2ec15cb8840241025e7fd992b20c2ece0165e9d08f184d197f8a"
+            },
+            {
+              "start": 600,
+              "end": 660,
+              "sha256": "83e2d72a26e72756f9a4ac00cd5dd905c6b45dc85309035e25a51fc1c2919941"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 39,
+            "relacion": 55,
+            "idea": 42,
+            "acontecimiento": 2
+          },
+          "nameCases": 1,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 40,
+            "relacion": 56,
+            "idea": 42,
+            "acontecimiento": 2
+          }
         }
       },
       {
@@ -40123,7 +40202,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 30,
+    "captionFilesWithTimecodes": 31,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
