@@ -13405,5 +13405,129 @@
         ]
       }
     ]
+  },
+  {
+    "code": "31",
+    "file": "f31-resumen-poder-industrial-y-defensa.png",
+    "title": "El coste de depender\nde otros países",
+    "tags": "PÓDCAST  ·  F31",
+    "credit": "Pedro Baños con Jordi Wild\nThe Wild Project · 354",
+    "accent": "334A41",
+    "tint": "DEEBE3",
+    "thesis": "Para Pedro Baños, tener recursos en el subsuelo sirve de poco si otro país los refina. Aplica la misma lógica a la defensa europea cuando pregunta quién fabricará el armamento que se compre.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "De las fábricas a los puertos",
+        "icon": "gear",
+        "blocks": [
+          {
+            "title": "El margen de Europa",
+            "start": "00:00:01",
+            "end": "00:20:18",
+            "icon": "globe",
+            "body": "Baños ve un cambio en el trato de Washington hacia sus aliados. La competencia tecnológica china le sirve para preguntar qué puede producir Europa por sus propios medios.",
+            "evidence": {
+              "idea": "00:03:25",
+              "support": "00:12:06"
+            }
+          },
+          {
+            "title": "El refino de minerales",
+            "start": "00:20:18",
+            "end": "00:32:16",
+            "icon": "cpu",
+            "body": "Las tierras raras pasan por varias etapas antes de convertirse en imanes. La dependencia puede persistir aunque se abra una mina si el refino sigue concentrado en China.",
+            "evidence": {
+              "idea": "00:20:43",
+              "support": "00:21:55"
+            }
+          },
+          {
+            "title": "Puertos y aranceles",
+            "start": "00:32:16",
+            "end": "01:08:11",
+            "icon": "shippingbox",
+            "body": "Las terminales operadas por empresas chinas facilitan el comercio exterior. Trump intenta atraer fábricas con aranceles, pero los costes pueden acabar en el precio de venta.",
+            "evidence": {
+              "idea": "00:32:29",
+              "support": "00:50:26"
+            }
+          },
+          {
+            "title": "Chancay y Venezuela",
+            "start": "01:08:11",
+            "end": "01:20:23",
+            "icon": "ferry",
+            "body": "El puerto peruano ya conecta con Asia, mientras el corredor con Brasil sigue en proyecto. En Venezuela, las grandes reservas de crudo contrastan con una extracción reducida.",
+            "evidence": {
+              "idea": "01:08:57",
+              "support": "01:17:00"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Del compromiso a los medios disponibles",
+        "icon": "shield",
+        "blocks": [
+          {
+            "title": "Los acuerdos de paz",
+            "start": "01:20:23",
+            "end": "01:50:30",
+            "icon": "doc.text",
+            "body": "Baños cuestiona cuántos conflictos da por cerrados la Administración Trump. En Gaza, una tregua deja pendientes el control del territorio y el acceso a los recursos.",
+            "evidence": {
+              "idea": "01:20:28",
+              "support": "01:39:04"
+            }
+          },
+          {
+            "title": "Las compras de la OTAN",
+            "start": "01:50:30",
+            "end": "02:37:33",
+            "icon": "building.columns",
+            "body": "Aumentar el presupuesto europeo puede generar pedidos para fábricas estadounidenses. Baños pide valorar también las oportunidades de negociar una salida a la guerra en Ucrania.",
+            "evidence": {
+              "idea": "02:05:22",
+              "support": "02:12:35"
+            }
+          },
+          {
+            "title": "El paso del Ártico",
+            "start": "02:37:33",
+            "end": "02:47:59",
+            "icon": "map",
+            "body": "Una travesía más corta ahorraría combustible entre Asia y Europa. El hielo limita los meses de paso y obliga a emplear barcos preparados para esas aguas.",
+            "evidence": {
+              "idea": "02:37:56",
+              "support": "02:40:11"
+            }
+          },
+          {
+            "title": "Los límites del eléctrico",
+            "start": "02:47:59",
+            "end": "03:02:44",
+            "icon": "leaf",
+            "body": "El coche eléctrico elimina los gases del tubo de escape. Los neumáticos y los frenos siguen soltando partículas y el vehículo ocupa el mismo espacio en un atasco.",
+            "evidence": {
+              "idea": "02:52:04",
+              "support": "02:53:22"
+            }
+          },
+          {
+            "title": "Qué merece protección",
+            "start": "03:02:44",
+            "end": "03:19:40",
+            "icon": "network",
+            "body": "Baños distingue el uso del dólar en pagos del que tiene como reserva. Al cerrar, propone proteger también redes informáticas, cables submarinos y pesqueros.",
+            "evidence": {
+              "idea": "03:14:48",
+              "support": "03:17:24"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
