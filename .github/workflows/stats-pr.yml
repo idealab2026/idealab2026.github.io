@@ -1,9 +1,9 @@
-name: Validar dashboard público de estadísticas
+name: Validar contador y privacidad de la web
 on:
   pull_request:
     paths:
       - 'index.html'
-      - 'stats.js'
+      - 'audiencia-v1.js'
       - 'data/traffic.json'
       - 'scripts/**'
       - 'la-telarana/**'
@@ -45,12 +45,9 @@ jobs:
           python3 -m unittest discover -s scripts -p 'test_notebooklm_lote6_restantes.py' -v
           python3 -m unittest discover -s scripts -p 'test_notebooklm_lote7.py' -v
           python3 -m unittest discover -s scripts -p 'test_notebooklm_lote7_publicar.py' -v
-          node --check stats.js
+          node --check audiencia-v1.js
           node --test scripts/test_stats_ui.mjs
           node scripts/test_telarana_timeline.mjs
           node scripts/test_telarana_f69_provenance.mjs
-      - name: Verificar generación sin secretos ni datos simulados
-        run: |
-          python3 scripts/build_traffic.py
-          python3 scripts/validate_public.py
-          test "$(python3 -c 'import json; print(json.load(open("data/traffic.json"))["status"])')" = "unconfigured"
+      - name: Comprobar la distribución pública sin ficheros de audiencia
+        run: python3 scripts/validate_public.py
