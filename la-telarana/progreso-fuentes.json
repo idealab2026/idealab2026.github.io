@@ -33274,7 +33274,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "fdb3e0025ec1900b0e99ec06a113412ca21cab5a400be193793964ce54ac5493",
+          "timecodedTranscriptSegments": 344,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 43261,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 42498
         },
         "analysisCoverage": {
           "percent": 20,
@@ -33357,6 +33366,61 @@
               "findings": "El cierre sigue la ruta por el Egipto Medio hasta Al Muharraq y vuelve a la narración de Mateo sobre el retorno. Distingue la variante etíope presentada por el locutor, la tradición copta y la interpretación histórica expresa del locutor. La ruta ministerial incorpora Gebel el Teir, Al Muharraq y Dronka. La invitación comercial y el anuncio de la siguiente charla también se han leído y carecen de efectos sobre el grafo histórico."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "c8MzBddVca0",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "fdb3e0025ec1900b0e99ec06a113412ca21cab5a400be193793964ce54ac5493",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 344,
+          "first": "00:00:05",
+          "last": "00:45:40",
+          "sourceTextSha256": "0eca8445e6b2595409c84c404acb3c92ef1828b266411feba0982cfb37f63440",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "dc358adfdc8d27b4ef86309afacd4fdc053bedbd074d2295422b2d0a510443d8"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "94573db8d1f088513c5964bf70a1ea7746e8582d78eaae706bff2337c7b260f3"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "a65e90c4ba7a548abfcd9c3409a922d17f2c798d12755be706d4fdb633d720d9"
+            },
+            {
+              "start": 300,
+              "end": 344,
+              "sha256": "7089048824e69d124c0bf83a4b2522d29329c3644cc0f3e3e33ee5153cf2b53f"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 25,
+            "relacion": 31,
+            "idea": 23,
+            "acontecimiento": 1
+          },
+          "nameCases": 3,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 28,
+            "relacion": 34,
+            "idea": 23,
+            "acontecimiento": 1
+          }
         }
       },
       {
@@ -41316,7 +41380,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 42,
+    "captionFilesWithTimecodes": 43,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
