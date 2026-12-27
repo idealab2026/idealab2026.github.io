@@ -6713,5 +6713,243 @@
       }
     ],
     "orientation": "horizontal"
+  },
+  {
+    "code": "15",
+    "file": "f15-resumen-estrategia-seguridad-estados-unidos.png",
+    "tags": "DOCUMENTO  ·  F15",
+    "title": "Las prioridades\nde Washington",
+    "credit": "Estrategia de Seguridad Nacional\nCasa Blanca · noviembre de 2025",
+    "accent": "203E63",
+    "tint": "DFE7F0",
+    "thesis": "La Casa Blanca propone concentrar los recursos de EE. UU. en sus intereses directos. Pide a sus aliados que asuman más defensa y usa el acceso al mercado estadounidense como instrumento de negociación.",
+    "outline": [
+      {
+        "heading": "Cómo elegir prioridades",
+        "icon": "doc",
+        "blocks": [
+          {
+            "start": "Pág. 1",
+            "end": "Pág. 5",
+            "title": "Estados Unidos primero",
+            "body": "En su mensaje inicial, Trump reivindica el uso de aranceles para recuperar industrias. Presenta la producción nacional de energía como garantía de independencia.",
+            "icon": "flag",
+            "evidence": {
+              "idea": "Pág. 2",
+              "support": "Pág. 3"
+            }
+          },
+          {
+            "start": "Pág. 5",
+            "end": "Pág. 7",
+            "title": "Una lista más corta",
+            "body": "La Casa Blanca critica las estrategias que prometen resolver todos los problemas mundiales. Pide ordenar los fines y asignar a cada uno medios disponibles.",
+            "icon": "list.bullet",
+            "evidence": {
+              "idea": "Pág. 5",
+              "support": "Pág. 6"
+            }
+          },
+          {
+            "start": "Pág. 7",
+            "end": "Pág. 9",
+            "title": "Seguridad interior",
+            "body": "El documento vincula el control de las fronteras con la defensa del territorio. Incluye la capacidad de la industria para atender necesidades civiles y militares.",
+            "icon": "shield",
+            "evidence": {
+              "idea": "Pág. 7",
+              "support": "Pág. 8"
+            }
+          },
+          {
+            "start": "Pág. 9",
+            "end": "Pág. 12",
+            "title": "Ventajas de partida",
+            "body": "El Gobierno ve en el mercado y el sistema financiero estadounidenses una fuente de influencia. Propone reforzarlos reduciendo impuestos y regulaciones.",
+            "icon": "banknote",
+            "evidence": {
+              "idea": "Pág. 10",
+              "support": "Pág. 11"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Instrumentos de poder",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "start": "Pág. 12",
+            "end": "Pág. 14",
+            "title": "Disuadir para negociar",
+            "body": "La estrategia confía en la fuerza para desalentar ataques. Plantea un umbral alto para intervenir en conflictos que otros países podrían resolver.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "Pág. 12",
+              "support": "Pág. 13"
+            }
+          },
+          {
+            "start": "Pág. 14",
+            "end": "Pág. 16",
+            "title": "Soberanía y fronteras",
+            "body": "El texto cuestiona que organismos internacionales condicionen decisiones nacionales. Reserva a cada Estado la potestad de decidir a quién admite en su territorio.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "Pág. 14",
+              "support": "Pág. 15"
+            }
+          },
+          {
+            "start": "Pág. 16",
+            "end": "Pág. 17",
+            "title": "El reparto de costes",
+            "body": "Washington pide a sus socios más recursos para la defensa común. Toma como referencia el compromiso de los aliados de la OTAN de destinar el 5 % del PIB.",
+            "icon": "chart.bar",
+            "evidence": {
+              "idea": "Pág. 16",
+              "support": "Pág. 16"
+            }
+          },
+          {
+            "start": "Pág. 17",
+            "end": "Pág. 19",
+            "title": "Volver a fabricar",
+            "body": "La Casa Blanca considera peligrosa la dependencia de suministros externos. Combina aranceles y tecnología para recuperar producción y ampliar la industria de defensa.",
+            "icon": "gearshape",
+            "evidence": {
+              "idea": "Pág. 17",
+              "support": "Pág. 18"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "América y Asia",
+        "icon": "globe",
+        "blocks": [
+          {
+            "start": "Pág. 19",
+            "end": "Pág. 23",
+            "title": "El hemisferio occidental",
+            "body": "El Gobierno quiere impedir que otras potencias controlen activos estratégicos cercanos. Ofrece inversión y acuerdos comerciales para estrechar los lazos regionales.",
+            "icon": "map",
+            "evidence": {
+              "idea": "Pág. 19",
+              "support": "Pág. 22"
+            }
+          },
+          {
+            "start": "Pág. 23",
+            "end": "Pág. 26",
+            "title": "Competir con China",
+            "body": "El informe atribuye a China una adaptación a los aranceles mediante cadenas de suministro en terceros países. Propone diversificar el acceso a minerales esenciales.",
+            "icon": "shippingbox",
+            "evidence": {
+              "idea": "Pág. 24",
+              "support": "Pág. 25"
+            }
+          },
+          {
+            "start": "Pág. 26",
+            "end": "Pág. 29",
+            "title": "Disuasión en Taiwán",
+            "body": "El texto destaca la fabricación de chips y la posición marítima de Taiwán. Pide a sus aliados asiáticos más capacidad defensiva para desalentar un conflicto.",
+            "icon": "cpu",
+            "evidence": {
+              "idea": "Pág. 27",
+              "support": "Pág. 28"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Europa, Oriente Medio y África",
+        "icon": "map",
+        "blocks": [
+          {
+            "start": "Pág. 29",
+            "end": "Pág. 31",
+            "title": "La autonomía europea",
+            "body": "La Casa Blanca cree que Europa pierde peso económico. Cita la dependencia energética de Alemania tras la guerra de Ucrania como ejemplo de vulnerabilidad industrial.",
+            "icon": "bolt",
+            "evidence": {
+              "idea": "Pág. 29",
+              "support": "Pág. 30"
+            }
+          },
+          {
+            "start": "Pág. 31",
+            "end": "Pág. 32",
+            "title": "Europa y Rusia",
+            "body": "Washington busca estabilidad estratégica con Moscú. Propone que los europeos asuman más defensa propia y quiere frenar la expansión indefinida de la OTAN.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "Pág. 31",
+              "support": "Pág. 31"
+            }
+          },
+          {
+            "start": "Pág. 32",
+            "end": "Pág. 33",
+            "title": "El Golfo y las rutas",
+            "body": "EE. UU. quiere proteger el suministro energético del Golfo y el tránsito por Ormuz. Para ello propone apoyarse más en los socios de la región.",
+            "icon": "water.waves",
+            "evidence": {
+              "idea": "Pág. 32",
+              "support": "Pág. 32"
+            }
+          },
+          {
+            "start": "Pág. 33",
+            "end": "Fin p. 33",
+            "title": "Inversión en África",
+            "body": "La prioridad pasa de la ayuda a los acuerdos comerciales. El documento señala la energía y los minerales críticos como destinos para la inversión estadounidense.",
+            "icon": "leaf",
+            "evidence": {
+              "idea": "Pág. 33",
+              "support": "Pág. 33"
+            }
+          }
+        ]
+      }
+    ],
+    "locatorLabel": "Páginas del PDF",
+    "locators": [
+      "Pág. 1",
+      "Pág. 2",
+      "Pág. 3",
+      "Pág. 4",
+      "Pág. 5",
+      "Pág. 6",
+      "Pág. 7",
+      "Pág. 8",
+      "Pág. 9",
+      "Pág. 10",
+      "Pág. 11",
+      "Pág. 12",
+      "Pág. 13",
+      "Pág. 14",
+      "Pág. 15",
+      "Pág. 16",
+      "Pág. 17",
+      "Pág. 18",
+      "Pág. 19",
+      "Pág. 20",
+      "Pág. 21",
+      "Pág. 22",
+      "Pág. 23",
+      "Pág. 24",
+      "Pág. 25",
+      "Pág. 26",
+      "Pág. 27",
+      "Pág. 28",
+      "Pág. 29",
+      "Pág. 30",
+      "Pág. 31",
+      "Pág. 32",
+      "Pág. 33",
+      "Fin p. 33"
+    ]
   }
 ]

@@ -7,6 +7,7 @@ var previousReports={
   91:"https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKEFvo30D2oDgp1YG/view"
 };
 var publicViews={
+  15:"/la-telarana/analisis-fuente/?f=15&v=lectura-f15",
   14:"/la-telarana/analisis-fuente/?f=14&v=lectura-f14",
   13:"/la-telarana/analisis-fuente/?f=13&v=lectura-f13",
   12:"/la-telarana/analisis-fuente/?f=12&v=lectura-f12",
@@ -48,12 +49,12 @@ function cell(source){
   a.rel="noopener noreferrer";
   a.textContent=privateViews[source.order]?"Análisis privado · 3 ↗":"Ver análisis visual ↗";
   var label="F"+String(source.order).padStart(2,"0");
-  a.setAttribute("aria-label",privateViews[source.order]?"Abrir el análisis visual privado de "+label+" · capítulo 3 en otra pestaña":source.order===5?"Abrir el análisis y las referencias documentales de "+label:locatorsOnly?"Abrir las extracciones y localizadores de "+label:"Abrir la vista pública de "+label+" con transcripción íntegra");
+  a.setAttribute("aria-label",privateViews[source.order]?"Abrir el análisis visual privado de "+label+" · capítulo 3 en otra pestaña":source.order===15?"Abrir el análisis y el texto por páginas de F15":source.order===5?"Abrir el análisis y las referencias documentales de "+label:locatorsOnly?"Abrir las extracciones y localizadores de "+label:"Abrir la vista pública de "+label+" con transcripción íntegra");
   td.appendChild(a);
  }
  var note=document.createElement("small");
  note.className="sources-analysis-note";
- note.textContent=source.book?"Texto no público por derechos de autor; acceso solo del propietario.":source.order===5?"Análisis documental público. La copia literal se conserva en privado.":locatorsOnly?"Localizadores públicos. La transcripción íntegra está en Drive institucional.":url?"Transcripción íntegra pública con extracciones señaladas.":"Vista de análisis en preparación.";
+ note.textContent=source.book?"Texto no público por derechos de autor; acceso solo del propietario.":source.order===15?"Documento íntegro con referencias por página.":source.order===5?"Análisis documental público. La copia literal se conserva en privado.":locatorsOnly?"Localizadores públicos. La transcripción íntegra está en Drive institucional.":url?"Transcripción íntegra pública con extracciones señaladas.":"Vista de análisis en preparación.";
  if(previousReports[source.order]){
   note.textContent="Capítulo 3 · Copia privada del propietario. ";
   var previous=document.createElement("a");
