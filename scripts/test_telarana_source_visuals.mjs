@@ -429,6 +429,22 @@ for(const [code,review] of Object.entries(additions)){
  const covered=map.entries.flatMap(e=>(e.conceptLinks||[]).map(edge=>edge.id));
  const expected=window.IDEALAB_IDEAS_GRAPH.edges.flatMap(edge=>edge.evidence.filter(e=>e.sourceId===source).map(()=>edge.id));
  assert.deepEqual(covered.sort(),Array.from(expected).sort(),source+" relaciones conceptuales");
+ // Cada extremo del vínculo debe aparecer en su idea y en su pasaje original.
+ if(code==="92"||code==="93"){
+  for(const edge of window.IDEALAB_IDEAS_GRAPH.edges.filter(x=>x.evidence.some(e=>e.sourceId===source))){
+   assert.equal(edge.evidence.length,2,edge.id);
+   for(const [i,id] of [edge.from,edge.to].entries()){
+    const item=map.entries.find(x=>x.type==="idea"&&x.id===id&&x.conceptLinks?.some(c=>c.id===edge.id));
+    assert(item&&edge.evidence[i].sourceId===source,edge.id);
+    assert.deepEqual(item.originalRange,Array.from(edge.evidence[i].segmentRange),edge.id);
+    const link=item.conceptLinks.find(c=>c.id===edge.id);
+    assert.equal(link.from,graphIdeas.get(edge.from).title);
+    assert.equal(link.to,graphIdeas.get(edge.to).title);
+    assert.equal(link.note,edge.note);
+    assert.equal(link.kind,edge.kind);
+   }
+  }
+ }
  const audit=progress.sourceCatalog.entries.find(s=>s.order===Number(code)).passageReview;
  assert.deepEqual(map.counts,audit.inventory);
  assert.equal(review.decisions.length,audit.nameCases);
