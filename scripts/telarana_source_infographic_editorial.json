@@ -12401,5 +12401,129 @@
         ]
       }
     ]
+  },
+  {
+    "code": "23",
+    "file": "f23-resumen-europa-moneda-y-soberania.png",
+    "title": "Europa y el precio\nde la unión",
+    "tags": "PÓDCAST  ·  F23",
+    "credit": "Lorenzo Ramírez\nInversión Racional",
+    "accent": "213F70",
+    "tint": "E3EAF6",
+    "thesis": "Ramírez sostiene que cada paso de la integración ha cambiado quién decide en Europa. Pone dos ejemplos concretos, la gestión común del carbón y el acero y el margen que deja el euro a los gobiernos.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "De la posguerra al mercado común",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "Sancionar a un autor",
+            "start": "00:00:00",
+            "end": "00:09:38",
+            "icon": "doc.text",
+            "body": "El caso del exmilitar suizo Jacques Baud sirve a Ramírez para cuestionar el alcance de las sanciones europeas. Destaca que afectan a sus bienes personales.",
+            "evidence": {
+              "idea": "00:04:49",
+              "support": "00:05:02"
+            }
+          },
+          {
+            "title": "La red de Monnet",
+            "start": "00:09:38",
+            "end": "00:16:07",
+            "icon": "person.2",
+            "body": "El invitado atribuye peso político a los contactos financieros de Jean Monnet. Recuerda sus negocios en Canadá y su relación con la banca Morgan.",
+            "evidence": {
+              "idea": "00:11:37",
+              "support": "00:13:04"
+            }
+          },
+          {
+            "title": "Acero y carbón",
+            "start": "00:16:07",
+            "end": "00:29:23",
+            "icon": "gear",
+            "body": "La propuesta de Schuman reunía dos recursos básicos para la industria de guerra. Compartir su gestión permitió empezar la integración por un sector concreto.",
+            "evidence": {
+              "idea": "00:17:11",
+              "support": "00:28:18"
+            }
+          },
+          {
+            "title": "Las memorias",
+            "start": "00:29:23",
+            "end": "00:45:00",
+            "icon": "book",
+            "body": "Ramírez cuestiona que Monnet construyera solo su relato de la posguerra. Atribuye a la Fundación Ford y a Shepard Stone un papel en su elaboración.",
+            "evidence": {
+              "idea": "00:36:56",
+              "support": "00:37:02"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "El coste de las decisiones comunes",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "El lugar de Rusia",
+            "start": "00:45:00",
+            "end": "01:03:08",
+            "icon": "map",
+            "body": "Ramírez enlaza las conversaciones sobre la reunificación alemana con la ampliación de la OTAN. Recuerda que Putin llegó a plantear la entrada de Rusia.",
+            "evidence": {
+              "idea": "00:47:50",
+              "support": "00:53:53"
+            }
+          },
+          {
+            "title": "Reservas congeladas",
+            "start": "01:03:08",
+            "end": "01:22:32",
+            "icon": "lock",
+            "body": "Ramírez teme que emplear activos rusos en favor de Ucrania deteriore la confianza. Otros depositantes podrían elegir dónde guardar su dinero por ese riesgo.",
+            "evidence": {
+              "idea": "01:11:06",
+              "support": "01:11:26"
+            }
+          },
+          {
+            "title": "La transición verde",
+            "start": "01:22:32",
+            "end": "01:32:51",
+            "icon": "leaf",
+            "body": "La electrificación mantiene una dependencia exterior. Los paneles solares y las baterías de fabricación china obligan a negociar el suministro con Pekín.",
+            "evidence": {
+              "idea": "01:25:51",
+              "support": "01:26:03"
+            }
+          },
+          {
+            "title": "Crédito y moneda",
+            "start": "01:32:51",
+            "end": "02:06:59",
+            "icon": "banknote",
+            "body": "Para Ramírez, el euro limita la capacidad de cada país para responder a una crisis. El crédito barato permite refinanciar deudas sin resolver el problema industrial.",
+            "evidence": {
+              "idea": "01:46:14",
+              "support": "02:01:25"
+            }
+          },
+          {
+            "title": "Decidir sin predecir",
+            "start": "02:06:59",
+            "end": "02:11:23",
+            "icon": "scope",
+            "body": "Nadie sabe qué harán los dirigentes dentro de diez años. Ramírez propone considerar varios escenarios al orientar a los hijos o proteger los ahorros.",
+            "evidence": {
+              "idea": "02:09:30",
+              "support": "02:09:41"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
