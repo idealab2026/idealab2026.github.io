@@ -13022,5 +13022,140 @@
         ]
       }
     ]
+  },
+  {
+    "code": "28",
+    "file": "f28-resumen-trump-fondos-y-tecnologia.png",
+    "title": "El círculo de Trump",
+    "tags": "PÓDCAST  ·  F28",
+    "credit": "Lorenzo Ramírez con Luis Miguel Ortiz\nInversión Racional",
+    "accent": "633845",
+    "tint": "F0E2DD",
+    "thesis": "Ramírez identifica dos intereses en el equipo de Trump. Wall Street quiere conservar su papel en los pagos y los empresarios tecnológicos buscan contratos y acceso a los datos. El Tesoro es uno de sus puntos de fricción.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Dinero y acceso al Gobierno",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "El coste de la vida",
+            "start": "00:00:00",
+            "end": "00:08:28",
+            "icon": "chart.bar",
+            "body": "Ramírez cuestiona que las cifras agregadas reflejen el ánimo de los votantes. Contrapone los máximos de Wall Street con los malos datos de confianza del consumidor de Michigan.",
+            "evidence": {
+              "idea": "00:07:07",
+              "support": "00:07:17"
+            }
+          },
+          {
+            "title": "La empresa familiar",
+            "start": "00:08:28",
+            "end": "00:13:09",
+            "icon": "briefcase",
+            "body": "Los hijos de Trump gestionan su patrimonio a través de un fideicomiso. Ramírez duda de que esa fórmula separe las decisiones del Gobierno de los intereses familiares.",
+            "evidence": {
+              "idea": "00:09:00",
+              "support": "00:09:05"
+            }
+          },
+          {
+            "title": "Los datos del Tesoro",
+            "start": "00:13:09",
+            "end": "00:29:03",
+            "icon": "lock",
+            "body": "Musk sustituyó a Thiel en el primer plano de los apoyos tecnológicos. Ramírez sitúa el choque con Bessent en el acceso a las bases de datos del Tesoro.",
+            "evidence": {
+              "idea": "00:15:10",
+              "support": "00:15:45"
+            }
+          },
+          {
+            "title": "Wall Street",
+            "start": "00:29:03",
+            "end": "00:45:44",
+            "icon": "banknote",
+            "body": "Según Ramírez, los grandes bancos influyen en la selección del secretario del Tesoro. Recuerda que el nombre de Jamie Dimon circuló en los dos partidos.",
+            "evidence": {
+              "idea": "00:37:13",
+              "support": "00:38:04"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Del apoyo electoral al comercio",
+        "icon": "network",
+        "blocks": [
+          {
+            "title": "La carrera de Vance",
+            "start": "00:45:44",
+            "end": "01:05:25",
+            "icon": "person.2",
+            "body": "Vance se presenta como la voz de una región industrial olvidada. Ramírez atribuye parte de su ascenso al apoyo financiero del inversor Peter Thiel.",
+            "evidence": {
+              "idea": "00:47:19",
+              "support": "00:48:37"
+            }
+          },
+          {
+            "title": "Bancos y criptomonedas",
+            "start": "01:05:25",
+            "end": "01:19:05",
+            "icon": "creditcard",
+            "body": "Para Ramírez, los bancos quieren conservar a sus clientes aunque cambie la tecnología. Vender productos ligados a Bitcoin les permite seguir intermediando.",
+            "evidence": {
+              "idea": "01:12:37",
+              "support": "01:12:56"
+            }
+          },
+          {
+            "title": "El respaldo de AIPAC",
+            "start": "01:19:05",
+            "end": "01:59:42",
+            "icon": "doc.text",
+            "body": "Ramírez cree que el apoyo electoral de AIPAC influye en la política hacia Israel. Cita el temor de legisladores a perder respaldo en la siguiente elección.",
+            "evidence": {
+              "idea": "01:38:44",
+              "support": "01:39:13"
+            }
+          },
+          {
+            "title": "Más allá de la gasolina",
+            "start": "01:59:42",
+            "end": "02:05:40",
+            "icon": "fuelpump",
+            "body": "Un corte de suministro afecta a la cosecha si faltan fertilizantes. Ramírez añade el helio, que se obtiene de ciertos yacimientos de gas y tiene usos industriales.",
+            "evidence": {
+              "idea": "02:02:08",
+              "support": "02:02:23"
+            }
+          },
+          {
+            "title": "Rivales que comercian",
+            "start": "02:05:40",
+            "end": "02:19:15",
+            "icon": "globe",
+            "body": "Washington necesita minerales chinos y Pekín compra productos agrícolas estadounidenses. Ramírez interpreta ese intercambio como un incentivo para pactar incluso en plena rivalidad.",
+            "evidence": {
+              "idea": "02:05:58",
+              "support": "02:06:01"
+            }
+          },
+          {
+            "title": "Corregir el análisis",
+            "start": "02:19:15",
+            "end": "02:21:23",
+            "icon": "magnifyingglass",
+            "body": "Ramírez admite que hay errores que él mismo tarda en detectar. Defiende hacerlos públicos en cuanto los reconoce.",
+            "evidence": {
+              "idea": "02:19:28",
+              "support": "02:19:35"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

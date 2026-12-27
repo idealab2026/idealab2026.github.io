@@ -119,8 +119,8 @@ async function renderPublishedEvidence(transcript){
  const related=new Map();
  for(const ref of references){
   if(!map.passageAudit&&!ref.item.support)continue;
-  if(!related.has(ref.item.id))related.set(ref.item.id,[]);
-  related.get(ref.item.id).push(ref);
+  if(!related.has(ref.item.linkId||ref.item.id))related.set(ref.item.linkId||ref.item.id,[]);
+  related.get(ref.item.linkId||ref.item.id).push(ref);
  }
  const lanes=references.reduce((max,reference)=>Math.max(max,reference.lane+1),1);
  document.body.style.setProperty("--f01-gutter",`${Math.max(78,48+lanes*9)}px`);
@@ -133,8 +133,8 @@ async function renderPublishedEvidence(transcript){
  if(!hasText&&map.passageAudit){
   for(const item of map.entries){
    if(!item.lineCount||!item.locatorTime)continue;
-   if(!related.has(item.id))related.set(item.id,[]);
-   related.get(item.id).push({item,time:item.locatorTime});
+   if(!related.has(item.linkId||item.id))related.set(item.linkId||item.id,[]);
+   related.get(item.linkId||item.id).push({item,time:item.locatorTime});
   }
  }
  if(source.documentary){
@@ -270,7 +270,7 @@ async function renderPublishedEvidence(transcript){
  function makeCard(item,reference){
   const card=inventoryCard(item,reference);
   allCards.push(card);
-  const siblings=related.get(item.id);
+  const siblings=related.get(item.linkId||item.id);
   if(siblings?.length>1){
    const links=node("div","inventory-other-passages");
    for(const ref of siblings){
@@ -482,7 +482,8 @@ function fillEvidenceWords(element,text,spans){
  element.replaceChildren(content);
 }
 function evidenceCardId(item){
- return "evidence-"+item.id+(item.reference>1?"-ref-"+item.reference:"");
+ // Una relación y una entidad pueden compartir identificador en el catálogo.
+ return "evidence-"+(item.linkId||item.id)+(item.reference>1?"-ref-"+item.reference:"");
 }
 function inventoryCard(item,reference){
  const card=node("details","inventory-card inventory-"+item.type);card.dataset.type=item.type;card.dataset.itemId=item.id;
