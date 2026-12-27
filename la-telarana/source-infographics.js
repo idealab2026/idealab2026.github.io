@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "49": "/la-telarana/infografias/f49-resumen-platon-atlantida.png",
   "47": "/la-telarana/infografias/f47-resumen-piedras-y-rutas.png",
   "45": "/la-telarana/infografias/f45-resumen-piramides-obras.png",
   "44": "/la-telarana/infografias/f44-resumen-poder-roma.png",
@@ -64,6 +65,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "49": "https://drive.google.com/file/d/1emFjxTeEs_tw8ldvV4EYV8ntmCbORZWm/view?usp=drivesdk",
   "47": "https://drive.google.com/file/d/1LIb6sVcNAn1ZE8Pqi7u2BkPE5DkjBLnG/view?usp=drivesdk",
   "45": "https://drive.google.com/file/d/1OHnx2iQf5S6MDg7cURWH_cu6UffK1aUk/view?usp=drivesdk",
   "44": "https://drive.google.com/file/d/19kzcyhOOdwyEewJJKMFv681XmM6n5ZmE/view?usp=drivesdk",

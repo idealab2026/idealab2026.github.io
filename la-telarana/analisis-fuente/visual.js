@@ -138,7 +138,7 @@ async function renderPublishedEvidence(transcript){
   }
  }
  if(source.documentary){
-  document.getElementById("source-column-heading").textContent="Texto literal";
+  document.getElementById("source-column-heading").textContent=source.brief?"Síntesis documental · Nota de Gemini":"Texto literal";
  }
  if(!hasText)document.querySelector(".column-head").hidden=true;
  if(map.passageAudit){
@@ -165,7 +165,11 @@ async function renderPublishedEvidence(transcript){
   const ranges=rangesByIndex.get(caption.index)||[];
   const line=node("article","native-row");line.id="segment-"+caption.index;
   const time=source.documentary&&!source.publicDocument?node("span","native-time",caption.time):node("a","native-time","["+caption.time+"]");
-  if(source.untimed){
+  if(source.brief){
+   time.textContent=caption.time;
+   time.href="#"+line.id;
+   time.setAttribute("aria-label","Apartado "+(caption.index+1)+" de la síntesis documental");
+  }else if(source.untimed){
    time.textContent=caption.time;
    time.href="#"+line.id;
    time.setAttribute("aria-label","Línea "+(caption.index+1)+" de la transcripción sin minutaje");
