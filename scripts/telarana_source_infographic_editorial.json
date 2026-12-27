@@ -13665,5 +13665,130 @@
       }
     ],
     "locatorLabel": "Líneas del texto sin minutaje"
+  },
+  {
+    "code": "33",
+    "file": "f33-resumen-rothschild-cinco-casas.png",
+    "title": "Los Rothschild y las\ncinco casas bancarias",
+    "tags": "VÍDEO  ·  F33",
+    "credit": "De las monedas de Fráncfort\na la deuda internacional",
+    "accent": "5A4131",
+    "tint": "F1E5D2",
+    "thesis": "La ventaja de los hermanos estaba en trabajar en varias plazas a la vez. Podían comprar donde un título era barato, venderlo donde valía más y mover el dinero a través de su propia red.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Del cambio de monedas a la financiación de ejércitos",
+        "icon": "banknote",
+        "blocks": [
+          {
+            "title": "El valor de una pieza",
+            "start": "L. 1",
+            "end": "L. 31",
+            "icon": "magnifyingglass",
+            "body": "En una Europa de monedas distintas, saber pesar y tasar una pieza tenía un precio. Mayer aprendió a hacer el cambio y a poner en contacto a prestamistas y deudores.",
+            "evidence": {
+              "idea": "L. 9",
+              "support": "L. 15"
+            }
+          },
+          {
+            "title": "Un cliente de la corte",
+            "start": "L. 31",
+            "end": "L. 50",
+            "icon": "crown",
+            "body": "La venta de monedas de colección acercó a Mayer al príncipe Guillermo de Hesse. El encargo de gestionar parte de su dinero abrió las puertas de la corte.",
+            "evidence": {
+              "idea": "L. 38",
+              "support": "L. 48"
+            }
+          },
+          {
+            "title": "La segunda generación",
+            "start": "L. 50",
+            "end": "L. 86",
+            "icon": "person.3",
+            "body": "Sobrevivieron cinco hijos y cinco hijas de Gutle y Mayer. Mientras la casa empezaba a recibir depósitos y conceder préstamos, Nathan se instaló en Manchester.",
+            "evidence": {
+              "idea": "L. 52",
+              "support": "L. 66"
+            }
+          },
+          {
+            "title": "Pagar a las tropas",
+            "start": "L. 86",
+            "end": "L. 144",
+            "icon": "doc.text",
+            "body": "Mover oro y colocar deuda generaba comisiones. Durante las guerras napoleónicas los hermanos usaron letras de cambio para hacer llegar fondos a las tropas de Wellington.",
+            "evidence": {
+              "idea": "L. 101",
+              "support": "L. 134"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Las ventajas de la red y los límites del mito",
+        "icon": "network",
+        "blocks": [
+          {
+            "title": "La leyenda de Waterloo",
+            "start": "L. 144",
+            "end": "L. 174",
+            "icon": "newspaper",
+            "body": "Una versión acusa a Nathan de fingir una derrota británica para comprar barato. El historiador Niall Ferguson cuestiona esa historia, difundida en panfletos antisemitas.",
+            "evidence": {
+              "idea": "L. 149",
+              "support": "L. 152"
+            }
+          },
+          {
+            "title": "Cinco ciudades",
+            "start": "L. 174",
+            "end": "L. 203",
+            "icon": "map",
+            "body": "Los hijos varones dirigieron las casas de Fráncfort, Viena, Londres, Nápoles y París. Su correspondencia permitía anticipar diferencias de precio y cubrir pérdidas entre hermanos.",
+            "evidence": {
+              "idea": "L. 193",
+              "support": "L. 197"
+            }
+          },
+          {
+            "title": "Bonos sin fronteras",
+            "start": "L. 203",
+            "end": "L. 223",
+            "icon": "building.columns",
+            "body": "Los inversores podían adquirir deuda extranjera en su propia moneda. La red de oficinas facilitaba cobrar los intereses sin viajar al país emisor.",
+            "evidence": {
+              "idea": "L. 206",
+              "support": "L. 210"
+            }
+          },
+          {
+            "title": "La persecución nazi",
+            "start": "L. 223",
+            "end": "L. 245",
+            "icon": "lock",
+            "body": "Parte de la familia huyó a Estados Unidos y al Reino Unido. En Viena, los nazis detuvieron a Louis y se apropiaron de bienes de la rama austríaca.",
+            "evidence": {
+              "idea": "L. 225",
+              "support": "L. 226"
+            }
+          },
+          {
+            "title": "Patrimonio y poder",
+            "start": "L. 245",
+            "end": "Fin L. 274",
+            "icon": "eye",
+            "body": "El dinero de los clientes que administra un banco pertenece a esos clientes. Las fotos de una fiesta de disfraces tampoco permiten deducir quién toma decisiones políticas.",
+            "evidence": {
+              "idea": "L. 248",
+              "support": "L. 259"
+            }
+          }
+        ]
+      }
+    ],
+    "locatorLabel": "Líneas del texto sin minutaje"
   }
 ]
