@@ -32002,7 +32002,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "11c9339f7f82d757e4599a8f73db31209d5ab101a647a9e2b0d5d6978722b091",
+          "timecodedTranscriptSegments": 460,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 58600,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 57331
         },
         "analysisCoverage": {
           "percent": 23,
@@ -32097,6 +32106,66 @@
               "findings": "Se distingue la práctica litúrgica del tabot en Etiopía del relato de traslado del Arca y de la cronología atribuida a esa tradición. El Kəbrä Nägäśt ofrece una referencia textual. Se lee el cierre sobre las humanidades como reflexión de Edward O. Wilson retomada por el invitado y se omiten atribuciones no documentadas sobre las intenciones de terceros."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "yhHoetTIARc",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "11c9339f7f82d757e4599a8f73db31209d5ab101a647a9e2b0d5d6978722b091",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 460,
+          "first": "00:00:00",
+          "last": "01:00:05",
+          "sourceTextSha256": "cbb9eecb3d48119b60441d0f1db9075ebb4821a489336660a1a68e8f5ab5e954",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "bb8807161c501b3032fb905138b228312699f257dced9c5c9a0ce3954b88f87c"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "0b194eaaa1e68ac4efaa9e756bd174fa50ba81c094edce77d5a19d9fbb0021e4"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "dbdc6746623d33b2e7ef23e8417e8db46f2e66ed8a9ac12d60f5ee613e1d0411"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "c05cd7ca3d3756095fcadfff37ce6b5958143eaae2eb9a82c7077d1d076a37f2"
+            },
+            {
+              "start": 400,
+              "end": 460,
+              "sha256": "c582d52e8ceae47b5c036266be9c7d4392f9c2753c0d883fd1549442d51943c5"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 24,
+            "relacion": 34,
+            "idea": 30,
+            "acontecimiento": 2
+          },
+          "nameCases": 2,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 26,
+            "relacion": 36,
+            "idea": 30,
+            "acontecimiento": 2
+          }
         }
       },
       {
@@ -40901,7 +40970,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 37,
+    "captionFilesWithTimecodes": 38,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,

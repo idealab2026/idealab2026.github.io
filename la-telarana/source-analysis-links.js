@@ -7,6 +7,7 @@ var previousReports={
   91:"https://drive.google.com/file/d/1d4-iBn64IwZZFbLKKEFvo30D2oDgp1YG/view"
 };
 var publicViews={
+  53:"/la-telarana/analisis-fuente/?f=53&v=lectura-f53",
   52:"/la-telarana/analisis-fuente/?f=52&v=lectura-f52",
   51:"/la-telarana/analisis-fuente/?f=51&v=lectura-f51",
   50:"/la-telarana/analisis-fuente/?f=50&v=lectura-f50",
