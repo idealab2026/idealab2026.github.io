@@ -36706,7 +36706,7 @@
           "manualTranscriptTemplateCreated": true,
           "manualTranscriptPending": false,
           "transcriptCharactersReadBack": 121620,
-          "timecodedTranscriptStoredInDrive": false,
+          "timecodedTranscriptStoredInDrive": true,
           "untimedTranscriptStoredInDrive": false,
           "audioVerified": false,
           "verifiedMinuteReferences": 0,
@@ -36724,7 +36724,15 @@
           "crossSourceReferences": [
             69,
             72
-          ]
+          ],
+          "timecodedTranscriptSha256": "217e36bebc9bda2632d6a8668fec7a331fdc58f9cddc941cdfbd92e1d9e31140",
+          "timecodedTranscriptSegments": 840,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 105058,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 102876
         },
         "analysisCoverage": {
           "percent": 26,
@@ -36910,6 +36918,86 @@
             "sha256": "f50f1ae8ac245f5eceb53c8b3602219d3342bf7fd3232669130a26af8f37ff0e",
             "totalCharacters": 122310,
             "textualTimestampMarkers": 840
+          }
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "KxrKZU9T_6I",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "217e36bebc9bda2632d6a8668fec7a331fdc58f9cddc941cdfbd92e1d9e31140",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 840,
+          "first": "00:00:00",
+          "last": "01:45:19",
+          "sourceTextSha256": "e28367b08506dd6b51b1c08732e26c1d8fcf09ce2a33c38100e68f0952ed003d",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "a3c73424d32c8ffb1ff80213b40e9fe9f569ed47231bd166911a931f68d223b7"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "22bb21223577b59c3efe8d07f715c7b91474202913e5bfe13797f44a9f515d72"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "1369dc1e5a5b2b6f523fbd99c1f2f759f9987c77bb7278e83cfce4afcedc63da"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "26ed8a6f72a5e50aa8e7323ebab63cfc3f0b4009fde46a68f5604df5f61d3355"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "4c4a2e07014fe5751dfd8aa1dc026a168d8629cbab33bcda0a9acdd66d447768"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "cb01ce5d1e39716951c1c27df6bd60b0dbcf88d3b3cd8b6d885ad610c8fc7c00"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "3f835c914cc632bbde876400cf1d10bcd0fb5b9289bdbeafd4186fdc8e5789a1"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "55ccdae4fbef159e9b8173766d9222026e154d4c84b1fdd5696c2029b22b30a4"
+            },
+            {
+              "start": 800,
+              "end": 840,
+              "sha256": "327ac8ac38a2b2970dd394c1d55e36d30454742429a21d753c2d252e0e2eb0a9"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 130,
+            "relacion": 189,
+            "idea": 42,
+            "acontecimiento": 1
+          },
+          "nameCases": 112,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 242,
+            "relacion": 301,
+            "idea": 42,
+            "acontecimiento": 1
           }
         }
       },
@@ -42386,7 +42474,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 56,
+    "captionFilesWithTimecodes": 57,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,

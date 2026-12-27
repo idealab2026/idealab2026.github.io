@@ -19069,5 +19069,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "73",
+    "file": "f73-resumen-avisos-y-responsabilidad.png",
+    "title": "Los avisos antes\ndel 7 de octubre",
+    "tags": "PÓDCAST  ·  F73",
+    "credit": "Eric Frattini y Luis Usera\nConPdePodcast",
+    "accent": "214F45",
+    "tint": "E4F1EB",
+    "thesis": "Detectar preparativos, prever la magnitud de un ataque y ordenar una respuesta son decisiones distintas. Frattini cuestiona qué supo el Gobierno israelí, pero sus sospechas no demuestran conocimiento previo.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "España, Marruecos e Israel",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "El papel de Rabat",
+            "start": "00:00:00",
+            "end": "00:06:39",
+            "icon": "globe",
+            "body": "Frattini atribuye a Mohamed VI gestiones ante monarquías del Golfo. Con los Acuerdos de Abraham, varios contactos discretos con Israel dieron paso a relaciones diplomáticas.",
+            "evidence": {
+              "idea": "00:05:28",
+              "support": "00:05:47"
+            }
+          },
+          {
+            "title": "Pegasus",
+            "start": "00:06:39",
+            "end": "00:12:23",
+            "icon": "shield",
+            "body": "El periodista dice haber oído una versión sobre Marruecos y el entorno de Pedro Sánchez. Él mismo reconoce que la desconoce de primera mano. El relato no identifica al autor del espionaje.",
+            "evidence": {
+              "idea": "00:07:45",
+              "support": "00:08:36"
+            }
+          },
+          {
+            "title": "Los rehenes",
+            "start": "00:12:23",
+            "end": "00:17:23",
+            "icon": "person.2",
+            "body": "Frattini atribuye a Netanyahu la responsabilidad política de proteger a la población. Recuerda que familiares de rehenes temían que intensificar los bombardeos dificultara la negociación.",
+            "evidence": {
+              "idea": "00:14:50",
+              "support": "00:15:33"
+            }
+          },
+          {
+            "title": "Mayorías frágiles",
+            "start": "00:17:23",
+            "end": "00:21:52",
+            "icon": "building.columns",
+            "body": "La fragmentación da poder negociador a partidos pequeños. En España, Frattini cree que el reparto de escaños obligaría al PP a pactar con Vox. Es una previsión electoral.",
+            "evidence": {
+              "idea": "00:18:50",
+              "support": "00:20:20"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De la cooperación petrolera al programa nuclear",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "Un antiguo proveedor",
+            "start": "00:21:52",
+            "end": "00:26:46",
+            "icon": "map",
+            "body": "Bajo el sah, Irán suministraba petróleo a Israel. La revolución de 1979 alteró esa relación, aunque la guerra de Irán con Irak modificó de nuevo los intereses de cada parte.",
+            "evidence": {
+              "idea": "00:22:18",
+              "support": "00:22:41"
+            }
+          },
+          {
+            "title": "Redes y relevos",
+            "start": "00:26:46",
+            "end": "00:32:42",
+            "icon": "person.2",
+            "body": "Frattini distingue entre agencias hermanas y amigas. Sitúa al CNI en el segundo grupo y atribuye a sucesivos directores del Mossad la continuidad de la estrategia hacia Irán.",
+            "evidence": {
+              "idea": "00:28:44",
+              "support": "00:30:38"
+            }
+          },
+          {
+            "title": "El antídoto",
+            "start": "00:32:42",
+            "end": "00:38:43",
+            "icon": "shield",
+            "body": "El intento de matar a Jaled Mesal en Amán puso en riesgo la relación con Jordania. El rey Hussein exigió a Israel que entregara el antídoto para salvarle la vida.",
+            "evidence": {
+              "idea": "00:35:24",
+              "support": "00:36:04"
+            }
+          },
+          {
+            "title": "El almacén",
+            "start": "00:38:43",
+            "end": "00:45:15",
+            "icon": "doc",
+            "body": "Los servicios israelíes localizaron documentos nucleares en una zona industrial, según Frattini. La exhibición posterior convirtió una operación secreta en un argumento político.",
+            "evidence": {
+              "idea": "00:42:41",
+              "support": "00:44:30"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Qué se sabía y quién debía responder",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "El alcance de Stuxnet",
+            "start": "00:45:15",
+            "end": "00:52:25",
+            "icon": "magnifyingglass",
+            "body": "Frattini vincula la intervención en Natanz con la unidad 8200. Describe efectos fuera del objetivo previsto. Contar equipos afectados y medir daños industriales exige pruebas distintas.",
+            "evidence": {
+              "idea": "00:48:07",
+              "support": "00:50:59"
+            }
+          },
+          {
+            "title": "Elegir objetivos",
+            "start": "00:52:25",
+            "end": "01:00:09",
+            "icon": "doc",
+            "body": "El asesinato del científico Fakhrizadeh abre la cuestión de quién autoriza una muerte. Frattini señala que el Gobierno de Obama también mantuvo una lista de objetivos.",
+            "evidence": {
+              "idea": "00:53:04",
+              "support": "00:58:20"
+            }
+          },
+          {
+            "title": "Las autorizaciones",
+            "start": "01:00:09",
+            "end": "01:07:52",
+            "icon": "building.columns",
+            "body": "El invitado relaciona el nombre Boda Roja con Juego de tronos. Distingue la labor exterior del Mossad de las operaciones de seguridad interior que atribuye al Shin Bet.",
+            "evidence": {
+              "idea": "01:00:34",
+              "support": "01:04:39"
+            }
+          },
+          {
+            "title": "Las alertas",
+            "start": "01:07:52",
+            "end": "01:13:54",
+            "icon": "exclamationmark.triangle",
+            "body": "Frattini responsabiliza al Shin Bet y atribuye avisos a Egipto y Emiratos. La existencia de sensores junto a Gaza alimenta sus dudas, sin demostrar qué llegó a saber Netanyahu.",
+            "evidence": {
+              "idea": "01:07:58",
+              "support": "01:13:45"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Consecuencias de las operaciones",
+        "icon": "banknote",
+        "blocks": [
+          {
+            "title": "Asumir el coste",
+            "start": "01:13:54",
+            "end": "01:23:25",
+            "icon": "person.2",
+            "body": "El periodista compara el tiempo que tardaron los responsables en dejar sus puestos con el precedente francés del ataque al barco de Greenpeace. Distingue mandos y ministros.",
+            "evidence": {
+              "idea": "01:17:17",
+              "support": "01:21:42"
+            }
+          },
+          {
+            "title": "Los buscapersonas",
+            "start": "01:23:25",
+            "end": "01:28:24",
+            "icon": "doc",
+            "body": "La distribución de los aparatos precedió a las explosiones en varios países. Frattini infiere vínculos por la posesión de un busca. Por sí sola, esa posesión no prueba afiliación.",
+            "evidence": {
+              "idea": "01:25:50",
+              "support": "01:27:39"
+            }
+          },
+          {
+            "title": "El cálculo sobre Irán",
+            "start": "01:28:24",
+            "end": "01:39:51",
+            "icon": "banknote",
+            "body": "Frattini cuestiona la expectativa de que los ataques derribaran al régimen. Señala la exposición de Japón, China y Corea del Sur si se interrumpe el paso de petróleo por Ormuz.",
+            "evidence": {
+              "idea": "01:34:23",
+              "support": "01:37:53"
+            }
+          },
+          {
+            "title": "Trabajo y creencias",
+            "start": "01:39:51",
+            "end": "01:45:19",
+            "icon": "mic",
+            "body": "Una petición israelí sobre barcos ilustra la cooperación del CNI con la Guardia Civil. Al explicar su falta de fe, Frattini vuelve al sufrimiento que presenció en Sarajevo y Kivu.",
+            "evidence": {
+              "idea": "01:42:20",
+              "support": "01:43:16"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
