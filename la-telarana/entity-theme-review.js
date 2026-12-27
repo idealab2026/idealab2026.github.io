@@ -1,6 +1,14 @@
 // Revisión temática por ID canónico. Cada entrada contiene [tema, criterio].
 // Se edita junto con las fuentes; scripts/test_telarana_themes.mjs valida el inventario real.
 window.IDEA_TELARANA_THEME_REVIEW = {
+  "f66-pitagoras": ["historia","disciplina"],
+  "f66-herodes-antipas": ["historia","disciplina"],
+  "f66-baal": ["historia","disciplina"],
+  "f66-melqart": ["historia","disciplina"],
+  "f66-rey-arturo": ["historia","disciplina"],
+  "f66-vera-cruz": ["historia","disciplina"],
+  "f66-cafarnaun": ["historia","disciplina"],
+  "f66-magdala": ["historia","disciplina"],
   "f64-jose-hijo-de-jacob": ["historia","disciplina"],
   "f64-roboam": ["historia","disciplina"],
   "f64-jeroboam": ["historia","disciplina"],

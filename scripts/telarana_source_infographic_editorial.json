@@ -17628,5 +17628,168 @@
         ]
       }
     ]
+  },
+  {
+    "code": "66",
+    "file": "f66-resumen-jesus-testigos-y-restos.png",
+    "title": "Las huellas de\nJesús de Nazaret",
+    "tags": "VÍDEO  ·  F66",
+    "credit": "Fuentes antiguas y arqueología\nDel texto al objeto",
+    "accent": "714323",
+    "tint": "F1E8D8",
+    "thesis": "Pablo recuerda haber conocido a Santiago y Tácito sitúa la ejecución bajo Pilato. Una inscripción confirma el cargo del prefecto. Cada indicio responde a una pregunta distinta.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Los autores romanos y sus lectores",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "Dos filtros",
+            "start": "00:00:00",
+            "end": "00:03:20",
+            "icon": "magnifyingglass",
+            "body": "Una noticia pesa más si procede de voces independientes. Un detalle incómodo para el narrador merece atención, aunque también puede cumplir una función en su relato.",
+            "evidence": {
+              "idea": "00:01:53",
+              "support": "00:02:09"
+            }
+          },
+          {
+            "title": "La acusación de Nerón",
+            "start": "00:03:20",
+            "end": "00:04:28",
+            "icon": "scroll",
+            "body": "Tácito relata que Nerón culpó a los cristianos del incendio de Roma. Al explicar el origen del grupo sitúa la ejecución de Cristo bajo Pilato, durante el reinado de Tiberio.",
+            "evidence": {
+              "idea": "00:03:44",
+              "support": "00:04:07"
+            }
+          },
+          {
+            "title": "Himnos y disturbios",
+            "start": "00:04:28",
+            "end": "00:06:13",
+            "icon": "doc",
+            "body": "Plinio describe cantos a Cristo al amanecer. Suetonio habla de disturbios por un tal Chrestus. La semejanza de nombres deja abierta la identidad del agitador.",
+            "evidence": {
+              "idea": "00:05:08",
+              "support": "00:05:41"
+            }
+          },
+          {
+            "title": "Un rey sin nombre",
+            "start": "00:06:13",
+            "end": "00:08:54",
+            "icon": "person.2",
+            "body": "Mara compara al rey sabio de los judíos con Sócrates y Pitágoras. Su carta omite el nombre. En Roma, un grafito se burla de Alexámenos por adorar a un crucificado.",
+            "evidence": {
+              "idea": "00:07:35",
+              "support": "00:08:24"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De la copia al parentesco",
+        "icon": "scroll",
+        "blocks": [
+          {
+            "title": "Dos pasajes de Josefo",
+            "start": "00:08:54",
+            "end": "00:11:03",
+            "icon": "book",
+            "body": "La primera noticia pudo recibir añadidos cristianos durante la copia. En la segunda, Josefo identifica al condenado Santiago por su parentesco con Jesús.",
+            "evidence": {
+              "idea": "00:09:26",
+              "support": "00:10:34"
+            }
+          },
+          {
+            "title": "Juan y la rebelión",
+            "start": "00:11:03",
+            "end": "00:13:13",
+            "icon": "building.columns",
+            "body": "Josefo atribuye la detención de Juan al miedo de Herodes a perder el control de la multitud. Los relatos rabínicos sobre Yeshu se compilaron siglos más tarde.",
+            "evidence": {
+              "idea": "00:11:13",
+              "support": "00:12:16"
+            }
+          },
+          {
+            "title": "La visita de Pablo",
+            "start": "00:13:13",
+            "end": "00:15:59",
+            "icon": "person.2",
+            "body": "Para contar testimonios hay que averiguar qué textos comparten fuentes. Pablo aporta un recuerdo personal en Gálatas. En Jerusalén se reunió con Pedro y con Santiago.",
+            "evidence": {
+              "idea": "00:13:47",
+              "support": "00:15:17"
+            }
+          },
+          {
+            "title": "Un nombre y un clavo",
+            "start": "00:15:59",
+            "end": "00:18:24",
+            "icon": "magnifyingglass",
+            "body": "Una piedra reutilizada en Cesarea identifica a Pilato como prefecto. Un clavo en el talón de otro ejecutado documenta una manera de crucificar en Judea.",
+            "evidence": {
+              "idea": "00:16:30",
+              "support": "00:17:42"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Qué permite reconstruir la arqueología",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "La vida en Galilea",
+            "start": "00:18:24",
+            "end": "00:20:20",
+            "icon": "house",
+            "body": "Casas, cisternas y prensas de aceite sitúan una aldea en Nazaret. Una barca de la época muestra cómo podían pescar los galileos. Se desconoce quién navegó en ella.",
+            "evidence": {
+              "idea": "00:18:41",
+              "support": "00:19:21"
+            }
+          },
+          {
+            "title": "Plata para el templo",
+            "start": "00:20:20",
+            "end": "00:22:54",
+            "icon": "banknote",
+            "body": "El siclo de Tiro llevaba una imagen pagana y era apreciado por su plata. El narrador propone que interrumpir el cambio de moneda creó enemigos a Jesús entre los sacerdotes.",
+            "evidence": {
+              "idea": "00:20:57",
+              "support": "00:21:33"
+            }
+          },
+          {
+            "title": "El origen de las reliquias",
+            "start": "00:22:54",
+            "end": "00:24:45",
+            "icon": "clock",
+            "body": "La muestra de la sábana de Turín se dató entre 1260 y 1390. Los fragmentos atribuidos a la cruz plantean otra dificultad. Falta reconstruir qué manos los conservaron.",
+            "evidence": {
+              "idea": "00:23:23",
+              "support": "00:23:47"
+            }
+          },
+          {
+            "title": "La casa de Pedro",
+            "start": "00:24:45",
+            "end": "00:30:09",
+            "icon": "map",
+            "body": "Una sinagoga permite estudiar el entorno de Cafarnaún. Atribuir una casa a Pedro exige indicios adicionales. El narrador separa la ejecución histórica de la creencia en la resurrección.",
+            "evidence": {
+              "idea": "00:26:31",
+              "support": "00:28:33"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
