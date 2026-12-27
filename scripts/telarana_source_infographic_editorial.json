@@ -13529,5 +13529,141 @@
         ]
       }
     ]
+  },
+  {
+    "code": "32",
+    "file": "f32-resumen-ucrania-y-taiwan.png",
+    "title": "De Ucrania al\nestrecho de Taiwán",
+    "tags": "PÓDCAST  ·  F32",
+    "credit": "Pedro Baños con Jordi Wild\nThe Wild Project · 173",
+    "accent": "174E61",
+    "tint": "DEEEF1",
+    "thesis": "Jordi Wild recuerda a Baños que descartó la invasión de Ucrania. El coronel revisa su pronóstico y señala que incluso en plena guerra Washington y Moscú conservan canales para negociar.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "La guerra cambia los cálculos",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "Volver al pronóstico",
+            "start": "L. 1",
+            "end": "L. 212",
+            "icon": "clock",
+            "body": "En su visita anterior, Baños juzgaba improbable una invasión extensa. Ahora intenta explicar qué cálculos de Moscú no había previsto.",
+            "evidence": {
+              "idea": "L. 80",
+              "support": "L. 149"
+            }
+          },
+          {
+            "title": "Dos textos de la OTAN",
+            "start": "L. 212",
+            "end": "L. 308",
+            "icon": "doc.text",
+            "body": "En 2010 la Alianza hablaba de cooperación con Rusia. En 2022 la considera una amenaza y da a China un espacio que antes no tenía.",
+            "evidence": {
+              "idea": "L. 219",
+              "support": "L. 220"
+            }
+          },
+          {
+            "title": "Una cita en Ankara",
+            "start": "L. 308",
+            "end": "L. 640",
+            "icon": "person.2",
+            "body": "Los jefes de inteligencia de Estados Unidos y Rusia se reunieron en Turquía. Baños sospecha que hablaron de más asuntos de los que se hicieron públicos.",
+            "evidence": {
+              "idea": "L. 316",
+              "support": "L. 318"
+            }
+          },
+          {
+            "title": "Los sobres en España",
+            "start": "L. 640",
+            "end": "L. 718",
+            "icon": "magnifyingglass",
+            "body": "Apenas han llegado las primeras cartas bomba y ya circulan hipótesis sobre su origen. Baños pide cautela antes de señalar al responsable.",
+            "evidence": {
+              "idea": "L. 641",
+              "support": "L. 648"
+            }
+          },
+          {
+            "title": "Otros destinos para el gas",
+            "start": "L. 718",
+            "end": "L. 844",
+            "icon": "flame",
+            "body": "El cambio de proveedores altera también las rutas. Italia busca ganar peso en el suministro europeo con gas que llega desde Argelia.",
+            "evidence": {
+              "idea": "L. 753",
+              "support": "L. 762"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Del poder exterior a las decisiones personales",
+        "icon": "network",
+        "blocks": [
+          {
+            "title": "La postura de Pekín",
+            "start": "L. 844",
+            "end": "L. 1208",
+            "icon": "map",
+            "body": "Xi Jinping dice preferir una incorporación pacífica de Taiwán, sin descartar otras vías. Baños explica que Pekín incluye la isla al defender su integridad territorial.",
+            "evidence": {
+              "idea": "L. 862",
+              "support": "L. 866"
+            }
+          },
+          {
+            "title": "El pago del petróleo",
+            "start": "L. 1208",
+            "end": "L. 1310",
+            "icon": "banknote",
+            "body": "Vender crudo en otras monedas reduciría la necesidad de dólares para esas compras. Baños relaciona esa posibilidad con las alianzas de seguridad en el Golfo.",
+            "evidence": {
+              "idea": "L. 1224",
+              "support": "L. 1229"
+            }
+          },
+          {
+            "title": "El retorno de una beca",
+            "start": "L. 1310",
+            "end": "L. 1565",
+            "icon": "graduationcap",
+            "body": "Baños propone financiar la mejor formación posible para jóvenes sin recursos. Espera que después devuelvan parte de esa inversión con su trabajo.",
+            "evidence": {
+              "idea": "L. 1406",
+              "support": "L. 1414"
+            }
+          },
+          {
+            "title": "De ocho a diecisiete",
+            "start": "L. 1565",
+            "end": "L. 1633",
+            "icon": "calendar",
+            "body": "Los ocho Objetivos del Milenio tenían como horizonte 2015. La Agenda 2030 amplió el programa a diecisiete objetivos y 169 metas.",
+            "evidence": {
+              "idea": "L. 1568",
+              "support": "L. 1577"
+            }
+          },
+          {
+            "title": "Tecnología y autonomía",
+            "start": "L. 1633",
+            "end": "Fin L. 1781",
+            "icon": "cpu",
+            "body": "Baños aprecia la ayuda que un implante podría dar a una persona con discapacidad y teme el uso de sus datos. Al despedirse anima a los jóvenes a exigir oportunidades.",
+            "evidence": {
+              "idea": "L. 1670",
+              "support": "L. 1768"
+            }
+          }
+        ]
+      }
+    ],
+    "locatorLabel": "Líneas del texto sin minutaje"
   }
 ]
