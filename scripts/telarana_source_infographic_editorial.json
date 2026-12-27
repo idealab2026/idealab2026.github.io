@@ -16903,5 +16903,151 @@
         ]
       }
     ]
+  },
+  {
+    "code": "60",
+    "file": "f60-resumen-promesas-y-fronteras.png",
+    "title": "Palestina e Israel,\nterritorios y promesas",
+    "tags": "PÓDCAST  ·  F60",
+    "credit": "Alberto Garín y Roberto Vaquero\nVaquero Podcast",
+    "accent": "295A73",
+    "tint": "E4EDF2",
+    "thesis": "El reparto propuesto en 1947, el armisticio de 1949 y la guerra de 1967 dejaron mapas distintos. Garín sitúa el futuro de los refugiados y de los asentamientos en el centro de una negociación.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cómo cambia el mapa",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "Familias de Belén",
+            "start": "00:00:00",
+            "end": "00:04:17",
+            "icon": "house",
+            "body": "Garín recuerda su estancia en Jerusalén y la presencia de cristianos palestinos en Belén. Su experiencia personal deja abierta la cuestión de por qué emigran.",
+            "evidence": {
+              "idea": "00:01:30",
+              "support": "00:02:49"
+            }
+          },
+          {
+            "title": "Después del reparto",
+            "start": "00:04:17",
+            "end": "00:08:29",
+            "icon": "flag",
+            "body": "El plan de la ONU preveía dos Estados. Al terminar la guerra, Egipto administraba Gaza y Jordania controlaba Cisjordania.",
+            "evidence": {
+              "idea": "00:05:51",
+              "support": "00:07:08"
+            }
+          },
+          {
+            "title": "El papel de la OLP",
+            "start": "00:08:29",
+            "end": "00:11:58",
+            "icon": "person.2",
+            "body": "La OLP nació en 1964, antes de la guerra de los Seis Días. Garín subraya sus tensiones con Jordania por el control de Cisjordania.",
+            "evidence": {
+              "idea": "00:08:56",
+              "support": "00:09:11"
+            }
+          },
+          {
+            "title": "Lengua y población",
+            "start": "00:11:58",
+            "end": "00:29:37",
+            "icon": "globe",
+            "body": "En Jerusalén había población judía antes de las grandes migraciones modernas. El uso del árabe y del hebreo en Israel muestra que lengua y ciudadanía no coinciden siempre.",
+            "evidence": {
+              "idea": "00:12:40",
+              "support": "00:28:26"
+            }
+          },
+          {
+            "title": "Promesas británicas",
+            "start": "00:29:37",
+            "end": "00:31:47",
+            "icon": "doc",
+            "body": "Londres negoció con el jerife de La Meca y apoyó un hogar nacional judío. A la vez acordaba con Francia zonas de influencia en los dominios otomanos.",
+            "evidence": {
+              "idea": "00:30:18",
+              "support": "00:30:33"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Decisiones que condicionan la paz",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "title": "El exilio se prolonga",
+            "start": "00:31:47",
+            "end": "00:47:12",
+            "icon": "figure.walk",
+            "body": "Garín compara el destino de desplazados europeos y palestinos. En muchos campos palestinos, la estancia provisional se extendió a varias generaciones.",
+            "evidence": {
+              "idea": "00:35:55",
+              "support": "00:36:03"
+            }
+          },
+          {
+            "title": "Dos Estados",
+            "start": "00:47:12",
+            "end": "00:55:43",
+            "icon": "map",
+            "body": "Garín propone que Israel desmantele asentamientos y que los palestinos renuncien al retorno. Es su propuesta de negociación y sigue siendo controvertida.",
+            "evidence": {
+              "idea": "00:51:01",
+              "support": "00:51:46"
+            }
+          },
+          {
+            "title": "Jericó y los civiles",
+            "start": "00:55:43",
+            "end": "01:09:55",
+            "icon": "shield",
+            "body": "Jericó fue uno de los primeros lugares de autogobierno palestino tras Oslo. Los interlocutores rechazan justificar ataques a civiles por vivir en territorio disputado.",
+            "evidence": {
+              "idea": "00:57:12",
+              "support": "01:01:38"
+            }
+          },
+          {
+            "title": "Quién financia",
+            "start": "01:09:55",
+            "end": "01:17:29",
+            "icon": "banknote",
+            "body": "Vaquero distingue entre permitir transferencias a Gaza y pagar directamente a Hamás. Para atribuir responsabilidades a Netanyahu importa precisar qué decisión tomó y cuándo.",
+            "evidence": {
+              "idea": "01:10:45",
+              "support": "01:12:40"
+            }
+          },
+          {
+            "title": "El precedente egipcio",
+            "start": "01:17:29",
+            "end": "01:29:34",
+            "icon": "scroll",
+            "body": "Israel devolvió el Sinaí a Egipto en el marco de un tratado de paz. Garín lo utiliza para explicar por qué un acuerdo necesita compromisos de ambas partes.",
+            "evidence": {
+              "idea": "01:19:07",
+              "support": "01:19:16"
+            }
+          },
+          {
+            "title": "De la flotilla a los libros",
+            "start": "01:29:34",
+            "end": "01:42:07",
+            "icon": "book",
+            "body": "Garín cuestiona cuánto alivio logra una flotilla en relación con su repercusión pública. Al cierre recuerda su trabajo con Díaz Villanueva sobre la Revolución francesa.",
+            "evidence": {
+              "idea": "01:30:56",
+              "support": "01:35:29"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
