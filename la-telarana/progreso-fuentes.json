@@ -29133,7 +29133,12 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": true,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "585e23cdf92a65f00009355687552d3e5a5fb3705f05b37f86a07d322c0b3833",
+          "timecodedTranscriptSegments": 122,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true
         },
         "analysisCoverage": {
           "percent": 25,
@@ -29192,6 +29197,51 @@
               "findings": "Se contrasta la datación general de las murallas teodosianas y el contexto arquitectónico de Santa Sofía. Se mantiene la fecha firme de la caída ya publicada. La narración combina el papel de Giustiniani y la muerte de Constantino XI con versiones sobre circunstancias no corroboradas de la entrada y del desenlace. Se preserva el límite documental del registro previo."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "oyeaQtn_svI",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "585e23cdf92a65f00009355687552d3e5a5fb3705f05b37f86a07d322c0b3833",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 122,
+          "first": "00:00:00",
+          "last": "00:16:30",
+          "sourceTextSha256": "85f71069257225fe5dd2f607b5556a2af46a3c60cbdc86ace910e201146c8d45",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "00fe6b3501c6a375bf4685a66eb8da8e6297eb912e974f89c01e55bb49a3f875"
+            },
+            {
+              "start": 100,
+              "end": 122,
+              "sha256": "7fa502041ae10fd3d0cb8f3e9d11c8816ac943a42cdf289f4c9e26fcf5894b91"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 13,
+            "relacion": 15,
+            "idea": 14,
+            "acontecimiento": 1
+          },
+          "nameCases": 3,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 16,
+            "relacion": 18,
+            "idea": 14,
+            "acontecimiento": 1
+          }
         }
       },
       {

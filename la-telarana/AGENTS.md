@@ -45,6 +45,12 @@ Esta norma se aplica a todas las fuentes y agentes, incluidas las automatizacion
 - Comprobar el nombre literal y sus variantes documentadas cuando la etiqueta del grafo incluya un título, un alias o el nombre completo. Resaltar la forma que aparece en el texto y conservar aparte el enlace que aporta confirmación externa. Una mención que atraviesa varias líneas usa llave. Un enlace entre entidades requiere el pasaje que sostiene la relación, además de la identificación de sus nombres.
 - Mantener en la vista todos los elementos del análisis publicado y comprobar que coincidan sus recuentos. Antes de dar por publicada una vista, verificar desde su enlace normal que el texto señalado y los conectores aparecen sin abrir fichas. Comprobar un pasaje de una línea, uno de varias y un solapamiento cuando la fuente los tenga.
 
+### Recuperar el minutaje de un vídeo
+
+- Si el original de trabajo carece de reloj, volver a obtener la transcripción del mismo vídeo en YouTube. Comprobar el identificador, el idioma y el orden de las marcas. Conservar la copia original y guardar por separado la versión cronometrada en el expediente privado de IDEA LAB. Comparar por lectura de vuelta la huella y los segmentos.
+- Mantener la revisión histórica por caracteres. En cada idea, conservar el rango original y localizar por el texto su pasaje en los subtítulos. Revisar cambios de palabras, cortes y variantes. Registrar el cotejo en \`timedTranscriptReview\`. Comprobar que los minutos de la vista, sus enlaces y los bloques de la lámina coincidan con el vídeo. No interpolar tiempos ni elevar por este proceso el porcentaje de revisión del audio.
+- Los libros se reservan para la etapa final y se revisarán capítulo a capítulo.
+
 ## Método para las infografías editoriales de fuentes
 
 Toda alta o revisión, sin distinción de numeración ni de orientación, sigue el resumen por bloques de F105 (vertical) o F106 (horizontal). Conservar la [F94 original](infografias/f94-obama-ia-confianza-democratica.png) intacta. La ficha F94 usa su edición A4 por bloques. El archivo de referencia y su dirección histórica se conservan aparte. Todo el catálogo activo pasa los mismos controles en cada publicación. Cada pieza resume la fuente para una lectura rápida y lleva su identificación Fxx y el crédito del episodio, autor o documento.

@@ -14720,5 +14720,129 @@
       }
     ],
     "locatorLabel": "Líneas del texto sin minutaje"
+  },
+  {
+    "code": "43",
+    "file": "f43-resumen-caida-constantinopla.png",
+    "title": "La caída de\nConstantinopla",
+    "tags": "VÍDEO  ·  F43",
+    "credit": "Academia Play\n29 de mayo de 1453",
+    "accent": "244B63",
+    "tint": "DFECEF",
+    "thesis": "Mehmed II convirtió el asedio en una lucha por dos frentes. Cada hombre que defendía el puerto dejaba un hueco ante la artillería que castigaba las murallas de tierra.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Una capital cada vez más aislada",
+        "icon": "clock",
+        "blocks": [
+          {
+            "title": "La entrada del sultán",
+            "start": "00:00:00",
+            "end": "00:01:06",
+            "icon": "flag",
+            "body": "El 29 de mayo de 1453, Mehmed II cabalga hacia Santa Sofía. Constantino XI muere en la defensa. Con él termina el gobierno de los emperadores romanos de Oriente.",
+            "evidence": {
+              "idea": "00:00:00",
+              "support": "00:00:35"
+            }
+          },
+          {
+            "title": "La herida de 1204",
+            "start": "00:01:06",
+            "end": "00:02:51",
+            "icon": "building.columns",
+            "body": "Venecianos y cruzados saquearon la capital. Los bizantinos la recuperaron en 1261, pero al final solo conservaban la ciudad, algunas islas y parte del Peloponeso.",
+            "evidence": {
+              "idea": "00:02:00",
+              "support": "00:02:17"
+            }
+          },
+          {
+            "title": "Cerrar el Bósforo",
+            "start": "00:02:51",
+            "end": "00:04:10",
+            "icon": "map",
+            "body": "Los asedios anteriores habían dejado abierta la ruta marítima. Mehmed instaló cañones en una fortaleza junto al estrecho para controlar los barcos que llegaban del mar Negro.",
+            "evidence": {
+              "idea": "00:03:13",
+              "support": "00:03:45"
+            }
+          },
+          {
+            "title": "¿Cuántos defensores?",
+            "start": "00:04:10",
+            "end": "00:06:26",
+            "icon": "person.2",
+            "body": "A los soldados de la ciudad se sumaron genoveses, venecianos y otros aliados. Aguado cuestiona la cifra de seis mil defensores por los 22 kilómetros de muralla que debían cubrir.",
+            "evidence": {
+              "idea": "00:05:12",
+              "support": "00:05:46"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "El asedio por tierra y por mar",
+        "icon": "shield",
+        "blocks": [
+          {
+            "title": "El ejército otomano",
+            "start": "00:06:26",
+            "end": "00:08:13",
+            "icon": "shield",
+            "body": "El sultán disponía de jenízaros reclutados entre hijos de familias cristianas. Cientos de bueyes arrastraron el gran cañón fundido por el ingeniero Orbán.",
+            "evidence": {
+              "idea": "00:06:33",
+              "support": "00:07:51"
+            }
+          },
+          {
+            "title": "Defensa en profundidad",
+            "start": "00:08:13",
+            "end": "00:11:16",
+            "icon": "building.columns",
+            "body": "Tras el foso quedaban varios recintos por franquear. Desde las torres y las plataformas, los defensores disparaban piedras y grandes dardos sobre los atacantes.",
+            "evidence": {
+              "idea": "00:08:28",
+              "support": "00:10:03"
+            }
+          },
+          {
+            "title": "Galeras por tierra",
+            "start": "00:11:16",
+            "end": "00:13:12",
+            "icon": "sailboat",
+            "body": "Los defensores reparaban las brechas de noche. Mehmed hizo arrastrar galeras sobre las colinas de Gálata hasta el Cuerno de Oro, obligando a dividir la defensa.",
+            "evidence": {
+              "idea": "00:11:25",
+              "support": "00:12:05"
+            }
+          },
+          {
+            "title": "La última brecha",
+            "start": "00:13:12",
+            "end": "00:14:53",
+            "icon": "exclamationmark.triangle",
+            "body": "Giustiniani fue herido y se retiró con sus hombres. Mientras los jenízaros atacaban, según una versión, una puerta secundaria abierta permitió otra entrada en la ciudad.",
+            "evidence": {
+              "idea": "00:13:43",
+              "support": "00:14:22"
+            }
+          },
+          {
+            "title": "Saqueo y sucesión",
+            "start": "00:14:53",
+            "end": "00:16:30",
+            "icon": "crown",
+            "body": "Unos barrios sufrieron el saqueo y otros negociaron la paz. Barcos cargados de refugiados escaparon del puerto. Mehmed se proclamó césar de los romanos.",
+            "evidence": {
+              "idea": "00:15:09",
+              "support": "00:15:34"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
