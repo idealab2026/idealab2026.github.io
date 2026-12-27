@@ -29166,11 +29166,11 @@
             "idea": 42,
             "acontecimiento": 2
           },
-          "nameCases": 1,
+          "nameCases": 5,
           "audioVerified": false,
           "inventory": {
-            "entidad": 40,
-            "relacion": 56,
+            "entidad": 44,
+            "relacion": 60,
             "idea": 42,
             "acontecimiento": 2
           }
@@ -29647,11 +29647,11 @@
             "idea": 54,
             "acontecimiento": 2
           },
-          "nameCases": 5,
+          "nameCases": 14,
           "audioVerified": false,
           "inventory": {
-            "entidad": 39,
-            "relacion": 56,
+            "entidad": 48,
+            "relacion": 65,
             "idea": 54,
             "acontecimiento": 2
           }
@@ -29918,11 +29918,11 @@
             "idea": 65,
             "acontecimiento": 3
           },
-          "nameCases": 10,
+          "nameCases": 12,
           "audioVerified": false,
           "inventory": {
-            "entidad": 51,
-            "relacion": 73,
+            "entidad": 53,
+            "relacion": 75,
             "idea": 65,
             "acontecimiento": 3
           }
@@ -30692,6 +30692,23 @@
               "findings": "Se reconciliaron las referencias Stephanus del Timeo y del Critias. El primero narra la desaparición; el final conservado del segundo introduce la deliberación de Zeus y su discurso queda interrumpido. El desglose de anillos, gobierno y ritual se trata como contenido narrativo."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 12,
+            "relacion": 15,
+            "idea": 18,
+            "acontecimiento": 0
+          },
+          "audioVerified": false,
+          "nameCases": 2,
+          "inventory": {
+            "entidad": 14,
+            "relacion": 17,
+            "idea": 18,
+            "acontecimiento": 0
+          }
         }
       },
       {
@@ -31158,11 +31175,11 @@
             "idea": 76,
             "acontecimiento": 13
           },
-          "nameCases": 7,
+          "nameCases": 10,
           "audioVerified": false,
           "inventory": {
-            "entidad": 116,
-            "relacion": 229,
+            "entidad": 119,
+            "relacion": 232,
             "idea": 76,
             "acontecimiento": 13
           }
@@ -31547,11 +31564,11 @@
             "idea": 51,
             "acontecimiento": 1
           },
-          "nameCases": 1,
+          "nameCases": 2,
           "audioVerified": false,
           "inventory": {
-            "entidad": 25,
-            "relacion": 31,
+            "entidad": 26,
+            "relacion": 32,
             "idea": 51,
             "acontecimiento": 1
           }
@@ -31956,11 +31973,11 @@
             "idea": 87,
             "acontecimiento": 13
           },
-          "nameCases": 12,
+          "nameCases": 25,
           "audioVerified": false,
           "inventory": {
-            "entidad": 130,
-            "relacion": 146,
+            "entidad": 143,
+            "relacion": 159,
             "idea": 87,
             "acontecimiento": 13
           }
@@ -32158,11 +32175,11 @@
             "idea": 30,
             "acontecimiento": 2
           },
-          "nameCases": 2,
+          "nameCases": 6,
           "audioVerified": false,
           "inventory": {
-            "entidad": 26,
-            "relacion": 36,
+            "entidad": 30,
+            "relacion": 40,
             "idea": 30,
             "acontecimiento": 2
           }
@@ -32929,11 +32946,11 @@
             "idea": 44,
             "acontecimiento": 1
           },
-          "nameCases": 10,
+          "nameCases": 11,
           "audioVerified": false,
           "inventory": {
-            "entidad": 26,
-            "relacion": 30,
+            "entidad": 27,
+            "relacion": 31,
             "idea": 44,
             "acontecimiento": 1
           }
@@ -33228,11 +33245,11 @@
             "idea": 50,
             "acontecimiento": 1
           },
-          "nameCases": 10,
+          "nameCases": 13,
           "audioVerified": false,
           "inventory": {
-            "entidad": 27,
-            "relacion": 30,
+            "entidad": 30,
+            "relacion": 33,
             "idea": 50,
             "acontecimiento": 1
           }
@@ -33413,11 +33430,11 @@
             "idea": 23,
             "acontecimiento": 1
           },
-          "nameCases": 3,
+          "nameCases": 8,
           "audioVerified": false,
           "inventory": {
-            "entidad": 28,
-            "relacion": 34,
+            "entidad": 33,
+            "relacion": 39,
             "idea": 23,
             "acontecimiento": 1
           }
@@ -33567,6 +33584,23 @@
               "sha256": "8c1543abe0b2565b187dc12a4e0aef6a91e6459816a72f29099c3b5feddd0b42"
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 27,
+            "relacion": 37,
+            "idea": 18,
+            "acontecimiento": 0
+          },
+          "audioVerified": false,
+          "nameCases": 1,
+          "inventory": {
+            "entidad": 28,
+            "relacion": 38,
+            "idea": 18,
+            "acontecimiento": 0
+          }
         }
       },
       {
@@ -33853,11 +33887,11 @@
             "idea": 48,
             "acontecimiento": 1
           },
-          "nameCases": 8,
+          "nameCases": 10,
           "audioVerified": false,
           "inventory": {
-            "entidad": 37,
-            "relacion": 46,
+            "entidad": 39,
+            "relacion": 48,
             "idea": 48,
             "acontecimiento": 1
           }

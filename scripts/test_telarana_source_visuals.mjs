@@ -547,6 +547,38 @@ for(const code of archiveReadings){
    assert.equal(createHash("sha256").update(payload).digest("hex"),expectedHash,F+" · lote "+b.start);
   }
  }
+ // Un nombre puede aparecer en las notas de una obra sin que se haya marcado a su autor.
+ // Comprobar la identidad y el intervalo de cada referencia, además del recuento.
+ if((timed||data.brief)&&sourceRow.passageReview){
+  const review=additions[code];
+  assert.deepEqual(map.counts,sourceRow.passageReview.inventory);
+  assert.equal(review.decisions.length,sourceRow.passageReview.nameCases);
+  for(const [id,pins] of Object.entries(review.passages)){
+   const refs=map.entries.filter(e=>e.id===id);
+   assert.equal(refs.length,pins.length,F+" · "+id);
+   for(const [i,pin] of pins.entries()){
+    const ref=refs.find(e=>e.reference===i+1);
+    assert(ref&&ref.range&&ref.spans.length,F+" · falta pasaje de "+id);
+    assert.equal(lines[ref.index].time,pin.time);
+    assert.equal(JSON.stringify([ref.range,ref.spans]),JSON.stringify([pin.range,pin.spans]),F+" · palabras de "+id);
+   }
+  }
+ }
+ if(code==="44"||code==="52"){
+  const personas=map.entries.filter(e=>e.type==="entidad");
+  for(const line of lines){
+   for(const m of line.text.matchAll(/\bSuetonio\b/gi)){
+    assert(personas.some(e=>e.id==="f66-suetonio"&&e.spans?.some(s=>s.index===line.index&&s.start===m.index&&s.end===m.index+m[0].length)),F+" · autor en "+line.time);
+   }
+  }
+  const cubre=(id,index)=>personas.some(e=>e.id===id&&e.spans?.some(s=>s.index===index));
+  if(code==="44"){
+   assert(cubre("f44-tiberio-graco",320)&&cubre("f68x-tiberio",475)&&!cubre("f68x-tiberio",320));
+  }else{
+   assert(cubre("f52-apio-claudio-craso",761)&&cubre("f52-marco-claudio",760)&&cubre("f50-claudio",947));
+   assert(![286,732,760,761,1521,1681].some(index=>cubre("f50-claudio",index)));
+  }
+ }
  const active=joined.tracker.filter(joined.nodes,joined.edges,["f"+code]);
  const ev=[...graphIdeas.values()].flatMap(i=>i.evidence.filter(e=>e.sourceId===F).map(e=>[i.id,e]));
  const ids={entidad:active.nodes.map(x=>x.id),relacion:active.edges.map(x=>x.id),idea:ev.map(([id])=>id),acontecimiento:progress.timeline.eventsBySource[code]||[]};

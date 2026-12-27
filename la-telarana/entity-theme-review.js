@@ -1,6 +1,17 @@
 // Revisión temática por ID canónico. Cada entrada contiene [tema, criterio].
 // Se edita junto con las fuentes; scripts/test_telarana_themes.mjs valida el inventario real.
 window.IDEA_TELARANA_THEME_REVIEW = {
+  "f49-diogenes-laercio": ["historia","disciplina"],
+  "f52-apio-claudio-craso": ["historia","disciplina"],
+  "f52-marco-claudio": ["historia","disciplina"],
+  "f52-yo-claudio": ["cultura","disciplina"],
+  "f52-virginia-tradicion-romana-": ["historia","disciplina"],
+  "f52-virginio": ["historia","disciplina"],
+  "f52-elio-sejano": ["historia","disciplina"],
+  "f52-germanico": ["historia","disciplina"],
+  "f53-elizabeth-taylor": ["cultura","disciplina"],
+  "f58-apolonio-de-tiana": ["historia","disciplina"],
+  "f58-filostrato": ["historia","disciplina"],
   "f43-aguado": ["historia","disciplina"],
   "f43-francisco-toledo": ["historia","actividad"],
   // Menciones de F21 a F41
