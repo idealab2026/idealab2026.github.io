@@ -17330,5 +17330,162 @@
         ]
       }
     ]
+  },
+  {
+    "code": "63",
+    "file": "f63-resumen-textos-exilios-y-comunidades.png",
+    "title": "La historia judía,\ntextos y exilios",
+    "tags": "VÍDEO  ·  F63",
+    "credit": "Memorias de Pez\nDel Tanaj a las comunidades actuales",
+    "accent": "234A6B",
+    "tint": "E4ECF3",
+    "thesis": "El judaísmo conservó sus textos y prácticas en comunidades muy alejadas entre sí. Las deportaciones, las migraciones y los cambios de ciudadanía ayudan a entender la diversidad de tradiciones actuales.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Los textos y la historia del Templo",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "La Biblia hebrea",
+            "start": "00:00:00",
+            "end": "00:00:59",
+            "icon": "book",
+            "body": "El Tanaj reúne las escrituras canónicas del judaísmo. Sus cinco primeros libros forman la Torá y también abren el Antiguo Testamento cristiano.",
+            "evidence": {
+              "idea": "00:00:37",
+              "support": "00:00:43"
+            }
+          },
+          {
+            "title": "Los patriarcas",
+            "start": "00:00:59",
+            "end": "00:02:01",
+            "icon": "scroll",
+            "body": "La Torá atribuye a Abraham un pacto con Dios. La tradición hace descender de los hijos de Jacob a las doce tribus de Israel.",
+            "evidence": {
+              "idea": "00:01:11",
+              "support": "00:01:47"
+            }
+          },
+          {
+            "title": "De Egipto a Canaán",
+            "start": "00:02:01",
+            "end": "00:03:00",
+            "icon": "map",
+            "body": "El relato bíblico presenta a Moisés como guía y legislador. Josué encabeza la entrada en la tierra que las tribus se reparten.",
+            "evidence": {
+              "idea": "00:02:13",
+              "support": "00:02:31"
+            }
+          },
+          {
+            "title": "Las deportaciones",
+            "start": "00:03:00",
+            "end": "00:03:40",
+            "icon": "building.columns",
+            "body": "Asiria conquistó el reino de Israel en el norte. Más tarde Babilonia tomó Jerusalén, destruyó el Templo y deportó a parte de la población de Judá.",
+            "evidence": {
+              "idea": "00:03:17",
+              "support": "00:03:35"
+            }
+          },
+          {
+            "title": "El regreso",
+            "start": "00:03:40",
+            "end": "00:04:26",
+            "icon": "crown",
+            "body": "Bajo Ciro, grupos de deportados regresaron para reconstruir el Templo. Siglos después, Judas Macabeo encabezó una rebelión contra el dominio helenístico.",
+            "evidence": {
+              "idea": "00:04:03",
+              "support": "00:04:14"
+            }
+          },
+          {
+            "title": "La guerra con Roma",
+            "start": "00:04:26",
+            "end": "00:05:10",
+            "icon": "shield",
+            "body": "En el año 70 los romanos destruyeron el Segundo Templo. La guerra extendió una diáspora que había empezado siglos antes.",
+            "evidence": {
+              "idea": "00:04:48",
+              "support": "00:04:59"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Una religión en muchas comunidades",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "La ley oral",
+            "start": "00:05:10",
+            "end": "00:05:35",
+            "icon": "doc",
+            "body": "Hacia el año 200, Judá el Príncipe reunió enseñanzas de la ley oral en la Mishná. Los debates sobre ese texto dieron lugar al Talmud.",
+            "evidence": {
+              "idea": "00:05:15",
+              "support": "00:05:23"
+            }
+          },
+          {
+            "title": "La salida de Sefarad",
+            "start": "00:05:35",
+            "end": "00:06:51",
+            "icon": "sailboat",
+            "body": "En 1492 los Reyes Católicos ordenaron abandonar sus reinos a los judíos que no se convirtieran. Las comunidades sefardíes conservaron vínculos con la península.",
+            "evidence": {
+              "idea": "00:06:19",
+              "support": "00:06:28"
+            }
+          },
+          {
+            "title": "Derechos civiles",
+            "start": "00:06:51",
+            "end": "00:07:36",
+            "icon": "person.2",
+            "body": "Francia extendió la ciudadanía a los judíos durante la Revolución. La igualdad ante la ley avanzó en Europa mientras persistían la persecución y los prejuicios.",
+            "evidence": {
+              "idea": "00:07:09",
+              "support": "00:07:31"
+            }
+          },
+          {
+            "title": "Antisemitismo racial",
+            "start": "00:07:36",
+            "end": "00:08:18",
+            "icon": "exclamationmark.triangle",
+            "body": "Las doctrinas raciales dieron formas nuevas a prejuicios antiguos. Los nazis y sus colaboradores asesinaron a millones de judíos durante el Holocausto.",
+            "evidence": {
+              "idea": "00:07:52",
+              "support": "00:08:08"
+            }
+          },
+          {
+            "title": "De la idea al Estado",
+            "start": "00:08:18",
+            "end": "00:09:04",
+            "icon": "flag",
+            "body": "El sionismo ya defendía un hogar nacional judío antes de la guerra. El Estado de Israel se proclamó en 1948.",
+            "evidence": {
+              "idea": "00:08:23",
+              "support": "00:08:31"
+            }
+          },
+          {
+            "title": "Dos distinciones",
+            "start": "00:09:04",
+            "end": "00:11:51",
+            "icon": "globe",
+            "body": "Ortodoxos, conservadores y progresistas difieren en su interpretación de la ley. Sefardí y asquenazí aluden a tradiciones históricas y geográficas.",
+            "evidence": {
+              "idea": "00:10:26",
+              "support": "00:11:23"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

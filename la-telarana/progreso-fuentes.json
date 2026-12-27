@@ -34198,7 +34198,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": true,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "935f7e81c99e6675102d0bb1f999cbbfa0a17722a70b7805766ca07163829c52",
+          "timecodedTranscriptSegments": 104,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 13927,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 13450
         },
         "analysisCoverage": {
           "percent": 25,
@@ -34281,6 +34290,51 @@
               "findings": "Se lee el final de la descripción de corrientes religiosas y trayectorias comunitarias. Se preservan las notas sobre su diversidad, se descarta una clasificación exhaustiva a partir del programa y se revisa el cierre promocional íntegro."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "jfN3dUHdt2c",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "935f7e81c99e6675102d0bb1f999cbbfa0a17722a70b7805766ca07163829c52",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 104,
+          "first": "00:00:00",
+          "last": "00:11:51",
+          "sourceTextSha256": "a13be7f4e5cf3021f504814272d412fe5c304167c211645f017612c75f653762",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "15ce9d4f7ba98cfff39386a25efe47568a6ab4942aafb956d8739c1b4256eb28"
+            },
+            {
+              "start": 100,
+              "end": 104,
+              "sha256": "5aee781276c275ae02c9faf0feedae99475530f929eeacdc951f260afc28c984"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 38,
+            "relacion": 49,
+            "idea": 18,
+            "acontecimiento": 1
+          },
+          "nameCases": 14,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 52,
+            "relacion": 63,
+            "idea": 18,
+            "acontecimiento": 1
+          }
         }
       },
       {
@@ -41609,7 +41663,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 47,
+    "captionFilesWithTimecodes": 48,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
