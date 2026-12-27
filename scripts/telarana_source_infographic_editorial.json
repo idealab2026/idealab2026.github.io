@@ -6951,5 +6951,218 @@
       "Pág. 33",
       "Fin p. 33"
     ]
+  },
+  {
+    "code": "16",
+    "file": "f16-resumen-ceuta-frontera-y-energia.png",
+    "tags": "PÓDCAST  ·  F16",
+    "title": "Ceuta entre dos\norillas",
+    "credit": "Pedro Baños y Alberto Iturralde\nEl Canal del Coronel",
+    "accent": "09605D",
+    "tint": "D9ECE6",
+    "thesis": "Baños e Iturralde leen la presión sobre Ceuta a través de dos intereses que se cruzan en el Estrecho. Marruecos busca reforzar sus alianzas militares y convertirse en vía de entrada de energía a Europa.",
+    "outline": [
+      {
+        "heading": "La frontera y el gas",
+        "icon": "globe",
+        "blocks": [
+          {
+            "start": "00:00:22",
+            "end": "00:06:48",
+            "title": "La tesis de Baños",
+            "body": "Baños interpreta la presión fronteriza como una operación estratégica contra España. Su tesis presupone una dirección coordinada que el relato por sí solo no acredita.",
+            "icon": "map",
+            "evidence": {
+              "idea": "00:04:00",
+              "support": "00:04:12"
+            }
+          },
+          {
+            "start": "00:06:48",
+            "end": "00:10:49",
+            "title": "Un socio de Washington",
+            "body": "Los interlocutores ven en la cooperación militar de Marruecos con EE. UU. una fuente de influencia. La sitúan en la competencia con Rusia y China en África.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "00:07:16",
+              "support": "00:09:16"
+            }
+          },
+          {
+            "start": "00:10:49",
+            "end": "00:18:20",
+            "title": "Dos rutas para el gas",
+            "body": "Los proyectos para llevar gas nigeriano a Europa compiten por el trazado. Al corredor por Marruecos se opone el que atravesaría Níger y Argelia.",
+            "icon": "point.3.connected.trianglepath.dotted",
+            "evidence": {
+              "idea": "00:11:22",
+              "support": "00:12:23"
+            }
+          },
+          {
+            "start": "00:18:20",
+            "end": "00:32:11",
+            "title": "Cooperación y reclamación",
+            "body": "El programa atribuye al ministro marroquí Baraka una reivindicación de Ceuta. También cita una llamada a movilizarse que procede de un periodista.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "00:20:19",
+              "support": "00:29:41"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Gobiernos y decisiones",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "start": "00:32:11",
+            "end": "00:37:24",
+            "title": "Cambios de gobierno",
+            "body": "Iturralde cuestiona cuánto cambia la política exterior al cambiar el primer ministro. Compara los gobiernos británicos de Johnson, Sunak y Starmer.",
+            "icon": "person.3",
+            "evidence": {
+              "idea": "00:34:37",
+              "support": "00:34:41"
+            }
+          },
+          {
+            "start": "00:37:24",
+            "end": "00:47:00",
+            "title": "Industria y turismo",
+            "body": "La pérdida de industria española preocupa a los interlocutores. Una economía más dependiente del turismo queda expuesta a que los viajeros elijan otro destino.",
+            "icon": "gearshape",
+            "evidence": {
+              "idea": "00:43:58",
+              "support": "00:46:04"
+            }
+          },
+          {
+            "start": "00:47:00",
+            "end": "00:54:55",
+            "title": "La crítica a Netanyahu",
+            "body": "Los participantes defienden el derecho a cuestionar la actuación del Gobierno israelí en Gaza. Distinguen esa crítica de cualquier juicio sobre quienes profesan el judaísmo.",
+            "icon": "bubble.left",
+            "evidence": {
+              "idea": "00:49:15",
+              "support": "00:50:09"
+            }
+          },
+          {
+            "start": "00:54:55",
+            "end": "01:00:00",
+            "title": "El petróleo venezolano",
+            "body": "Un anuncio de acuerdo con EE. UU. provoca una objeción. Los interlocutores dudan de que un gobierno provisional tenga mandato para comprometer recursos a largo plazo.",
+            "icon": "drop",
+            "evidence": {
+              "idea": "00:55:08",
+              "support": "00:55:40"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Seguridad y gasto",
+        "icon": "shield",
+        "blocks": [
+          {
+            "start": "01:00:00",
+            "end": "01:04:24",
+            "title": "La carrera espacial",
+            "body": "Baños recuerda la creación de la Fuerza Espacial estadounidense. El tamaño de los nuevos satélites convierte la capacidad de lanzamiento en un recurso estratégico.",
+            "icon": "moon.stars",
+            "evidence": {
+              "idea": "01:00:55",
+              "support": "01:01:34"
+            }
+          },
+          {
+            "start": "01:04:24",
+            "end": "01:12:13",
+            "title": "Drones en Alemania",
+            "body": "Los participantes cuestionan la atribución a Rusia de un incidente en un aeropuerto alemán. Piden imágenes que permitan comprobar la versión difundida.",
+            "icon": "airplane",
+            "evidence": {
+              "idea": "01:05:02",
+              "support": "01:06:19"
+            }
+          },
+          {
+            "start": "01:12:13",
+            "end": "01:19:33",
+            "title": "El coste de la defensa",
+            "body": "A raíz de la guerra de Ucrania, Baños teme que el aumento del presupuesto militar reduzca los servicios públicos. Cita protestas en los Países Bajos.",
+            "icon": "chart.bar",
+            "evidence": {
+              "idea": "01:13:32",
+              "support": "01:16:22"
+            }
+          },
+          {
+            "start": "01:19:33",
+            "end": "01:26:36",
+            "title": "Campañas pagadas",
+            "body": "Los interlocutores citan contratos de comunicación financiados por Israel para influir en la opinión pública estadounidense. El dinero gastado no mide el efecto logrado.",
+            "icon": "banknote",
+            "evidence": {
+              "idea": "01:23:41",
+              "support": "01:24:05"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Quién controla el mensaje",
+        "icon": "mic",
+        "blocks": [
+          {
+            "start": "01:26:36",
+            "end": "01:37:28",
+            "title": "La difusión en redes",
+            "body": "Baños e Iturralde cuestionan quién financia ciertos mensajes que circulan en redes. También reprochan a la prensa española que omita casos que ellos consideran relevantes.",
+            "icon": "newspaper",
+            "evidence": {
+              "idea": "01:28:24",
+              "support": "01:32:51"
+            }
+          },
+          {
+            "start": "01:37:28",
+            "end": "01:39:46",
+            "title": "Hablar en cinco idiomas",
+            "body": "Baños cuenta que siguió un congreso en español gracias a la traducción automática. Sus propias palabras llegaban a la vez a los oyentes en cinco idiomas.",
+            "icon": "mic",
+            "evidence": {
+              "idea": "01:37:38",
+              "support": "01:37:48"
+            }
+          },
+          {
+            "start": "01:39:46",
+            "end": "01:43:04",
+            "title": "Una pantalla en negro",
+            "body": "Según el programa, varias televisiones públicas alemanas usaron pantallas negras para alertar del riesgo de perder su emisión si gobernaba AfD. Los tertulianos cuestionan la campaña.",
+            "icon": "tv",
+            "evidence": {
+              "idea": "01:40:10",
+              "support": "01:40:33"
+            }
+          },
+          {
+            "start": "01:43:04",
+            "end": "01:48:51",
+            "title": "Vigilancia y verificación",
+            "body": "Les inquieta que la grabación constante cambie la conducta de los ciudadanos. Al cierre dejan en suspenso una alerta sobre Irán porque no consiguen confirmarla.",
+            "icon": "magnifyingglass",
+            "evidence": {
+              "idea": "01:43:19",
+              "support": "01:47:01"
+            }
+          }
+        ]
+      }
+    ],
+    "orientation": "horizontal"
   }
 ]

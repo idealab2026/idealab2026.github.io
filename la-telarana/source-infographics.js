@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; solo rutas públicas propias, sin enlaces privados ni cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "16": "/la-telarana/infografias/f16-resumen-ceuta-frontera-y-energia.png",
   "15": "/la-telarana/infografias/f15-resumen-estrategia-seguridad-estados-unidos.png",
   "14": "/la-telarana/infografias/f14-resumen-11s-ron-hidalgo-rossini.png",
   "13": "/la-telarana/infografias/f13-resumen-hernandez-dictadura-y-guerra.png",
