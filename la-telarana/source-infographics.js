@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "35": "/la-telarana/infografias/f35-resumen-estados-unidos-iran.png",
   "34": "/la-telarana/infografias/f34-resumen-francisco-y-la-curia.png",
   "33": "/la-telarana/infografias/f33-resumen-rothschild-cinco-casas.png",
   "32": "/la-telarana/infografias/f32-resumen-ucrania-y-taiwan.png",
@@ -53,6 +54,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "35": "https://drive.google.com/file/d/13kbU8S2daw8vBvtfJlzTsAQDE6xxtwA4/view?usp=drivesdk",
   "34": "https://drive.google.com/file/d/13mK1DRU5AopprsrHMbqxEUXi2YrUrTWS/view?usp=drivesdk",
   "33": "https://drive.google.com/file/d/1Kfo-O50bl9YUzWo5qvqabmiZ5_8YCGNt/view?usp=drivesdk",
   "32": "https://drive.google.com/file/d/17O8VaTstL6iowufq3AFLiylY3ePlBN2G/view?usp=drivesdk",
