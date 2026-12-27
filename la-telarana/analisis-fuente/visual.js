@@ -165,7 +165,11 @@ async function renderPublishedEvidence(transcript){
   const ranges=rangesByIndex.get(caption.index)||[];
   const line=node("article","native-row");line.id="segment-"+caption.index;
   const time=source.documentary&&!source.publicDocument?node("span","native-time",caption.time):node("a","native-time","["+caption.time+"]");
-  if(source.publicDocument){time.textContent=caption.time;time.href=originalUrl+"#page="+caption.page;time.target="_blank";time.rel="noopener noreferrer";}
+  if(source.untimed){
+   time.textContent=caption.time;
+   time.href="#"+line.id;
+   time.setAttribute("aria-label","Línea "+(caption.index+1)+" de la transcripción sin minutaje");
+  }else if(source.publicDocument){time.textContent=caption.time;time.href=originalUrl+"#page="+caption.page;time.target="_blank";time.rel="noopener noreferrer";}
   else if(!source.documentary){time.href=captionUrl(originalUrl,caption.time);time.target="_blank";time.rel="noopener noreferrer";}
   const words=node("div","native-words");
   const gutter=node("span","evidence-gutter");gutter.setAttribute("aria-hidden","true");

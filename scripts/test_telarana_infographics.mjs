@@ -94,6 +94,16 @@ function locators(poster) {
     if (fs.existsSync(url)) {
         const {captions, source} = JSON.parse(fs.readFileSync(url));
         assert.equal(source, "F"+code);
+        if (window.IDEA_TELARANA_SOURCE_VISUALS[code].untimed) {
+            assert.equal(locatorLabel, "Líneas del texto sin minutaje");
+            assert.equal(locators, undefined);
+            const names = captions.map((line, i) => {
+                assert.equal(line.time, "L. " + (i+1));
+                return line.time;
+            });
+            names.push("Fin L. " + captions.length);
+            return {marks: names.map((_, i) => i), position: value => names.indexOf(value)};
+        }
         if (window.IDEA_TELARANA_SOURCE_VISUALS[code].publicDocument) {
             const pages = [...new Set(captions.map(c => c.time))];
             assert.equal(pages.length, captions.at(-1).page);

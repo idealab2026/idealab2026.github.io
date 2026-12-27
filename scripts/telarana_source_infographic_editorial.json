@@ -12649,5 +12649,130 @@
         ]
       }
     ]
+  },
+  {
+    "code": "25",
+    "file": "f25-resumen-banca-poder-y-deuda.png",
+    "title": "Quién presta\ny quién decide",
+    "tags": "PÓDCAST  ·  F25",
+    "credit": "Lorenzo Ramírez\nInversión Racional",
+    "accent": "35543E",
+    "tint": "E4EDDA",
+    "thesis": "Ramírez describe un círculo de poder. Cuando los bancos más grandes asesoran a los gobiernos en una crisis, también pueden ser quienes reciban los depósitos que huyen de las entidades pequeñas.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Del depósito al dólar",
+        "icon": "banknote",
+        "blocks": [
+          {
+            "title": "Dinero a la vista",
+            "start": "L. 1",
+            "end": "L. 227",
+            "icon": "lock",
+            "body": "Ramírez cuestiona que un banco pueda prestar fondos que el cliente cree tener siempre disponibles. Si muchos piden su dinero a la vez, la promesa se pone a prueba.",
+            "evidence": {
+              "idea": "L. 47",
+              "support": "L. 162"
+            }
+          },
+          {
+            "title": "Una crisis concentra el ahorro",
+            "start": "L. 227",
+            "end": "L. 450",
+            "icon": "building",
+            "body": "Según Ramírez, la protección de los depósitos reduce el incentivo para vigilar al banco. En una crisis regional, las entidades más grandes pueden ganar clientes.",
+            "evidence": {
+              "idea": "L. 241",
+              "support": "L. 355"
+            }
+          },
+          {
+            "title": "El pánico de 1907",
+            "start": "L. 450",
+            "end": "L. 626",
+            "icon": "clock",
+            "body": "Los banqueros pidieron ayuda a J. P. Morgan para contener el pánico. Ramírez sitúa en esa crisis el impulso para crear un prestamista de última instancia.",
+            "evidence": {
+              "idea": "L. 467",
+              "support": "L. 469"
+            }
+          },
+          {
+            "title": "La propuesta de Keynes",
+            "start": "L. 626",
+            "end": "L. 750",
+            "icon": "globe",
+            "body": "En Bretton Woods, Keynes defendió una unidad internacional llamada bancor. Se impuso la propuesta estadounidense y se crearon el Fondo Monetario y el Banco Mundial.",
+            "evidence": {
+              "idea": "L. 698",
+              "support": "L. 706"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Dónde se toman las decisiones",
+        "icon": "person.3",
+        "blocks": [
+          {
+            "title": "El precio del préstamo",
+            "start": "L. 750",
+            "end": "L. 925",
+            "icon": "building.columns",
+            "body": "La ayuda financiera puede exigir cambios de política económica. Ramírez contrasta esa negociación con la coordinación entre bancos centrales que se reúnen en Basilea.",
+            "evidence": {
+              "idea": "L. 781",
+              "support": "L. 854"
+            }
+          },
+          {
+            "title": "Los foros privados",
+            "start": "L. 925",
+            "end": "L. 1123",
+            "icon": "person.3",
+            "body": "Ramírez relaciona la Trilateral y el Consejo de Relaciones Exteriores por sus promotores. Cree que a Bilderberg se llega con buena parte del trabajo ya hecho.",
+            "evidence": {
+              "idea": "L. 1018",
+              "support": "L. 1073"
+            }
+          },
+          {
+            "title": "Los límites del crecimiento",
+            "start": "L. 1123",
+            "end": "L. 1396",
+            "icon": "leaf",
+            "body": "El informe encargado por el Club de Roma enfrentó el crecimiento con la disponibilidad de recursos. Ramírez vincula su difusión con las propuestas de decrecimiento.",
+            "evidence": {
+              "idea": "L. 1132",
+              "support": "L. 1144"
+            }
+          },
+          {
+            "title": "Deuda que vence",
+            "start": "L. 1396",
+            "end": "L. 1583",
+            "icon": "chart.bar",
+            "body": "Devaluar el dólar no resuelve los vencimientos del Tesoro. Al renovar bonos emitidos cuando el crédito era barato, los intereses pueden absorber más presupuesto.",
+            "evidence": {
+              "idea": "L. 1450",
+              "support": "L. 1453"
+            }
+          },
+          {
+            "title": "El desvío de las ventas",
+            "start": "L. 1583",
+            "end": "Fin L. 1711",
+            "icon": "shippingbox",
+            "body": "Si los aranceles reducen el margen chino en Estados Unidos, Ramírez prevé más ventas en Europa. Los precios bajarían para los consumidores y presionarían a los productores.",
+            "evidence": {
+              "idea": "L. 1654",
+              "support": "L. 1663"
+            }
+          }
+        ]
+      }
+    ],
+    "locatorLabel": "Líneas del texto sin minutaje"
   }
 ]

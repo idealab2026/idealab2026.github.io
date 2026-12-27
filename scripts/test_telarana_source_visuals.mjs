@@ -25,7 +25,7 @@ import {loadPassageReviews} from "./telarana_passages.mjs";
 const additions=loadPassageReviews(context);
 const config=window.IDEA_TELARANA_SOURCE_VISUALS;
 assert(!("privateVisual" in config["95"]),"La vista F95 ya no depende de la previsualización PDF de Drive");
-const archiveReadings=["11","12","13","14","15","16","17","18","19","20","21","22","23","24"];
+const archiveReadings=["11","12","13","14","15","16","17","18","19","20","21","22","23","24","25"];
 const newPublicSources=["104","103","102","101","100","99","107","108","106","98","105",];
 assert.deepEqual(Object.keys(config).sort(),["01","02","03","04","05","06","07","08","09","10","95","96","97",...archiveReadings,...newPublicSources].sort());
 const graphIdeas=new Map(window.IDEALAB_IDEAS_GRAPH.nodes.map(item=>[item.id,item]));
@@ -432,6 +432,12 @@ const createReader=pages.indexOf("mkdir -p dist/la-telarana/analisis-fuente");
 assert(createReader>=0,"Falta crear el directorio de análisis de fuentes");
 // En las lecturas recuperadas se comprueban las identidades ya fusionadas,
 // el texto de cada lote y todas las referencias individuales de una misma idea.
+// En textos sin tiempo se omite la cabecera administrativa del original.
+// Fijar por separado el inicio y la huella de la parte visible del primer lote.
+// Los demás lotes se validan directamente contra las huellas del catálogo.
+const untimedText = {
+ "25":[304,"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"],
+};
 for(const code of archiveReadings){
  const F="F"+code, data=config[code], prefix=root+"analisis-fuente/f"+code;
  const transcript=JSON.parse(fs.readFileSync(prefix+"-transcript.json","utf8"));
@@ -447,11 +453,22 @@ for(const code of archiveReadings){
  assert.equal(transcript.sourceTextSha256,canonical.sha256);
  assert(data.evidence&&!data.referencesOnly&&data.infographic);
  assert(!/drive\.google\.com|docs\.google\.com|\/Users\/|file:\/\//i.test(JSON.stringify([map,transcript])));
- const document=data.documentary, raw=document?lines.map(x=>x.text+"\n").join(""):null;
- assert.equal(document?raw.length:lines.length,canonical.totalUnits);
+ const document=data.documentary, untimed=untimedText[code];
+ assert.equal(!!data.untimed,!!untimed);
+ const raw=document?lines.map(x=>x.text+(untimed?"":"\n")).join(""):null;
+ const offset=untimed?.[0]||0;
+ if(untimed){
+  assert(document&&data.publicDocument&&canonical.unit==="characters");
+  assert.equal(transcript.bodyStart,offset);
+  assert(offset>0&&offset<=canonical.batches[0].end);
+  assert(lines.every((x,i)=>x.index===i&&x.time==="L. "+(i+1)&&x.text.trim()&&!x.end));
+  assert.equal(transcript.firstTextSha256,untimed[1]);
+ }
+ assert.equal(document?raw.length+offset:lines.length,canonical.totalUnits);
  for(const b of canonical.batches){
-  const payload=document?raw.slice(b.start,b.end):lines.slice(b.start,b.end).map(x=>"["+x.time+" → "+x.end+"] "+x.text).join("\n");
-  assert.equal(createHash("sha256").update(payload).digest("hex"),b.sha256,F+" · lote "+b.start);
+  const payload=document?raw.slice(Math.max(0,b.start-offset),b.end-offset):lines.slice(b.start,b.end).map(x=>"["+x.time+" → "+x.end+"] "+x.text).join("\n");
+  const expectedHash=untimed&&b.start===0?untimed[1]:b.sha256;
+  assert.equal(createHash("sha256").update(payload).digest("hex"),expectedHash,F+" · lote "+b.start);
  }
  const active=joined.tracker.filter(joined.nodes,joined.edges,["f"+code]);
  const ev=[...graphIdeas.values()].flatMap(i=>i.evidence.filter(e=>e.sourceId===F).map(e=>[i.id,e]));
@@ -463,6 +480,19 @@ for(const code of archiveReadings){
   assert.equal(map.counts[type],new Set(expected).size);
   if(type==="idea"){
    assert.equal(found.length,ev.length);
+   if(untimed){
+    const starts=[];
+    let next=offset;
+    for(const line of lines){starts.push(next);next+=line.text.length}
+    for(const [id,e] of ev){
+     const item=found.find(x=>x.id===id&&x.detail===e.anchor);
+     const [a,b]=e.characterRange;
+     assert(a>=offset&&b<=canonical.totalUnits&&b>a,id);
+     assert.deepEqual(item.range,[starts.findLastIndex(i=>i<=a),starts.findLastIndex(i=>i<b)+1],id);
+     const text=item.spans.map(s=>lines[s.index].text.slice(s.start,s.end)).join("");
+     assert.equal(text,raw.slice(a-offset,b-offset),id);
+    }
+   }
    for(const [id,e] of ev)assert(found.some(x=>x.id===id&&(document?x.detail===e.anchor:String(x.range)===String(e.segmentRange))),id+" · falta "+e.anchor);
   }
  }
