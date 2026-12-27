@@ -3400,6 +3400,82 @@
           "reason": "El apellido suelto junto a Rufián carece de nombre y cargo suficientes para distinguir de quién se trata."
         }
       ]
+    },
+    "F92": {
+      "decisions": [
+        {
+          "key": "F92/223/73/223/83/f94f8d3c074ef96a",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Se compara un régimen político o se menciona el sistema educativo y sanitario, sin citar la obra de Mario Conde."
+        },
+        {
+          "key": "F92/223/107/224/7/01aef843aa311f2d",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Se compara un régimen político o se menciona el sistema educativo y sanitario, sin citar la obra de Mario Conde."
+        },
+        {
+          "key": "F92/254/22/254/32/0993a4358d0ce0ee",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Se compara un régimen político o se menciona el sistema educativo y sanitario, sin citar la obra de Mario Conde."
+        },
+        {
+          "key": "F92/255/54/255/64/48ca91a0223d1673",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Se compara un régimen político o se menciona el sistema educativo y sanitario, sin citar la obra de Mario Conde."
+        },
+        {
+          "key": "F92/281/23/281/28/de00f61c4f5903c1",
+          "text": "David",
+          "entity": "rd26-hatchwell",
+          "reason": "El apellido transcrito como Achuel permite una identificación tentativa en el ejemplo expresamente hipotético de Vidal."
+        },
+        {
+          "key": "F92/281/38/281/43/de00f61c4f5903c1",
+          "text": "David",
+          "entity": "rd26-hatchwell",
+          "reason": "El apellido transcrito como Achuel permite una identificación tentativa en el ejemplo expresamente hipotético de Vidal."
+        },
+        {
+          "key": "F92/390/136/390/142/11f8f9753fa71602",
+          "text": "Teresa",
+          "entity": "f92-teresa-de-calcuta",
+          "reason": "La comparación retórica nombra a la madre Teresa junto con Winston Churchill."
+        },
+        {
+          "key": "F92/419/90/419/95/0aa35c79ec55b330",
+          "text": "María",
+          "entity": "f16-maria-corina-machado",
+          "reason": "La variante Colorina remite al mismo nombre venezolano que acaba de mencionar de forma completa."
+        },
+        {
+          "key": "F92/25/109/26/12/da55caed4f4eaf26",
+          "text": "Total Donald Trump",
+          "discard": true,
+          "reason": "El enlace discursivo total precede al nombre de Trump, ya señalado."
+        },
+        {
+          "key": "F92/300/52/300/70/ca9ffd52092a6764",
+          "text": "Hablando de España",
+          "discard": true,
+          "reason": "Transición a la política española con el país ya identificado aparte."
+        },
+        {
+          "key": "F92/455/27/455/44/7c8606fe19f0c496",
+          "text": "Venezuela Edmundo",
+          "discard": true,
+          "reason": "La secuencia contiene el país y el candidato en dos funciones sintácticas distintas, ambos ya señalados."
+        },
+        {
+          "key": "F92/520/42/520/68/fbd3433852df19f5",
+          "text": "Fundamentalmente Marruecos",
+          "discard": true,
+          "reason": "El adverbio introduce el nombre del país ya identificado en el texto."
+        }
+      ]
     }
   }
 }

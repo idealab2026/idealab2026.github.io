@@ -39449,6 +39449,23 @@
             "method": "Lectura de vuelta del Doc completo y cotejo carácter por carácter con los 638 segmentos capturados del panel visible de YouTube. El lote documenta integridad de ingestión, no análisis semántico ni cotejo de audio.",
             "result": "Transcripción automática íntegra recuperada; lectura analítica, voces, nombres, cifras y afirmaciones pendientes de revisar."
           }
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 11,
+            "relacion": 10,
+            "idea": 14,
+            "acontecimiento": 0
+          },
+          "nameCases": 147,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 158,
+            "relacion": 157,
+            "idea": 14,
+            "acontecimiento": 0
+          }
         }
       },
       {

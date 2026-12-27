@@ -18,14 +18,14 @@ const newModules={
  "09":[["fuente-09-villarejo-revision.js","IDEA_TELARANA_SOURCE09_REVIEW"]],
  "10":[["fuente-10-revision-inicial.js","IDEA_TELARANA_F10_REVIEW"]]
 };
-for(const name of ["ideas/data.js","podcast-coronel-villarejo-2026.js","fuente-95-alex-karp.js","fuente-96-thiel-douthat.js","fuente-97-araghchi-carlson.js","ideas/data-f95-review.js","ideas/data-f96-review.js","ideas/data-f97-review.js","analisis-fuente/visual-data.js",...Object.values(newModules).flat().map(x=>x[0])])
+for(const name of ["ideas/data.js","podcast-coronel-villarejo-2026.js","fuente-95-alex-karp.js","fuente-96-thiel-douthat.js","fuente-97-araghchi-carlson.js","ideas/data-f92-review.js","ideas/data-f93-review.js","ideas/data-f95-review.js","ideas/data-f96-review.js","ideas/data-f97-review.js","analisis-fuente/visual-data.js",...Object.values(newModules).flat().map(x=>x[0])])
  vm.runInNewContext(fs.readFileSync(root+name,"utf8"),context,{timeout:10000,filename:name});
 
 import {loadPassageReviews} from "./telarana_passages.mjs";
 const additions=loadPassageReviews(context);
 const config=window.IDEA_TELARANA_SOURCE_VISUALS;
 assert(!("privateVisual" in config["95"]),"La vista F95 ya no depende de la previsualización PDF de Drive");
-const archiveReadings=["11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","37","38","39","40","41","43","42","44","45","47","49","50","51","52","53","54","55","56","57","58","59","60","61","62","63","64","66","67","68","69","70","71","72","73","74","75","76","77","78","79","80","81","82"];
+const archiveReadings=["11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","37","38","39","40","41","43","42","44","45","47","49","50","51","52","53","54","55","56","57","58","59","60","61","62","63","64","66","67","68","69","70","71","72","73","74","75","76","77","78","79","80","81","82","92"];
 const newPublicSources=["104","103","102","101","100","99","107","108","106","98","105",];
 assert.deepEqual(Object.keys(config).sort(),["01","02","03","04","05","06","07","08","09","10","95","96","97",...archiveReadings,...newPublicSources].sort());
 const graphIdeas=new Map(window.IDEALAB_IDEAS_GRAPH.nodes.map(item=>[item.id,item]));
@@ -429,6 +429,22 @@ for(const [code,review] of Object.entries(additions)){
  const covered=map.entries.flatMap(e=>(e.conceptLinks||[]).map(edge=>edge.id));
  const expected=window.IDEALAB_IDEAS_GRAPH.edges.flatMap(edge=>edge.evidence.filter(e=>e.sourceId===source).map(()=>edge.id));
  assert.deepEqual(covered.sort(),Array.from(expected).sort(),source+" relaciones conceptuales");
+ // Cada extremo del vínculo debe aparecer en su idea y en su pasaje original.
+ if(code==="92"||code==="93"){
+  for(const edge of window.IDEALAB_IDEAS_GRAPH.edges.filter(x=>x.evidence.some(e=>e.sourceId===source))){
+   assert.equal(edge.evidence.length,2,edge.id);
+   for(const [i,id] of [edge.from,edge.to].entries()){
+    const item=map.entries.find(x=>x.type==="idea"&&x.id===id&&x.conceptLinks?.some(c=>c.id===edge.id));
+    assert(item&&edge.evidence[i].sourceId===source,edge.id);
+    assert.deepEqual(item.originalRange,Array.from(edge.evidence[i].segmentRange),edge.id);
+    const link=item.conceptLinks.find(c=>c.id===edge.id);
+    assert.equal(link.from,graphIdeas.get(edge.from).title);
+    assert.equal(link.to,graphIdeas.get(edge.to).title);
+    assert.equal(link.note,edge.note);
+    assert.equal(link.kind,edge.kind);
+   }
+  }
+ }
  const audit=progress.sourceCatalog.entries.find(s=>s.order===Number(code)).passageReview;
  assert.deepEqual(map.counts,audit.inventory);
  assert.equal(review.decisions.length,audit.nameCases);
@@ -502,6 +518,7 @@ for(const code of archiveReadings){
  // Las ediciones con prefijos originales conservan la notación de YouTube
  // para reconstruir cada lote de Drive, además de la hora normalizada del visor.
  const prefixOffsets={
+  "92":"362fd6d241da3f0b53db8da68cd11fc94ff92d6f556296f163f552f732ef369a",
   "82":"d28e1d8c6f1ea70b92c4e805aaa8fac00d1aa1776be280079eace9d00bb84a9d",
   "81":"32c594be2b763525d20b8525508e554d7845379404e7371e11aac7da6758eb67",
   "80":"d5d49293614171317e336c5227328ca3e2b7380df6a7ebc380be6341817dc6b0",
