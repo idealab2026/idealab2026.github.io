@@ -1,4 +1,4 @@
-/* Material gráfico editorial de fuentes; solo rutas públicas propias, sin enlaces privados ni cambios de cobertura. */
+/* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
   "20": "/la-telarana/infografias/f20-resumen-identidad-datos-y-control.png",
   "19": "/la-telarana/infografias/f19-resumen-china-energia-y-comercio.png",
@@ -35,4 +35,47 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
   "95": "/la-telarana/infografias/f95-resumen-karp-palantir-y-las-compras-de-defensa.png",
   "96": "/la-telarana/infografias/f96-resumen-thiel-progreso-ia-y-control.png",
   "97": "/la-telarana/infografias/f97-resumen-araghchi-ormuz-y-la-negociacion.png"
+};
+
+// Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
+window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "01": "https://drive.google.com/file/d/1Z5HnYdR7j5crcZQ7HFphpt7Ql508fYXq/view?usp=drivesdk",
+  "02": "https://drive.google.com/file/d/1BeAWfyIcC96PfhdLIm6yr1U9C_Hn5x4-/view?usp=drivesdk",
+  "03": "https://drive.google.com/file/d/1gwgPMGkx18eC6_QW19N20bD-imz7nKB1/view?usp=drivesdk",
+  "04": "https://drive.google.com/file/d/1rOzyVMv_EFUxmS-KDFI0ewm6cHJPyHvb/view?usp=drivesdk",
+  "05": "https://drive.google.com/file/d/1SvcCv_6xucduyaVuJyrERT_T6msNEG6x/view?usp=drivesdk",
+  "06": "https://drive.google.com/file/d/1JuayVaZfhBbRq-0Gm9h-k7_HspU66Ucv/view?usp=drivesdk",
+  "07": "https://drive.google.com/file/d/1ihXL2R6lsy6d3JzS_1qTevBRl7Y7tBJ6/view?usp=drivesdk",
+  "08": "https://drive.google.com/file/d/136FIPbavyHG94g8OqWJaVx-elDZSa_r9/view?usp=drivesdk",
+  "09": "https://drive.google.com/file/d/1EeKVipHWM9C0M4jT3PgxaVENO6zIya-_/view?usp=drivesdk",
+  "10": "https://drive.google.com/file/d/1o1QkQil2T4G-BZb6V7cTEBH9TW6o07ec/view?usp=drivesdk",
+  "100": "https://drive.google.com/file/d/1ZkjuxReLxmKPVfM129C8KBF5D-3kzSsp/view?usp=drivesdk",
+  "101": "https://drive.google.com/file/d/1uf_He0gzwkNUa6MfcdeZA-aRyptvdIp6/view?usp=drivesdk",
+  "102": "https://drive.google.com/file/d/1yC54GV2h_OMHWH7oL-vkwl3Zq8So258n/view?usp=drivesdk",
+  "103": "https://drive.google.com/file/d/1pllD2dud-p_5QhAtf2VPCCzsbEspimM8/view?usp=drivesdk",
+  "104": "https://drive.google.com/file/d/1afirAHvFOaDGUR3GkPRdhVJ-d1o6CZ8I/view?usp=drivesdk",
+  "105": "https://drive.google.com/file/d/14n2c0vcLzo0mbfd_7suTnXa8TDwLEjrr/view?usp=drivesdk",
+  "106": "https://drive.google.com/file/d/1zhZ-qBJFsLjYLljMb0xCPw8_nshsXRkR/view?usp=drivesdk",
+  "107": "https://drive.google.com/file/d/1WEkQPJTWDqrGKfy24AZH5uaSDBYatXMi/view?usp=drivesdk",
+  "108": "https://drive.google.com/file/d/1XdyHMzZOx0T_oUh7nrSRTOYRCQB3RTJr/view?usp=drivesdk",
+  "11": "https://drive.google.com/file/d/1M7wcUpjM4cjhBpwoMy_MKf70XZ_YLbEc/view?usp=drivesdk",
+  "12": "https://drive.google.com/file/d/11hTYnyBVq7a01SOvqOKO7qOb50HIVWRS/view?usp=drivesdk",
+  "13": "https://drive.google.com/file/d/1NiWVullZxYcuMkLELiPcOJZzDUPeRe7q/view?usp=drivesdk",
+  "14": "https://drive.google.com/file/d/1aEGRvxKJUZjbcqjH5dE_fLvG1WLzCs8g/view?usp=drivesdk",
+  "15": "https://drive.google.com/file/d/1_NU24oJniurVpxbn7CUHAzvk7tiNDFXe/view?usp=drivesdk",
+  "16": "https://drive.google.com/file/d/1riUrWoeJNMvyMdKzF8lsXGs-tR4XV9cr/view?usp=drivesdk",
+  "17": "https://drive.google.com/file/d/1vltJCFV3Aa1okFs4OoCbKxmkwx8YPncm/view?usp=drivesdk",
+  "18": "https://drive.google.com/file/d/1xBCL3kMauLHJPzYrSephlTWMrnbSPKcU/view?usp=drivesdk",
+  "19": "https://drive.google.com/file/d/1zMqnzkh9qpp8YHReAcFVPrRrPO6ehEss/view?usp=drivesdk",
+  "20": "https://drive.google.com/file/d/1bM26Hs9f4QntUKwDNTCjVWjAqMLD7xZQ/view?usp=drivesdk",
+  "94": "https://drive.google.com/file/d/1nULyglmXpb9XabpBN096Jzbwq3rjIEPt/view?usp=drivesdk",
+  "95": "https://drive.google.com/file/d/1BnsLjJVlzeIld-_v-kgvXfE6XQUi9gtX/view?usp=drivesdk",
+  "96": "https://drive.google.com/file/d/15zLOXbUWuHzVZJ21ZXmrWCOEC39gx5nC/view?usp=drivesdk",
+  "97": "https://drive.google.com/file/d/1thVaBWSAk2O6qg-tYdNdLBp8F3JqoukG/view?usp=drivesdk",
+  "98": "https://drive.google.com/file/d/1keRMLOVSM4kp3XG66VJmA_2bbdcN9E1x/view?usp=drivesdk",
+  "99": "https://drive.google.com/file/d/1ZpT6wH3WNLUQSLh8EE9CkNjJLHtEouS8/view?usp=drivesdk"
+});
+window.ideaLabPublicInfographic = function(code){
+  if (!/^\d{2,3}$/.test(code) || !window.IDEA_TELARANA_SOURCE_INFOGRAPHICS[code]) return null;
+  return window.IDEA_TELARANA_PUBLIC_PNG[code] || null;
 };

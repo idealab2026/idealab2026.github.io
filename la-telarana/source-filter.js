@@ -28,7 +28,9 @@ function infographicCell(order){
  var cell=document.createElement("td"),path=infographicPath(order);
  if(path){
   var link=document.createElement("a");link.className="sources-open-link";
-  link.textContent="Ver infografía ↗";link.href=path;link.target="_blank";link.rel="noopener noreferrer";
+  link.textContent="Ver infografía ↗";
+  link.href=global.ideaLabPublicInfographic?.(String(order).padStart(2,"0"))||path;
+  link.target="_blank";link.rel="noopener noreferrer";
   link.setAttribute("aria-label","Ver infografía de F"+String(order).padStart(2,"0"));cell.appendChild(link);
  }else{
   var empty=document.createElement("span");empty.className="sources-unknown";empty.textContent="—";cell.appendChild(empty);

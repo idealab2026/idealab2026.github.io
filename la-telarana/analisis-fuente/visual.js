@@ -29,7 +29,7 @@ rows.classList.add("native-rows");
 const video=document.getElementById("video-link");video.href=originalUrl;
 if(source.documentary)video.textContent=source.publicDocument?"Abrir PDF original":"Abrir sitio original";
 const infographic=document.getElementById("infographic-link");
-if(source.infographic)infographic.href=source.infographic;
+if(source.infographic)infographic.href=window.ideaLabPublicInfographic?.(code)||source.infographic;
 else infographic.hidden=true;
 for(const tab of document.querySelectorAll("[data-source]"))if(tab.dataset.source===code)tab.setAttribute("aria-current","page");
 renderTranscript();
