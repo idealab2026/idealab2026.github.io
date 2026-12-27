@@ -28897,7 +28897,11 @@
           "timecodedTranscriptSha256": "dc747239e80292635dd62df87f2104d2c0da865dd770bbee3815f80fe3d58a8a",
           "timecodedTranscriptSegments": 660,
           "timecodedTranscriptSource": "YouTube",
-          "timecodedTranscriptReadbackVerified": true
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 174898,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 171234
         },
         "analysisCoverage": {
           "percent": 20,
@@ -29213,7 +29217,11 @@
           "timecodedTranscriptSha256": "585e23cdf92a65f00009355687552d3e5a5fb3705f05b37f86a07d322c0b3833",
           "timecodedTranscriptSegments": 122,
           "timecodedTranscriptSource": "YouTube",
-          "timecodedTranscriptReadbackVerified": true
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 14797,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 14546
         },
         "analysisCoverage": {
           "percent": 25,
@@ -40194,7 +40202,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 29,
+    "captionFilesWithTimecodes": 31,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
