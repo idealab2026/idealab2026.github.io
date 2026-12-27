@@ -179,7 +179,7 @@ async function renderPublishedEvidence(transcript){
  const allCards=[];
  const connectors=node("div","evidence-connectors");
  connectors.setAttribute("aria-hidden","true");
- let focused=null,layoutFrame=0;
+ let focused=null,layoutFrame=0,pendingScroll=null;
  for(const caption of transcript.captions){
   const starting=byIndex.get(caption.index)||[];
   const spans=spansByIndex.get(caption.index)||[];
@@ -274,6 +274,7 @@ async function renderPublishedEvidence(transcript){
  resize.observe(rows);
 
  function openLinkedEvidence(){
+  pendingScroll=null;
   const target=document.getElementById(location.hash.slice(1));
   if(!target)return;
   const line=target.closest(".native-row");
@@ -281,9 +282,12 @@ async function renderPublishedEvidence(transcript){
    line?.querySelector(".inventory-relacion")||line?.querySelector(".inventory-card");
   if(card){
    if(card.hidden)applyFilter("todas",filter.querySelector("button"));
+   if(focused&&focused.card!==card)focused.card.open=false;
    card.open=true;
   }
-  (line||target).scrollIntoView();
+  // El reparto de fichas cambia la altura de las filas anteriores al pasaje.
+  pendingScroll=line||target;
+  scheduleLayout();
  }
 
  function makeCard(item,reference){
@@ -330,6 +334,10 @@ async function renderPublishedEvidence(transcript){
   layoutFrame=requestAnimationFrame(()=>{
    layoutFrame=0;
    layoutF01Evidence(noteGroups,references,lineNodes);
+   if(pendingScroll){
+    pendingScroll.scrollIntoView({block:"start",behavior:"instant"});
+    pendingScroll=null;
+   }
   });
  }
  function applyFilter(type,button){
