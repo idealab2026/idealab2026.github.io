@@ -1,3 +1,5 @@
+import {checkA4,checkBackground} from "./telarana-watermark.mjs";
+import {inflateSync} from "node:zlib";
 import assert from "node:assert/strict";
 import {createHash} from "node:crypto";
 import fs from "node:fs";
@@ -19,6 +21,17 @@ try {
     const raw = fs.readFileSync(path.join(root,"infografias",original));
     const safe = cleanImage(raw);
     assert.deepEqual(cleanImage(safe),safe);
+    assert.throws(()=>checkA4(1440,2016,"Formato anterior"),/A4/);
+    checkA4(2970,2100,"Apaisada");
+    checkA4(2100,2970,"Vertical");
+    // Una firma arriba y los metadatos correctos no cubren la parte inferior.
+    const idat = safe.indexOf("IDAT"), width=safe.readUInt32BE(16), height=safe.readUInt32BE(20);
+    const channels=safe[25]===2 ? 3 : 4;
+    const image=inflateSync(safe.subarray(idat+4,idat+4+safe.readUInt32BE(idat-4)));
+    image.fill(0, Math.floor(height*2/3)*(width*channels+1));
+    assert.throws(()=>checkBackground(image,width,height,channels,"Recorte"),/trama.*sector [789]/);
+    image.fill(0);
+    assert.throws(()=>checkBackground(image,width,height,channels,"Sin marca"),/trama/);
     assert(!safe.includes(Buffer.from("iTXt")));
     assert.throws(()=>cleanImage(Buffer.from("<svg/>")));
     assert.throws(()=>cleanImage(Buffer.concat([raw,Buffer.from("extra")])));
