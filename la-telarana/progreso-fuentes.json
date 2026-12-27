@@ -33459,7 +33459,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "9c600aead5ccd23583be31ecc7e08fa0985f247b72fe7a443edb20074ee6534e",
+          "timecodedTranscriptSegments": 136,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 18097,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 17739
         },
         "analysisCoverage": {
           "percent": 25,
@@ -33528,6 +33537,34 @@
               "readAt": "2026-12-05",
               "method": "Lectura directa secuencial del TXT original institucional de Drive sin minutajes, por caracteres UTF-16",
               "findings": "Se completa el cierre del pasaje de Pi-Ramsés, incluidas las alusiones a la representación cinematográfica y a la hipótesis de una memoria de las guerras contra los hicsos."
+            }
+          ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "VnLmil1VTDw",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "9c600aead5ccd23583be31ecc7e08fa0985f247b72fe7a443edb20074ee6534e",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 136,
+          "first": "00:00:04",
+          "last": "00:16:11",
+          "sourceTextSha256": "f7b4106646379075d1904461a2dfdb9912bce3c8d5892ecb4c9572ecd8c5c0f8",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "56b8cf27f41a0d6e25700d7ca77b8cfed1f6e0d4d94081f93eac39d45b15cba2"
+            },
+            {
+              "start": 100,
+              "end": 136,
+              "sha256": "8c1543abe0b2565b187dc12a4e0aef6a91e6459816a72f29099c3b5feddd0b42"
             }
           ]
         }
@@ -41380,7 +41417,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 43,
+    "captionFilesWithTimecodes": 44,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,

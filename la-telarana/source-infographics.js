@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "59": "/la-telarana/infografias/f59-resumen-moises-y-la-arqueologia.png",
   "58": "/la-telarana/infografias/f58-resumen-familia-en-egipto.png",
   "57": "/la-telarana/infografias/f57-resumen-diaspora-y-estados.png",
   "56": "/la-telarana/infografias/f56-resumen-identidades-y-fronteras.png",
@@ -74,6 +75,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "59": "https://drive.google.com/file/d/1J09SWhmUWnQ6nQDLr--pBlzmVC-5q0A9/view?usp=drivesdk",
   "58": "https://drive.google.com/file/d/1ctvb7VBWYo6dQMyJf1S8sE5siGOC2lNj/view?usp=drivesdk",
   "57": "https://drive.google.com/file/d/1CqURBZBbRPnPYH8Iz4pTamQdHDPLW0QO/view?usp=drivesdk",
   "56": "https://drive.google.com/file/d/1BmPtdrJx0sFVT_MMav1ZYSUm7c25jQSP/view?usp=drivesdk",
