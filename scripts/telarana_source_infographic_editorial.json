@@ -12153,5 +12153,129 @@
       "1:38:09",
       "1:39:17"
     ]
+  },
+  {
+    "code": "21",
+    "file": "f21-resumen-poder-energia-y-dinero.png",
+    "title": "Energía, dinero\ny poder",
+    "tags": "PÓDCAST  ·  F21",
+    "credit": "Lorenzo Ramírez\nInversión Racional · 68",
+    "accent": "245565",
+    "tint": "DFECE6",
+    "thesis": "Para Ramírez, el poder de un país también depende de lo que otros necesiten comprarle. El gas, los sistemas de pago y los bonos del Tesoro le sirven para explicar esa dependencia.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Economía y poder entre aliados",
+        "icon": "globe.europe.africa",
+        "blocks": [
+          {
+            "title": "Quién marca la agenda",
+            "start": "00:00:00",
+            "end": "00:10:22",
+            "icon": "mic",
+            "body": "Ramírez recuerda la autocensura en las tertulias. Advierte de que incluso alguien de buena fe amplifica un bulo si lo difunde sin comprobarlo.",
+            "evidence": {
+              "idea": "00:07:39",
+              "support": "00:09:42"
+            }
+          },
+          {
+            "title": "Una alianza posible",
+            "start": "00:10:22",
+            "end": "00:29:26",
+            "icon": "globe",
+            "body": "La industria china, las materias primas rusas y el consumo europeo se complementan. Ramírez ve en esa combinación un posible rival de Estados Unidos.",
+            "evidence": {
+              "idea": "00:13:49",
+              "support": "00:14:04"
+            }
+          },
+          {
+            "title": "El coste de cambiar de ruta",
+            "start": "00:29:26",
+            "end": "00:44:26",
+            "icon": "map",
+            "body": "Para Ramírez, el Ártico puede acortar los viajes. Europa, en cambio, aún necesita tecnología china para las renovables y gas de respaldo.",
+            "evidence": {
+              "idea": "00:35:03",
+              "support": "00:37:17"
+            }
+          },
+          {
+            "title": "El voto de Hungría",
+            "start": "00:44:26",
+            "end": "01:05:10",
+            "icon": "building.columns",
+            "body": "La unanimidad da poder a un solo gobierno. Ramírez señala que Orbán puede condicionar los paquetes europeos de sanciones al reservarse su voto.",
+            "evidence": {
+              "idea": "00:47:53",
+              "support": "00:48:05"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Del presupuesto al ahorro",
+        "icon": "banknote",
+        "blocks": [
+          {
+            "title": "La ayuda como influencia",
+            "start": "01:05:10",
+            "end": "01:25:21",
+            "icon": "banknote",
+            "body": "Ramírez vincula la cooperación exterior con los objetivos de Washington. Cita las fundaciones privadas que financiaron programas antes de USAID.",
+            "evidence": {
+              "idea": "01:09:49",
+              "support": "01:10:54"
+            }
+          },
+          {
+            "title": "El doble papel de Musk",
+            "start": "01:25:21",
+            "end": "01:32:05",
+            "icon": "person.2",
+            "body": "Ramírez cuestiona que un proveedor del Estado supervise el gasto. SpaceX depende de contratos que adjudica la propia Administración estadounidense.",
+            "evidence": {
+              "idea": "01:26:28",
+              "support": "01:27:23"
+            }
+          },
+          {
+            "title": "Dos apuestas por la IA",
+            "start": "01:32:05",
+            "end": "01:43:23",
+            "icon": "cpu",
+            "body": "Stargate promete grandes inversiones en infraestructura. Ramírez contrapone el coste declarado por DeepSeek y cuestiona cuánto capital exige entrenar un modelo.",
+            "evidence": {
+              "idea": "01:33:27",
+              "support": "01:36:23"
+            }
+          },
+          {
+            "title": "El destino del ahorro",
+            "start": "01:43:23",
+            "end": "01:57:29",
+            "icon": "creditcard",
+            "body": "Las monedas estables pueden comprar bonos para respaldar su emisión. Para el euro digital, Ramírez teme un futuro en el que ahorrar tenga un coste.",
+            "evidence": {
+              "idea": "01:47:17",
+              "support": "01:51:04"
+            }
+          },
+          {
+            "title": "El coste del rearme",
+            "start": "01:57:29",
+            "end": "01:59:51",
+            "icon": "chart.bar",
+            "body": "Ramírez discute que gastar más en defensa garantice crecer. Teme que basar la recuperación industrial alemana en las armas cree incentivos para prolongar conflictos.",
+            "evidence": {
+              "idea": "01:57:43",
+              "support": "01:58:00"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

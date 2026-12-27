@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "21": "/la-telarana/infografias/f21-resumen-poder-energia-y-dinero.png",
   "20": "/la-telarana/infografias/f20-resumen-identidad-datos-y-control.png",
   "19": "/la-telarana/infografias/f19-resumen-china-energia-y-comercio.png",
   "18": "/la-telarana/infografias/f18-resumen-archivos-epstein-y-poder.png",
@@ -39,6 +40,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "21": "https://drive.google.com/file/d/1DoknoPaVTjbbUm9JJdcMQfVCgnxLEe9y/view?usp=drivesdk",
   "01": "https://drive.google.com/file/d/1Z5HnYdR7j5crcZQ7HFphpt7Ql508fYXq/view?usp=drivesdk",
   "02": "https://drive.google.com/file/d/1BeAWfyIcC96PfhdLIm6yr1U9C_Hn5x4-/view?usp=drivesdk",
   "03": "https://drive.google.com/file/d/1gwgPMGkx18eC6_QW19N20bD-imz7nKB1/view?usp=drivesdk",
