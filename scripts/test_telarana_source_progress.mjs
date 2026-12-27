@@ -229,13 +229,26 @@ for(const name of ["fuente-18-epstein-lorenzo-editorial.js","fuente-21-orden-mun
 }
 // Nueva vía documental: TXT con minutajes en Drive, sin reemplazar ni dar por íntegro el Google Doc anterior.
 const timed=rows.filter(e=>e.tracking?.timecodedTranscriptStoredInDrive===true);
-assert.equal(timed.length,29,"Se esperan 29 vídeos únicos con TXT minutado en Drive");
-assert.equal(new Set(timed.map(e=>e.videoId)).size,29,"Transcripciones minutadas duplicadas");
+const prior=[1,2,3,4,6,7,8,9,10,11,12,13,14,16,17,18,19,20,21,22,23,24,26,27,28,29,30,31,75];
+const recovered=rows.filter(e=>e.timedTranscriptReview&&!prior.includes(e.order));
+assert.deepEqual(timed.map(e=>e.order).sort((a,b)=>a-b),prior.concat(recovered.map(e=>e.order)).sort((a,b)=>a-b));
+assert.equal(new Set(timed.map(e=>e.videoId)).size,timed.length,"Transcripciones minutadas duplicadas");
+for(const e of recovered){
+ const a=e.timedTranscriptReview,t=e.tracking;
+ assert(a.readbackVerified&&t.timecodedTranscriptReadbackVerified&&a.videoId===e.videoId&&a.audioVerified===false);
+ assert.equal(t.timecodedTranscriptSha256,a.sha256);
+ assert.equal(t.timecodedTranscriptSegments,a.totalUnits);
+ const info=JSON.parse(fs.readFileSync("la-telarana/analisis-fuente/f"+e.order+"-transcript.json","utf8"));
+ const body=info.captions.map(v=>"["+v.time+"] "+v.text).join("\n");
+ assert.equal(t.timecodedTranscriptBytes,Buffer.byteLength(body));
+ assert.equal(t.timecodedTranscriptCharactersReadBack,body.length);
+ assert.equal(t.timecodedTranscriptSegments,info.captions.length);
+}
 for(const e of timed){
  const t=e.tracking;
  assert(e.duplicateOf===null&&t.timecodedTranscriptContentImported===true,
   "F"+e.order+": TXT minutado no vinculado a fuente canónica");
- assert(t.timecodedTranscriptBytes>10000&&t.timecodedTranscriptSegments>100,
+ assert(t.timecodedTranscriptBytes>10000&&(e.timedTranscriptReview?t.timecodedTranscriptSegments===e.timedTranscriptReview.totalUnits&&t.timecodedTranscriptSegments>0:t.timecodedTranscriptSegments>100),
   "F"+e.order+": no hay respaldo suficiente de TXT/segmentos");
  assert(t.timecodedTranscriptAudioVerified===false&&t.complete===Boolean(reviewed.has(e.order)),
   "F"+e.order+": se ha confundido recuperación con cierre editorial");
