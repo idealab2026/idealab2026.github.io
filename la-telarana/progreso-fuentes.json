@@ -37883,6 +37883,23 @@
               "findings": "Fecundidad y pronósticos, Fallaci, monarquía marroquí, migración y nacionalidad, Cataluña, integración, velo, Atatürk, TEDH, Ratisbona y aclaraciones, rechazo de cruzada militar y propuesta cultural. Cobertura textual íntegra; pendientes audio, citas y alegaciones no acreditadas."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 195,
+            "relacion": 341,
+            "idea": 35,
+            "acontecimiento": 51
+          },
+          "nameCases": 70,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 265,
+            "relacion": 411,
+            "idea": 35,
+            "acontecimiento": 51
+          }
         }
       },
       {

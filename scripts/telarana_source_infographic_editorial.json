@@ -19708,5 +19708,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "76",
+    "file": "f76-resumen-opazo-convivencia.png",
+    "title": "Fronteras, credos\ny convivencia",
+    "tags": "PÓDCAST  ·  F76",
+    "credit": "Mario Opazo \nAladetres · 209",
+    "accent": "604736",
+    "tint": "F4E9D9",
+    "thesis": "El Cid sirvió a un gobernante musulmán y la Liga Santa reunió a rivales. Esos pactos complican la división entre dos bandos que Opazo emplea al hablar de la Europa actual.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "El origen de los reinos",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "Negociar con un adversario",
+            "start": "00:00:00",
+            "end": "00:05:48",
+            "icon": "person.2",
+            "body": "Opazo recuerda una frase que atribuye de memoria a Golda Meir. A partir de ella pregunta si cabe negociar con quien pretende eliminar al otro. Esa premisa guía su lectura de los conflictos actuales.",
+            "evidence": {
+              "idea": "00:03:38",
+              "support": "00:04:09"
+            }
+          },
+          {
+            "title": "¿Cuándo nace España?",
+            "start": "00:05:48",
+            "end": "00:10:46",
+            "icon": "crown",
+            "body": "Un criterio sitúa el origen en la conversión de Recaredo en Toledo en 589. Otro mira a la monarquía de Carlos I. Opazo elige el primero porque da más peso a la religión compartida.",
+            "evidence": {
+              "idea": "00:07:56",
+              "support": "00:09:45"
+            }
+          },
+          {
+            "title": "De Arabia al estrecho",
+            "start": "00:10:46",
+            "end": "00:18:49",
+            "icon": "map",
+            "body": "Opazo distingue la predicación de Mahoma de la expansión de sus sucesores. Al situar el cruce del estrecho en 711, separa el avance militar de la leyenda de la afrenta a Florinda.",
+            "evidence": {
+              "idea": "00:14:20",
+              "support": "00:17:16"
+            }
+          },
+          {
+            "title": "Alianzas en México",
+            "start": "00:18:49",
+            "end": "00:22:39",
+            "icon": "person.2",
+            "body": "Unos cientos de recién llegados difícilmente habrían vencido solos a los mexicas. Opazo destaca el papel de sus aliados indígenas y ve en la tradición de Guadalupe un ejemplo de mezcla cultural.",
+            "evidence": {
+              "idea": "00:19:41",
+              "support": "00:21:55"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Pactos y rupturas en la Península",
+        "icon": "crown",
+        "blocks": [
+          {
+            "title": "Convertirse bajo presión",
+            "start": "00:22:39",
+            "end": "00:29:34",
+            "icon": "book",
+            "body": "El abuelo converso de Teresa de Jesús tuvo que llevar un sambenito y se trasladó a Ávila. Opazo usa su historia para recordar que las conversiones forzadas precedieron a la expulsión de 1492.",
+            "evidence": {
+              "idea": "00:26:07",
+              "support": "00:28:04"
+            }
+          },
+          {
+            "title": "Jimena gobernó Valencia",
+            "start": "00:29:34",
+            "end": "00:33:28",
+            "icon": "shield",
+            "body": "Jimena acompañó al Cid en campaña y gobernó Valencia al morir él. El servicio del Cid a un rey musulmán de Zaragoza contra otros cristianos ilustra el peso de los pactos políticos.",
+            "evidence": {
+              "idea": "00:31:38",
+              "support": "00:33:25"
+            }
+          },
+          {
+            "title": "Los nietos de Alfonso VIII",
+            "start": "00:33:28",
+            "end": "00:37:06",
+            "icon": "person.2",
+            "body": "Opazo sigue la familia del rey de las Navas de Tolosa. Por sus hijas Berenguela y Blanca de Castilla, Fernando III y Luis IX de Francia eran primos y compartían abuelo.",
+            "evidence": {
+              "idea": "00:35:13",
+              "support": "00:35:41"
+            }
+          },
+          {
+            "title": "Cambiar de soberano",
+            "start": "00:37:06",
+            "end": "00:43:56",
+            "icon": "building.columns",
+            "body": "La entrega de Granada en 1492 y la expulsión de los moriscos bajo Felipe III fueron decisiones separadas por más de un siglo. En Constantinopla, la conquista de 1453 cambió el uso de Santa Sofía.",
+            "evidence": {
+              "idea": "00:38:57",
+              "support": "00:41:48"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "El poder en el Mediterráneo",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "La alianza de Lepanto",
+            "start": "00:43:56",
+            "end": "00:51:09",
+            "icon": "flag",
+            "body": "La Monarquía Hispánica combatió junto a Venecia y otros aliados de la Liga Santa en 1571. La victoria sobre la flota otomana dejó intactas muchas rivalidades europeas.",
+            "evidence": {
+              "idea": "00:44:30",
+              "support": "00:47:55"
+            }
+          },
+          {
+            "title": "De Ceuta a Viena",
+            "start": "00:51:09",
+            "end": "00:59:08",
+            "icon": "mic",
+            "body": "Opazo critica la respuesta episcopal ante la crisis de Ceuta. Al evocar la resistencia de Viena ante los otomanos, concede a los habitantes de la ciudad parte del mérito de la defensa.",
+            "evidence": {
+              "idea": "00:55:56",
+              "support": "00:56:45"
+            }
+          },
+          {
+            "title": "Los días de Tahrir",
+            "start": "00:59:08",
+            "end": "01:07:10",
+            "icon": "person.2",
+            "body": "Opazo recuerda que el cierre del aeropuerto lo retuvo en Egipto durante las protestas. Tras la caída de Mubarak llegaron los Hermanos Musulmanes y, con el golpe de 2013, los militares volvieron al poder.",
+            "evidence": {
+              "idea": "00:59:56",
+              "support": "01:01:42"
+            }
+          },
+          {
+            "title": "Los límites de una imagen",
+            "start": "01:07:10",
+            "end": "01:13:30",
+            "icon": "magnifyingglass",
+            "body": "Opazo retrocede hasta el Segundo Templo para discutir cuándo empezó el conflicto. Su versión del incidente de la estrella de David en el Reina Sofía debe leerse junto a la investigación del museo.",
+            "evidence": {
+              "idea": "01:09:21",
+              "support": "01:13:01"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Religión y vida pública",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "Dos formas de autoridad",
+            "start": "01:13:30",
+            "end": "01:21:53",
+            "icon": "building.columns",
+            "body": "En Irán, Opazo recuerda cómo aliados contra el sah perdieron poder ante los clérigos en 1979. En Jerusalén, las reglas heredadas de época otomana reparten los usos de los lugares santos.",
+            "evidence": {
+              "idea": "01:18:19",
+              "support": "01:19:41"
+            }
+          },
+          {
+            "title": "Alcaldía y monarquía",
+            "start": "01:21:53",
+            "end": "01:31:06",
+            "icon": "crown",
+            "body": "Opazo cuestiona un iftar en el ayuntamiento de Nueva York. En Marruecos identifica dos fuentes de autoridad del rey, la jefatura del Estado y el título religioso de comendador de los creyentes.",
+            "evidence": {
+              "idea": "01:23:46",
+              "support": "01:30:21"
+            }
+          },
+          {
+            "title": "Lengua y símbolos",
+            "start": "01:31:06",
+            "end": "01:36:03",
+            "icon": "person.2",
+            "body": "Opazo discute si compartir lengua garantiza la integración en Cataluña. Al comparar las reglas sobre el velo, recuerda que la propia Turquía de tradición laica restringió su uso.",
+            "evidence": {
+              "idea": "01:32:10",
+              "support": "01:35:07"
+            }
+          },
+          {
+            "title": "Una cita y una propuesta",
+            "start": "01:36:03",
+            "end": "01:42:15",
+            "icon": "book",
+            "body": "Benedicto XVI citó a un emperador bizantino en Ratisbona. Opazo defiende la intención del papa y termina proponiendo una acción cívica concreta, proteger los templos incluso sin ser creyente.",
+            "evidence": {
+              "idea": "01:36:33",
+              "support": "01:41:51"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
