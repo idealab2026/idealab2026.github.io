@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "27": "/la-telarana/infografias/f27-resumen-influencia-y-gestion-de-activos.png",
   "26": "/la-telarana/infografias/f26-resumen-ia-informacion-y-control.png",
   "25": "/la-telarana/infografias/f25-resumen-banca-poder-y-deuda.png",
   "24": "/la-telarana/infografias/f24-resumen-ormuz-china-y-petroleo.png",
@@ -45,6 +46,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "27": "https://drive.google.com/file/d/1DjpBH4s5E3m7Ms6CN8cAUjvX05qVhYNA/view?usp=drivesdk",
   "26": "https://drive.google.com/file/d/1K6cIywVHGm7A512s0OO-wLesus8UUIdt/view?usp=drivesdk",
   "25": "https://drive.google.com/file/d/19SipKMzWyFVrtOHsJ8ukSJr8ulnl7eC-/view?usp=drivesdk",
   "24": "https://drive.google.com/file/d/1FJldWUttKSN5gm4BKLi0SYpby6y0nAkM/view?usp=drivesdk",
