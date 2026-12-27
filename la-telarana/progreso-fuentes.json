@@ -38664,6 +38664,23 @@
               "findings": "Feijóo valora a Colau, Abascal y Sánchez en campaña; el alegato final se presenta como apelación electoral."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 30,
+            "relacion": 34,
+            "idea": 36,
+            "acontecimiento": 3
+          },
+          "nameCases": 73,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 103,
+            "relacion": 107,
+            "idea": 36,
+            "acontecimiento": 3
+          }
         }
       },
       {

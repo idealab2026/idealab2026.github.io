@@ -3052,6 +3052,52 @@
           "reason": "El pasaje ilustra un contraste entre nombre y apellido. La transcripción ambigua no permite individualizar a nadie ni atribuirle pertenencia a un grupo armado."
         }
       ]
+    },
+    "F80": {
+      "decisions": [
+        {
+          "key": "F80/165/30/165/40/52ec8cd6fbe67e17",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Wild y Feijóo hablan del sistema de pensiones. No hay una referencia al libro de Mario Conde."
+        },
+        {
+          "key": "F80/165/128/165/138/52ec8cd6fbe67e17",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Wild y Feijóo hablan del sistema de pensiones. No hay una referencia al libro de Mario Conde."
+        },
+        {
+          "key": "F80/199/53/199/63/1743d94f3cb4c2f2",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Wild y Feijóo hablan del sistema de pensiones. No hay una referencia al libro de Mario Conde."
+        },
+        {
+          "key": "F80/554/60/554/78/f14ce2740149c6c3",
+          "text": "historia de España",
+          "discard": true,
+          "reason": "Aquí es una expresión temporal genérica en la comparación de casos de corrupción."
+        },
+        {
+          "key": "F80/732/9/732/19/1181f51134ba4c8e",
+          "text": "bienvenido",
+          "discard": true,
+          "reason": "Es la fórmula de aceptación «bienvenido sea», sin referencia a un anunciante."
+        },
+        {
+          "key": "F80/553/94/553/106/d12f6f8113962004",
+          "text": "Filesa Sport",
+          "discard": true,
+          "reason": "La referencia inequívoca queda señalada en Filesa. El añadido Sport en esta enumeración no permite identificar una segunda sociedad ni ampliar el nombre."
+        },
+        {
+          "key": "F80/614/8/614/14/0118fb0877713be4",
+          "text": "Hombre",
+          "discard": true,
+          "reason": "Muletilla de respuesta en una réplica del intercambio oral."
+        }
+      ]
     }
   }
 }
