@@ -38392,6 +38392,23 @@
               "findings": "Cifras de desplazamiento y agresiones a periodistas sin expediente verificado. Txeroki resuelto por fuente histórica; liberación, empleo y coacciones recientes pendientes. García Sertucha con contexto periodístico histórico, acompañante ambiguo sin identificar. Testimonio de Andoain, acusaciones del campamento y opiniones de juventud/redes diferenciadas. Despedida incluida hasta 1:07:19."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 73,
+            "relacion": 84,
+            "idea": 29,
+            "acontecimiento": 5
+          },
+          "nameCases": 51,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 124,
+            "relacion": 135,
+            "idea": 29,
+            "acontecimiento": 5
+          }
         }
       },
       {

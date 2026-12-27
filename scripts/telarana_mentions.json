@@ -2982,6 +2982,76 @@
           "reason": "Es la categoría del premio en el certamen de Altea, no el nombre de una institución."
         }
       ]
+    },
+    "F79": {
+      "decisions": [
+        {
+          "key": "F79/158/24/158/35/675860085641b8dd",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Nombre común de profesión. En estos pasajes no se cita la obra que empieza por esa palabra."
+        },
+        {
+          "key": "F79/192/34/192/45/a59c02eb92d0c7f7",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Nombre común de profesión. En estos pasajes no se cita la obra que empieza por esa palabra."
+        },
+        {
+          "key": "F79/472/38/472/41/a96f5e8a0a2f886b",
+          "text": "Irú",
+          "entity": "f79-irun",
+          "reason": "El contexto geográfico junto a Donosti permite identificar Irún a pesar del corte de la última letra."
+        },
+        {
+          "key": "F79/0/47/0/62/8940e2638847ad9c",
+          "text": "Vaquero Podcast",
+          "discard": true,
+          "reason": "Es el título del programa que da origen al registro de la propia fuente, no un segundo pódcast."
+        },
+        {
+          "key": "F79/76/107/76/132/a4daafb5f2bf3072",
+          "text": "Jamenei de Pablo Iglesias",
+          "discard": true,
+          "reason": "La comparación entre ambas personas fue transcrita sin pausa. Hay dos nombres debidamente separados."
+        },
+        {
+          "key": "F79/138/13/138/28/bda006a4602df4a7",
+          "text": "Frente Judicial",
+          "discard": true,
+          "reason": "Es una descripción de asuntos judiciales en una pregunta, sin identificar organización o coalición alguna."
+        },
+        {
+          "key": "F79/333/50/333/55/5a8d54ec27ee85bc",
+          "text": "Piñes",
+          "discard": true,
+          "reason": "La locución a piñes se refiere a competir o pelear. No se identifica a una persona con ese nombre."
+        },
+        {
+          "key": "F79/392/77/392/91/68b49ac64291f131",
+          "text": "Refugis Walcom",
+          "discard": true,
+          "reason": "Deformación de un lema en inglés, sin alusión inequívoca a una organización de nombre similar."
+        },
+        {
+          "key": "F79/470/60/470/72/5bd5d5218498088a",
+          "text": "Además Vasco",
+          "discard": true,
+          "reason": "El adverbio y el gentilicio se refieren a una persona mencionada inmediatamente antes."
+        },
+        {
+          "key": "F79/475/60/475/74/20253dcbef3c2d87",
+          "text": "Belarri Mochas",
+          "discard": true,
+          "reason": "Se está explicando un apelativo utilizado para descalificar a un colectivo, no el nombre de una persona."
+        },
+        {
+          "key": "F79/483/9/483/22/0371edf0b3601364",
+          "text": "Gaiska García",
+          "discard": true,
+          "reason": "El pasaje ilustra un contraste entre nombre y apellido. La transcripción ambigua no permite individualizar a nadie ni atribuirle pertenencia a un grupo armado."
+        }
+      ]
     }
   }
 }
