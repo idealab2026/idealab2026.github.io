@@ -137,7 +137,7 @@ export function reviewedAliases(id) {
     return aliases[id] || [];
 }
 
-function labelForms(name) {
+export function labelForms(name) {
     const sansAlias = name.replace(/\s*\([^()]+\)\s*$/, "");
     const beforeEpithet = sansAlias.split(/,\s+(?=(?:el|la)\s+)/i)[0];
     const variants = [beforeEpithet, sansAlias, name];

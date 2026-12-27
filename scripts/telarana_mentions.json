@@ -1,0 +1,189 @@
+{
+  "forms": {
+    "f50-cleopatra": [
+      "Cleopatra"
+    ],
+    "f52-apio-claudio-craso": [
+      "Apio Claudio"
+    ],
+    "f52-elio-sejano": [
+      "Sejano"
+    ],
+    "f53-carnarvon": [
+      "Lord Carnarvon",
+      "V conde de Carnarvon"
+    ],
+    "f63-ciro-segundo": [
+      "Ciro II",
+      "Ciro el Grande"
+    ]
+  },
+  "sources": {
+    "F42": {
+      "required": {
+        "f39-tutankamon": 3,
+        "f68-hadrian": 1,
+        "f76-mahoma": 1,
+        "f68x-tiberio": 1
+      }
+    },
+    "F44": {
+      "required": {
+        "f42-tacito": 1,
+        "f52-caligula": 2,
+        "f52-lucrecia": 3,
+        "f66-suetonio": 1,
+        "f68-hadrian": 1,
+        "f50-claudio": 4,
+        "f68x-tiberio": 1,
+        "libro-espana-solucion-c03-seneca": 6,
+        "libro-espana-solucion-c03-teodosio": 2
+      },
+      "decisions": [
+        {
+          "key": "F44/320/171/320/178/64dbd61a5ab25c5c",
+          "text": "Tiberio",
+          "entity": "f44-tiberio-graco",
+          "reason": "La siguiente línea completa el nombre del negociador en Numancia."
+        },
+        {
+          "key": "F44/321/14/321/21/e6d89ed8976b41f0",
+          "text": "Tiberio",
+          "entity": "f44-tiberio-graco",
+          "reason": "El apellido Graco identifica al tribuno."
+        }
+      ]
+    },
+    "F45": {
+      "required": {
+        "f39-platon": 8,
+        "f39-tutankamon": 7
+      }
+    },
+    "F49": {
+      "required": {
+        "f48-protarco": 1,
+        "f49-diogenes-laercio": 1
+      }
+    },
+    "F50": {
+      "required": {
+        "f68-hadrian": 1,
+        "f68x-tiberio": 3,
+        "libro-espana-solucion-c04-lenin": 1
+      }
+    },
+    "F51": {
+      "required": {
+        "f52-caligula": 3
+      }
+    },
+    "F52": {
+      "forms": {
+        "f52-apio-claudio-craso": [
+          "Apoio Claudio Craso",
+          "Apeo Claudio Craso",
+          "Aí Claudio",
+          "Ape Claudio",
+          "Pe Claudio"
+        ],
+        "f52-yo-claudio": [
+          "Jo Claudio"
+        ]
+      },
+      "required": {
+        "f44-trajano": 4,
+        "f66-suetonio": 4,
+        "f68-hadrian": 9,
+        "f50-claudio": 9,
+        "f52-apio-claudio-craso": 8,
+        "f52-marco-claudio": 3,
+        "f52-yo-claudio": 3,
+        "f50-arminio": 1,
+        "f68x-tiberio": 6,
+        "f52-virginia-tradicion-romana-": 7,
+        "f52-virginio": 2,
+        "f52-elio-sejano": 2,
+        "f52-germanico": 5
+      },
+      "decisions": [
+        {
+          "key": "F52/286/9/286/16/9ed86aa405d12394",
+          "text": "Claudio",
+          "entity": "f52-yo-claudio",
+          "reason": "Se compara al personaje con la representación en la serie."
+        },
+        {
+          "key": "F52/1521/16/1521/23/765c927d38d627a0",
+          "text": "Claudio",
+          "discard": true,
+          "reason": "La alusión al incendio de la curia en tiempos de César no permite identificar al emperador Claudio. Se conserva el subtítulo original."
+        },
+        {
+          "key": "F52/1681/102/1681/109/3830952bee810c2a",
+          "text": "Claudio",
+          "entity": "f52-yo-claudio",
+          "reason": "El título de la serie introduce la recreación de la reacción de Augusto."
+        },
+        {
+          "key": "F52/1715/109/1715/116/4af25eb425839324",
+          "text": "Claudio",
+          "entity": "f52-yo-claudio",
+          "reason": "Esta aparición forma parte del título. Las otras dos de la misma línea aluden al emperador."
+        }
+      ]
+    },
+    "F53": {
+      "required": {
+        "libro-conde-montecristo-homero": 2,
+        "f39-platon": 1,
+        "f50-cleopatra": 1,
+        "f53-elizabeth-taylor": 1
+      }
+    },
+    "F56": {
+      "forms": {
+        "f76-mahoma": [
+          "Muhammad",
+          "Mohamed",
+          "Mohammad"
+        ]
+      },
+      "required": {
+        "f76-mahoma": 4
+      }
+    },
+    "F57": {
+      "required": {
+        "f44-vespasiano": 1,
+        "f52-tito": 3,
+        "f76-mahoma": 3
+      }
+    },
+    "F58": {
+      "forms": {
+        "f63-ciro-segundo": [
+          "Persaciro"
+        ]
+      },
+      "required": {
+        "f45-herodoto": 1,
+        "f50-plutarco": 1,
+        "f63-ciro-segundo": 1,
+        "f58-apolonio-de-tiana": 1,
+        "f58-filostrato": 1
+      }
+    },
+    "F59": {
+      "required": {
+        "f39-tutankamon": 1
+      }
+    },
+    "F60": {
+      "required": {
+        "f68-hadrian": 3,
+        "f76-mahoma": 1
+      }
+    }
+  }
+}
