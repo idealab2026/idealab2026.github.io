@@ -162,6 +162,8 @@ assert(visual.includes('f${code}-analysis-map.json')&&visual.includes('Contraste
 const links=fs.readFileSync(root+"source-analysis-links.js","utf8");
 // El cambio de fuente se hace en el catálogo, también en las altas futuras.
 assert.doesNotMatch(html+visual, /source-tabs|data-source=|Elegir fuente|source-lead|video-link|infographic-link|["']method["']/);
+assert.doesNotMatch(html+visual, /trace-heading|trace-title|trace-count|inventory-coverage|Ver un pasaje con evidencia/);
+assert.match(visual, /inventory-filter/);
 assert.match(html, /id="source-title"[^>]*><\/p>\s*<\/section>\s*<section id="trace"/, "El análisis debe seguir al título sin bloques intermedios");
 assert.match(html, /href="\.\.\/fuentes\/"/);
 const catalogWindow={};
