@@ -17487,5 +17487,146 @@
         ]
       }
     ]
+  },
+  {
+    "code": "64",
+    "file": "f64-resumen-de-canaan-a-herodes.png",
+    "title": "De Canaán al\nreino de Herodes",
+    "tags": "VÍDEO  ·  F64",
+    "credit": "Historia de los judíos\nEntre el relato bíblico y la arqueología",
+    "accent": "2D4966",
+    "tint": "E6EEF1",
+    "thesis": "La conquista cambió el mapa de los reinos hebreos. Judá sobrevivió al exilio como comunidad y, tras el regreso, el templo de Jerusalén volvió a reunir a una parte de los dispersos.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Tradición y territorio",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "La ruta de Abraham",
+            "start": "00:00:05",
+            "end": "00:02:17",
+            "icon": "map",
+            "body": "El viaje de Ur a Canaán encaja con las migraciones de pastores. Algunos lugares del relato recibieron su nombre más tarde, indicio de que la historia se escribió después.",
+            "evidence": {
+              "idea": "00:01:36",
+              "support": "00:02:01"
+            }
+          },
+          {
+            "title": "¿Quién salió de Egipto?",
+            "start": "00:02:17",
+            "end": "00:04:12",
+            "icon": "figure.walk",
+            "body": "Los textos de Amarna citan a los habiru. El autor propone que algunos pudieron salir de Egipto con Moisés. La mención de Israel en una estela tampoco permite identificar a esos grupos.",
+            "evidence": {
+              "idea": "00:02:33",
+              "support": "00:03:41"
+            }
+          },
+          {
+            "title": "La alianza y las tribus",
+            "start": "00:04:12",
+            "end": "00:05:24",
+            "icon": "scroll",
+            "body": "La Biblia sitúa los mandamientos en el camino a Canaán. Judíos y samaritanos comparten la ley de Moisés, aunque desarrollaron tradiciones religiosas distintas.",
+            "evidence": {
+              "idea": "00:04:44",
+              "support": "00:05:16"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Dos reinos y dos exilios",
+        "icon": "crown",
+        "blocks": [
+          {
+            "title": "Una capital para las tribus",
+            "start": "00:05:24",
+            "end": "00:07:14",
+            "icon": "crown",
+            "body": "Los jueces mediaban en disputas y coordinaban la defensa. La tradición atribuye a David la elección de Jerusalén como capital y a Salomón la construcción del templo para custodiar el arca.",
+            "evidence": {
+              "idea": "00:06:20",
+              "support": "00:06:36"
+            }
+          },
+          {
+            "title": "La caída del norte",
+            "start": "00:07:14",
+            "end": "00:08:45",
+            "icon": "shield",
+            "body": "Tras Salomón, Israel y Judá siguieron caminos distintos. Asiria conquistó el norte en el 722 a. C., deportó a parte de sus habitantes e instaló nuevos pobladores.",
+            "evidence": {
+              "idea": "00:07:31",
+              "support": "00:08:20"
+            }
+          },
+          {
+            "title": "El retorno a Jerusalén",
+            "start": "00:08:45",
+            "end": "00:10:14",
+            "icon": "house",
+            "body": "Babilonia deportó a las élites de Judá. El autor atribuye a la vida en común en el exilio la conservación de sus costumbres. Con Ciro pudieron volver y reconstruir el templo bajo dominio persa.",
+            "evidence": {
+              "idea": "00:09:11",
+              "support": "00:09:58"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De Alejandro a Roma",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "Entre dos dinastías",
+            "start": "00:10:14",
+            "end": "00:12:05",
+            "icon": "globe",
+            "body": "Tras la muerte de Alejandro, los sucesores de Ptolomeo en Egipto y de Seleuco en Siria se disputaron el territorio. Parte de la población judía adoptó usos griegos.",
+            "evidence": {
+              "idea": "00:10:46",
+              "support": "00:11:32"
+            }
+          },
+          {
+            "title": "La revuelta macabea",
+            "start": "00:12:05",
+            "end": "00:13:35",
+            "icon": "flag",
+            "body": "El saqueo del templo por Antíoco agravó el conflicto. Judas, Jonatán y Simón combinaron la lucha militar y la dirección religiosa. Con Simón llegó la independencia.",
+            "evidence": {
+              "idea": "00:12:22",
+              "support": "00:12:47"
+            }
+          },
+          {
+            "title": "El poder de Herodes",
+            "start": "00:13:35",
+            "end": "00:15:02",
+            "icon": "crown",
+            "body": "Una disputa sucesoria abrió la puerta a Pompeyo. El Senado romano nombró rey a Herodes. Sus obras, entre ellas Cesarea en honor de Augusto, muestran el peso de Roma.",
+            "evidence": {
+              "idea": "00:13:53",
+              "support": "00:14:16"
+            }
+          },
+          {
+            "title": "Jesús y el epílogo",
+            "start": "00:15:02",
+            "end": "00:17:04",
+            "icon": "book",
+            "body": "El nacimiento de Jesús queda situado bajo Herodes, entre distintas interpretaciones de la ley mosaica. El cierre promociona un libro que distingue las atrocidades históricas de los tópicos sobre España.",
+            "evidence": {
+              "idea": "00:15:17",
+              "support": "00:16:47"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

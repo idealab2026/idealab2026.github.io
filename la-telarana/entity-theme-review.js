@@ -1,6 +1,17 @@
 // Revisión temática por ID canónico. Cada entrada contiene [tema, criterio].
 // Se edita junto con las fuentes; scripts/test_telarana_themes.mjs valida el inventario real.
 window.IDEA_TELARANA_THEME_REVIEW = {
+  "f64-jose-hijo-de-jacob": ["historia","disciplina"],
+  "f64-roboam": ["historia","disciplina"],
+  "f64-jeroboam": ["historia","disciplina"],
+  "f64-nabucodonosor-ii": ["historia","disciplina"],
+  "f64-ptolomeo-i": ["historia","disciplina"],
+  "f64-seleuco-i": ["historia","disciplina"],
+  "f64-antipatro-de-idumea": ["historia","disciplina"],
+  "f64-salome-alejandra": ["historia","disciplina"],
+  "f64-duque-de-alba": ["historia","disciplina"],
+  "f64-javier-rubio-donze": ["cultura","disciplina"],
+  "f64-espana-contra-su-leyenda-negra": ["cultura","disciplina"],
   "f49-diogenes-laercio": ["historia","disciplina"],
   "f52-apio-claudio-craso": ["historia","disciplina"],
   "f52-marco-claudio": ["historia","disciplina"],
