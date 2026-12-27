@@ -38204,6 +38204,23 @@
               "findings": "Carlo Schmid desambiguado de Carl Schmitt; contexto de la Ley Fundamental. Identidad del profesor Miguel Roca no resuelta. Reforma, artículo 168 y estrategia política; MCRC y fundación separados. Audiencia, petición de apoyo y felicitación musical también leídas; no se convierten en hechos verificados."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 109,
+            "relacion": 120,
+            "idea": 31,
+            "acontecimiento": 10
+          },
+          "nameCases": 93,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 202,
+            "relacion": 213,
+            "idea": 31,
+            "acontecimiento": 10
+          }
         }
       },
       {

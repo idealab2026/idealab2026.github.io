@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "78": "/la-telarana/infografias/f78-resumen-constitucion-poder.png",
   "77": "/la-telarana/infografias/f77-resumen-inteligencia-frattini.png",
   "76": "/la-telarana/infografias/f76-resumen-opazo-convivencia.png",
   "75": "/la-telarana/infografias/f75-resumen-poder-y-dinero.png",
@@ -92,6 +93,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "78": "https://drive.google.com/file/d/1qydE_HMqInxTShFghxwxpOJA_OqhOsO_/view?usp=drivesdk",
   "77": "https://drive.google.com/file/d/1afqoV9CWt5S5S9SPt3UxllF29LNSy5MC/view?usp=drivesdk",
   "76": "https://drive.google.com/file/d/1e4r0n8mQL5Nj941s_aXiWrrTp2rJdQHD/view?usp=drivesdk",
   "75": "https://drive.google.com/file/d/1UoEvlAh7GlD24eNtxM5io4qs8wGVMrvL/view?usp=drivesdk",

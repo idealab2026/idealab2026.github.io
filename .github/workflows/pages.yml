@@ -570,7 +570,7 @@ jobs:
           cp la-telarana/analisis-fuente/f98-transcript.json la-telarana/analisis-fuente/f98-analysis-map.json dist/la-telarana/analisis-fuente/
           cp la-telarana/analisis-fuente/f105-transcript.json la-telarana/analisis-fuente/f105-analysis-map.json dist/la-telarana/analisis-fuente/
           cp la-telarana/analisis-fuente/index.html la-telarana/analisis-fuente/styles.css la-telarana/analisis-fuente/private-view.css la-telarana/analisis-fuente/visual-data.js la-telarana/analisis-fuente/visual.js la-telarana/analisis-fuente/f01-transcript.json la-telarana/analisis-fuente/f01-analysis-map.json la-telarana/analisis-fuente/f95-transcript.json la-telarana/analisis-fuente/f96-transcript.json la-telarana/analisis-fuente/f97-transcript.json dist/la-telarana/analisis-fuente/
-          for source in 02 03 04 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 37 38 39 40 41 43 42 44 45 47 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 66 67 68 69 70 71 72 73 74 75 76 77; do
+          for source in 02 03 04 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 37 38 39 40 41 43 42 44 45 47 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 66 67 68 69 70 71 72 73 74 75 76 77 78; do
             cp "la-telarana/analisis-fuente/f${source}-transcript.json" "la-telarana/analisis-fuente/f${source}-analysis-map.json" dist/la-telarana/analisis-fuente/
           done
           for source in 05 06 07 08 09 10; do

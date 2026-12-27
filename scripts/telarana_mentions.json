@@ -2666,6 +2666,322 @@
           "reason": "Fragmento del subtítulo de la obra de Frattini, con el libro y el país ya identificados."
         }
       ]
+    },
+    "F78": {
+      "decisions": [
+        {
+          "key": "F78/28/126/28/136/516ab5bd3be22889",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Se describe el régimen político y las reglas de reparto del poder. No se está citando el libro homónimo de Mario Conde."
+        },
+        {
+          "key": "F78/137/0/137/5/09137052d145475d",
+          "text": "botín",
+          "discard": true,
+          "reason": "Figura retórica sobre el reparto de beneficios políticos que no identifica al banquero."
+        },
+        {
+          "key": "F78/155/99/155/109/fd92ed3ad926110c",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Se describe el régimen político y las reglas de reparto del poder. No se está citando el libro homónimo de Mario Conde."
+        },
+        {
+          "key": "F78/166/67/166/85/38c2ffef830205ba",
+          "text": "historia de España",
+          "discard": true,
+          "reason": "Expresión genérica sobre el pasado español. La lectura de Pérez-Reverte se identifica en su pasaje propio."
+        },
+        {
+          "key": "F78/214/10/214/20/a568669623b0198c",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Se describe el régimen político y las reglas de reparto del poder. No se está citando el libro homónimo de Mario Conde."
+        },
+        {
+          "key": "F78/234/93/234/97/63e9ff98492fba60",
+          "text": "José",
+          "entity": "f78-restaurante-jose-luis",
+          "reason": "Se trata del restaurante José Luis donde sitúan el llamado pacto del mantel."
+        },
+        {
+          "key": "F78/236/32/236/37/2c0fd950d50958de",
+          "text": "botín",
+          "discard": true,
+          "reason": "Figura retórica sobre el reparto de beneficios políticos que no identifica al banquero."
+        },
+        {
+          "key": "F78/252/107/252/111/4f3834e7a45fa891",
+          "text": "José",
+          "entity": "f78-restaurante-jose-luis",
+          "reason": "Se trata del restaurante José Luis donde sitúan el llamado pacto del mantel."
+        },
+        {
+          "key": "F78/253/68/253/72/cb4a5f8c35e1e464",
+          "text": "José",
+          "entity": "f78-restaurante-jose-luis",
+          "reason": "Se trata del restaurante José Luis donde sitúan el llamado pacto del mantel."
+        },
+        {
+          "key": "F78/253/94/253/98/cb4a5f8c35e1e464",
+          "text": "José",
+          "entity": "f78-restaurante-jose-luis",
+          "reason": "Se trata del restaurante José Luis donde sitúan el llamado pacto del mantel."
+        },
+        {
+          "key": "F78/303/55/303/59/d0648146c81719e4",
+          "text": "José",
+          "entity": "f78-restaurante-jose-luis",
+          "reason": "Se trata del restaurante José Luis donde sitúan el llamado pacto del mantel."
+        },
+        {
+          "key": "F78/304/17/304/27/83e780d7ac1829d0",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Se describe el régimen político y las reglas de reparto del poder. No se está citando el libro homónimo de Mario Conde."
+        },
+        {
+          "key": "F78/305/20/305/27/b531e69b60388709",
+          "text": "génesis",
+          "discard": true,
+          "reason": "Significa origen o formación de la Constitución, sin alusión al libro bíblico."
+        },
+        {
+          "key": "F78/308/95/308/113/8906a805ff1cddec",
+          "text": "historia de España",
+          "discard": true,
+          "reason": "Expresión genérica sobre el pasado español. La lectura de Pérez-Reverte se identifica en su pasaje propio."
+        },
+        {
+          "key": "F78/308/139/309/6/b952805bd04e752b",
+          "text": "historia de España",
+          "discard": true,
+          "reason": "Expresión genérica sobre el pasado español. La lectura de Pérez-Reverte se identifica en su pasaje propio."
+        },
+        {
+          "key": "F78/320/42/320/49/ba12bb0ef12c0f3e",
+          "text": "génesis",
+          "discard": true,
+          "reason": "Significa origen o formación de la Constitución, sin alusión al libro bíblico."
+        },
+        {
+          "key": "F78/327/3/327/21/bde518fb372e9c83",
+          "text": "historia de España",
+          "discard": true,
+          "reason": "Expresión genérica sobre el pasado español. La lectura de Pérez-Reverte se identifica en su pasaje propio."
+        },
+        {
+          "key": "F78/398/55/398/64/70590f433611b4a9",
+          "text": "germánico",
+          "discard": true,
+          "reason": "Adjetivo en la referencia al Sacro Imperio, no el personaje romano homónimo."
+        },
+        {
+          "key": "F78/430/55/430/60/89ef01bc508bcc13",
+          "text": "Lenin",
+          "entity": "f78-lenin",
+          "reason": "El revolucionario ruso ya figura bajo su nombre completo en esta fuente."
+        },
+        {
+          "key": "F78/607/82/607/87/2b9b79cc561eca36",
+          "text": "botín",
+          "discard": true,
+          "reason": "Figura retórica sobre el reparto de beneficios políticos que no identifica al banquero."
+        },
+        {
+          "key": "F78/758/140/758/150/05a857057d1516fb",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Se describe el régimen político y las reglas de reparto del poder. No se está citando el libro homónimo de Mario Conde."
+        },
+        {
+          "key": "F78/775/87/775/92/da170a15a0cbc3be",
+          "text": "Lenin",
+          "entity": "f78-lenin",
+          "reason": "El revolucionario ruso ya figura bajo su nombre completo en esta fuente."
+        },
+        {
+          "key": "F78/781/37/781/47/f2a4f6658dbaf09c",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Se describe el régimen político y las reglas de reparto del poder. No se está citando el libro homónimo de Mario Conde."
+        },
+        {
+          "key": "F78/786/81/786/99/d4db4e57cd9c92a8",
+          "text": "historia de España",
+          "discard": true,
+          "reason": "Expresión genérica sobre el pasado español. La lectura de Pérez-Reverte se identifica en su pasaje propio."
+        },
+        {
+          "key": "F78/821/60/821/66/bc508bdc23974628",
+          "text": "Albert",
+          "discard": true,
+          "reason": "Es parte del nombre de una persona del chat, sin relación con el personaje literario homónimo."
+        },
+        {
+          "key": "F78/49/109/49/124/fff74fa0d57fe101",
+          "text": "Gramchi Podemos",
+          "discard": true,
+          "reason": "La puntuación automática une al pensador Gramsci con el partido Podemos. Ambos tienen marca propia."
+        },
+        {
+          "key": "F78/160/72/160/85/3180db2a0c2115a6",
+          "text": "Coldoy Ávalos",
+          "discard": true,
+          "reason": "La transcripción concatena la conjunción con el primer nombre de Koldo García. Ábalos se menciona por separado."
+        },
+        {
+          "key": "F78/180/122/180/145/18d5c443a6a0fc1e",
+          "text": "Pedro Sánchez del Medio",
+          "discard": true,
+          "reason": "El detector toma el complemento de la expresión quitar de en medio como parte del apellido."
+        },
+        {
+          "key": "F78/198/84/198/89/0cdb526e4a3c3f61",
+          "text": "Pedro",
+          "discard": true,
+          "reason": "Vocativo dirigido al invitado Pedro Gallego, presentado con nombre completo al comienzo."
+        },
+        {
+          "key": "F78/231/49/231/78/647048ce6731efa2",
+          "text": "Gregorio Gregorio Peces Barba",
+          "discard": true,
+          "reason": "Repetición oral del nombre antes del apellido del ponente que ya figura señalado."
+        },
+        {
+          "key": "F78/242/110/243/8/b09f1ce79b6faae1",
+          "text": "Sol Federico",
+          "discard": true,
+          "reason": "El corte de subtítulos une un titubeo con el nombre de Federico Jiménez Losantos."
+        },
+        {
+          "key": "F78/325/136/325/151/c47e1892277592b4",
+          "text": "Pedro Trevijano",
+          "discard": true,
+          "reason": "Un vocativo dirigido a Pedro da paso a la referencia a Trevijano, dos personas diferentes."
+        },
+        {
+          "key": "F78/342/8/342/13/1bef628f2f70726e",
+          "text": "Pedro",
+          "discard": true,
+          "reason": "Se abrevia a Pedro Sánchez al comparar gobiernos, sin relación con el homónimo detectado."
+        },
+        {
+          "key": "F78/406/25/406/34/a82142bee7c8847e",
+          "text": "Fall Guys",
+          "discard": true,
+          "reason": "El pasaje traduce el término alemán para espíritu del pueblo, que se ha transcrito por semejanza fonética."
+        },
+        {
+          "key": "F78/517/0/517/15/3ed4b1fbf5d1ba96",
+          "text": "Muere Roosevelt",
+          "discard": true,
+          "reason": "La secuencia incorpora un verbo al apellido del mandatario, señalado en la misma frase."
+        },
+        {
+          "key": "F78/530/78/530/103/7a3d44f0803eb506",
+          "text": "Rodríguez Pedro Rodríguez",
+          "discard": true,
+          "reason": "Una repetición y un nombre parcial. El mismo grupo de consejeros se identifica más adelante con sus nombres completos."
+        },
+        {
+          "key": "F78/532/48/532/65/2adffbf41aa32a2b",
+          "text": "Juan del Opus Day",
+          "discard": true,
+          "reason": "La secuencia junta a don Juan y la referencia al Opus Dei que corresponde al consejero."
+        },
+        {
+          "key": "F78/542/37/542/46/18e14968d8ee3057",
+          "text": "Don Pedro",
+          "discard": true,
+          "reason": "Forma de tratamiento al invitado Gallego en un comentario sobre su maestro común."
+        },
+        {
+          "key": "F78/562/84/562/109/7f7b1eb102b22a60",
+          "text": "Rafael Carboser Lopus Day",
+          "discard": true,
+          "reason": "Dos menciones con grafía alterada, a Rafael Calvo Serer y al Opus Dei, ya individualizadas."
+        },
+        {
+          "key": "F78/575/0/575/34/dab8969d01d4b70f",
+          "text": "Partido Comunista García Trevijano",
+          "discard": true,
+          "reason": "Son dos sujetos contiguos sin puntuación, un partido y un jurista, ya identificados."
+        },
+        {
+          "key": "F78/583/52/583/72/5501bff5245f4d9b",
+          "text": "Robles Rafael Calvos",
+          "discard": true,
+          "reason": "Se concatenan apellidos en una enumeración. El primero es insuficiente para establecer la identidad."
+        },
+        {
+          "key": "F78/599/84/599/96/9cdcd2db7b7d1a69",
+          "text": "García Pemán",
+          "discard": true,
+          "reason": "Es una secuencia imprecisa de la enumeración oral. Pemán está identificado por las menciones anteriores."
+        },
+        {
+          "key": "F78/601/5/601/29/6db85f93bcf63958",
+          "text": "Don Pedro Sain Rodríguez",
+          "discard": true,
+          "reason": "El tratamiento y la grafía del subtítulo remiten al mismo Pedro Sainz Rodríguez ya marcado."
+        },
+        {
+          "key": "F78/689/104/689/109/97c59a659069cab4",
+          "text": "Pedro",
+          "discard": true,
+          "reason": "El presentador alude al invitado ya identificado en el diálogo como Pedro Gallego."
+        },
+        {
+          "key": "F78/770/22/770/35/c3d462c5b7649aa1",
+          "text": "Cágate Lorito",
+          "discard": true,
+          "reason": "Es una expresión coloquial de sorpresa, sin referente nominal específico."
+        },
+        {
+          "key": "F78/804/47/804/66/f2ef97100b668990",
+          "text": "Santi de Mundo Jeep",
+          "discard": true,
+          "reason": "Se menciona a un conocido del canal ya señalado solo por su nombre de pila, sin identificación inequívoca."
+        },
+        {
+          "key": "F78/812/89/812/97/1b24631c400eab5c",
+          "text": "Sam Wise",
+          "discard": true,
+          "reason": "Saludo o agradecimiento a una cuenta del chat en directo. El alias de pantalla no acredita la identidad del espectador ni su participación como fuente."
+        },
+        {
+          "key": "F78/819/0/819/9/317f35cd9647e427",
+          "text": "Jordi Sax",
+          "discard": true,
+          "reason": "Saludo o agradecimiento a una cuenta del chat en directo. El alias de pantalla no acredita la identidad del espectador ni su participación como fuente."
+        },
+        {
+          "key": "F78/821/16/821/30/bc508bdc23974628",
+          "text": "Sonia Carrillo",
+          "discard": true,
+          "reason": "Saludo o agradecimiento a una cuenta del chat en directo. El alias de pantalla no acredita la identidad del espectador ni su participación como fuente."
+        },
+        {
+          "key": "F78/821/53/821/79/bc508bdc23974628",
+          "text": "Carlos Albert de la Fuente",
+          "discard": true,
+          "reason": "Saludo o agradecimiento a una cuenta del chat en directo. El alias de pantalla no acredita la identidad del espectador ni su participación como fuente."
+        },
+        {
+          "key": "F78/830/195/830/205/d682b02a4efcb396",
+          "text": "Super Chat",
+          "discard": true,
+          "reason": "Describe el formato de mensajes de la audiencia, sin identificar a un participante."
+        },
+        {
+          "key": "F78/843/90/843/106/f7a137e812f39cb5",
+          "text": "Mención de Honor",
+          "discard": true,
+          "reason": "Es la categoría del premio en el certamen de Altea, no el nombre de una institución."
+        }
+      ]
     }
   }
 }

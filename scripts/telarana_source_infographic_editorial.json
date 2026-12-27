@@ -20134,5 +20134,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "78",
+    "file": "f78-resumen-constitucion-poder.png",
+    "title": "¿Quién controla\nel poder?",
+    "tags": "PÓDCAST  ·  F78",
+    "credit": "Rubén Gisbert y Pedro Gallego\nEspecial del 6 de diciembre",
+    "accent": "5B3442",
+    "tint": "F5E8DF",
+    "thesis": "Gisbert y Gallego juzgan el texto de 1978 por su capacidad para limitar a los gobernantes. A su juicio, los partidos que negociaron las reglas también se reservaron el control de las instituciones.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cambiar el voto y cambiar las reglas",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "title": "Alternancia electoral",
+            "start": "00:00:00",
+            "end": "00:07:15",
+            "icon": "flag",
+            "body": "Los interlocutores recuerdan la irrupción de Ciudadanos y Podemos. Ganar escaños permite influir en un gobierno, pero deja abierta la pregunta de quién fija las reglas de selección de candidatos.",
+            "evidence": {
+              "idea": "00:01:23",
+              "support": "00:04:36"
+            }
+          },
+          {
+            "title": "El coste de pactar",
+            "start": "00:07:15",
+            "end": "00:14:03",
+            "icon": "person.2",
+            "body": "Gallego cree que el PP y Vox compiten por parte del mismo electorado. Un socio menor puede asumir el desgaste del gobierno sin demostrar al votante qué cambió gracias a él.",
+            "evidence": {
+              "idea": "00:09:54",
+              "support": "00:12:01"
+            }
+          },
+          {
+            "title": "De dónde sale el dinero",
+            "start": "00:14:03",
+            "end": "00:17:56",
+            "icon": "banknote",
+            "body": "Gisbert plantea una dificultad para quienes proponen retirar las subvenciones a los partidos. Las organizaciones que tendrían que aprobar esa reforma se financian en parte con esas ayudas.",
+            "evidence": {
+              "idea": "00:15:11",
+              "support": "00:15:35"
+            }
+          },
+          {
+            "title": "Sospecha y responsabilidad",
+            "start": "00:17:56",
+            "end": "00:24:01",
+            "icon": "doc",
+            "body": "Al hablar de los GAL, Gallego cuestiona decisiones judiciales y recuerda la despedida de Vera y Barrionuevo. La escena no demuestra responsabilidad penal de quienes los acompañaron.",
+            "evidence": {
+              "idea": "00:19:13",
+              "support": "00:20:46"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "El mandato de las Cortes",
+        "icon": "doc",
+        "blocks": [
+          {
+            "title": "Una función exclusiva",
+            "start": "00:24:01",
+            "end": "00:27:47",
+            "icon": "building.columns",
+            "body": "Para Gallego, los diputados deberían recibir un mandato expreso para redactar la Constitución. Tras el referéndum se disolvería esa asamblea y se elegiría otra para legislar.",
+            "evidence": {
+              "idea": "00:25:34",
+              "support": "00:27:31"
+            }
+          },
+          {
+            "title": "El borrador y la prensa",
+            "start": "00:27:47",
+            "end": "00:30:16",
+            "icon": "book",
+            "body": "El relato atribuye a Pedro Altares la difusión de artículos del borrador en Cuadernos para el Diálogo. Los participantes ven en la filtración un indicio de lo poco que conocía el público sobre los acuerdos.",
+            "evidence": {
+              "idea": "00:28:44",
+              "support": "00:29:37"
+            }
+          },
+          {
+            "title": "El pacto del mantel",
+            "start": "00:30:16",
+            "end": "00:35:50",
+            "icon": "person.2",
+            "body": "Gallego destaca las conversaciones de Abril Martorell y Alfonso Guerra en el restaurante José Luis. Pérez-Reverte, en el pasaje leído, pone el acento en la capacidad de antiguos adversarios para negociar.",
+            "evidence": {
+              "idea": "00:31:55",
+              "support": "00:34:31"
+            }
+          },
+          {
+            "title": "Siete ponentes",
+            "start": "00:35:50",
+            "end": "00:41:31",
+            "icon": "map",
+            "body": "La lista de redactores incluye a Fraga, Roca, Peces-Barba y Solé Tura. Gallego distingue su papel formal de la influencia de los negociadores y critica el margen que quedó para decidir el reparto territorial.",
+            "evidence": {
+              "idea": "00:36:53",
+              "support": "00:39:54"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Qué mantiene unida a una nación",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "Ideas y conductas",
+            "start": "00:41:31",
+            "end": "00:46:57",
+            "icon": "shield",
+            "body": "A partir de la sentencia de 2003 distinguen obedecer la ley de compartir sus principios. El caso de Herri Batasuna les sirve para diferenciar la defensa de una idea del apoyo a actos violentos.",
+            "evidence": {
+              "idea": "00:44:42",
+              "support": "00:45:50"
+            }
+          },
+          {
+            "title": "Dos sentidos del término",
+            "start": "00:46:57",
+            "end": "00:53:11",
+            "icon": "doc",
+            "body": "Los interlocutores llaman constitución material a la organización histórica de una comunidad y formal al texto que ordena sus poderes. Creen que en España la primera precede al segundo.",
+            "evidence": {
+              "idea": "00:48:40",
+              "support": "00:52:55"
+            }
+          },
+          {
+            "title": "Quién decide",
+            "start": "00:53:11",
+            "end": "00:58:00",
+            "icon": "map",
+            "body": "La fórmula de Ortega sobre un proyecto común conduce a la pregunta por el electorado. Si Cataluña votara sobre su independencia, Gisbert sostiene que deberían decidir todos los españoles.",
+            "evidence": {
+              "idea": "00:54:47",
+              "support": "00:57:14"
+            }
+          },
+          {
+            "title": "Autoridad cultural",
+            "start": "00:58:00",
+            "end": "01:04:03",
+            "icon": "book",
+            "body": "La discusión sobre escritores y divulgadores pone en duda que el prestigio literario baste para resolver una cuestión política. Gallego critica a Pérez-Reverte por su lectura de la Transición.",
+            "evidence": {
+              "idea": "01:00:30",
+              "support": "01:02:38"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De la ruptura a las propuestas",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "El entorno de don Juan",
+            "start": "01:04:03",
+            "end": "01:10:45",
+            "icon": "crown",
+            "body": "Gallego sitúa en Estoril los contactos de los monárquicos con García-Trevijano. Atribuye a este último la aspiración de que los ciudadanos pudieran escoger entre monarquía y república.",
+            "evidence": {
+              "idea": "01:07:37",
+              "support": "01:10:05"
+            }
+          },
+          {
+            "title": "La oposición de 1974",
+            "start": "01:10:45",
+            "end": "01:17:39",
+            "icon": "person.2",
+            "body": "La Junta Democrática reunió a Santiago Carrillo, Rafael Calvo Serer y otros opositores. Gallego cree que los pactos posteriores frustraron la ruptura y reclama más reconocimiento para Trevijano.",
+            "evidence": {
+              "idea": "01:11:33",
+              "support": "01:15:53"
+            }
+          },
+          {
+            "title": "Dos vías de reforma",
+            "start": "01:17:39",
+            "end": "01:26:57",
+            "icon": "doc",
+            "body": "El debate sobre Luxemburgo y Bernstein lleva a dos propuestas concretas. Una busca cambiar las reglas electorales y la financiación. Otra propone activar la revisión total prevista en el artículo 168.",
+            "evidence": {
+              "idea": "01:22:44",
+              "support": "01:25:12"
+            }
+          },
+          {
+            "title": "Organizar una mayoría",
+            "start": "01:26:57",
+            "end": "01:47:08",
+            "icon": "person.2",
+            "body": "Una minoría con intereses comunes se coordina con más facilidad que una mayoría dispersa. Ante el temor a que un gobierno provisional concentre el poder, Gisbert propone que lo ejerzan las Cortes constituyentes.",
+            "evidence": {
+              "idea": "01:29:00",
+              "support": "01:44:54"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
