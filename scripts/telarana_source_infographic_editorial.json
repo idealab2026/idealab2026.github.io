@@ -20527,5 +20527,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "80",
+    "file": "f80-resumen-feijoo-cuentas-y-pactos.png",
+    "title": "Feijóo ante las urnas",
+    "tags": "PÓDCAST  ·  F80",
+    "credit": "Jordi Wild con Alberto Núñez Feijóo\nThe Wild Project · 392",
+    "accent": "1B476A",
+    "tint": "E3EDF4",
+    "thesis": "A Feijóo le faltaron cuatro votos para la investidura de 2023. Ahora promete menos ministerios, pensiones ligadas al coste de la vida y menores impuestos. Wild le pide que explique con qué apoyos y recursos lo haría.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cómo formar gobierno",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "title": "Las mismas reglas",
+            "start": "00:00:00",
+            "end": "00:04:40",
+            "icon": "mic",
+            "body": "Wild reserva de 60 a 90 minutos por candidato. Iván Muñoz y Javier Collado pueden corregir datos de ambos interlocutores. La negativa de Abascal deja tres entrevistas.",
+            "evidence": {
+              "idea": "00:00:26",
+              "support": "00:00:57"
+            }
+          },
+          {
+            "title": "Votos y escaños",
+            "start": "00:04:40",
+            "end": "00:11:41",
+            "icon": "building.columns",
+            "body": "Wild señala la agresividad de los debates, también en el PP. Feijóo responsabiliza a Sánchez de la polarización y recuerda que en 2023 su ventaja de 16 escaños en el Congreso no bastó.",
+            "evidence": {
+              "idea": "00:07:49",
+              "support": "00:09:20"
+            }
+          },
+          {
+            "title": "El margen de Vox",
+            "start": "00:11:41",
+            "end": "00:16:23",
+            "icon": "doc",
+            "body": "Feijóo dice que aún no ha negociado el reparto de carteras. Cita cuatro pactos autonómicos y señala como límites la Constitución, las normas europeas y la igualdad entre hombres y mujeres.",
+            "evidence": {
+              "idea": "00:12:46",
+              "support": "00:15:20"
+            }
+          },
+          {
+            "title": "De 22 a 14 o 15",
+            "start": "00:16:23",
+            "end": "00:19:30",
+            "icon": "house",
+            "body": "El candidato suprimiría los ministerios independientes de Igualdad y Vivienda. Propone repartir sus funciones entre otras carteras y recuerda que en Galicia asumió personalmente Igualdad.",
+            "evidence": {
+              "idea": "00:17:29",
+              "support": "00:18:41"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Pensiones, impuestos y deuda",
+        "icon": "banknote",
+        "blocks": [
+          {
+            "title": "La productividad",
+            "start": "00:19:30",
+            "end": "00:22:52",
+            "icon": "banknote",
+            "body": "Feijóo atribuye parte del aumento de la producción a que hay más población y gasto público. Wild le pregunta cómo sostendrá las pensiones si además quiere bajar los impuestos.",
+            "evidence": {
+              "idea": "00:20:14",
+              "support": "00:21:58"
+            }
+          },
+          {
+            "title": "Trabajar tras los 67",
+            "start": "00:22:52",
+            "end": "00:28:35",
+            "icon": "clock",
+            "body": "El candidato promete actualizar las pensiones con el IPC. Para quien quiera seguir trabajando a los 67 plantea compatibilizar el sueldo con el cobro de una parte de la pensión.",
+            "evidence": {
+              "idea": "00:23:13",
+              "support": "00:23:57"
+            }
+          },
+          {
+            "title": "La cuota y el IVA",
+            "start": "00:28:35",
+            "end": "00:33:08",
+            "icon": "doc",
+            "body": "Feijóo propone que los autónomos que facturen menos de 85.000 euros al año dejen de repercutir IVA. Plantea además una exención temporal en la cuota ligada a la contratación.",
+            "evidence": {
+              "idea": "00:29:33",
+              "support": "00:30:06"
+            }
+          },
+          {
+            "title": "Las cuentas de Galicia",
+            "start": "00:33:08",
+            "end": "00:38:13",
+            "icon": "building.columns",
+            "body": "Wild contrasta la crítica a la deuda estatal con su aumento en Galicia. Feijóo defiende que recortó altos cargos para sostener sanidad y educación y que cerró sus últimos presupuestos con superávit.",
+            "evidence": {
+              "idea": "00:34:29",
+              "support": "00:37:37"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Defensa y migración",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "El plazo de la OTAN",
+            "start": "00:38:13",
+            "end": "00:41:07",
+            "icon": "shield",
+            "body": "Feijóo dice que pediría más tiempo para alcanzar el 3,5 % del PIB en defensa. Critica que se anuncie al público un límite diferente del objetivo discutido con los aliados.",
+            "evidence": {
+              "idea": "00:38:36",
+              "support": "00:39:12"
+            }
+          },
+          {
+            "title": "Qué haría en Ceuta",
+            "start": "00:41:07",
+            "end": "00:48:08",
+            "icon": "map",
+            "body": "Ante las alertas que atribuye al CNI y a la Policía, habría llamado a Rabat. Si Marruecos no respondía, dice que le habría comunicado su intención de desplegar al Ejército en la frontera.",
+            "evidence": {
+              "idea": "00:41:44",
+              "support": "00:43:06"
+            }
+          },
+          {
+            "title": "El ingreso mínimo",
+            "start": "00:48:08",
+            "end": "00:52:58",
+            "icon": "person.2",
+            "body": "El candidato vincularía la prestación a un itinerario laboral adecuado a la formación del beneficiario. Propone reducirla si este rechaza repetidamente empleos compatibles con sus capacidades.",
+            "evidence": {
+              "idea": "00:52:14",
+              "support": "00:52:51"
+            }
+          },
+          {
+            "title": "Acuerdos de retorno",
+            "start": "00:52:58",
+            "end": "00:57:16",
+            "icon": "globe",
+            "body": "Feijóo propone negociar con terceros países y facilitar permisos a quienes lleguen con contrato. Wild recuerda el coste del plan británico con Ruanda. Ambos discuten el caso italiano en Albania.",
+            "evidence": {
+              "idea": "00:53:27",
+              "support": "00:54:12"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Explicaciones y responsabilidades",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "Las fotos con Dorado",
+            "start": "00:57:16",
+            "end": "01:03:31",
+            "icon": "magnifyingglass",
+            "body": "Feijóo recuerda su comparecencia de 2013. Dice que un compañero le presentó a Marcial Dorado, que coincidieron en comidas y en un barco y que después supo de un juicio por contrabando.",
+            "evidence": {
+              "idea": "00:58:31",
+              "support": "01:00:56"
+            }
+          },
+          {
+            "title": "Un mismo criterio",
+            "start": "01:03:31",
+            "end": "01:12:37",
+            "icon": "doc",
+            "body": "Wild pregunta si Feijóo habría pedido la dimisión de Rajoy por Gürtel. Feijóo admite errores del PP y, sobre los contactos entre abogados en el caso Koldo, dice desconocer los detalles.",
+            "evidence": {
+              "idea": "01:04:14",
+              "support": "01:09:51"
+            }
+          },
+          {
+            "title": "La sede provisional",
+            "start": "01:12:37",
+            "end": "01:18:11",
+            "icon": "house",
+            "body": "Feijóo defiende el peso electoral de Ayuso y entiende que se busque una sede durante las obras. Considera excesivos los 6,7 millones de euros que se citan por el inmueble de Madrid.",
+            "evidence": {
+              "idea": "01:14:43",
+              "support": "01:16:19"
+            }
+          },
+          {
+            "title": "La última comparación",
+            "start": "01:18:11",
+            "end": "01:28:18",
+            "icon": "mic",
+            "body": "Feijóo admite que no sabe inglés y recomienda usar intérprete al negociar. Tras valorar a Trump, Colau y Abascal, pide comparar salarios reales, impuestos y servicios públicos de 2018 y 2026.",
+            "evidence": {
+              "idea": "01:18:40",
+              "support": "01:26:58"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
