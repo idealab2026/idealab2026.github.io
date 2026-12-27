@@ -1710,6 +1710,178 @@
           "reason": "El subtítulo amplía o distorsiona un nombre que ya queda identificado en este lugar."
         }
       ]
+    },
+    "F73": {
+      "decisions": [
+        {
+          "key": "F73/45/0/45/10/263de86995e3a129",
+          "text": "Mohamed VI",
+          "entity": "f73-mohamed-vi",
+          "reason": "La mención del rey de Marruecos se vincula a su ficha en esta fuente."
+        },
+        {
+          "key": "F73/48/127/48/134/cccdabc6409a64bc",
+          "text": "Abraham",
+          "entity": "f62-abraham2020",
+          "reason": "Parte del nombre de los acuerdos de normalización."
+        },
+        {
+          "key": "F73/101/6/101/17/d33022d194f5c3e2",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F73/102/19/102/30/0daaa649061214b9",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F73/104/14/104/25/9d852bd4e9179456",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F73/107/67/107/78/41268f75d3e24efc",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F73/289/15/289/21/5b9d4f6ca5842418",
+          "text": "tácito",
+          "discard": true,
+          "reason": "Es el adjetivo referido al acuerdo, no el nombre del historiador."
+        },
+        {
+          "key": "F73/302/128/302/139/af1cbdb8b919b598",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F73/397/46/397/56/74d90d59ab5fe4c7",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Alusión funcional a una estructura o servicio, no al título de la obra de Mario Conde."
+        },
+        {
+          "key": "F73/466/60/466/66/9b1e66d447d54343",
+          "text": "Matrix",
+          "entity": "f72-disposition-matrix",
+          "reason": "Nombre de la política de selección de objetivos atribuida a Obama."
+        },
+        {
+          "key": "F73/468/51/468/57/e26611e1216cbee5",
+          "text": "Matrix",
+          "entity": "f72-disposition-matrix",
+          "reason": "Nombre de la política de selección de objetivos atribuida a Obama."
+        },
+        {
+          "key": "F73/496/17/496/21/b1da66c6af8bcce3",
+          "text": "Dios",
+          "entity": "f77-operacion-ira-dios",
+          "reason": "La palabra forma parte del nombre de la operación."
+        },
+        {
+          "key": "F73/559/126/559/137/a8b5b2d67fceccea",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F73/563/93/563/104/d1935b9eef0e5074",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F73/564/110/564/121/27d972ae8b1ae7cb",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Denominación de la profesión, sin alusión al libro del catálogo."
+        },
+        {
+          "key": "F73/668/77/668/82/c871de2db38137c6",
+          "text": "David",
+          "entity": "vf150-david-barnea",
+          "reason": "El cargo y el apellido permiten identificar a Barnea."
+        },
+        {
+          "key": "F73/728/9/728/19/38c306f8694bb5ea",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Alusión funcional a una estructura o servicio, no al título de la obra de Mario Conde."
+        },
+        {
+          "key": "F73/731/20/731/30/474eb1a7d9a38d9a",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Alusión funcional a una estructura o servicio, no al título de la obra de Mario Conde."
+        },
+        {
+          "key": "F73/733/8/733/18/9edf91af987a2984",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Alusión funcional a una estructura o servicio, no al título de la obra de Mario Conde."
+        },
+        {
+          "key": "F73/180/89/181/7/1578bcb52048bbd5",
+          "text": "Persia del Sha del Mohamed de Mohamed",
+          "discard": true,
+          "reason": "El texto incluye palabras de enlace y un nombre que queda identificado dentro del fragmento."
+        },
+        {
+          "key": "F73/230/82/230/97/021973b188085818",
+          "text": "Agencias Amigas",
+          "discard": true,
+          "reason": "Categoría con la que el invitado describe un tipo de colaboración entre servicios."
+        },
+        {
+          "key": "F73/240/62/240/74/af4bfffe136afbdd",
+          "text": "Calvan Farsi",
+          "discard": true,
+          "reason": "Expresión del subtítulo que por contexto alude al habla del idioma persa."
+        },
+        {
+          "key": "F73/331/39/331/60/a529db10cc012566",
+          "text": "Agencia Internacional",
+          "discard": true,
+          "reason": "El orador rectifica a mitad de frase y concreta el organismo iraní ya marcado."
+        },
+        {
+          "key": "F73/354/113/354/127/815b78ae7d4080de",
+          "text": "Hollywood Star",
+          "discard": true,
+          "reason": "Expresión para calificar la presentación del dirigente, no el título de una obra."
+        },
+        {
+          "key": "F73/458/100/458/133/4c144bf519567cec",
+          "text": "Universidad de Ingeniería Nuclear",
+          "discard": true,
+          "reason": "Ejemplo hipotético inmediatamente precisado como una facultad en la Universidad de Teherán."
+        },
+        {
+          "key": "F73/526/66/526/81/0bc1d7e5723a8e96",
+          "text": "Netanyahu Pisar",
+          "discard": true,
+          "reason": "El texto incluye palabras de enlace y un nombre que queda identificado dentro del fragmento."
+        },
+        {
+          "key": "F73/699/72/699/76/9ede08a7bc7622c9",
+          "text": "Casi",
+          "discard": true,
+          "reason": "Se trata de un adverbio ordinario al principio de la frase."
+        },
+        {
+          "key": "F73/799/58/799/97/2ebbead4b409581f",
+          "text": "Nuestro Centro Nacional de Inteligencia",
+          "discard": true,
+          "reason": "El texto incluye palabras de enlace y un nombre que queda identificado dentro del fragmento."
+        }
+      ]
     }
   }
 }

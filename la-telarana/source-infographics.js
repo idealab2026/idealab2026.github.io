@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "73": "/la-telarana/infografias/f73-resumen-avisos-y-responsabilidad.png",
   "72": "/la-telarana/infografias/f72-resumen-decisiones-y-errores.png",
   "71": "/la-telarana/infografias/f71-resumen-medico-y-propaganda.png",
   "70": "/la-telarana/infografias/f70-resumen-curia-y-secretos.png",
@@ -87,6 +88,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "73": "https://drive.google.com/file/d/1-0GD2XxOgiuodlU6--va8cgW6RcEts4m/view?usp=drivesdk",
   "72": "https://drive.google.com/file/d/1SsOxddshCDKZiRX0Z06oFNUTIojZWoG_/view?usp=drivesdk",
   "71": "https://drive.google.com/file/d/13_XGQORGTRJ8afCEUYBuPbXHwjfsLXVK/view?usp=drivesdk",
   "70": "https://drive.google.com/file/d/1Wr-TL0d_tTHV6rMIrPQMyrrSa_rKTx8k/view?usp=drivesdk",
