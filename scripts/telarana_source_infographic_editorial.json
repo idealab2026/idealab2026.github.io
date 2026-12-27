@@ -16487,5 +16487,162 @@
         ]
       }
     ]
+  },
+  {
+    "code": "57",
+    "file": "f57-resumen-diaspora-y-estados.png",
+    "title": "Del calendario común\nal proyecto de Estado",
+    "tags": "PÓDCAST  ·  F57",
+    "credit": "Alberto Garín y Pedro Buerbaum\nWORLDCA$T",
+    "accent": "365483",
+    "tint": "E1E9F4",
+    "thesis": "Garín explica cómo el calendario y las formas de vida mantuvieron unidas a comunidades dispersas. El sionismo añadió en el siglo XIX un objetivo político, la creación de un Estado.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Costumbres, relatos y desplazamientos",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "Un calendario común",
+            "start": "00:00:00",
+            "end": "00:12:09",
+            "icon": "clock",
+            "body": "Janucá reúne también a familias que apenas practican su religión. Las fiestas marcan momentos del año en los que se renueva un vínculo colectivo.",
+            "evidence": {
+              "idea": "00:05:56",
+              "support": "00:09:56"
+            }
+          },
+          {
+            "title": "Quién es judío",
+            "start": "00:12:09",
+            "end": "00:20:40",
+            "icon": "person.2",
+            "body": "Los samaritanos también siguen la ley de Moisés. Los nombres de los pueblos cambian con el tiempo y no siempre coinciden con la tradición que practican.",
+            "evidence": {
+              "idea": "00:13:29",
+              "support": "00:14:00"
+            }
+          },
+          {
+            "title": "Dos historias unidas",
+            "start": "00:20:40",
+            "end": "00:37:00",
+            "icon": "scroll",
+            "body": "La tradición hace descender de Abraham al pueblo que guía Moisés. Garín pregunta cuándo se unieron en un relato esos recuerdos de Mesopotamia y Egipto.",
+            "evidence": {
+              "idea": "00:29:39",
+              "support": "00:29:45"
+            }
+          },
+          {
+            "title": "Herodes y Roma",
+            "start": "00:37:00",
+            "end": "00:42:19",
+            "icon": "crown",
+            "body": "Herodes conservó el poder al pasar de Marco Antonio a Octavio. Con las obras del Templo de Jerusalén reforzó su posición ante los súbditos.",
+            "evidence": {
+              "idea": "00:38:56",
+              "support": "00:39:55"
+            }
+          },
+          {
+            "title": "Vivir en la diáspora",
+            "start": "00:42:19",
+            "end": "00:53:59",
+            "icon": "globe",
+            "body": "Las guerras con Roma dispersaron a parte de la población. Las familias ya instaladas lejos de Judea también mantenían redes de culto y apoyo.",
+            "evidence": {
+              "idea": "00:45:54",
+              "support": "00:47:18"
+            }
+          },
+          {
+            "title": "Expulsiones y huidas",
+            "start": "00:53:59",
+            "end": "01:05:06",
+            "icon": "figure.walk",
+            "body": "Inglaterra y Francia expulsaron a comunidades judías antes que España en 1492. Siglos después, los pogromos en Europa oriental impulsaron nuevas emigraciones.",
+            "evidence": {
+              "idea": "00:55:05",
+              "support": "00:58:37"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Tierra, refugio y soberanía",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "Un proyecto nacional",
+            "start": "01:05:06",
+            "end": "01:08:25",
+            "icon": "flag",
+            "body": "Theodor Herzl propuso dar una respuesta política a la inseguridad de los judíos europeos. En 1896 defendió la creación de un Estado propio.",
+            "evidence": {
+              "idea": "01:05:53",
+              "support": "01:06:17"
+            }
+          },
+          {
+            "title": "Crédito y prejuicios",
+            "start": "01:08:25",
+            "end": "01:24:10",
+            "icon": "banknote",
+            "body": "Garín rechaza que solo los judíos pudieran prestar. Ilustra cómo algunos cristianos cobraban un interés con otra fórmula, como el pago de misas.",
+            "evidence": {
+              "idea": "01:15:54",
+              "support": "01:16:29"
+            }
+          },
+          {
+            "title": "El expolio nazi",
+            "start": "01:24:10",
+            "end": "01:31:02",
+            "icon": "building.columns",
+            "body": "Los nazis arrebataron propiedades a sus víctimas. Garín añade que la deuda también financió buena parte del gasto del régimen.",
+            "evidence": {
+              "idea": "01:25:22",
+              "support": "01:25:30"
+            }
+          },
+          {
+            "title": "Promesas en conflicto",
+            "start": "01:31:02",
+            "end": "01:42:31",
+            "icon": "doc",
+            "body": "Los compromisos británicos alentaron proyectos nacionales rivales. El Holocausto reforzó la urgencia de ofrecer un refugio a los supervivientes judíos.",
+            "evidence": {
+              "idea": "01:34:22",
+              "support": "01:39:05"
+            }
+          },
+          {
+            "title": "Dos guerras",
+            "start": "01:42:31",
+            "end": "01:53:35",
+            "icon": "shield",
+            "body": "Varios Estados árabes intervinieron en la guerra de 1948. En 1967 Israel ocupó Gaza y Cisjordania y pasó a controlar la vida de sus habitantes.",
+            "evidence": {
+              "idea": "01:48:56",
+              "support": "01:53:28"
+            }
+          },
+          {
+            "title": "Un acuerdo difícil",
+            "start": "01:53:35",
+            "end": "02:04:29",
+            "icon": "map",
+            "body": "Garín cuestiona la estrategia de Netanyahu tras el 7 de octubre. La posibilidad de dos Estados exige resolver el futuro de los asentamientos y la seguridad de ambos pueblos.",
+            "evidence": {
+              "idea": "01:55:32",
+              "support": "01:59:27"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
