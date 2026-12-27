@@ -13926,5 +13926,130 @@
       }
     ],
     "locatorLabel": "Líneas del texto sin minutaje"
+  },
+  {
+    "code": "35",
+    "file": "f35-resumen-estados-unidos-iran.png",
+    "title": "La ruptura entre\nWashington y Teherán",
+    "tags": "VÍDEO  ·  F35",
+    "credit": "Memorias de Pez",
+    "accent": "5A4537",
+    "tint": "EFE7D9",
+    "thesis": "En Teherán pesaban el golpe de 1953 y las sanciones. En Washington, la toma de su embajada. El acuerdo nuclear de 2015 abrió una vía de negociación que se quebró con la retirada estadounidense.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cómo se acumuló la desconfianza",
+        "icon": "clock",
+        "blocks": [
+          {
+            "title": "El petróleo y el sah",
+            "start": "L. 1",
+            "end": "L. 14",
+            "icon": "flame",
+            "body": "Mosaddeq quiso poner la industria petrolera bajo control iraní. En 1953 la operación de los servicios británicos y estadounidenses lo apartó del poder y reforzó al sah.",
+            "evidence": {
+              "idea": "L. 8",
+              "support": "L. 11"
+            }
+          },
+          {
+            "title": "La embajada ocupada",
+            "start": "L. 14",
+            "end": "L. 47",
+            "icon": "building",
+            "body": "Tras la revolución de 1979, estudiantes tomaron la embajada de Estados Unidos. Los últimos rehenes permanecieron cautivos 444 días según el archivo diplomático estadounidense.",
+            "evidence": {
+              "idea": "L. 32",
+              "support": "L. 36"
+            }
+          },
+          {
+            "title": "El apoyo a Irak",
+            "start": "L. 47",
+            "end": "L. 61",
+            "icon": "shield",
+            "body": "Washington respaldó al Irak de Sadam Husein frente a Irán. Para Teherán, el uso iraquí de armas químicas reforzó la idea de que debía organizar su propia defensa.",
+            "evidence": {
+              "idea": "L. 50",
+              "support": "L. 54"
+            }
+          },
+          {
+            "title": "Un pacto reversible",
+            "start": "L. 61",
+            "end": "L. 80",
+            "icon": "doc.text",
+            "body": "En 2015 Irán aceptó límites nucleares a cambio del alivio de sanciones. En 2018 Trump retiró a Estados Unidos del acuerdo y restableció la presión económica.",
+            "evidence": {
+              "idea": "L. 71",
+              "support": "L. 76"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De los aliados regionales a los ataques directos",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "La muerte de Soleimani",
+            "start": "L. 80",
+            "end": "L. 99",
+            "icon": "person",
+            "body": "Un dron de Estados Unidos mató al general cerca del aeropuerto de Bagdad en 2020. Soleimani coordinaba las operaciones exteriores de la Guardia Revolucionaria.",
+            "evidence": {
+              "idea": "L. 84",
+              "support": "L. 88"
+            }
+          },
+          {
+            "title": "El mar Rojo",
+            "start": "L. 99",
+            "end": "L. 113",
+            "icon": "ferry",
+            "body": "Las milicias atacaron bases de Estados Unidos en Irak y Siria. Desde Yemen, los hutíes llevaron la presión al tráfico marítimo y afectaron a las rutas comerciales.",
+            "evidence": {
+              "idea": "L. 107",
+              "support": "L. 109"
+            }
+          },
+          {
+            "title": "El cambio de escala",
+            "start": "L. 113",
+            "end": "L. 176",
+            "icon": "scope",
+            "body": "Irán e Israel pasaron al intercambio directo de ataques. En junio de 2025, Estados Unidos bombardeó instalaciones nucleares iraníes antes del alto el fuego.",
+            "evidence": {
+              "idea": "L. 121",
+              "support": "L. 175"
+            }
+          },
+          {
+            "title": "El coste en los hogares",
+            "start": "L. 176",
+            "end": "L. 194",
+            "icon": "chart.bar",
+            "body": "La pérdida de valor de la moneda encareció los alimentos y otros bienes básicos. El narrador vincula la caída del poder adquisitivo con las protestas.",
+            "evidence": {
+              "idea": "L. 179",
+              "support": "L. 184"
+            }
+          },
+          {
+            "title": "Febrero de 2026",
+            "start": "L. 194",
+            "end": "Fin L. 216",
+            "icon": "globe",
+            "body": "Según el relato del canal, el 28 de febrero Estados Unidos e Israel atacaron objetivos iraníes. Irán respondió con misiles contra Israel y otros países del Golfo.",
+            "evidence": {
+              "idea": "L. 204",
+              "support": "L. 210"
+            }
+          }
+        ]
+      }
+    ],
+    "locatorLabel": "Líneas del texto sin minutaje"
   }
 ]
