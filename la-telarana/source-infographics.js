@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; solo rutas públicas propias, sin enlaces privados ni cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "14": "/la-telarana/infografias/f14-resumen-11s-ron-hidalgo-rossini.png",
   "13": "/la-telarana/infografias/f13-resumen-hernandez-dictadura-y-guerra.png",
   "12": "/la-telarana/infografias/f12-resumen-prada-exilio-y-memoria.png",
   "11": "/la-telarana/infografias/f11-resumen-guerra-civil-fernando-paz.png",
