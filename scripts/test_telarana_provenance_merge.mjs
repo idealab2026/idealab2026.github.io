@@ -50,6 +50,15 @@ assert.equal(duplicate.podcastNotes.length,1);
 assert.equal(duplicate.podcastNotes[0].audioVerified,false);
 assert.equal(duplicate.podcastNotes[0].transcriptSearch,"texto");
 
+// Completar una nota sin rango conserva su identidad. Una segunda línea sí es otra referencia.
+const occurrence=(start,end)=>({episodeId:"example",timeSec:null,text:"texto",
+ transcriptLocator:{unit:"document_lines",segmentIndex:start,endSegmentExclusive:end,timecode:"L. "+(start+1)}});
+assert.equal(context.appendPodcastNotes(duplicate,[occurrence(6,7),occurrence(6,7),occurrence(9,11)]),1);
+assert.equal(duplicate.podcastNotes.length,2);
+assert.equal(duplicate.podcastNotes[0].transcriptLocator.segmentIndex,6);
+assert.equal(duplicate.podcastNotes[1].transcriptLocator.endSegmentExclusive,11);
+assert.equal(duplicate.podcastNotes[1].timeSec,null);
+
 // Una entidad muy documentada debe conservar las notas de una fuente nueva.
 const crowded={podcastNotes:Array.from({length:45},(_,i)=>({episodeId:"previa",timeSec:i,text:"Nota previa "+i}))};
 const additions=Array.from({length:60},(_,i)=>({episodeId:"nueva",timeSec:i,text:"Nota nueva "+i,audioVerified:false}));

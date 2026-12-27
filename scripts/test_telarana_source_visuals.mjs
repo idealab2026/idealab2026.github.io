@@ -342,9 +342,12 @@ const nameBatch=["01","02","03","04","05","06","07","08","09","10"].map(code=>{
  return [decisions.length,decisions.reduce((sum,d)=>sum+d.occurrences,0)];
 });
 assert.deepEqual(nameBatch,[[2,2],[1,2],[8,15],[0,0],[9,32],[9,20],[21,41],[8,19],[3,7],[0,0]],"61 incidencias y 138 apariciones revisadas");
-// Cruce de las transcripciones F11–F20 con los perfiles existentes.
+// Cruce de las transcripciones F11–F41 con los perfiles existentes.
 // Cada entidad cuenta una sola vez. Las apariciones en una misma línea pueden compartir conector.
-const reconciledNames={"11":12,"12":4,"13":3,"14":16,"16":10,"17":12,"18":12,"19":4,"20":7};
+const reconciledNames={
+ "11":12,"12":4,"13":3,"14":16,"16":10,"17":12,"18":12,"19":4,"20":7,
+ "21":7,"22":1,"23":3,"24":6,"25":12,"26":11,"27":14,"28":16,"29":2,"30":10,"31":8,"32":4,"34":12,"35":2,"38":8,"39":11,"40":1,"41":4
+};
 for(const [code,minimum] of Object.entries(reconciledNames)){
  const review=additions[code], decisions=review.decisions;
  const lines=JSON.parse(fs.readFileSync(root+"analisis-fuente/f"+code+"-transcript.json","utf8")).captions;
@@ -353,6 +356,17 @@ for(const [code,minimum] of Object.entries(reconciledNames)){
   const pins=review.passages[id];
   const edge=review.edges.find(e=>e.a==="f"+code+"-episodio"&&e.b===id&&e.type.startsWith("Mención"));
   assert(edge&&pins?.length>0&&occurrences>=pins.length, "F"+code+" · "+name);
+  if(Number(code)>=21){
+   const profile=joined.nodes.find(node=>node.id===id);
+   const notes=profile.podcastNotes.filter(note=>note.episodeId===review.metadata.id);
+   assert.equal(notes.length,pins.length,"F"+code+" · menciones independientes de "+name);
+   for(const pin of pins){
+    const note=notes.find(n=>n.transcriptLocator?.segmentIndex===pin.range[0]&&n.transcriptLocator.endSegmentExclusive===pin.range[1]);
+    assert(note&&note.text===pin.observation&&note.audioVerified===false,"F"+code+" · procedencia de "+name);
+    assert.equal(note.transcriptLocator.unit,review.metadata.documentLines?"document_lines":"caption_segments");
+    assert.equal(note.timeSec,review.metadata.documentLines?null:pin.time.split(":").reduce((v,x)=>v*60+Number(x),0));
+   }
+  }
   assert.deepEqual(review.passages[edge.id],pins,"F"+code+" · falta cotejar la mención de "+name);
   for(const {range:[a,b],time,spans,observation} of pins){
    assert.equal(time,lines[a].time);
@@ -360,6 +374,24 @@ for(const [code,minimum] of Object.entries(reconciledNames)){
    assert.equal(b,spans.at(-1).index+1);
    const phrase=spans.map(s=>lines[s.index].text.slice(s.start,s.end)).join(" ");
    assert(observation.includes("«"+phrase+"»"),"F"+code+" · palabras subrayadas de "+name);
+  }
+ }
+}
+// Un mismo apellido o el nombre de un buque no identifican por sí solos a una persona.
+for(const [code,expected,other] of [
+ ["21","Canal de Isabel II","f04-isabel-ii"], ["30","Isabel II del Reino Unido","f04-isabel-ii"],
+ ["31","USS Gerald R. Ford","sf1821-gerald-ford"]
+]){
+ const cases=additions[code].decisions;
+ assert(cases.some(d=>d.name===expected)&&!cases.some(d=>d.id===other),"F"+code+" · "+expected);
+}
+const familyMap=JSON.parse(fs.readFileSync(root+"analisis-fuente/f28-analysis-map.json","utf8"));
+for(const name of ["Fred Trump","Melania Trump"]){
+ const person=additions["28"].decisions.find(d=>d.name===name);
+ for(const pin of additions["28"].passages[person.id]){
+  for(const span of pin.spans){
+   assert(!familyMap.entries.some(e=>["on-donald-trump","f28-episode-trump"].includes(e.id)&&
+    e.spans?.some(s=>s.index===span.index&&s.start<span.end&&span.start<s.end)),"F28 · apellido de "+name);
   }
  }
 }

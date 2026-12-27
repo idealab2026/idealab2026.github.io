@@ -1,6 +1,23 @@
 // Revisión temática por ID canónico. Cada entrada contiene [tema, criterio].
 // Se edita junto con las fuentes; scripts/test_telarana_themes.mjs valida el inventario real.
 window.IDEA_TELARANA_THEME_REVIEW = {
+  // Menciones de F21 a F41
+  "f30-isabel-ii-ru": ["historia","contexto_historico"],
+  "f21-canal-isabel-ii": ["espana","instituciones_civiles"],
+  "f31-uss-ford": ["global","fuente_geopolitica: despliegue naval estadounidense discutido en F31"],
+  "f26-warwick": ["ciencia","disciplina"],
+  "f26-melania-trump": ["sociedad","identidad"],
+  "f26-eric-trump": ["finanzas","actividad"],
+  "f28-fred-trump": ["finanzas","actividad"],
+  "f27-marc-vidal": ["cultura","actividad"],
+  "f27-torres-bbva": ["finanzas","actividad"],
+  "f34-scola": ["iglesia","instituciones_eclesiasticas"],
+  "f34-re": ["iglesia","instituciones_eclesiasticas"],
+  "f38-lehner": ["historia","disciplina"],
+  "f39-hancock": ["cultura","actividad"],
+  "f39-bauval": ["cultura","actividad"],
+  "f39-thomas": ["cultura","actividad"],
+  "f39-ramses-iii": ["historia","contexto_historico"],
   // Escritores y figuras citadas en las fuentes F11 y F16
   "f11-azorin": ["cultura","actividad"],
   "f11-baroja": ["cultura","actividad"],
