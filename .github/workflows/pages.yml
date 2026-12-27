@@ -39,7 +39,7 @@ jobs:
         run: node --test scripts/test_data_explorer.cjs
       - name: Validar iconos de todos los proyectos y adaptación responsive
         run: node scripts/test_project_icons.mjs
-      - name: Validar agregados y separación de cuentas
+      - name: Validar medición por categorías y aislamiento de lectores
         run: python3 -m unittest discover -s scripts -p 'test_traffic.py' -v
       - name: Validar catálogo y scripts de la biblioteca
         run: |
@@ -278,11 +278,6 @@ jobs:
         run: node scripts/test_telarana_source08.mjs
       - name: Validar fuente 10 con subtitulos cronometrados
         run: node scripts/test_telarana_timecodes_f10.mjs
-      - name: Construir resumen estadístico público
-        env:
-          IDEALAB_CF_ANALYTICS_TOKEN: ${{ secrets.IDEALAB_CF_ANALYTICS_TOKEN }}
-          IDEALAB_CF_ACCOUNT_ID: ${{ secrets.IDEALAB_CF_ACCOUNT_ID }}
-        run: python3 scripts/build_traffic.py
       - name: Auditar independencia y artefactos
         run: |
           python3 scripts/validate_public.py
@@ -292,7 +287,7 @@ jobs:
       - name: Crear distribución de lista blanca
         run: |
           mkdir -p dist
-          cp index.html stats.js favicon.svg logo-idea-lab.svg icon-180.svg social-preview.svg dist/
+          cp index.html audiencia-v1.js favicon.svg logo-idea-lab.svg icon-180.svg social-preview.svg dist/
           mkdir -p dist/arquitectura
           cp arquitectura/index.html dist/arquitectura/index.html
           cp arquitectura/data-explorer.js dist/arquitectura/data-explorer.js
@@ -303,9 +298,6 @@ jobs:
           for icon in espana-en-datos larealidad psicohistoria midas biblioteca-montecristo; do
             test -s "dist/project-icons/${icon}.svg"
           done
-          mkdir -p dist/data
-          cp data/traffic.json dist/data/traffic.json
-          cp data/traffic-snapshot.json dist/data/traffic-snapshot.json
           for site in linea-historia la-telarana biblioteca-montecristo; do
             mkdir -p "dist/$site"
             cp "$site/index.html" "dist/$site/index.html"
@@ -734,12 +726,14 @@ jobs:
           test -s dist/icsa/privacidad.html
           test -f dist/biblioteca-montecristo/index.html
           test "$(find dist -maxdepth 1 -type f | wc -l)" -eq 6
-          test -f dist/data/traffic.json
-          test -f dist/data/traffic-snapshot.json
       - name: Verificar que todos los scripts públicos están en Pages
         run: node scripts/test_telarana_dist_scripts.mjs
       - name: Preparar y comprobar los bloques íntegros de La Telaraña
         run: node scripts/package-telarana.mjs dist
+      - name: Incorporar el contador solo a las páginas públicas
+        run: |
+          node --test scripts/test_stats_ui.mjs
+          python3 scripts/package_audience.py dist
       - name: Empaquetar web corporativa
         uses: actions/upload-pages-artifact@v4
         with:

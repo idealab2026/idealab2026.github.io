@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 import re, sys, json
 
 ROOT = Path(__file__).resolve().parents[1]
-required = ("la-telarana/investigaciones/palantir.webp", "index.html", "stats.js", "data/traffic.json", "data/traffic-snapshot.json", "favicon.svg", "logo-idea-lab.svg", "social-preview.svg", "linea-historia/index.html", "linea-historia/favicon.png", "linea-historia/data.json", "linea-historia/country-links.json", "linea-historia/world-110m.json", "la-telarana/index.html", "la-telarana/ideas/index.html", "la-telarana/fuentes/index.html", "la-telarana/analisis-fuente/index.html", "la-telarana/lectura/f91-03/index.html", "la-telarana/lectura/f91-03/lector.css", "la-telarana/lectura/f91-03/lector.js", "la-telarana/ideas/data.js", "la-telarana/palantir.js", "la-telarana/palantir/index.html", "la-telarana/investigaciones/index.html", "la-telarana/palantir/estudio.css", "la-telarana/palantir/mapa.js", "biblioteca-montecristo/index.html", "biblioteca-montecristo/app.js", "biblioteca-montecristo/styles.css", "biblioteca-montecristo/catalogo.json", "biblioteca-montecristo/infografias/index.json", "icsa/index.html", "icsa/privacidad.html")
+required = ("la-telarana/investigaciones/palantir.webp", "index.html", "audiencia-v1.js", "favicon.svg", "logo-idea-lab.svg", "social-preview.svg", "linea-historia/index.html", "linea-historia/favicon.png", "linea-historia/data.json", "linea-historia/country-links.json", "linea-historia/world-110m.json", "la-telarana/index.html", "la-telarana/ideas/index.html", "la-telarana/fuentes/index.html", "la-telarana/analisis-fuente/index.html", "la-telarana/lectura/f91-03/index.html", "la-telarana/lectura/f91-03/lector.css", "la-telarana/lectura/f91-03/lector.js", "la-telarana/ideas/data.js", "la-telarana/palantir.js", "la-telarana/palantir/index.html", "la-telarana/investigaciones/index.html", "la-telarana/palantir/estudio.css", "la-telarana/palantir/mapa.js", "biblioteca-montecristo/index.html", "biblioteca-montecristo/app.js", "biblioteca-montecristo/styles.css", "biblioteca-montecristo/catalogo.json", "biblioteca-montecristo/infografias/index.json", "icsa/index.html", "icsa/privacidad.html")
 f91_readers = ("la-telarana/lectura/f91-04/", "la-telarana/lectura/f91-05/")
 required += tuple(folder + asset for folder in f91_readers for asset in ("index.html", "lector.css", "lector.js"))
 errors = [f"Missing public asset: {file}" for file in required if not (ROOT / file).is_file()]
@@ -41,44 +41,9 @@ for page in ("icsa/index.html", "icsa/privacidad.html"):
         if any(token in body.lower() for token in ("mamg97", "segundo-cerebro", "m.mayorgr", "personal_mamg")):
             errors.append("Unapproved identity marker in ICSA page")
 
-if (ROOT / "data/traffic.json").exists():
-    try:
-        stats=json.loads((ROOT / "data/traffic.json").read_text(encoding="utf-8"))
-        if stats.get("schema") != 1 or stats.get("status") not in ("unconfigured","unavailable","verified"):
-            errors.append("Invalid aggregate statistics schema")
-        if not isinstance(stats.get("days"),list) or len(stats["days"])>45:
-            errors.append("Invalid aggregate statistics days")
-        for row in stats.get("days", []):
-            if sorted(row.keys()) != ["day","values"]:
-                errors.append("Unexpected traffic data fields")
-            if set(row.get("values",{})) != {"observatorio","midas","psicohistoria"}:
-                errors.append("Unexpected product grouping")
-            for point in row.get("values", {}).values():
-                if sorted(point.keys()) != ["pageViews","visits"] or any(type(v)!=int or v<0 for v in point.values()):
-                    errors.append("Invalid aggregate metric values")
-        if stats.get("status") in ("unconfigured","unavailable") and stats.get("days"):
-            errors.append("Unavailable metric provider cannot publish readings")
-    except (ValueError,KeyError,AttributeError,TypeError):
-        errors.append("Invalid aggregate statistics JSON")
-
-if (ROOT / "data/traffic-snapshot.json").exists():
-    try:
-        snapshot=json.loads((ROOT / "data/traffic-snapshot.json").read_text(encoding="utf-8"))
-        if set(snapshot) != {"schema","status","observationDate","period","source","values"}:
-            errors.append("Unexpected snapshot fields")
-        if snapshot.get("schema") != 1 or snapshot.get("status") != "manual_verified_snapshot":
-            errors.append("Unverified snapshot")
-        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", snapshot.get("observationDate", "")):
-            errors.append("Invalid snapshot date")
-        values=snapshot.get("values")
-        if not isinstance(values,dict) or not set(values).issubset({"observatorio","midas","psicohistoria"}):
-            errors.append("Invalid snapshot products")
-        else:
-            for point in values.values():
-                if set(point) != {"visits","pageViews"} or any(type(v)!=int or v<0 for v in point.values()):
-                    errors.append("Invalid snapshot metrics")
-    except (ValueError,TypeError,AttributeError,KeyError):
-        errors.append("Invalid snapshot JSON")
+for retired in ("stats.js", "data/traffic.json", "data/traffic-snapshot.json"):
+    if (ROOT / retired).exists():
+        errors.append("Audience reports cannot be included in the public site")
 
 
 # Validate imported historic data contract without publishing upstream Drive identities.

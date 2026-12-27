@@ -1,49 +1,53 @@
-// End-to-end isolated render contract: no DOM package or network required.
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
-import {runInNewContext} from "node:vm";
-const source=readFileSync(new URL("../stats.js",import.meta.url),"utf8");
-
-async function render(values,missing=false){
-  const handlers={};
-  const root={
-    innerHTML:"",
-    querySelector(selector){
-      return {addEventListener:(event,cb)=>{handlers[selector+":"+event]=cb;}};
-    }
-  };
-  const currentDay="2026-10-31";
-  const payload={schema:1,status:"verified",generatedAt:"2026-10-31T19:10:56Z",
-    days:[{day:currentDay,values}]};
-  const document={querySelector(selector){return selector==="#stats-dashboard"?root:null;}};
-  const fetch=async url=>{
-    if(missing&&url==="/data/traffic.json")return {ok:false};
-    return {ok:true,json:async()=>payload};
-  };
-  runInNewContext(source,{document,fetch,Intl});
-  await new Promise(resolve=>setTimeout(resolve,15));
-  return {html:root.innerHTML,handlers};
+import vm from "node:vm";
+const script = readFileSync(new URL("../audiencia-v1.js",import.meta.url),"utf8");
+const root = "https://idealab2026.github.io";
+function run(path,options={}) {
+  const events=[],listeners={}, record=(k,f)=>listeners[k]=f;
+  const document={visibilityState:"visible",referrer:options.from||"",addEventListener:record};
+  const window={navigation:{addEventListener:record}};
+  window.top=options.child?{}:window;
+  const location=new URL(path,root);
+  const c=vm.createContext({window,location,URL,URLSearchParams,document,
+    navigator:{userAgent:"Mobile",...options.agent},
+    performance:{getEntriesByType:()=>[{type:options.type||"navigate"}]},
+    fetch:async(url,params)=>{events.push({url,...params})}});
+  vm.runInContext(script,c); vm.runInContext(script,c);
+  listeners.visibilitychange?.();
+  return {events,change(search){location.search=search;listeners.currententrychange()}};
 }
-test("Cloudflare totals agree with displayed count in every public web",async()=>{
- const x=await render({
-  observatorio:{visits:1,pageViews:17},
-  midas:{visits:0,pageViews:0},
-  psicohistoria:{visits:0,pageViews:0}
- });
- assert.match(x.html,/Visitas registradas<\/span><strong>1<\/strong>/);
- assert.match(x.html,/Páginas vistas<\/span><strong>17<\/strong>/);
- assert.match(x.html,/España en Datos[\s\S]*?class="stat-site-visits">1 <small>visitas/);
- assert.match(x.html,/España en Datos[\s\S]*?17 páginas vistas/);
- assert.match(x.html,/MIDAS[\s\S]*?class="stat-site-visits">0 <small>visitas/);
- assert.match(x.html,/Psicohistoria[\s\S]*?class="stat-site-visits">0 <small>visitas/);
- assert.doesNotMatch(x.html,/class="stat-site-visits">Sin datos/);
- assert.match(x.html,/Última extracción: 2026-10-31 19:10 UTC/);
- assert.match(x.html,/option value="visits" selected/);
+test("Una carga, un código. Nunca envía URLs, búsqueda ni datos personales",()=>{
+  const {events}=run("/la-telarana/?buscar=privado#cuenta",{from:"https://t.co/privado"});
+  assert.equal(events.length,1);
+  const e=events[0];
+  assert.equal(e.body,"IL1.1.0.3.1"); assert.equal(e.method,"POST");
+  assert.match(e.url,/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/);
+  assert.equal(e.credentials,"omit");assert.equal(e.referrerPolicy,"no-referrer");
+  assert.ok(!JSON.stringify(e).includes("privado"));
+  assert.doesNotMatch(script,/document\.cookie|localStorage|sessionStorage|indexedDB|sendBeacon/);
 });
-test("Missing site data stays unknown rather than zero",async()=>{
- const x=await render({observatorio:{visits:1,pageViews:17}});
- assert.match(x.html,/España en Datos[\s\S]*?class="stat-site-visits">1 <small>visitas/);
- assert.match(x.html,/MIDAS[\s\S]*?class="stat-site-visits">Sin datos <small>visitas/);
- assert.match(x.html,/Psicohistoria[\s\S]*?class="stat-site-visits">Sin datos <small>visitas/);
+test("Cobertura de las webs y procedencias",()=>{
+  for(const [path,key] of Object.entries({"/":"0.0","/la-telarana/fuentes/":"1.1","/la-telarana/ideas/":"2.0",
+    "/biblioteca-montecristo/?libro=libro":"3.1","/linea-historia/":"4.0","/dashboard-gobierno/":"5.0",
+    "/dashboard-gobierno/finanzas-publicas.html":"5.1","/dashboard-gobierno/nueva.html":"5.10",
+    "/laboratorio-cuantitativo/reports/META/index.html":"6.2","/laboratorio-cuantitativo/midas-ai/":"6.7",
+    "/psicohistoria/?view=futures":"7.1","/arquitectura/":"8.0","/icsa/":"9.0"})) {
+    assert.equal(run(path,{from:root+"/"}).events[0].body,"IL1."+key+".0.1");
+  }
+  assert.equal(run("/",{type:"reload"}).events[0].body,"IL1.0.0.0.1");
+  assert.equal(run("/?il_prueba=1",{agent:{webdriver:true}}).events[0].body,"ILQ.0.0.1.1");
+});
+test("Solo vistas públicas, sin automatismos, iframes ni señales de exclusión",()=>{
+  for(const p of ["/la-telarana/lectura/f91-03/","/laboratorio-cuantitativo/private-paper.html",
+    "/laboratorio-cuantitativo/private-theses.html","/psicohistoria/trabajo.html","/otra/","/?token=privado","https://example.net/"])
+    assert.equal(run(p).events.length,0);
+  for(const op of [{child:true},{agent:{webdriver:true}},{agent:{doNotTrack:"1"}},{agent:{globalPrivacyControl:true}}])
+    assert.equal(run("/",op).events.length,0);
+});
+test("Las pestañas cambian de sección sin duplicar la entrada",()=>{
+  const page=run("/laboratorio-cuantitativo/");
+  page.change("?view=theses");page.change("?view=theses&list=all");page.change("?view=competition");
+  assert.deepEqual(page.events.map(e=>e.body),["IL1.6.0.1.1","IL1.6.1.0.1","IL1.6.3.0.1"]);
 });
