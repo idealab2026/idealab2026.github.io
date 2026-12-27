@@ -37695,6 +37695,23 @@
               "findings": "Ben-Gvir, Pete Hegseth, religión institucional, Nietzsche y libre albedrío. Rectificación del invitado sobre su previsión de invasión, tesis de reparto pactado, Maidán/Donbás, Victoria Nuland, Putin, Nixon/Kissinger/Mao/Brézhnev, OTAN, Estonia y Alaska, previsiones de guerra y Ártico. Contrastar la cronología de 2014/2022 con documentos internacionales; distinguir interpretaciones y predicciones. Despedida, regalo y frase elegida en una conversación previa."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 124,
+            "relacion": 132,
+            "idea": 52,
+            "acontecimiento": 13
+          },
+          "nameCases": 139,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 263,
+            "relacion": 271,
+            "idea": 52,
+            "acontecimiento": 13
+          }
         }
       },
       {

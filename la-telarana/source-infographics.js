@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "75": "/la-telarana/infografias/f75-resumen-poder-y-dinero.png",
   "74": "/la-telarana/infografias/f74-resumen-hitler-medico-y-testigos.png",
   "73": "/la-telarana/infografias/f73-resumen-avisos-y-responsabilidad.png",
   "72": "/la-telarana/infografias/f72-resumen-decisiones-y-errores.png",
@@ -89,6 +90,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "75": "https://drive.google.com/file/d/1UoEvlAh7GlD24eNtxM5io4qs8wGVMrvL/view?usp=drivesdk",
   "74": "https://drive.google.com/file/d/1rXI_ESx1Dsq1bfUlisGGBRb2JcZeSnt5/view?usp=drivesdk",
   "73": "https://drive.google.com/file/d/1-0GD2XxOgiuodlU6--va8cgW6RcEts4m/view?usp=drivesdk",
   "72": "https://drive.google.com/file/d/1SsOxddshCDKZiRX0Z06oFNUTIojZWoG_/view?usp=drivesdk",
