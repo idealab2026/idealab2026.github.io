@@ -32204,7 +32204,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "c42c1c6b5cfb24611155f800628ffcd3d8e09274e27b55b1b0a8680605780f40",
+          "timecodedTranscriptSegments": 1002,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 117863,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 115491
         },
         "analysisCoverage": {
           "percent": 20,
@@ -32383,6 +32392,96 @@
               "findings": "Cierre íntegro. El invitado usa una demostración como metáfora espiritual sobre abundancia e iniciativa. Se registra como enseñanza personal. Quedan incluidos el espacio y el salto de línea finales."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "ndMcUWvRsj8",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "c42c1c6b5cfb24611155f800628ffcd3d8e09274e27b55b1b0a8680605780f40",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 1002,
+          "first": "00:00:00",
+          "last": "01:59:29",
+          "sourceTextSha256": "cc7cc5c0da68e6362db4b6cd8a4fe92187eef356a190311ccd773d3cbcae5d6a",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "009cee8046082944169f0683c0b71384c690c632391fa4e2957a0cdd43c182df"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "0b1b71046cf78a3964db248f889d5130e16766a4a1ae4774b5d014725454b5fd"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "183bbecca08691bc8a49c79fe6be73ecd9d30e43d3d73e591ce220efca808ac6"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "25a46d55d9a07ab7fd8e81c3a61446c77ec6f059e192f9a25e8c17eae37133d6"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "1cc2c08b8557adf4fafe40f77a30ab54d8c548fa3b5269ba7803c08980b8742a"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "17f58ab7fba495f49438ebbe94cf2dd067dae1d3b2ae519c10f5c3015e48b638"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "cd3c58970654af705ddba01c29644fe641cb682310e7b55ad65435f321bcef6f"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "da765dec4c7f3ebb98c99ed7d81327d408876b70cf1be3c4ebd3dbb248d62665"
+            },
+            {
+              "start": 800,
+              "end": 900,
+              "sha256": "5fa374e7e2dfb7da23de2921728835ce99feb06ab0cbf8c12210486d10be5860"
+            },
+            {
+              "start": 900,
+              "end": 1000,
+              "sha256": "854de50433ecfd0aa8a9229409d5db4ab197b6947f3606a16e3de412ccdc1a96"
+            },
+            {
+              "start": 1000,
+              "end": 1002,
+              "sha256": "b5abfb080b6829cc864fbd68232b5969ce564788ab95c7f3f0bd0c228cee5139"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 15,
+            "relacion": 18,
+            "idea": 41,
+            "acontecimiento": 1
+          },
+          "nameCases": 1,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 16,
+            "relacion": 19,
+            "idea": 41,
+            "acontecimiento": 1
+          }
         }
       },
       {
@@ -40970,7 +41069,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 38,
+    "captionFilesWithTimecodes": 39,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,

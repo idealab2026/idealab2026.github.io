@@ -16071,5 +16071,140 @@
         ]
       }
     ]
+  },
+  {
+    "code": "54",
+    "file": "f54-resumen-dar-y-aprender.png",
+    "title": "Dar, preguntar\ny aprender",
+    "tags": "PÓDCAST  ·  F54",
+    "credit": "Daniel Chapán y Pedro Buerbaum\nWORLDCA$T",
+    "accent": "2D586F",
+    "tint": "E1EBEE",
+    "thesis": "Conocer a varios empresarios de éxito no permite calcular la riqueza de una comunidad. Daniel Chapán describe las prácticas de ayuda y de estudio que ha aprendido en su entorno.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cómo circulan la ayuda y el conocimiento",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "title": "Los conocidos",
+            "start": "00:00:00",
+            "end": "00:02:38",
+            "icon": "person.2",
+            "body": "Buerbaum parte de los millonarios que conoce. Chapán cuestiona que la pobreza sea en sí misma una virtud en el judaísmo.",
+            "evidence": {
+              "idea": "00:00:00",
+              "support": "00:01:48"
+            }
+          },
+          {
+            "title": "El hábito de dar",
+            "start": "00:02:38",
+            "end": "00:12:25",
+            "icon": "building.columns",
+            "body": "El dinero de muchos donantes puede financiar un hospital. Chapán cree que dar cambia la forma de percibir los propios recursos.",
+            "evidence": {
+              "idea": "00:02:52",
+              "support": "00:04:47"
+            }
+          },
+          {
+            "title": "Más que un préstamo",
+            "start": "00:12:25",
+            "end": "00:25:57",
+            "icon": "lightbulb",
+            "body": "Un familiar que ya vende por internet puede orientar a quien empieza. El consejo transmite experiencia y ahorra errores.",
+            "evidence": {
+              "idea": "00:12:42",
+              "support": "00:17:35"
+            }
+          },
+          {
+            "title": "Preguntar en clase",
+            "start": "00:25:57",
+            "end": "00:41:55",
+            "icon": "book",
+            "body": "El Talmud conserva discusiones sobre cómo interpretar la ley. Los alumnos ensayan argumentos y aprenden a plantear objeciones al maestro.",
+            "evidence": {
+              "idea": "00:28:58",
+              "support": "00:31:06"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Pertenencia y práctica religiosa",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "Origen y conversión",
+            "start": "00:41:55",
+            "end": "00:58:46",
+            "icon": "figure.walk",
+            "body": "Chapán expone el criterio ortodoxo de filiación materna. Entiende la conversión como la entrada en un pueblo con su historia y sus obligaciones.",
+            "evidence": {
+              "idea": "00:53:14",
+              "support": "00:56:39"
+            }
+          },
+          {
+            "title": "Tiempo de estudio",
+            "start": "00:58:46",
+            "end": "01:14:57",
+            "icon": "clock",
+            "body": "El estudio de la Torá puede prolongarse en la edad adulta. Dedicarse a él a tiempo completo exige decidir cómo sostener a la familia.",
+            "evidence": {
+              "idea": "00:59:01",
+              "support": "01:08:21"
+            }
+          },
+          {
+            "title": "La cábala",
+            "start": "01:14:57",
+            "end": "01:22:35",
+            "icon": "sparkles",
+            "body": "Chapán distingue la realidad física de lo que considera su dimensión espiritual. Para él, la cábala ofrece una guía para interpretarla.",
+            "evidence": {
+              "idea": "01:15:03",
+              "support": "01:15:31"
+            }
+          },
+          {
+            "title": "Viejos bulos",
+            "start": "01:22:35",
+            "end": "01:38:37",
+            "icon": "exclamationmark.triangle",
+            "body": "El libelo de sangre atribuía a los judíos crímenes rituales ficticios. Chapán alerta de que en internet reaparecen ese bulo y la negación del Holocausto.",
+            "evidence": {
+              "idea": "01:22:53",
+              "support": "01:23:52"
+            }
+          },
+          {
+            "title": "La kipá",
+            "start": "01:38:37",
+            "end": "01:49:58",
+            "icon": "person.2",
+            "body": "La pequeña prenda sobre la cabeza expresa una obligación para Chapán. Él mismo recuerda que muchos judíos prescinden de ella.",
+            "evidence": {
+              "idea": "01:38:59",
+              "support": "01:39:09"
+            }
+          },
+          {
+            "title": "Estar preparado",
+            "start": "01:49:58",
+            "end": "01:59:29",
+            "icon": "scope",
+            "body": "Chapán compara la abundancia con una oportunidad que llega de fuera. Para aprovecharla, la persona necesita haberse preparado antes.",
+            "evidence": {
+              "idea": "01:57:26",
+              "support": "01:58:20"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
