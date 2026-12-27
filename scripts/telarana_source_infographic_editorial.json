@@ -7164,5 +7164,218 @@
       }
     ],
     "orientation": "horizontal"
+  },
+  {
+    "code": "17",
+    "file": "f17-resumen-espana-alianzas-y-poder.png",
+    "tags": "PÓDCAST  ·  F17",
+    "title": "¿Dónde se decide\nel papel de España?",
+    "credit": "José Manuel García-Margallo\nAladetres · 181",
+    "accent": "273F76",
+    "tint": "E2E9F5",
+    "thesis": "Para García-Margallo, un país gana influencia si sostiene sus compromisos entre gobiernos. España puede ofrecer gas a Europa, pero necesita conexiones con Francia para entregarlo.",
+    "outline": [
+      {
+        "heading": "Cómo ganar influencia",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "start": "00:00:00",
+            "end": "00:06:04",
+            "title": "Una política de Estado",
+            "body": "García-Margallo pide acordar qué papel quiere España en el exterior. Recurre al pacto constitucional sobre unidad y autonomía para explicar por qué importa el consenso.",
+            "icon": "doc.text",
+            "evidence": {
+              "idea": "00:01:33",
+              "support": "00:03:59"
+            }
+          },
+          {
+            "start": "00:06:04",
+            "end": "00:08:05",
+            "title": "La mesa pequeña",
+            "body": "Según el exministro, los socios cierran compromisos en reuniones informales. Quien solo acude a la sesión oficial puede encontrar ya decidido el reparto.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "00:06:16",
+              "support": "00:06:32"
+            }
+          },
+          {
+            "start": "00:08:05",
+            "end": "00:10:05",
+            "title": "Ayuda recíproca",
+            "body": "Compara la OTAN con los mosqueteros y su lema «uno para todos». Si España regatea su aportación, teme que sus aliados vacilen cuando ella necesite ayuda en la frontera sur.",
+            "icon": "shield",
+            "evidence": {
+              "idea": "00:09:45",
+              "support": "00:10:01"
+            }
+          },
+          {
+            "start": "00:10:05",
+            "end": "00:13:26",
+            "title": "El gas y los Pirineos",
+            "body": "España puede recibir gas de Argelia y por barco. Para enviarlo al continente necesita ampliar las conexiones con Francia, objetivo de la reunión de Madrid de 2015.",
+            "icon": "bolt",
+            "evidence": {
+              "idea": "00:11:40",
+              "support": "00:12:24"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "El margen de las potencias",
+        "icon": "globe",
+        "blocks": [
+          {
+            "start": "00:13:26",
+            "end": "00:18:07",
+            "title": "Negociar antes del voto",
+            "body": "García-Margallo propone consultar a antiguos responsables de Exteriores. Distingue las reuniones de ministros que preparan decisiones de los foros privados como Davos.",
+            "icon": "person.3",
+            "evidence": {
+              "idea": "00:13:40",
+              "support": "00:16:53"
+            }
+          },
+          {
+            "start": "00:18:07",
+            "end": "00:25:43",
+            "title": "Ucrania y las garantías",
+            "body": "Teme que las grandes potencias repartan zonas de influencia. Recuerda que Ucrania recibió garantías de seguridad al renunciar al arsenal nuclear soviético.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "00:18:40",
+              "support": "00:24:35"
+            }
+          },
+          {
+            "start": "00:25:43",
+            "end": "00:31:25",
+            "title": "Pekín y Washington",
+            "body": "El acercamiento entre Nixon y Mao ilustra cómo los rivales pueden pactar. Para Europa propone reforzar la defensa propia y mantener la alianza con EE. UU.",
+            "icon": "arrow.left.arrow.right",
+            "evidence": {
+              "idea": "00:27:34",
+              "support": "00:29:51"
+            }
+          },
+          {
+            "start": "00:31:25",
+            "end": "00:36:52",
+            "title": "El pacto con Irán",
+            "body": "El acuerdo limitaba el enriquecimiento de uranio y preveía inspecciones. García-Margallo recuerda que los misiles y el apoyo iraní a grupos armados quedaban fuera.",
+            "icon": "doc.text",
+            "evidence": {
+              "idea": "00:33:41",
+              "support": "00:34:12"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Decisiones con costes",
+        "icon": "briefcase",
+        "blocks": [
+          {
+            "start": "00:36:52",
+            "end": "00:42:31",
+            "title": "El ahorro europeo",
+            "body": "El exministro atribuye parte de la brecha empresarial al crédito. Las empresas europeas dependen más de los bancos y parte del ahorro europeo financia a sus rivales.",
+            "icon": "banknote",
+            "evidence": {
+              "idea": "00:39:29",
+              "support": "00:39:48"
+            }
+          },
+          {
+            "start": "00:42:31",
+            "end": "00:46:09",
+            "title": "Un juez en España",
+            "body": "Una denuncia vinculada al Tíbet ilustra la tensión con China que relata el exministro. La conexión del caso con España determinaba si un juez podía investigarlo.",
+            "icon": "building.columns",
+            "evidence": {
+              "idea": "00:43:28",
+              "support": "00:44:14"
+            }
+          },
+          {
+            "start": "00:46:09",
+            "end": "00:51:08",
+            "title": "Gibraltar y los impuestos",
+            "body": "A García-Margallo le preocupa que dos empresas vendan en el mismo mercado con costes fiscales distintos. Teme que eso anime a cambiar de sede a la de mayor carga.",
+            "icon": "briefcase",
+            "evidence": {
+              "idea": "00:46:25",
+              "support": "00:46:36"
+            }
+          },
+          {
+            "start": "00:51:08",
+            "end": "00:53:27",
+            "title": "Ceuta y Melilla",
+            "body": "Una amenaza permite solicitar consultas a los aliados. García-Margallo distingue ese paso de la asistencia colectiva y plantea la duda del alcance territorial de la OTAN.",
+            "icon": "shield",
+            "evidence": {
+              "idea": "00:51:35",
+              "support": "00:51:52"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Vecinos, trabajo y memoria",
+        "icon": "book",
+        "blocks": [
+          {
+            "start": "00:53:27",
+            "end": "00:58:21",
+            "title": "Cruces de fronteras",
+            "body": "Para gestionar retornos hace falta que el país de origen identifique al viajero. En comercio, prevé que un arancel de EE. UU. desvíe coches chinos hacia Europa.",
+            "icon": "arrow.left.arrow.right",
+            "evidence": {
+              "idea": "00:53:55",
+              "support": "00:56:32"
+            }
+          },
+          {
+            "start": "00:58:21",
+            "end": "00:59:38",
+            "title": "El giro sobre el Sáhara",
+            "body": "García-Margallo atribuye el cambio de postura de España al temor a la presión migratoria marroquí. Cuestiona que se decidiera sin debatirlo en las Cortes.",
+            "icon": "envelope",
+            "evidence": {
+              "idea": "00:58:43",
+              "support": "00:59:35"
+            }
+          },
+          {
+            "start": "00:59:38",
+            "end": "01:05:04",
+            "title": "Empleo y productividad",
+            "body": "El envejecimiento lleva al exministro a defender una inmigración ligada al empleo. Añade que producir más con más trabajadores puede dejar igual el rendimiento por persona.",
+            "icon": "chart.bar",
+            "evidence": {
+              "idea": "01:02:43",
+              "support": "01:03:20"
+            }
+          },
+          {
+            "start": "01:05:04",
+            "end": "01:14:04",
+            "title": "La herencia compartida",
+            "body": "Recuerda a los aliados indígenas de Cortés. Ve la lengua como un vínculo con América, considera inviable la unión política y recomienda España invertebrada, de Ortega.",
+            "icon": "book",
+            "evidence": {
+              "idea": "01:06:23",
+              "support": "01:13:12"
+            }
+          }
+        ]
+      }
+    ],
+    "orientation": "horizontal"
   }
 ]
