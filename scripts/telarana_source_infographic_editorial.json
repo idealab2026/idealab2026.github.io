@@ -12277,5 +12277,129 @@
         ]
       }
     ]
+  },
+  {
+    "code": "22",
+    "file": "f22-resumen-ceuta-sahara-y-gibraltar.png",
+    "title": "Ceuta entre dos\norillas",
+    "tags": "PÓDCAST  ·  F22",
+    "credit": "Pedro Baños y Rubén Gisbert\nEl estrecho de Gibraltar",
+    "accent": "20575C",
+    "tint": "DDECE6",
+    "thesis": "Baños y Gisbert sospechan que la presión sobre Ceuta obedece a un pacto. Su argumento combina el precedente del Sáhara con el valor comercial del Estrecho. El supuesto acuerdo sigue sin acreditarse.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "La frontera y sus habitantes",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "El precedente del Sáhara",
+            "start": "00:00:00",
+            "end": "00:01:54",
+            "icon": "clock",
+            "body": "Gisbert sospecha que se repite la estrategia del Sáhara. Interpreta el silencio de varios dirigentes como un indicio de un acuerdo previo.",
+            "evidence": {
+              "idea": "00:00:15",
+              "support": "00:00:47"
+            }
+          },
+          {
+            "title": "¿Quién iría a la guerra?",
+            "start": "00:01:54",
+            "end": "00:02:57",
+            "icon": "person.2",
+            "body": "Gisbert duda que los ciudadanos marroquíes quieran morir por Ceuta. Distingue las aspiraciones de la monarquía de las prioridades de quienes buscan trabajo.",
+            "evidence": {
+              "idea": "00:02:02",
+              "support": "00:02:29"
+            }
+          },
+          {
+            "title": "Noviembre de 1975",
+            "start": "00:02:57",
+            "end": "00:05:57",
+            "icon": "calendar",
+            "body": "Se vincula la visita de Juan Carlos a El Aaiún con la Marcha Verde. El relato atribuye a Kissinger una negociación cuya secuencia está en discusión.",
+            "evidence": {
+              "idea": "00:03:17",
+              "support": "00:03:29"
+            }
+          },
+          {
+            "title": "La ruta a Suez",
+            "start": "00:05:57",
+            "end": "00:06:45",
+            "icon": "ferry",
+            "body": "El Estrecho une el Atlántico con el Mediterráneo. El tráfico que sigue hacia Suez explica por qué las dos orillas importan al comercio internacional.",
+            "evidence": {
+              "idea": "00:06:17",
+              "support": "00:06:24"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Entre la aduana y el mar",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "La voz de los vecinos",
+            "start": "00:06:45",
+            "end": "00:10:36",
+            "icon": "newspaper",
+            "body": "El texto que citan cuestiona que los residentes de origen árabe prefieran la monarquía marroquí. La ascendencia por sí sola no dice dónde quieren vivir.",
+            "evidence": {
+              "idea": "00:07:30",
+              "support": "00:09:06"
+            }
+          },
+          {
+            "title": "Doce millas en disputa",
+            "start": "00:10:36",
+            "end": "00:12:19",
+            "icon": "water.waves",
+            "body": "Los participantes temen que ampliar las aguas de Gibraltar las acerque a las marroquíes. Ven en esa posibilidad un cambio en el control del paso.",
+            "evidence": {
+              "idea": "00:11:01",
+              "support": "00:11:16"
+            }
+          },
+          {
+            "title": "El coste de los controles",
+            "start": "00:12:19",
+            "end": "00:14:19",
+            "icon": "shippingbox",
+            "body": "Restablecer controles interiores en Schengen afectaría a las mercancías. El retraso en la frontera encarece los envíos incluso sin cerrar el paso.",
+            "evidence": {
+              "idea": "00:13:11",
+              "support": "00:13:30"
+            }
+          },
+          {
+            "title": "Presión desde fuera",
+            "start": "00:14:19",
+            "end": "00:17:54",
+            "icon": "banknote",
+            "body": "Los tertulianos citan noticias sobre bases militares y plantean otra vía de presión. Una retirada de grandes inversores, sugieren, limitaría las opciones del Gobierno.",
+            "evidence": {
+              "idea": "00:14:42",
+              "support": "00:16:20"
+            }
+          },
+          {
+            "title": "Canarias y la información",
+            "start": "00:17:54",
+            "end": "00:21:03",
+            "icon": "mic",
+            "body": "El criterio de proximidad usado para Ceuta inquieta a los interlocutores por sus posibles efectos en Canarias. También piden identificar los vínculos de los comentaristas sobre Marruecos.",
+            "evidence": {
+              "idea": "00:18:32",
+              "support": "00:19:53"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
