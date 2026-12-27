@@ -12898,5 +12898,129 @@
         ]
       }
     ]
+  },
+  {
+    "code": "27",
+    "file": "f27-resumen-influencia-y-gestion-de-activos.png",
+    "title": "El peso de\nlas gestoras",
+    "tags": "PÓDCAST  ·  F27",
+    "credit": "Lorenzo Ramírez con Luis Miguel Ortiz\nInversión Racional",
+    "accent": "633A4F",
+    "tint": "EFE0E4",
+    "thesis": "Ramírez sitúa el poder de las gestoras en dos decisiones concretas. Pueden votar con las acciones de sus fondos y asesorar a los gobiernos que necesitan atraer inversión después de una crisis.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Del acceso a la influencia",
+        "icon": "briefcase",
+        "blocks": [
+          {
+            "title": "La pregunta que se evita",
+            "start": "00:00:00",
+            "end": "00:09:24",
+            "icon": "mic",
+            "body": "El temor a perder difusión condiciona el lenguaje, recuerda Ramírez. Usar un eufemismo antes de publicar es una forma de autocensura.",
+            "evidence": {
+              "idea": "00:03:06",
+              "support": "00:05:37"
+            }
+          },
+          {
+            "title": "Comercio y privilegios",
+            "start": "00:09:24",
+            "end": "00:21:56",
+            "icon": "globe",
+            "body": "Para Ramírez, comerciar entre países favorece la paz. Ve un riesgo distinto cuando empresas y gobiernos pactan reglas que dejan al cliente sin alternativas.",
+            "evidence": {
+              "idea": "00:10:37",
+              "support": "00:10:53"
+            }
+          },
+          {
+            "title": "El voto de los fondos",
+            "start": "00:21:56",
+            "end": "00:40:22",
+            "icon": "chart.bar",
+            "body": "Ramírez detecta participaciones cruzadas entre BlackRock y Vanguard. Le preocupa que el ahorro repartido entre muchos clientes concentre votos en pocas gestoras.",
+            "evidence": {
+              "idea": "00:23:14",
+              "support": "00:36:39"
+            }
+          },
+          {
+            "title": "Ucrania y la asesoría",
+            "start": "00:40:22",
+            "end": "00:51:04",
+            "icon": "building",
+            "body": "BlackRock ofreció asesorar sin cobrar en el diseño de un fondo de reconstrucción. Para Ramírez, intervenir en el diseño ofrece una ventaja al conocer antes los proyectos.",
+            "evidence": {
+              "idea": "00:40:49",
+              "support": "00:41:04"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Las reglas y sus consecuencias",
+        "icon": "network",
+        "blocks": [
+          {
+            "title": "Reuniones privadas",
+            "start": "00:51:04",
+            "end": "01:04:09",
+            "icon": "person.3",
+            "body": "En Bilderberg coinciden políticos, empresarios y periodistas. Ramírez atribuye a esa conversación reservada parte de la coincidencia posterior de sus agendas.",
+            "evidence": {
+              "idea": "00:51:36",
+              "support": "00:51:43"
+            }
+          },
+          {
+            "title": "Bitcoin y la custodia",
+            "start": "01:04:09",
+            "end": "01:23:58",
+            "icon": "banknote",
+            "body": "Ramírez asocia Bitcoin con la posibilidad de prescindir de un intermediario. Comprar participaciones de un fondo vuelve a poner la custodia en manos de un tercero.",
+            "evidence": {
+              "idea": "01:05:54",
+              "support": "01:06:39"
+            }
+          },
+          {
+            "title": "Rutas alternativas",
+            "start": "01:23:58",
+            "end": "01:54:39",
+            "icon": "snowflake",
+            "body": "El acceso al Ártico puede cambiar el efecto de las sanciones. Ramírez cree que Rusia evitaría pasos vulnerables y que China también aprovecharía la ruta.",
+            "evidence": {
+              "idea": "01:46:48",
+              "support": "01:46:53"
+            }
+          },
+          {
+            "title": "Tiempo para contrastar",
+            "start": "01:54:39",
+            "end": "02:11:28",
+            "icon": "newspaper",
+            "body": "Con menos redactores, cada periodista acaba escribiendo varias piezas al día. Ramírez recuerda lo difícil que era comprobar las fuentes a ese ritmo.",
+            "evidence": {
+              "idea": "02:02:30",
+              "support": "02:02:37"
+            }
+          },
+          {
+            "title": "Volver al 11M",
+            "start": "02:11:28",
+            "end": "02:14:33",
+            "icon": "book",
+            "body": "Ramírez anuncia un libro sobre el contexto geopolítico de los atentados. Quiere reabrir el debate con testimonios que considera poco conocidos.",
+            "evidence": {
+              "idea": "02:11:42",
+              "support": "02:12:06"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
