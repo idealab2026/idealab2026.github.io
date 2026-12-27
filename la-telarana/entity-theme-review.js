@@ -1,6 +1,8 @@
 // Revisión temática por ID canónico. Cada entrada contiene [tema, criterio].
 // Se edita junto con las fuentes; scripts/test_telarana_themes.mjs valida el inventario real.
 window.IDEA_TELARANA_THEME_REVIEW = {
+  "f43-aguado": ["historia","disciplina"],
+  "f43-francisco-toledo": ["historia","actividad"],
   // Menciones de F21 a F41
   "f30-isabel-ii-ru": ["historia","contexto_historico"],
   "f21-canal-isabel-ii": ["espana","instituciones_civiles"],
