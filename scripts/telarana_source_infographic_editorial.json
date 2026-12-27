@@ -6097,5 +6097,184 @@
       }
     ],
     "orientation": "horizontal"
+  },
+  {
+    "code": "12",
+    "file": "f12-resumen-prada-exilio-y-memoria.png",
+    "tags": "PÓDCAST  ·  F12",
+    "title": "París, el exilio\ny la memoria",
+    "credit": "Juan Manuel de Prada\nAladetres · 92",
+    "accent": "243F59",
+    "tint": "DBE8E8",
+    "thesis": "Para De Prada, un acto público puede esconder una necesidad privada. Un exiliado podía acudir a la Falange en el París ocupado para conseguir papeles y seguir siendo republicano.",
+    "outline": [
+      {
+        "heading": "El París ocupado",
+        "icon": "book",
+        "blocks": [
+          {
+            "start": "00:00:00",
+            "end": "00:06:51",
+            "title": "Mil ojos esconde la noche",
+            "body": "De Prada sitúa su novela en el París ocupado. Entre sus personajes hay exiliados españoles que colaboran con la delegación de Falange.",
+            "icon": "book",
+            "evidence": {
+              "idea": "00:04:05",
+              "support": "00:05:28"
+            }
+          },
+          {
+            "start": "00:06:51",
+            "end": "00:12:30",
+            "title": "Cartas para una novela",
+            "body": "De Prada buscó la correspondencia de un escritor catalán en Terrassa. Una de las cartas que fotografió le sirvió para construir una escena de ficción.",
+            "icon": "envelope",
+            "evidence": {
+              "idea": "00:08:56",
+              "support": "00:09:15"
+            }
+          },
+          {
+            "start": "00:12:30",
+            "end": "00:23:58",
+            "title": "La resistencia francesa",
+            "body": "De Prada cuestiona el recuerdo de una Francia unida desde el inicio contra la ocupación. Sitúa un giro en la resistencia comunista tras la invasión de la URSS en 1941.",
+            "icon": "flag",
+            "evidence": {
+              "idea": "00:13:48",
+              "support": "00:16:53"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Sobrevivir al exilio",
+        "icon": "doc",
+        "blocks": [
+          {
+            "start": "00:23:58",
+            "end": "00:28:15",
+            "title": "La excepción de Picasso",
+            "body": "Según De Prada, Picasso tuvo margen para rechazar las actividades culturales de Falange. Otros españoles dependían de quienes podían facilitarles un permiso.",
+            "icon": "paintpalette",
+            "evidence": {
+              "idea": "00:24:30",
+              "support": "00:26:48"
+            }
+          },
+          {
+            "start": "00:28:15",
+            "end": "00:34:33",
+            "title": "El frente oriental",
+            "body": "De Prada atribuye a los combates en la URSS un peso decisivo en la derrota alemana. Cree que el cine ha dado a Normandía un protagonismo desproporcionado.",
+            "icon": "film",
+            "evidence": {
+              "idea": "00:30:04",
+              "support": "00:31:16"
+            }
+          },
+          {
+            "start": "00:34:33",
+            "end": "00:38:41",
+            "title": "Papeles para volver",
+            "body": "Los exiliados escribían al embajador Lequerica para pedir el regreso. En Francia, colaborar en actos culturales podía ayudarles a obtener la residencia.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "00:35:45",
+              "support": "00:38:30"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "La disputa por el pasado",
+        "icon": "clock",
+        "blocks": [
+          {
+            "start": "00:38:41",
+            "end": "00:54:53",
+            "title": "El giro de Marañón",
+            "body": "De Prada cuestiona que se sitúe a Marañón al margen de ambos bandos. Recuerda su adhesión a Franco antes del final de la Guerra Civil.",
+            "icon": "person",
+            "evidence": {
+              "idea": "00:46:56",
+              "support": "00:52:43"
+            }
+          },
+          {
+            "start": "00:54:53",
+            "end": "01:02:13",
+            "title": "El relevo de ministros",
+            "body": "De Prada vincula los cambios del Gobierno español a los reveses de Alemania. Pone como ejemplo la salida del germanófilo Serrano Suñer.",
+            "icon": "building.columns",
+            "evidence": {
+              "idea": "00:56:45",
+              "support": "00:56:57"
+            }
+          },
+          {
+            "start": "01:02:13",
+            "end": "01:09:53",
+            "title": "Quién puede contar el pasado",
+            "body": "De Prada distingue los hechos de los juicios que hacemos sobre ellos. Reivindica incluso el humor para narrar la Guerra Civil.",
+            "icon": "bubble.left",
+            "evidence": {
+              "idea": "01:03:15",
+              "support": "01:07:12"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "La fe y la literatura",
+        "icon": "text.book.closed",
+        "blocks": [
+          {
+            "start": "01:09:53",
+            "end": "01:17:39",
+            "title": "La realidad y los esquemas",
+            "body": "De Prada ve en el idealismo un origen de las ideologías. Le preocupa que, al partir de una teoría cerrada, se obligue a los hechos a encajar en ella.",
+            "icon": "lightbulb",
+            "evidence": {
+              "idea": "01:10:22",
+              "support": "01:10:54"
+            }
+          },
+          {
+            "start": "01:17:39",
+            "end": "01:21:21",
+            "title": "La derrota de Tolkien",
+            "body": "Tolkien veía la historia como una larga derrota con destellos de victoria. De Prada matiza esa lectura desde su esperanza cristiana en un triunfo final.",
+            "icon": "star",
+            "evidence": {
+              "idea": "01:17:57",
+              "support": "01:19:39"
+            }
+          },
+          {
+            "start": "01:21:21",
+            "end": "01:29:26",
+            "title": "Principios y conciencia",
+            "body": "Para De Prada, contar cristianos dice poco sobre la fe de cada uno. Defiende la firmeza en los principios junto a la comprensión de las debilidades personales.",
+            "icon": "heart",
+            "evidence": {
+              "idea": "01:22:04",
+              "support": "01:28:02"
+            }
+          },
+          {
+            "start": "01:29:26",
+            "end": "01:35:58",
+            "title": "Contra las etiquetas",
+            "body": "De Prada rechaza reducir la fe a una ideología. También teme que la corrección política reste vigor a la literatura española y busca recuperarlo en su novela.",
+            "icon": "pencil",
+            "evidence": {
+              "idea": "01:29:47",
+              "support": "01:35:08"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
