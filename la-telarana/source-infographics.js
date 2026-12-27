@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; solo rutas públicas propias, sin enlaces privados ni cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "18": "/la-telarana/infografias/f18-resumen-archivos-epstein-y-poder.png",
   "17": "/la-telarana/infografias/f17-resumen-espana-alianzas-y-poder.png",
   "16": "/la-telarana/infografias/f16-resumen-ceuta-frontera-y-energia.png",
   "15": "/la-telarana/infografias/f15-resumen-estrategia-seguridad-estados-unidos.png",
