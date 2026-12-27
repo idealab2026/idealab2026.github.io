@@ -39236,6 +39236,23 @@
               "findings": "Opiniones sobre Trump, Israel, flotilla, bases de EEUU y rivales; no deben convertirse en acciones de gobierno."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 36,
+            "relacion": 39,
+            "idea": 46,
+            "acontecimiento": 2
+          },
+          "nameCases": 88,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 124,
+            "relacion": 127,
+            "idea": 46,
+            "acontecimiento": 2
+          }
         }
       },
       {

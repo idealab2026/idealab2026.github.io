@@ -3342,6 +3342,64 @@
           "reason": "La secuencia yuxtapone una medida legal y una variante de Puigdemont, ambos ya señalados de forma independiente."
         }
       ]
+    },
+    "F82": {
+      "decisions": [
+        {
+          "key": "F82/269/111/269/122/cad64de4e5f10222",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Mención común del oficio sin alusión al título de la obra del catálogo."
+        },
+        {
+          "key": "F82/407/16/407/26/76466e4d4e28520f",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Se habla del servicio ferroviario, sin aludir al libro de Mario Conde."
+        },
+        {
+          "key": "F82/750/9/750/17/0341715c30d9808d",
+          "text": "la clave",
+          "discard": true,
+          "reason": "Es una pregunta por la causa de la caída en las valoraciones municipales. No hay referencia al programa de televisión."
+        },
+        {
+          "key": "F82/946/35/946/40/54aec146e9027f89",
+          "text": "María",
+          "entity": "f82-mari-carmen-desahucio-citado-por-colau",
+          "reason": "El nombre compuesto se refiere a la mujer del desahucio que Colau ya mencionó al comienzo."
+        },
+        {
+          "key": "F82/1100/175/1100/186/d7a40dfa09eb94cb",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Mención común del oficio sin alusión al título de la obra del catálogo."
+        },
+        {
+          "key": "F82/55/69/55/82/8387fbe2ec1b93f4",
+          "text": "Uso Instagram",
+          "discard": true,
+          "reason": "Uso es el verbo de la frase. La plataforma Instagram queda identificada por separado."
+        },
+        {
+          "key": "F82/169/55/169/72/8fd952bddc0633dd",
+          "text": "Hablas de Podemos",
+          "discard": true,
+          "reason": "Wild pide que aclare el partido al que se refiere. La mención de Podemos ya figura en esa línea."
+        },
+        {
+          "key": "F82/502/133/502/148/5d7059261d18246b",
+          "text": "Entra Marruecos",
+          "discard": true,
+          "reason": "El verbo introduce la incorporación de Marruecos a una candidatura deportiva. El país está marcado."
+        },
+        {
+          "key": "F82/554/29/554/36/5cac894020d923fe",
+          "text": "Delgado",
+          "discard": true,
+          "reason": "El apellido suelto junto a Rufián carece de nombre y cargo suficientes para distinguir de quién se trata."
+        }
+      ]
     }
   }
 }

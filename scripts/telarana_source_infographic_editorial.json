@@ -20953,5 +20953,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "82",
+    "file": "f82-resumen-colau-del-barrio-a-las-urnas.png",
+    "title": "Del barrio a las urnas",
+    "tags": "PÓDCAST  ·  F82",
+    "credit": "Ada Colau con Jordi Wild\nThe Wild Project · 391",
+    "accent": "6A3655",
+    "tint": "F4E7F0",
+    "thesis": "Colau explica su regreso a la política por el desahucio de una mujer de 87 años. De su etapa en Barcelona rescata la compra de edificios para alquiler asequible y cuestiona dos decisiones propias sobre turismo y servicios municipales.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Qué la llevó a volver",
+        "icon": "mic",
+        "blocks": [
+          {
+            "title": "Una cuenta de campaña",
+            "start": "00:00:00",
+            "end": "00:08:29",
+            "icon": "mic",
+            "body": "Colau dejó Twitter y sigue sin usarlo personalmente. Defiende que su equipo sí difunda allí la candidatura para llegar, con menos presupuesto, a quienes no la siguen en otras redes.",
+            "evidence": {
+              "idea": "00:04:33",
+              "support": "00:06:23"
+            }
+          },
+          {
+            "title": "El giro de Colau",
+            "start": "00:08:29",
+            "end": "00:15:11",
+            "icon": "house",
+            "body": "En 2025 descartaba presentarse. Según relata, Mari Carmen pagaba el alquiler y aun así perdió su casa. La movilización posterior y la caída de los decretos de vivienda la llevaron a reconsiderarlo.",
+            "evidence": {
+              "idea": "00:11:40",
+              "support": "00:13:01"
+            }
+          },
+          {
+            "title": "Una lista incompleta",
+            "start": "00:15:11",
+            "end": "00:21:43",
+            "icon": "person.2",
+            "body": "Para integrar a Podemos y a Gabriel Rufián, Colau dice que aceptaba cambiar el nombre de la lista o ceder el primer puesto. Reconoce que el Frente Amplio acabó sin los dos.",
+            "evidence": {
+              "idea": "00:16:59",
+              "support": "00:20:43"
+            }
+          },
+          {
+            "title": "Cuándo romper un pacto",
+            "start": "00:21:43",
+            "end": "00:31:58",
+            "icon": "doc",
+            "body": "Wild pregunta por qué Sumar siguió en el Gobierno. Colau distingue apartar a una persona de romper con un partido implicado y recuerda que, según cuenta, se archivaron las querellas contra ella.",
+            "evidence": {
+              "idea": "00:23:52",
+              "support": "00:28:23"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Responsabilidad ante una crisis",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "Dos accidentes",
+            "start": "00:31:58",
+            "end": "00:40:44",
+            "icon": "shield",
+            "body": "Colau atribuye el primer siniestro a problemas acumulados y considera que Puente debía dimitir tras el segundo. Pide revisar quién supervisa las tareas de mantenimiento subcontratadas.",
+            "evidence": {
+              "idea": "00:37:22",
+              "support": "00:39:26"
+            }
+          },
+          {
+            "title": "Quién da la cara",
+            "start": "00:40:44",
+            "end": "00:47:40",
+            "icon": "person.2",
+            "body": "Colau cuestiona la separación de Renfe y Adif. Para explicar cómo evitar el protagonismo político recuerda que, tras el atentado de La Rambla, en los homenajes hablaron las víctimas.",
+            "evidence": {
+              "idea": "00:41:30",
+              "support": "00:47:00"
+            }
+          },
+          {
+            "title": "La frontera de Ceuta",
+            "start": "00:47:40",
+            "end": "00:55:31",
+            "icon": "map",
+            "body": "A juicio de Colau, delegar controles en Marruecos deja a la UE expuesta a presiones. Recuerda cómo la coordinación entre administraciones y Cruz Roja permitió acoger en Sants a refugiados ucranianos.",
+            "evidence": {
+              "idea": "00:48:33",
+              "support": "00:52:32"
+            }
+          },
+          {
+            "title": "Marruecos y el Mundial",
+            "start": "00:55:31",
+            "end": "01:02:49",
+            "icon": "globe",
+            "body": "Colau discrepa de Sánchez sobre el Sáhara. Ante la posibilidad de que Marruecos albergue la final del Mundial, pide revisar la sede si faltan garantías mínimas de derechos humanos.",
+            "evidence": {
+              "idea": "00:57:42",
+              "support": "01:00:05"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Las cifras de Barcelona",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "Vivir en el mismo barrio",
+            "start": "01:02:49",
+            "end": "01:18:28",
+            "icon": "house",
+            "body": "Wild relata el malestar que percibe en Manresa. Colau propone distinguir entre pobreza, discriminación y delito para elegir entre apoyo social y aplicación de la ley, sea cual sea el origen.",
+            "evidence": {
+              "idea": "01:10:35",
+              "support": "01:18:09"
+            }
+          },
+          {
+            "title": "Qué mide cada cifra",
+            "start": "01:18:28",
+            "end": "01:26:04",
+            "icon": "doc",
+            "body": "Wild pregunta cómo cambiarán los nacimientos y la convivencia. Colau reivindica la aportación al sistema de pensiones. Comparar porcentajes de cotización y de gasto exige aclarar qué incluye cada total.",
+            "evidence": {
+              "idea": "01:19:33",
+              "support": "01:25:40"
+            }
+          },
+          {
+            "title": "Dos decisiones que revisa",
+            "start": "01:26:04",
+            "end": "01:30:52",
+            "icon": "clock",
+            "body": "Wild le recuerda la caída de su nota municipal de 5,8 a 4,5. Colau lamenta haber aceptado la Copa América y haber estrenado la recogida selectiva en Sant Andreu justo al salir de la pandemia.",
+            "evidence": {
+              "idea": "01:29:24",
+              "support": "01:30:13"
+            }
+          },
+          {
+            "title": "Hurtos y reincidencia",
+            "start": "01:30:52",
+            "end": "01:37:41",
+            "icon": "magnifyingglass",
+            "body": "Colau pidió más juzgados para acelerar juicios. Wild cita las detenciones por hurto en 2024 y ella recuerda los delitos de su mandato. Los recuentos se refieren a años y delitos distintos.",
+            "evidence": {
+              "idea": "01:33:50",
+              "support": "01:36:25"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "El alquiler y las prioridades de gobierno",
+        "icon": "house",
+        "blocks": [
+          {
+            "title": "Cómo bajar el alquiler",
+            "start": "01:37:41",
+            "end": "01:42:55",
+            "icon": "building.columns",
+            "body": "Colau propone ligar las rentas a los salarios y ampliar el parque público. Distingue la expropiación con indemnización de la compra preferente de edificios cuando sus dueños deciden venderlos.",
+            "evidence": {
+              "idea": "01:39:25",
+              "support": "01:40:51"
+            }
+          },
+          {
+            "title": "Ocupación e impago",
+            "start": "01:42:55",
+            "end": "01:53:15",
+            "icon": "banknote",
+            "body": "Propone mediar si la familia es vulnerable y acudir al juzgado ante usos delictivos. Garantizaría el cobro a los dueños de hasta tres viviendas que ofrezcan alquileres asequibles.",
+            "evidence": {
+              "idea": "01:48:21",
+              "support": "01:52:09"
+            }
+          },
+          {
+            "title": "Las bases y la flotilla",
+            "start": "01:53:15",
+            "end": "02:00:49",
+            "icon": "globe",
+            "body": "Colau querría cerrar las bases estadounidenses, aunque admite que llevaría tiempo. Frente a las dudas de Wild sobre la flotilla a Gaza, defiende la presión pública y pide cortar el comercio con Israel.",
+            "evidence": {
+              "idea": "01:53:58",
+              "support": "02:00:21"
+            }
+          },
+          {
+            "title": "Cómo discutir",
+            "start": "02:00:49",
+            "end": "02:14:09",
+            "icon": "mic",
+            "body": "Wild cuestiona que a un rival se le juzgue como persona. Colau critica los mensajes contra migrantes, admite un exceso de moralismo en la izquierda y pide escuchar también a quien discrepa.",
+            "evidence": {
+              "idea": "02:03:58",
+              "support": "02:12:13"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
