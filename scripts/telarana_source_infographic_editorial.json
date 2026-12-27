@@ -17173,5 +17173,162 @@
         ]
       }
     ]
+  },
+  {
+    "code": "62",
+    "file": "f62-resumen-mapas-del-conflicto.png",
+    "title": "Israel y Palestina,\nun siglo de cambios",
+    "tags": "VÍDEO  ·  F62",
+    "credit": "Del Mandato británico a Gaza\nCronología del conflicto",
+    "accent": "745037",
+    "tint": "F1E8DE",
+    "thesis": "La propuesta de partición de 1947, el territorio controlado tras la guerra de 1948 y las ocupaciones de 1967 dibujan tres mapas distintos. Las negociaciones posteriores dejaron las fronteras abiertas.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "De los movimientos nacionales a la ocupación",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "El estatus palestino",
+            "start": "00:00:00",
+            "end": "00:01:26",
+            "icon": "building.columns",
+            "body": "En 2012 Palestina pasó a ser Estado observador no miembro de la ONU. Cada país decide por separado si la reconoce.",
+            "evidence": {
+              "idea": "00:00:31",
+              "support": "00:00:38"
+            }
+          },
+          {
+            "title": "La idea de un Estado",
+            "start": "00:01:26",
+            "end": "00:03:12",
+            "icon": "flag",
+            "body": "El sionismo surgió al calor de los nacionalismos europeos. A finales del siglo XIX aumentó la inmigración judía hacia la Palestina otomana.",
+            "evidence": {
+              "idea": "00:01:50",
+              "support": "00:02:41"
+            }
+          },
+          {
+            "title": "El Mandato",
+            "start": "00:03:12",
+            "end": "00:04:56",
+            "icon": "scroll",
+            "body": "La declaración Balfour apoyó un hogar nacional judío en Palestina. Bajo administración británica crecieron la inmigración y las disputas por el territorio.",
+            "evidence": {
+              "idea": "00:03:33",
+              "support": "00:04:07"
+            }
+          },
+          {
+            "title": "El plan de la ONU",
+            "start": "00:04:56",
+            "end": "00:06:02",
+            "icon": "doc",
+            "body": "La Asamblea General recomendó la partición en dos Estados. El liderazgo judío aceptó la propuesta y los dirigentes árabes la rechazaron.",
+            "evidence": {
+              "idea": "00:05:28",
+              "support": "00:05:53"
+            }
+          },
+          {
+            "title": "La guerra y la Nakba",
+            "start": "00:06:02",
+            "end": "00:06:50",
+            "icon": "figure.walk",
+            "body": "La guerra dejó Gaza bajo administración egipcia y Cisjordania en manos jordanas. Unos 700.000 palestinos huyeron o fueron expulsados de sus hogares.",
+            "evidence": {
+              "idea": "00:06:27",
+              "support": "00:06:42"
+            }
+          },
+          {
+            "title": "Del Sinaí al Golán",
+            "start": "00:06:50",
+            "end": "00:08:11",
+            "icon": "map",
+            "body": "En 1967 Israel ocupó el Sinaí, Gaza, Cisjordania, Jerusalén Este y el Golán. El tratado de paz con Egipto abrió la vía para devolver el Sinaí.",
+            "evidence": {
+              "idea": "00:07:12",
+              "support": "00:07:37"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Autogobierno, ruptura y guerra",
+        "icon": "clock",
+        "blocks": [
+          {
+            "title": "De la Intifada a Oslo",
+            "start": "00:08:11",
+            "end": "00:09:26",
+            "icon": "person.2",
+            "body": "Hamás surgió durante la primera Intifada. En 1993 Israel y la OLP se reconocieron mutuamente y acordaron un autogobierno palestino limitado.",
+            "evidence": {
+              "idea": "00:08:26",
+              "support": "00:09:02"
+            }
+          },
+          {
+            "title": "Gaza cambia de manos",
+            "start": "00:09:26",
+            "end": "00:10:15",
+            "icon": "house",
+            "body": "Israel evacuó sus asentamientos de Gaza en 2005. Hamás arrebató el control a Fatah en 2007 y el bloqueo agravó las dificultades de la población.",
+            "evidence": {
+              "idea": "00:09:34",
+              "support": "00:09:50"
+            }
+          },
+          {
+            "title": "Nuevos acuerdos",
+            "start": "00:10:15",
+            "end": "00:10:56",
+            "icon": "book",
+            "body": "Los Emiratos y Baréin normalizaron relaciones con Israel en 2020. El acercamiento abrió vías de cooperación sin resolver la cuestión palestina.",
+            "evidence": {
+              "idea": "00:10:32",
+              "support": "00:10:47"
+            }
+          },
+          {
+            "title": "El 7 de octubre",
+            "start": "00:10:56",
+            "end": "00:11:50",
+            "icon": "clock",
+            "body": "Hamás y otros grupos mataron a civiles y tomaron rehenes en Israel en 2023. La ofensiva israelí en Gaza provocó desplazamientos masivos y una crisis humanitaria.",
+            "evidence": {
+              "idea": "00:11:03",
+              "support": "00:11:26"
+            }
+          },
+          {
+            "title": "La guerra se extiende",
+            "start": "00:11:50",
+            "end": "00:13:11",
+            "icon": "globe",
+            "body": "Los combates alcanzaron el frente libanés. Tras varios intercambios directos de misiles, Israel e Irán se enfrentaron en una guerra de doce días.",
+            "evidence": {
+              "idea": "00:12:38",
+              "support": "00:12:54"
+            }
+          },
+          {
+            "title": "Informes y órdenes",
+            "start": "00:13:11",
+            "end": "00:14:32",
+            "icon": "magnifyingglass",
+            "body": "Una comisión de la ONU y una asociación de especialistas denunciaron genocidio en Gaza. La Corte Penal Internacional abrió una vía distinta al dictar órdenes de arresto.",
+            "evidence": {
+              "idea": "00:13:50",
+              "support": "00:13:58"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

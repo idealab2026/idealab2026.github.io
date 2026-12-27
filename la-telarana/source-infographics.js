@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "62": "/la-telarana/infografias/f62-resumen-mapas-del-conflicto.png",
   "61": "/la-telarana/infografias/f61-resumen-libertad-y-presiones.png",
   "60": "/la-telarana/infografias/f60-resumen-promesas-y-fronteras.png",
   "59": "/la-telarana/infografias/f59-resumen-moises-y-la-arqueologia.png",
@@ -77,6 +78,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "62": "https://drive.google.com/file/d/1PUj_V56rdl2JtXl4gkYcC7EDibQI7sW6/view?usp=drivesdk",
   "61": "https://drive.google.com/file/d/1TRI58It4_hfFWdaJCHo5MAyvzxXHWAi_/view?usp=drivesdk",
   "60": "https://drive.google.com/file/d/1HclM1ubcSAV8Fph607E3BkKVxi3S9HdY/view?usp=drivesdk",
   "59": "https://drive.google.com/file/d/1J09SWhmUWnQ6nQDLr--pBlzmVC-5q0A9/view?usp=drivesdk",
