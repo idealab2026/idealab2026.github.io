@@ -5884,5 +5884,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "11",
+    "file": "f11-resumen-guerra-civil-fernando-paz.png",
+    "tags": "PÓDCAST  ·  F11",
+    "title": "La Guerra Civil\nsegún Fernando Paz",
+    "credit": "Fernando Paz\nAladetres · 112",
+    "accent": "733D36",
+    "tint": "EFE1D6",
+    "thesis": "Paz sitúa un giro decisivo en 1937. A la pérdida del norte industrial se sumó el fracaso de la ofensiva republicana en Brunete. El Ebro dejó abierta una última posibilidad de prolongar la guerra.",
+    "outline": [
+      {
+        "heading": "De la República al golpe",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "start": "00:00:00",
+            "end": "00:12:13",
+            "title": "Volver a las trincheras",
+            "body": "Paz teme que la disputa por la memoria vuelva a dividir a las familias. Evoca el abrazo de combatientes de ambos bandos en marzo de 1939.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "00:08:45",
+              "support": "00:09:01"
+            }
+          },
+          {
+            "start": "00:12:13",
+            "end": "00:16:29",
+            "title": "El millón de muertos",
+            "body": "La novela de Gironella popularizó esa cifra. Paz separa las muertes violentas de las causadas por hambre o enfermedad y de los nacimientos que nunca se produjeron.",
+            "icon": "book",
+            "evidence": {
+              "idea": "00:12:22",
+              "support": "00:12:42"
+            }
+          },
+          {
+            "start": "00:16:29",
+            "end": "00:22:01",
+            "title": "Una constitución discutida",
+            "body": "Paz cree que la Constitución de 1931 dejó fuera a una parte del país. Recuerda que el propio presidente Alcalá Zamora criticó el texto.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "00:17:38",
+              "support": "00:17:47"
+            }
+          },
+          {
+            "start": "00:22:01",
+            "end": "00:33:18",
+            "title": "El intento de negociación",
+            "body": "Tras el asesinato de Calvo Sotelo, la sublevación se puso en marcha. Según Paz, Martínez Barrio habló con Mola y este respondió que ya no podía detenerla.",
+            "icon": "phone",
+            "evidence": {
+              "idea": "00:23:10",
+              "support": "00:27:42"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "El mando y la retaguardia",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "start": "00:33:18",
+            "end": "00:40:23",
+            "title": "El ascenso de Franco",
+            "body": "Los sublevados debatieron si concentrar el mando. Paz atribuye el prestigio de Franco a su carrera en África, donde ascendía con rapidez.",
+            "icon": "flag",
+            "evidence": {
+              "idea": "00:36:06",
+              "support": "00:36:52"
+            }
+          },
+          {
+            "start": "00:40:23",
+            "end": "00:46:10",
+            "title": "Los recursos iniciales",
+            "body": "Paz explica por qué al principio parecía improbable una victoria de los sublevados. El Gobierno controlaba las reservas del Banco de España.",
+            "icon": "building.columns",
+            "evidence": {
+              "idea": "00:40:42",
+              "support": "00:41:13"
+            }
+          },
+          {
+            "start": "00:46:10",
+            "end": "00:58:43",
+            "title": "La Iglesia y la violencia",
+            "body": "Paz sitúa en 1937 el pronunciamiento colectivo de los obispos. Para explicar su posición recuerda la quema de iglesias y conventos desde la República.",
+            "icon": "flame",
+            "evidence": {
+              "idea": "00:46:18",
+              "support": "00:51:12"
+            }
+          },
+          {
+            "start": "00:58:43",
+            "end": "01:07:20",
+            "title": "Familias divididas",
+            "body": "Luis Rosales protegió a García Lorca. Los hermanos Machado tomaron caminos opuestos, Manuel con los sublevados y Antonio con la República.",
+            "icon": "book",
+            "evidence": {
+              "idea": "01:00:25",
+              "support": "01:04:58"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "La guerra fuera del frente",
+        "icon": "globe",
+        "blocks": [
+          {
+            "start": "01:07:20",
+            "end": "01:12:05",
+            "title": "El cuadro de Picasso",
+            "body": "El bombardeo dio nombre al Guernica. Paz discute cómo leer el cuadro y qué significado atribuir al toro de la composición.",
+            "icon": "paintpalette",
+            "evidence": {
+              "idea": "01:07:27",
+              "support": "01:08:49"
+            }
+          },
+          {
+            "start": "01:12:05",
+            "end": "01:27:41",
+            "title": "La ayuda extranjera",
+            "body": "Paz sostiene que la prolongación de la guerra distraía la atención de las acciones de Hitler en Europa central. Destaca cuándo llegó el apoyo soviético.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "01:14:27",
+              "support": "01:16:58"
+            }
+          },
+          {
+            "start": "01:27:41",
+            "end": "01:33:09",
+            "title": "Los presos de Madrid",
+            "body": "La Junta de Defensa anunció traslados de presos. Paz sostiene que los viajes en autobús a Paracuellos fueron parte de una matanza planificada.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "01:29:15",
+              "support": "01:29:54"
+            }
+          },
+          {
+            "start": "01:33:09",
+            "end": "01:47:00",
+            "title": "Las ruinas de Gernika",
+            "body": "Paz atribuye parte de la destrucción al retraso en contener los incendios. Vincula la repercusión británica de las crónicas al debate sobre el rearme.",
+            "icon": "newspaper",
+            "evidence": {
+              "idea": "01:39:35",
+              "support": "01:43:28"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Recursos y desenlace",
+        "icon": "clock",
+        "blocks": [
+          {
+            "start": "01:47:00",
+            "end": "01:56:37",
+            "title": "El oro de Moscú",
+            "body": "La República envió reservas de oro a través de Cartagena para financiar la guerra. Paz cuestiona que los propios soviéticos fijaran su valor.",
+            "icon": "banknote",
+            "evidence": {
+              "idea": "01:51:04",
+              "support": "01:52:30"
+            }
+          },
+          {
+            "start": "01:56:37",
+            "end": "02:05:32",
+            "title": "El Alcázar de Toledo",
+            "body": "Los sublevados resistieron más de dos meses en el Alcázar. Paz subraya el efecto psicológico del fin del asedio el 27 de septiembre.",
+            "icon": "building.columns",
+            "evidence": {
+              "idea": "01:58:33",
+              "support": "01:59:22"
+            }
+          },
+          {
+            "start": "02:05:32",
+            "end": "02:19:05",
+            "title": "Brunete y el Ebro",
+            "body": "Paz ve en Brunete y la pérdida del norte el punto de inflexión. Cree que vencer en el Ebro habría permitido alargar la guerra hasta el conflicto europeo.",
+            "icon": "flag",
+            "evidence": {
+              "idea": "02:10:11",
+              "support": "02:18:40"
+            }
+          },
+          {
+            "start": "02:19:05",
+            "end": "02:24:31",
+            "title": "Un final hipotético",
+            "body": "Paz imagina una victoria republicana seguida de un régimen similar al de Polonia tras 1945. Al hablar del presente, critica el uso de etiquetas para eludir el debate.",
+            "icon": "bubble.left",
+            "evidence": {
+              "idea": "02:19:57",
+              "support": "02:23:31"
+            }
+          }
+        ]
+      }
+    ],
+    "orientation": "horizontal"
   }
 ]
