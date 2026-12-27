@@ -1,6 +1,18 @@
 // Revisión temática por ID canónico. Cada entrada contiene [tema, criterio].
 // Se edita junto con las fuentes; scripts/test_telarana_themes.mjs valida el inventario real.
 window.IDEA_TELARANA_THEME_REVIEW = {
+  "f76-asia-menor": ["historia","disciplina"],
+  "f76-estambul": ["historia","disciplina"],
+  "f76-granada": ["historia","disciplina"],
+  "f76-judea": ["historia","disciplina"],
+  "f76-murallas-de-teodosio": ["historia","disciplina"],
+  "f76-puerta-del-sol": ["historia","disciplina"],
+  "f76-edirne": ["historia","disciplina"],
+  "f76-suzanne-mubarak": ["historia","disciplina"],
+  "f76-santiago-el-mayor": ["historia","disciplina"],
+  "f76-husein-ibn-ali": ["historia","disciplina"],
+  "f76-alianza-rojiverde": ["sociedad","disciplina"],
+  "f76-estrella-de-david": ["historia","disciplina"],
   "f75-la-republica-tecnologica": ["cultura","disciplina"],
   "f75-paypal-mafia": ["historia","disciplina"],
   "f75-goldman-sachs": ["historia","disciplina"],

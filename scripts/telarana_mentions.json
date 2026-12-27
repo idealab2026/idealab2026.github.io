@@ -2340,6 +2340,184 @@
           "reason": "Concatenación de nombres distintos. Se muestran las referencias por separado."
         }
       ]
+    },
+    "F76": {
+      "decisions": [
+        {
+          "key": "F76/47/150/47/168/d680bf99a48bf37f",
+          "text": "historia de España",
+          "discard": true,
+          "reason": "Se refiere al pasado del país en general, sin citar una obra que tenga ese título."
+        },
+        {
+          "key": "F76/48/24/48/42/bbb1fdfe5a87244e",
+          "text": "historia de España",
+          "discard": true,
+          "reason": "Se refiere al pasado del país en general, sin citar una obra que tenga ese título."
+        },
+        {
+          "key": "F76/170/80/170/99/e3bafb59b9dae77f",
+          "text": "Virgen de Guadalupe",
+          "entity": "f76-virgen-guadalupe",
+          "reason": "En este episodio se trata de la advocación vinculada al relato de Juan Diego."
+        },
+        {
+          "key": "F76/174/0/174/19/830185fab152ee06",
+          "text": "Virgen de Guadalupe",
+          "entity": "f76-virgen-guadalupe",
+          "reason": "En este episodio se trata de la advocación vinculada al relato de Juan Diego."
+        },
+        {
+          "key": "F76/174/63/174/82/830185fab152ee06",
+          "text": "Virgen de Guadalupe",
+          "entity": "f76-virgen-guadalupe",
+          "reason": "En este episodio se trata de la advocación vinculada al relato de Juan Diego."
+        },
+        {
+          "key": "F76/177/10/177/29/82ef371ffc90102d",
+          "text": "Virgen de Guadalupe",
+          "entity": "f76-virgen-guadalupe",
+          "reason": "En este episodio se trata de la advocación vinculada al relato de Juan Diego."
+        },
+        {
+          "key": "F76/208/16/208/22/7d243b1b3f942bb8",
+          "text": "Teresa",
+          "entity": "f76-teresa-jesus",
+          "reason": "El contexto biográfico de la religiosa de Ávila confirma de qué Teresa se habla."
+        },
+        {
+          "key": "F76/210/36/210/42/5b1bc7f7c7bfade0",
+          "text": "Teresa",
+          "entity": "f76-teresa-jesus",
+          "reason": "El contexto biográfico de la religiosa de Ávila confirma de qué Teresa se habla."
+        },
+        {
+          "key": "F76/220/5/220/13/78fae78a1a2a034d",
+          "text": "la clave",
+          "discard": true,
+          "reason": "Es una expresión sobre la importancia de la cohesión territorial, ajena al programa de televisión."
+        },
+        {
+          "key": "F76/227/24/227/30/643894300dc31e9d",
+          "text": "Teresa",
+          "entity": "f76-teresa-jesus",
+          "reason": "El contexto biográfico de la religiosa de Ávila confirma de qué Teresa se habla."
+        },
+        {
+          "key": "F76/248/61/248/67/00fc5318d25696c3",
+          "text": "el CID",
+          "entity": "f76-cid",
+          "reason": "La mención del marido de Jimena corresponde al personaje medieval."
+        },
+        {
+          "key": "F76/316/79/316/87/eeac274cd6b46781",
+          "text": "Teodosio",
+          "entity": "f76-murallas-de-teodosio",
+          "reason": "El nombre designa la fortificación de Constantinopla y no al emperador de la ficha homónima."
+        },
+        {
+          "key": "F76/342/55/342/63/92966e3e249c16a0",
+          "text": "Teodosio",
+          "entity": "f76-murallas-de-teodosio",
+          "reason": "El nombre designa la fortificación de Constantinopla y no al emperador de la ficha homónima."
+        },
+        {
+          "key": "F76/567/0/567/5/cc03126d130b3412",
+          "text": "David",
+          "entity": "f76-estrella-de-david",
+          "reason": "La expresión completa designa una estrella como símbolo, sin mención biográfica del rey."
+        },
+        {
+          "key": "F76/568/55/568/60/f586bbe4b192fcce",
+          "text": "David",
+          "entity": "f76-estrella-de-david",
+          "reason": "La expresión completa designa una estrella como símbolo, sin mención biográfica del rey."
+        },
+        {
+          "key": "F76/72/92/72/109/d1171a72863bfc38",
+          "text": "Enric María Calvo",
+          "discard": true,
+          "reason": "El subtítulo une nombres en una enumeración de autores. María Calvo ya tiene su pasaje y el nombre anterior es insuficiente."
+        },
+        {
+          "key": "F76/77/24/77/38/ce29a351e95abf01",
+          "text": "Madre Hispania",
+          "discard": true,
+          "reason": "Es la personificación retórica de Hispania en la cita de Isidoro, con el topónimo señalado."
+        },
+        {
+          "key": "F76/167/0/167/23/cd8649f5527e8dea",
+          "text": "Tenemos la de Guadalupe",
+          "discard": true,
+          "reason": "La expresión incluye un verbo y la advocación de Guadalupe ya está marcada en esta línea."
+        },
+        {
+          "key": "F76/172/20/172/24/8168759d7dfc19d7",
+          "text": "Juan",
+          "discard": true,
+          "reason": "Se corrige de inmediato a Juan Diego, que está identificado en el mismo pasaje."
+        },
+        {
+          "key": "F76/253/91/253/107/e6676baa17085c63",
+          "text": "Estábamos España",
+          "discard": true,
+          "reason": "El subtítulo une el verbo con el país ya identificado en el texto."
+        },
+        {
+          "key": "F76/281/71/281/104/12f075967b969f30",
+          "text": "Blanca de San Luis Rey de Francia",
+          "discard": true,
+          "reason": "La frase omite la palabra madre entre Blanca y el nombre del rey. Las dos personas figuran por separado."
+        },
+        {
+          "key": "F76/380/43/380/62/65d9ac8b0e57cb61",
+          "text": "Balcanes de de Asia",
+          "discard": true,
+          "reason": "Titubeo entre dos regiones geográficas, sin una denominación conjunta."
+        },
+        {
+          "key": "F76/429/107/430/7/025eeef93e08521b",
+          "text": "Edad Media la Iglesia",
+          "discard": true,
+          "reason": "El detector ha unido el periodo histórico con la institución de la frase siguiente."
+        },
+        {
+          "key": "F76/517/26/517/46/5c51a5820ea9a906",
+          "text": "Cairo Free Palestine",
+          "discard": true,
+          "reason": "Se ha unido el nombre de la ciudad al lema de la manifestación en inglés."
+        },
+        {
+          "key": "F76/571/49/571/65/42dca0d646b2ae8c",
+          "text": "Estado de Israel",
+          "discard": true,
+          "reason": "Se refiere al Estado cuyo nombre ya aparece marcado en la misma línea como Israel."
+        },
+        {
+          "key": "F76/602/65/602/76/087cd01e9b00825a",
+          "text": "Dijo Garbat",
+          "discard": true,
+          "reason": "Se trata de la transcripción del inglés garbage, traducida oralmente como basura en ese pasaje."
+        },
+        {
+          "key": "F76/675/72/675/101/0e606171e2a50594",
+          "text": "Epanto de las Navas de Tolosa",
+          "discard": true,
+          "reason": "Es una enumeración sin puntuación que une dos batallas señaladas por separado."
+        },
+        {
+          "key": "F76/695/0/695/15/650025f102d55471",
+          "text": "Habló del Islam",
+          "discard": true,
+          "reason": "El detector incorpora el verbo al nombre de la religión ya señalado en el pasaje."
+        },
+        {
+          "key": "F76/714/103/714/115/c5ea3be41fb9cf32",
+          "text": "Soy de Miami",
+          "discard": true,
+          "reason": "Es una oración en primera persona con el topónimo Miami identificado por separado."
+        }
+      ]
     }
   }
 }
