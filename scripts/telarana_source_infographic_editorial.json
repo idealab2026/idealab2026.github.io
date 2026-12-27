@@ -14584,5 +14584,141 @@
       }
     ],
     "locatorLabel": "Líneas del texto sin minutaje"
+  },
+  {
+    "code": "41",
+    "file": "f41-resumen-imperio-otomano.png",
+    "title": "Del emirato de Osmán\na la Turquía moderna",
+    "tags": "VÍDEO  ·  F41",
+    "credit": "Historia del Imperio otomano\nAnatolia, los Balcanes y el Mediterráneo",
+    "accent": "1A5250",
+    "tint": "E2EDE6",
+    "thesis": "El emirato de Osmán creció al controlar los pasos entre Asia y Europa. Seis siglos después, la derrota en la Primera Guerra Mundial abrió una disputa sobre quién podía gobernar Anatolia.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Una potencia entre dos continentes",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "La frontera bizantina",
+            "start": "L. 1",
+            "end": "L. 18",
+            "icon": "flag",
+            "body": "A finales del siglo XIII, Osmán dirigía un pequeño emirato de Anatolia. Aprovechó la debilidad de sus vecinos y en 1302 afianzó su posición en Bafea.",
+            "evidence": {
+              "idea": "L. 8",
+              "support": "L. 10"
+            }
+          },
+          {
+            "title": "Los jenízaros",
+            "start": "L. 18",
+            "end": "L. 33",
+            "icon": "shield",
+            "body": "El poder del sultán se apoyó en una infantería de élite. El sistema de reclutamiento obligaba a familias cristianas de los Balcanes a entregar a sus hijos para el servicio imperial.",
+            "evidence": {
+              "idea": "L. 26",
+              "support": "L. 28"
+            }
+          },
+          {
+            "title": "La nueva capital",
+            "start": "L. 33",
+            "end": "L. 61",
+            "icon": "building.columns",
+            "body": "Mehmed II conquistó Constantinopla en 1453 y la convirtió en sede imperial. Las comunidades religiosas conservaron espacios de gobierno propio bajo la autoridad del sultán.",
+            "evidence": {
+              "idea": "L. 38",
+              "support": "L. 49"
+            }
+          },
+          {
+            "title": "Después de Lepanto",
+            "start": "L. 61",
+            "end": "L. 101",
+            "icon": "ferry",
+            "body": "La conquista otomana de Chipre movilizó a la Liga Santa. La derrota naval de 1571 costó gran parte de la flota a los otomanos, que lograron reconstruirla en poco tiempo.",
+            "evidence": {
+              "idea": "L. 81",
+              "support": "L. 85"
+            }
+          },
+          {
+            "title": "El límite de Viena",
+            "start": "L. 101",
+            "end": "L. 123",
+            "icon": "clock",
+            "body": "En 1683 una coalición levantó el asedio otomano de Viena. La guerra posterior acabó con grandes cesiones territoriales en la paz de Karlowitz.",
+            "evidence": {
+              "idea": "L. 105",
+              "support": "L. 113"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Reformas y división del territorio",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "Reformar para sobrevivir",
+            "start": "L. 123",
+            "end": "L. 175",
+            "icon": "doc.text",
+            "body": "Las reformas del Tanzimat reorganizaron el ejército y la administración. El poder central también afrontaba movimientos de independencia como el griego.",
+            "evidence": {
+              "idea": "L. 126",
+              "support": "L. 134"
+            }
+          },
+          {
+            "title": "Un parlamento suspendido",
+            "start": "L. 175",
+            "end": "L. 211",
+            "icon": "person.3",
+            "body": "El sultán suspendió el Parlamento tras el primer ensayo constitucional. En 1908 los Jóvenes Turcos forzaron el restablecimiento de la Constitución.",
+            "evidence": {
+              "idea": "L. 194",
+              "support": "L. 206"
+            }
+          },
+          {
+            "title": "El genocidio armenio",
+            "start": "L. 211",
+            "end": "L. 251",
+            "icon": "person",
+            "body": "En 1915 las autoridades otomanas usaron la supuesta colaboración con Rusia como pretexto para deportar a la población armenia. Las matanzas y las marchas forzadas causaron muertes masivas.",
+            "evidence": {
+              "idea": "L. 240",
+              "support": "L. 245"
+            }
+          },
+          {
+            "title": "La resistencia de Ankara",
+            "start": "L. 251",
+            "end": "L. 279",
+            "icon": "flag",
+            "body": "Mustafa Kemal rechazó el reparto previsto en Sèvres. Tras la abolición del sultanato en 1922, llegaron el tratado de Lausana y la proclamación de la República en 1923.",
+            "evidence": {
+              "idea": "L. 260",
+              "support": "L. 274"
+            }
+          },
+          {
+            "title": "La cuestión kurda",
+            "start": "L. 279",
+            "end": "Fin L. 326",
+            "icon": "map",
+            "body": "El proyecto de autonomía kurda previsto en Sèvres desapareció en Lausana. Las reivindicaciones continuaron en varios Estados, mientras la memoria imperial pervivía en la política turca.",
+            "evidence": {
+              "idea": "L. 294",
+              "support": "L. 314"
+            }
+          }
+        ]
+      }
+    ],
+    "locatorLabel": "Líneas del texto sin minutaje"
   }
 ]

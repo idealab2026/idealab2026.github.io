@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "41": "/la-telarana/infografias/f41-resumen-imperio-otomano.png",
   "40": "/la-telarana/infografias/f40-resumen-egipto-nilo-y-faraones.png",
   "39": "/la-telarana/infografias/f39-resumen-tito-vivas-egipto.png",
   "38": "/la-telarana/infografias/f38-resumen-arqueologia-y-misterio.png",
@@ -58,6 +59,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "41": "https://drive.google.com/file/d/1ftP7A2nkBTgCeDKGB7ra6KevKEmwB8iG/view?usp=drivesdk",
   "40": "https://drive.google.com/file/d/1cBcoMsutBPYex5FXrQQcPXiB4gb5i8A7/view?usp=drivesdk",
   "39": "https://drive.google.com/file/d/1mQTxai_fbY1Qjpx1-IV5FBJM91iCzY_Y/view?usp=drivesdk",
   "38": "https://drive.google.com/file/d/1hdMmrzFdiiDifKRa2f0ylyKeXeaaAGs6/view?usp=drivesdk",
