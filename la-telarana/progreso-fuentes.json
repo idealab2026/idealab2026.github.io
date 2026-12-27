@@ -29995,7 +29995,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "498ad819752eca628422cbec73ec460248e75095636346f7656684fdba14b733",
+          "timecodedTranscriptSegments": 727,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 97971,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 95910
         },
         "analysisCoverage": {
           "percent": 25,
@@ -30078,6 +30087,81 @@
               "findings": "Cine de aventuras y misterio, preferencias monumentales, Abu Simbel y patrimonio en Sudán y Etiopía, obra escrita del invitado y relato del hallazgo de Tutankamón. Se reutilizan las notas anteriores de Lalibela, Aksum, ocupación italiana, campaña de Nubia y cobertura mediática de Tutankamón. Se precisa el caso arqueológico de Meroe sin generalizar origen, técnica ni función de monumentos de épocas diferentes."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "gw6bQKgWGcg",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "498ad819752eca628422cbec73ec460248e75095636346f7656684fdba14b733",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 727,
+          "first": "00:00:01",
+          "last": "01:26:47",
+          "sourceTextSha256": "3bc0f47051819736895fea0aa71061b43e0bf765a7c93c0293f673bfc29737e8",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "98ad8a5491be213874d4efe05f8dd2c1fa79f7c4d4f73165d461183ad9052f1b"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "f7abff505a2da1acb5cd26c0c8f29ebe9d6a986e04d03cb9f36fa675f80ae1d8"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "b41d9b54c6d1e0410c748ecb566e2ee671f3c79fb84fd2757fe6511d540640ba"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "83141abc4d91200d4bac77f8e6d6c0259ab950d0d0ec6a7030b183e6ec002a3c"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "36399ed0122084bcd018aff27f723557e432ab9ff041c01e423970270639e093"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "7f47a5ab493bd1e40d5d46201147b73d97b73983fc47f188ff6d7e548a2b35e9"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "1deabc22161db479e76d3593302151756e3b325ea69a7a56ccdf2ea7fdeb5fac"
+            },
+            {
+              "start": 700,
+              "end": 727,
+              "sha256": "9d2c88c2ea4a1a9b7a0aa29ac8449680264eb1d4375b9d1ec09759c77c806d81"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 31,
+            "relacion": 50,
+            "idea": 42,
+            "acontecimiento": 7
+          },
+          "nameCases": 4,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 35,
+            "relacion": 54,
+            "idea": 42,
+            "acontecimiento": 7
+          }
         }
       },
       {
@@ -40405,7 +40489,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 33,
+    "captionFilesWithTimecodes": 34,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
