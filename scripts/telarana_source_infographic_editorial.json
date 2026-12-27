@@ -12525,5 +12525,129 @@
         ]
       }
     ]
+  },
+  {
+    "code": "24",
+    "file": "f24-resumen-ormuz-china-y-petroleo.png",
+    "title": "Ormuz, el crudo\ny el dólar",
+    "tags": "PÓDCAST  ·  F24",
+    "credit": "Lorenzo Ramírez\nEl nuevo desorden global",
+    "accent": "7B462D",
+    "tint": "F2E3CD",
+    "thesis": "Ramírez sostiene que el pulso por Irán también se juega en China. Un choque en el Golfo altera las rutas por las que Pekín importa petróleo y da valor a las reservas que ha acumulado.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "De los contratos al petróleo",
+        "icon": "fuelpump",
+        "blocks": [
+          {
+            "title": "El regulador como cliente",
+            "start": "00:00:00",
+            "end": "00:10:56",
+            "icon": "briefcase",
+            "body": "Ramírez critica a los empresarios que buscan protegerse de la competencia. Cita la teoría de la elección pública para preguntar qué gana cada parte del contrato.",
+            "evidence": {
+              "idea": "00:03:35",
+              "support": "00:04:11"
+            }
+          },
+          {
+            "title": "Dos estrechos",
+            "start": "00:10:56",
+            "end": "00:15:35",
+            "icon": "map",
+            "body": "Irán ofrece una ruta terrestre hacia Occidente. Por mar, Ramírez considera que un bloqueo de Malaca comprometería aún más a China que uno en Ormuz.",
+            "evidence": {
+              "idea": "00:11:39",
+              "support": "00:12:06"
+            }
+          },
+          {
+            "title": "La apuesta de Pekín",
+            "start": "00:15:35",
+            "end": "00:22:14",
+            "icon": "person.2",
+            "body": "China acercó a Arabia Saudí e Irán para estabilizar sus rutas comerciales. Ramírez sitúa el ataque de Hamás del 7 de octubre como un giro que alejó esa perspectiva.",
+            "evidence": {
+              "idea": "00:16:21",
+              "support": "00:16:45"
+            }
+          },
+          {
+            "title": "Tiempo para esperar",
+            "start": "00:22:14",
+            "end": "00:24:54",
+            "icon": "shippingbox",
+            "body": "Pekín lleva años comprando recursos por encima de su consumo, según Ramírez. Sus reservas le permiten esperar mientras otros asumen el coste de la crisis.",
+            "evidence": {
+              "idea": "00:22:38",
+              "support": "00:22:46"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Del dólar a la industria",
+        "icon": "banknote",
+        "blocks": [
+          {
+            "title": "El dilema del dólar",
+            "start": "00:24:54",
+            "end": "00:32:27",
+            "icon": "globe",
+            "body": "Para que el mundo comercie en dólares, Estados Unidos debe suministrárselos. El dilema de Triffin surge cuando esa demanda choca con las necesidades internas.",
+            "evidence": {
+              "idea": "00:28:24",
+              "support": "00:28:37"
+            }
+          },
+          {
+            "title": "Bancos conectados",
+            "start": "00:32:27",
+            "end": "00:43:33",
+            "icon": "network",
+            "body": "Una plataforma común permitiría liquidar operaciones en monedas digitales locales. El atractivo para China es reducir los intermediarios que procesan los pagos.",
+            "evidence": {
+              "idea": "00:33:22",
+              "support": "00:33:33"
+            }
+          },
+          {
+            "title": "Bitcoin y autonomía",
+            "start": "00:43:33",
+            "end": "00:55:57",
+            "icon": "lock",
+            "body": "Ramírez valora la autonomía que ofrece Bitcoin. Su volatilidad y su aceptación limitada aún le impiden considerarlo una reserva de valor estable.",
+            "evidence": {
+              "idea": "00:47:14",
+              "support": "00:47:39"
+            }
+          },
+          {
+            "title": "La baza de Taiwán",
+            "start": "00:55:57",
+            "end": "01:04:07",
+            "icon": "cpu",
+            "body": "El valor estratégico de la isla depende en parte de sus chips. Ramírez cree que trasladar la producción daría a Washington más margen para negociar con Pekín.",
+            "evidence": {
+              "idea": "01:02:04",
+              "support": "01:02:35"
+            }
+          },
+          {
+            "title": "El caso de Zapatero",
+            "start": "01:04:07",
+            "end": "01:08:04",
+            "icon": "doc.text",
+            "body": "Ramírez pide leer el auto antes de anticipar una condena. Interpreta el conflicto como una pugna entre generaciones del PSOE por sus intereses en Venezuela.",
+            "evidence": {
+              "idea": "01:05:21",
+              "support": "01:06:19"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
