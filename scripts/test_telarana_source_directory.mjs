@@ -314,11 +314,10 @@ for(const code of [95,96,97]){
 }
 assert(directory.includes('<th scope="col">Infografía</th>'));
 const helper=context.window.IdeaLabSourceFilters;
-// Las fichas y el catálogo usan la misma copia pública. Al faltar el registro se conserva el PNG local.
-const visualHTML=fs.readFileSync(root+"analisis-fuente/index.html","utf8");
-const visualJS=fs.readFileSync(root+"analisis-fuente/visual.js","utf8");
-assert.match(visualHTML,/src="\.\.\/source-infographics\.js\?v=[^"]+"[\s\S]*src="\.\/visual\.js\?v=/);
-assert(visualJS.includes("window.ideaLabPublicInfographic?.(code)||source.infographic"));
+// Fuentes conserva el enlace a cada infografía y la alternativa local.
+for(const [code,url] of Object.entries(pngLinks)){
+ assert.equal(helper.infographicCell(Number(code)).children[0].href,url,"PNG de F"+code);
+}
 const resolvePng=context.window.ideaLabPublicInfographic;
 const originalPath=context.window.IDEA_TELARANA_SOURCE_INFOGRAPHICS["94"];
 context.window.ideaLabPublicInfographic=undefined;

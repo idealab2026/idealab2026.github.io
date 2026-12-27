@@ -1,14 +1,8 @@
 .native-source{--analysis-color-entidad:#91dedc;--analysis-color-idea:#cbb6f2;--analysis-color-relacion:#f4bd7d;--analysis-color-acontecimiento:#b9a2e3}
 .native-source main{max-width:1360px;padding-bottom:50px}
-.native-source .intro{display:block;padding:24px 0 15px}
-.native-source .intro-diagram{display:none}
+.native-source .intro{padding:24px 0 16px}
 .native-source .intro h1{font-size:clamp(28px,3vw,39px);margin:0 0 4px}
-.native-source .source-title{font-size:18px;margin:0 0 7px}
-.native-source .lead{font-size:14px;margin:0 0 12px;max-width:none}
-.native-source .source-tabs{margin:0 0 13px}
-.native-source .actions a{font-size:13px}
-.native-source .actions .primary{padding:7px 12px}
-.native-source .method{background:transparent;color:var(--muted);border-left:3px solid var(--gold);padding:3px 11px;margin:0 0 15px;font-size:13px;max-width:none}
+.native-source .source-title{font-size:18px;margin:0}
 .native-source .trace-heading{margin-bottom:0}
 .native-source .trace-heading h2{font-size:24px;margin:0 0 7px}
 .native-source .trace-heading p{margin:0;color:var(--muted);font-size:12px}

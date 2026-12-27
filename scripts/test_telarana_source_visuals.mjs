@@ -160,12 +160,21 @@ assert(externalOnly.length>0);
 assert(externalOnly.every(item=>item.index===null&&item.url&&!item.url.startsWith(f01review.metadata.url)),"El contexto externo no debe anclarse falsamente al vídeo");
 assert(visual.includes('f${code}-analysis-map.json')&&visual.includes('Contrastes y contexto externo'));
 const links=fs.readFileSync(root+"source-analysis-links.js","utf8");
+// El cambio de fuente se hace en el catálogo, también en las altas futuras.
+assert.doesNotMatch(html+visual, /source-tabs|data-source=|Elegir fuente|source-lead|video-link|infographic-link|["']method["']/);
+assert.match(html, /id="source-title"[^>]*><\/p>\s*<\/section>\s*<section id="trace"/, "El análisis debe seguir al título sin bloques intermedios");
+assert.match(html, /href="\.\.\/fuentes\/"/);
+const catalogWindow={};
+vm.runInNewContext(links,{window:catalogWindow});
+for(const code of Object.keys(config)){
+ const href=catalogWindow.IdeaLabSourceAnalysis.publicEvidence(Number(code),"prueba");
+ assert(href?.startsWith("/la-telarana/analisis-fuente/?f="+code+"&"),"Falta el acceso del catálogo a F"+code);
+}
 for(const code of ["01","95","96","97"])assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v='+(code==="01"?"pasajes-01167":"publica-20261215")+'"'));
 const progress=JSON.parse(fs.readFileSync(root+"progreso-fuentes.json","utf8"));
 for(const [code,modules] of Object.entries(newModules)){
  const source=config[code],id="F"+code;
  assert(links.includes(Number(code)+':"/la-telarana/analisis-fuente/?f='+code+'&v='+(additions[code].passageAudit?"pasajes-f"+code:Number(code)>=6?"evidencia-literal":"evidencia")+'"'));
- assert(html.includes('data-source="'+code+'"'));
  const mapText=fs.readFileSync(root+`analisis-fuente/f${code}-analysis-map.json`,"utf8");
  assert(!/drive\.google\.com|docs\.google\.com|notebooklm\.google\.com|ide[a]?lab\.research2026@gmail\.com/i.test(mapText),`Identificador privado en ${id}`);
  const map=JSON.parse(mapText);
@@ -323,7 +332,7 @@ for(const person of joined.nodes.filter(n=>n.kind==="Persona")){
 for(const id of jesuits)assert.equal(affiliations(joined.edges,id).length,1,"Revisar pertenencia jesuita de "+id);
 for(const id of ["f105-kepler","libro-sapiens-galileo-galilei","f106-pau","f107-cat2","f42-jesus"])
  assert.equal(affiliations(joined.edges,id).length,0,"La mera relación con los jesuitas no indica pertenencia");
-assert(html.includes('data-source="108"')&&config["108"].url.endsWith("v=0esR2KrhWE8")&&config["108"].captionCount===507,"F108 debe ser la conferencia de Teilhard");
+assert(config["108"].url.endsWith("v=0esR2KrhWE8")&&config["108"].captionCount===507,"F108 debe ser la conferencia de Teilhard");
 // Lote de nombres detectados en F01–F10. Una fila puede contener varias menciones.
 const nameBatch=["01","02","03","04","05","06","07","08","09","10"].map(code=>{
  const decisions=additions[code].decisions;
@@ -428,7 +437,7 @@ for(const code of archiveReadings){
  const canonical=progress.sourceCatalog.entries.find(s=>s.order===Number(code)).canonicalDriveReview;
  const lines=transcript.captions;
  assert(pages.includes("for source in 02 03 04 "+archiveReadings.join(" ")+"; do"));
- assert(html.includes('data-source="'+code+'"')&&links.includes('/analisis-fuente/?f='+code+'&'));
+ assert(links.includes('/analisis-fuente/?f='+code+'&'));
  assert.equal(map.source,F); assert.equal(transcript.source,F);
  assert.equal(map.referenceCount,map.entries.length);
  assert.equal(map.captionCount,lines.length); assert.equal(data.captionCount,lines.length);
