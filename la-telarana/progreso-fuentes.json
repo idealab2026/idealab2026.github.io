@@ -34047,7 +34047,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "f02e9100d1af30ca479d1ba9d71775f0bc089cd4ba0243c42a97c4b4ba78e369",
+          "timecodedTranscriptSegments": 111,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 17912,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 17525
         },
         "analysisCoverage": {
           "percent": 25,
@@ -34106,6 +34115,51 @@
               "findings": "Intifadas, OLP, Hamás, Oslo y separación de cronologías de Gaza, Acuerdos de Abraham, ataques de octubre de 2023, guerra de Gaza e intervenciones regionales, junto con valoraciones al corte del vídeo. Se conservan las comprobaciones anteriores sobre Sudán, recuentos, rehenes, 2025 y las distintas instituciones. Las conclusiones de una comisión, una orden de detención penal y las medidas provisionales de una corte se mantienen con su naturaleza y fecha respectivas. Se documenta el pasaje de los asentamientos mediante la resolución específica."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "tfrJxIKsh04",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "f02e9100d1af30ca479d1ba9d71775f0bc089cd4ba0243c42a97c4b4ba78e369",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 111,
+          "first": "00:00:00",
+          "last": "00:14:32",
+          "sourceTextSha256": "7aefd344f7d8a912fcdbb58b76dca40e68bf2a77be5dee5629e5b2337de77890",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "bc9f6b31eb18e6405a7da7402bf4409f29c9add480cc2ecf66bd9770b22980ca"
+            },
+            {
+              "start": 100,
+              "end": 111,
+              "sha256": "ea5e0d7247f35643a3a3f2f266ace509fe8c9fb6022da383ce60fe1ec2a56c1a"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 33,
+            "relacion": 47,
+            "idea": 21,
+            "acontecimiento": 2
+          },
+          "nameCases": 12,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 45,
+            "relacion": 59,
+            "idea": 21,
+            "acontecimiento": 2
+          }
         }
       },
       {
@@ -41555,7 +41609,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 46,
+    "captionFilesWithTimecodes": 47,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
