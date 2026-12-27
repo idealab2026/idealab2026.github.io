@@ -33605,7 +33605,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "16108e35545faac75211df4d2006746199c8a1cab17335ec0d4e1b823a8cd41a",
+          "timecodedTranscriptSegments": 816,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 130378,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 127754
         },
         "analysisCoverage": {
           "percent": 20,
@@ -33772,6 +33781,86 @@
               "findings": "El cierre comenta el libro sobre la Revolución francesa, la cronología como método y el libro sobre el Renacimiento anunciado para el 17 de septiembre de 2025. Las tesis artísticas e históricas del tramo pertenecen a la conversación editorial final. Se incluye la despedida en la revisión, sin convertir la promoción editorial en un hecho del conflicto. La mención interna a septiembre de 2025 sitúa el marco temporal de los comentarios de coyuntura."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "DvcxNoF2MCU",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "16108e35545faac75211df4d2006746199c8a1cab17335ec0d4e1b823a8cd41a",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 816,
+          "first": "00:00:00",
+          "last": "01:42:07",
+          "sourceTextSha256": "9b7c661ea48f3af0df3cba4cf3b8d53ce6daceec1c3709b0be696a9f0cd48d48",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "7519254c0ffb8cb1e30dd1abc9d638895803c8b9a3d9e6aced14cd5212990204"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "7018c94fbdb668c10cc27938b63e0871fe5386ebdd8664738fbcf1186ee886ed"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "080bd9d3a8e93ca36afcc27977ccab56a66bbd4a12f786daf738276f3b159c84"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "223db752172cb64f45533009ce61d8a1195282e469fa11f229174f701dfcbb94"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "1be127d463b1267ae1398f109e2f4032f9ee1dea1c41c123e5ff06dc13a62345"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "88ad1109f94e755dfe26aef6adac7eefd77b2184633c84177bf7cfeaaa0a7814"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "ab2fb322a16212a1e5bcb9863022ce02d158d22e8f7dd4c5faef2319c944e287"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "fd812ae7c5bde52c83441567cb7a0b73368c7da6256124e1408080bc435f7a16"
+            },
+            {
+              "start": 800,
+              "end": 816,
+              "sha256": "1b3b0622beace41eba3f88da2c1b98b7e219f38829c9b066516ff9535d35dedc"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 29,
+            "relacion": 38,
+            "idea": 48,
+            "acontecimiento": 1
+          },
+          "nameCases": 8,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 37,
+            "relacion": 46,
+            "idea": 48,
+            "acontecimiento": 1
+          }
         }
       },
       {
@@ -41417,7 +41506,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 44,
+    "captionFilesWithTimecodes": 45,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
