@@ -6500,5 +6500,218 @@
       }
     ],
     "orientation": "horizontal"
+  },
+  {
+    "code": "14",
+    "file": "f14-resumen-11s-ron-hidalgo-rossini.png",
+    "tags": "PÓDCAST  ·  F14",
+    "title": "11 de septiembre\nde 2001",
+    "credit": "Ron DiFrancesco · Sergio Hidalgo\nMark Rossini · Lorenzo Ramírez",
+    "accent": "23465A",
+    "tint": "E1EBF0",
+    "thesis": "El segundo impacto dejó claro que era un ataque. Mientras los pasajeros del vuelo 93 se organizaban gracias a llamadas de sus familias, distintas agencias aún intentaban reconstruir qué aviones habían sido secuestrados.",
+    "outline": [
+      {
+        "heading": "Salir de la torre sur",
+        "icon": "person",
+        "blocks": [
+          {
+            "start": "00:00:00",
+            "end": "00:03:58",
+            "title": "Diecisiete minutos",
+            "body": "A las 8:46 un avión golpeó la torre norte. Cuando el segundo alcanzó la torre sur a las 9:03, Ron DiFrancesco trabajaba en la planta 84.",
+            "icon": "clock",
+            "evidence": {
+              "idea": "00:00:12",
+              "support": "00:01:15"
+            }
+          },
+          {
+            "start": "00:03:58",
+            "end": "00:19:29",
+            "title": "La escalera",
+            "body": "El calor y el humo dificultaban la salida. DiFrancesco recuerda que arrancó un trozo de pladur para apoyarse y seguir bajando.",
+            "icon": "figure.walk",
+            "evidence": {
+              "idea": "00:11:30",
+              "support": "00:18:49"
+            }
+          },
+          {
+            "start": "00:19:29",
+            "end": "00:26:58",
+            "title": "Bajo el complejo",
+            "body": "Los equipos de rescate guiaron al grupo por los túneles del centro comercial. Ron oyó un estruendo y vio acercarse una bola de fuego.",
+            "icon": "flame",
+            "evidence": {
+              "idea": "00:20:56",
+              "support": "00:21:10"
+            }
+          },
+          {
+            "start": "00:26:58",
+            "end": "00:40:01",
+            "title": "Después del rescate",
+            "body": "Ron buscó ayuda psicológica tras el atentado. Atribuye a su fe el recuerdo de una voz que le pidió levantarse cuando estaba a punto de perder el conocimiento.",
+            "icon": "heart",
+            "evidence": {
+              "idea": "00:33:12",
+              "support": "00:36:48"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Cuatro vuelos",
+        "icon": "airplane",
+        "blocks": [
+          {
+            "start": "00:40:01",
+            "end": "00:51:08",
+            "title": "Una amenaza interior",
+            "body": "Sergio Hidalgo explica por qué costó reaccionar. Las defensas se habían preparado para un ataque exterior y los secuestros afectaban a vuelos comerciales internos.",
+            "icon": "airplane",
+            "evidence": {
+              "idea": "00:40:11",
+              "support": "00:47:09"
+            }
+          },
+          {
+            "start": "00:51:08",
+            "end": "00:58:09",
+            "title": "El aviso a Bush",
+            "body": "Bush visitaba una escuela en Florida cuando recibió la noticia del segundo impacto. Las cámaras grabaron el instante en que le comunicaron que el país estaba bajo ataque.",
+            "icon": "tv",
+            "evidence": {
+              "idea": "00:54:59",
+              "support": "00:55:36"
+            }
+          },
+          {
+            "start": "00:58:09",
+            "end": "01:02:52",
+            "title": "El Pentágono y el vuelo 93",
+            "body": "El tercer avión alcanzó el Pentágono. Los familiares alertaron a los pasajeros del cuarto de que los secuestradores podían usar también su avión como arma.",
+            "icon": "phone",
+            "evidence": {
+              "idea": "00:58:54",
+              "support": "01:02:50"
+            }
+          },
+          {
+            "start": "01:02:52",
+            "end": "01:12:43",
+            "title": "La reacción a bordo",
+            "body": "Los pasajeros intentaron recuperar el control del vuelo 93, que cayó en Pensilvania. Hidalgo remite a la Comisión del 11-S para seguir la secuencia de avisos y decisiones.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "01:02:58",
+              "support": "01:09:51"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Las alertas previas",
+        "icon": "doc",
+        "blocks": [
+          {
+            "start": "01:12:43",
+            "end": "01:23:19",
+            "title": "Un agente entre dos agencias",
+            "body": "Mark Rossini trabajaba para el FBI en una unidad de la CIA. Su misión era seguir a Bin Laden y a Al Qaeda antes de los atentados.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "01:12:58",
+              "support": "01:13:15"
+            }
+          },
+          {
+            "start": "01:23:19",
+            "end": "01:35:43",
+            "title": "El dato del visado",
+            "body": "Rossini recuerda que la CIA recibió una copia de un pasaporte con visado estadounidense. Afirma que se frenó el envío de esa información al FBI.",
+            "icon": "doc",
+            "evidence": {
+              "idea": "01:26:43",
+              "support": "01:27:25"
+            }
+          },
+          {
+            "start": "01:35:43",
+            "end": "01:47:54",
+            "title": "Una alarma sin fecha",
+            "body": "Rossini dice que las comunicaciones interceptadas apuntaban a un atentado. Faltaban el lugar y la fecha, y las pistas sobre las escuelas de vuelo estaban dispersas.",
+            "icon": "calendar",
+            "evidence": {
+              "idea": "01:38:15",
+              "support": "01:41:20"
+            }
+          },
+          {
+            "start": "01:47:54",
+            "end": "01:54:31",
+            "title": "El aviso de Phoenix",
+            "body": "El agente Ken Williams advirtió sobre alumnos de escuelas de vuelo. Rossini recuerda el memorando como otra pista que pudo haberse cruzado con las demás.",
+            "icon": "envelope",
+            "evidence": {
+              "idea": "01:51:21",
+              "support": "01:51:25"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Las consecuencias",
+        "icon": "globe",
+        "blocks": [
+          {
+            "start": "01:54:31",
+            "end": "02:04:16",
+            "title": "Una guerra abierta",
+            "body": "Ramírez sostiene que declarar la guerra al terror permitió ir cambiando de adversario. Cuestiona el seguimiento de dos secuestradores antes de su entrada en EE. UU.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "01:58:49",
+              "support": "02:00:54"
+            }
+          },
+          {
+            "start": "02:04:16",
+            "end": "02:22:24",
+            "title": "De las imágenes a Irak",
+            "body": "El segundo impacto se vio en directo. Ramírez cuestiona que se utilizara la conmoción para vincular a Sadam Huseín con los ataques y justificar la guerra en Irak.",
+            "icon": "tv",
+            "evidence": {
+              "idea": "02:07:02",
+              "support": "02:15:42"
+            }
+          },
+          {
+            "start": "02:22:24",
+            "end": "02:34:49",
+            "title": "Límites de las sospechas",
+            "body": "Ramírez plantea hipótesis sobre explosivos y contratos de seguro. Los cambios de póliza que cita por sí solos no demuestran conocimiento previo de los atentados.",
+            "icon": "magnifyingglass",
+            "evidence": {
+              "idea": "02:27:39",
+              "support": "02:31:35"
+            }
+          },
+          {
+            "start": "02:34:49",
+            "end": "02:42:14",
+            "title": "Vigilancia y crédito",
+            "body": "Ramírez asocia la Ley Patriota con la expansión de la vigilancia. En economía vincula la respuesta de tipos bajos con el aumento posterior de la deuda.",
+            "icon": "chart.bar",
+            "evidence": {
+              "idea": "02:36:45",
+              "support": "02:41:13"
+            }
+          }
+        ]
+      }
+    ],
+    "orientation": "horizontal"
   }
 ]
