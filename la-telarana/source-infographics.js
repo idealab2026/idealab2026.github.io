@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "71": "/la-telarana/infografias/f71-resumen-medico-y-propaganda.png",
   "70": "/la-telarana/infografias/f70-resumen-curia-y-secretos.png",
   "69": "/la-telarana/infografias/f69-resumen-mossad-y-limites.png",
   "68": "/la-telarana/infografias/f68-resumen-la-vida-y-la-pasion.png",
@@ -85,6 +86,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "71": "https://drive.google.com/file/d/13_XGQORGTRJ8afCEUYBuPbXHwjfsLXVK/view?usp=drivesdk",
   "70": "https://drive.google.com/file/d/1Wr-TL0d_tTHV6rMIrPQMyrrSa_rKTx8k/view?usp=drivesdk",
   "69": "https://drive.google.com/file/d/1rIgZaJDNjabZt5YabJJQKwDEkJiHpNz9/view?usp=drivesdk",
   "68": "https://drive.google.com/file/d/1xegxf5mtYfpLq2QQbmHUvxtfBwvVN3PX/view?usp=drivesdk",
