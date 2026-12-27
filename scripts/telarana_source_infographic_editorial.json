@@ -16352,5 +16352,140 @@
         ]
       }
     ]
+  },
+  {
+    "code": "56",
+    "file": "f56-resumen-identidades-y-fronteras.png",
+    "title": "Dos pueblos y una\ntierra en disputa",
+    "tags": "CHARLA  ·  F56",
+    "credit": "Judíos y palestinos\nHistoria de las identidades",
+    "accent": "315B59",
+    "tint": "E5EEE7",
+    "thesis": "Una tradición compartida puede sobrevivir a siglos de dispersión. Los cambios de soberanía y de fronteras ayudan a explicar por qué israelíes y palestinos reclaman derechos sobre la misma tierra.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cómo se forman las identidades",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "Un pueblo disperso",
+            "start": "00:00:00",
+            "end": "00:15:14",
+            "icon": "person.2",
+            "body": "El calendario, las comidas y los relatos bíblicos conectan a familias judías de países distintos. Sus costumbres varían según la comunidad.",
+            "evidence": {
+              "idea": "00:00:03",
+              "support": "00:08:24"
+            }
+          },
+          {
+            "title": "De Canaán a Egipto",
+            "start": "00:15:14",
+            "end": "00:32:42",
+            "icon": "scroll",
+            "body": "El Génesis sitúa a Abraham en Canaán y a José en la corte de Egipto. Las edades atribuidas a los patriarcas plantean problemas para fechar esos viajes.",
+            "evidence": {
+              "idea": "00:21:40",
+              "support": "00:29:35"
+            }
+          },
+          {
+            "title": "La tierra prometida",
+            "start": "00:32:42",
+            "end": "00:43:18",
+            "icon": "figure.walk",
+            "body": "La tradición presenta a Moisés como guía de la salida de Egipto. Josué lo sucede y entra en la tierra que Moisés solo alcanza a ver.",
+            "evidence": {
+              "idea": "00:36:40",
+              "support": "00:39:26"
+            }
+          },
+          {
+            "title": "Del exilio a Janucá",
+            "start": "00:43:18",
+            "end": "00:51:55",
+            "icon": "flame",
+            "body": "El dominio persa permitió el regreso de exiliados a Jerusalén. Siglos después, la revuelta contra Antíoco IV quedó en la memoria de Janucá.",
+            "evidence": {
+              "idea": "00:46:06",
+              "support": "00:49:49"
+            }
+          },
+          {
+            "title": "Roma y el Templo",
+            "start": "00:51:55",
+            "end": "00:59:22",
+            "icon": "building.columns",
+            "body": "En el año 70 los romanos destruyeron el Segundo Templo. Ya había comunidades judías fuera de Judea antes de esa guerra.",
+            "evidence": {
+              "idea": "00:52:38",
+              "support": "00:55:41"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De los imperios a los Estados",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "Jerusalén y el islam",
+            "start": "00:59:22",
+            "end": "01:11:02",
+            "icon": "moon.stars",
+            "body": "La población de la región ya tenía orígenes diversos. El islam incorporó Jerusalén a su geografía sagrada y asoció la Roca con el ascenso de Mahoma.",
+            "evidence": {
+              "idea": "01:02:03",
+              "support": "01:06:13"
+            }
+          },
+          {
+            "title": "Dos nacionalismos",
+            "start": "01:11:02",
+            "end": "01:23:28",
+            "icon": "flag",
+            "body": "El sionismo defendía un hogar nacional judío antes del Holocausto. En Palestina chocó con el nacionalismo árabe durante el Mandato británico.",
+            "evidence": {
+              "idea": "01:15:55",
+              "support": "01:23:06"
+            }
+          },
+          {
+            "title": "Guerra y refugio",
+            "start": "01:23:28",
+            "end": "01:27:38",
+            "icon": "house",
+            "body": "La fundación de Israel en 1948 coincidió con la guerra contra los Estados árabes vecinos. Cientos de miles de palestinos perdieron su hogar y muchos no pudieron regresar.",
+            "evidence": {
+              "idea": "01:25:05",
+              "support": "01:26:22"
+            }
+          },
+          {
+            "title": "A quién reconocer",
+            "start": "01:27:38",
+            "end": "01:32:09",
+            "icon": "doc",
+            "body": "El reconocimiento diplomático de Palestina deja abierta la cuestión de quién gobierna. La división entre Hamás y Fatah dificulta una representación común.",
+            "evidence": {
+              "idea": "01:30:07",
+              "support": "01:31:02"
+            }
+          },
+          {
+            "title": "Mapas diferentes",
+            "start": "01:32:09",
+            "end": "01:36:43",
+            "icon": "map",
+            "body": "El reparto propuesto por la ONU en 1947 y el territorio ocupado en 1967 corresponden a momentos distintos. Confundirlos oculta cómo cambió el control de la tierra.",
+            "evidence": {
+              "idea": "01:33:07",
+              "support": "01:33:26"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
