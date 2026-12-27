@@ -1882,6 +1882,208 @@
           "reason": "El texto incluye palabras de enlace y un nombre que queda identificado dentro del fragmento."
         }
       ]
+    },
+    "F74": {
+      "decisions": [
+        {
+          "key": "F74/88/57/88/61/0f11cf9dd7f745bf",
+          "text": "Dios",
+          "discard": true,
+          "reason": "La expresión gracias a Dios funciona como fórmula de habla."
+        },
+        {
+          "key": "F74/203/7/203/13/98c71964e1cc79dd",
+          "text": "Albert",
+          "entity": "sf1821-albert-speer",
+          "reason": "Se habla de las memorias de Speer, no de un personaje de ficción."
+        },
+        {
+          "key": "F74/203/44/203/50/98c71964e1cc79dd",
+          "text": "Albert",
+          "entity": "sf1821-albert-speer",
+          "reason": "Se habla de las memorias de Speer, no de un personaje de ficción."
+        },
+        {
+          "key": "F74/215/22/215/25/a907b14e7c1ce50d",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "Nombre acompañado de la transcripción del apellido Braun."
+        },
+        {
+          "key": "F74/346/57/346/62/4e1a5f59c0758c8e",
+          "text": "María",
+          "entity": "f71-maria-reiter",
+          "reason": "La alusión al lugar y edad apunta de forma tentativa a Maria Reiter."
+        },
+        {
+          "key": "F74/350/63/350/66/7a9611bde3989bad",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "Nombre acompañado de la transcripción del apellido Braun."
+        },
+        {
+          "key": "F74/354/21/354/24/a303b6fd14875382",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "Nombre acompañado de la transcripción del apellido Braun."
+        },
+        {
+          "key": "F74/356/78/356/81/7447374e9801aa64",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "Nombre acompañado de la transcripción del apellido Braun."
+        },
+        {
+          "key": "F74/366/104/366/107/7e10d3dfe5b2ab64",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "Nombre acompañado de la transcripción del apellido Braun."
+        },
+        {
+          "key": "F74/420/10/420/20/57c8cc547c6f3390",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Se habla de un sistema de registro. No se cita la obra de Mario Conde."
+        },
+        {
+          "key": "F74/421/19/421/29/87168c036cb7e65f",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Se habla de un sistema de registro. No se cita la obra de Mario Conde."
+        },
+        {
+          "key": "F74/469/127/469/131/d0374b4bb2368e89",
+          "text": "Dios",
+          "entity": "f74-diosdado-cabello",
+          "reason": "El subtítulo separa el nombre del dirigente venezolano."
+        },
+        {
+          "key": "F74/484/48/484/59/2e5bbc63a5a34370",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "La profesión se usa en plural sin alusión al título del libro."
+        },
+        {
+          "key": "F74/530/84/530/87/99657b384fd06566",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "Nombre acompañado de la transcripción del apellido Braun."
+        },
+        {
+          "key": "F74/539/130/539/141/a4e8347ac7471b0b",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "La profesión se usa en plural sin alusión al título del libro."
+        },
+        {
+          "key": "F74/582/77/582/80/5186bee20f9a8797",
+          "text": "Eva",
+          "entity": "f74-eva-braun",
+          "reason": "Nombre acompañado de la transcripción del apellido Braun."
+        },
+        {
+          "key": "F74/640/135/640/139/daadd2b9310574d6",
+          "text": "Dios",
+          "discard": true,
+          "reason": "Es una interjección. No se habla del referente religioso."
+        },
+        {
+          "key": "F74/670/74/670/82/34fd6ac8b065f53b",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "Describe la elección de pontífice y no una película."
+        },
+        {
+          "key": "F74/670/104/670/112/34fd6ac8b065f53b",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "Describe la elección de pontífice y no una película."
+        },
+        {
+          "key": "F74/710/82/710/90/adae8b667c4534a0",
+          "text": "cónclave",
+          "entity": "f71-conclave-papal",
+          "reason": "Describe la elección de pontífice y no una película."
+        },
+        {
+          "key": "F74/798/61/798/68/4f6e005ff030fd2a",
+          "text": "Abraham",
+          "entity": "f69-acuerdos-de-abraham",
+          "reason": "Nombre de los acuerdos de normalización diplomática."
+        },
+        {
+          "key": "F74/929/33/929/36/58c08decceab081d",
+          "text": "Ali",
+          "entity": "f74-dirigente-irani-citado-en-f74",
+          "reason": "Pasaje sobre Irán sin vinculación al personaje literario."
+        },
+        {
+          "key": "F74/945/64/945/75/9669c2debf4ddd41",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "La profesión se usa en plural sin alusión al título del libro."
+        },
+        {
+          "key": "F74/950/99/950/110/7c0c7b53a06040d6",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "La profesión se usa en plural sin alusión al título del libro."
+        },
+        {
+          "key": "F74/964/38/964/42/b339deac78e00733",
+          "text": "Dios",
+          "entity": "vf150-hizbula",
+          "reason": "Traducción del nombre de la organización libanesa."
+        },
+        {
+          "key": "F74/116/55/116/70/e02b758903f29b72",
+          "text": "Mientras Hitler",
+          "discard": true,
+          "reason": "El conector o la respuesta contigua no forma parte del nombre ya marcado."
+        },
+        {
+          "key": "F74/312/63/312/79/ad13128c3317213b",
+          "text": "Frente de Guerra",
+          "discard": true,
+          "reason": "Es el lugar genérico de los combates, no una organización con ese nombre."
+        },
+        {
+          "key": "F74/442/71/442/77/57aa9d719f58b859",
+          "text": "Romano",
+          "discard": true,
+          "reason": "Se usa como adjetivo de emperador. Se barajan Tiberio y Augusto."
+        },
+        {
+          "key": "F74/520/114/520/129/7c2ad1243bc61c0c",
+          "text": "Dicker Casillas",
+          "discard": true,
+          "reason": "La comparación con los relojes en la pausa publicitaria contiene una grafía ambigua. No permite identificar una marca o una persona con seguridad."
+        },
+        {
+          "key": "F74/754/31/754/53/2747215e3219003a",
+          "text": "Vox de Santiago Vascal",
+          "discard": true,
+          "reason": "La frase concatena dos referencias que tienen su marcado individual."
+        },
+        {
+          "key": "F74/896/0/896/14/d815d6277a11759f",
+          "text": "Solamente Irán",
+          "discard": true,
+          "reason": "El conector o la respuesta contigua no forma parte del nombre ya marcado."
+        },
+        {
+          "key": "F74/962/99/962/112/e0cb650d06d0ad8c",
+          "text": "Israel Beirut",
+          "discard": true,
+          "reason": "La frase concatena dos referencias que tienen su marcado individual."
+        },
+        {
+          "key": "F74/1017/103/1017/116/ca53426228d805a8",
+          "text": "Hitler Exacto",
+          "discard": true,
+          "reason": "El conector o la respuesta contigua no forma parte del nombre ya marcado."
+        }
+      ]
     }
   }
 }

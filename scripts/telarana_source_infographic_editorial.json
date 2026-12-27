@@ -19282,5 +19282,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "74",
+    "file": "f74-resumen-hitler-medico-y-testigos.png",
+    "title": "Hitler ante el espejo\nde sus testigos",
+    "tags": "PÓDCAST  ·  F74",
+    "credit": "Eric Frattini y Roberto Vaquero\nVaquero Podcast",
+    "accent": "713F36",
+    "tint": "F4E7DE",
+    "thesis": "El diario del médico registra tratamientos. Las memorias de los allegados describen la vida privada de Hitler. Para reconstruir su muerte importa distinguir qué vio cada testigo y qué restos se examinaron.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "El ascenso y el médico",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "La crisis y los votos",
+            "start": "00:00:00",
+            "end": "00:11:10",
+            "icon": "person.2",
+            "body": "La ruina tras la guerra favoreció mensajes simples y una búsqueda de culpables. Frattini destaca cuánto ensayaba Hitler los gestos que daban espontaneidad a sus discursos.",
+            "evidence": {
+              "idea": "00:05:46",
+              "support": "00:06:46"
+            }
+          },
+          {
+            "title": "El coste de ceder",
+            "start": "00:11:10",
+            "end": "00:15:17",
+            "icon": "globe",
+            "body": "El invitado recuerda la promesa de paz de Chamberlain mientras Hitler se rearmaba. Recurre a Crimea para discutir cuándo una concesión puede animar a exigir otra.",
+            "evidence": {
+              "idea": "00:14:05",
+              "support": "00:14:40"
+            }
+          },
+          {
+            "title": "El diario de Morell",
+            "start": "00:15:17",
+            "end": "00:20:14",
+            "icon": "doc",
+            "body": "El médico anotaba sus tratamientos. El invitado le atribuye desde estimulantes hasta placebos, pero una receta aislada no demuestra dependencia ni explica una orden militar.",
+            "evidence": {
+              "idea": "00:16:00",
+              "support": "00:18:47"
+            }
+          },
+          {
+            "title": "La fatiga en campaña",
+            "start": "00:20:14",
+            "end": "00:23:35",
+            "icon": "clock",
+            "body": "El Pervitin se vendía incluso para adelgazar. Frattini relata que el ejército lo distribuyó para mantener despiertos a los soldados y describe ensayos con placebo.",
+            "evidence": {
+              "idea": "00:22:06",
+              "support": "00:23:06"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "El círculo privado y la imagen pública",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "title": "La salida de Berlín",
+            "start": "00:23:35",
+            "end": "00:30:10",
+            "icon": "shield",
+            "body": "Según Frattini, Morell temía que las SS lo culparan si Hitler sufría una sobredosis. El médico contó que el propio dictador le ordenó abandonar el búnker y quitarse el uniforme.",
+            "evidence": {
+              "idea": "00:26:28",
+              "support": "00:27:40"
+            }
+          },
+          {
+            "title": "Los testimonios íntimos",
+            "start": "00:30:10",
+            "end": "00:42:53",
+            "icon": "person.2",
+            "body": "Frattini interpreta el gesto de recostarse en el regazo de Winifred Wagner como búsqueda de afecto. Sus relatos sobre adolescentes proceden de testimonios y requieren contraste.",
+            "evidence": {
+              "idea": "00:39:42",
+              "support": "00:42:29"
+            }
+          },
+          {
+            "title": "Las visitas al Berghof",
+            "start": "00:42:53",
+            "end": "00:47:28",
+            "icon": "house",
+            "body": "Eva Braun podía estar con los allegados de Hitler, pero quedaba fuera de ciertas visitas oficiales. El invitado ve en esa separación una forma de cuidar la imagen pública.",
+            "evidence": {
+              "idea": "00:43:26",
+              "support": "00:44:05"
+            }
+          },
+          {
+            "title": "Propaganda y negocios",
+            "start": "00:47:28",
+            "end": "00:51:42",
+            "icon": "flag",
+            "body": "La cámara de Riefenstahl convirtió el congreso de Núremberg en una exhibición de masas. Frattini cita a Ford y a industriales alemanes al hablar de los apoyos económicos.",
+            "evidence": {
+              "idea": "00:49:31",
+              "support": "00:50:56"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "La derrota y las pruebas del búnker",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "Dos desafíos al mando",
+            "start": "00:51:42",
+            "end": "01:02:42",
+            "icon": "map",
+            "body": "Hitler conocía la campaña de Napoleón y aun así invadió la Unión Soviética. En Berlín, una placa recuerda a los militares ejecutados tras el fracaso de la operación Valquiria.",
+            "evidence": {
+              "idea": "00:52:25",
+              "support": "00:58:02"
+            }
+          },
+          {
+            "title": "Qué pudo oírse",
+            "start": "01:02:42",
+            "end": "01:07:19",
+            "icon": "mic",
+            "body": "La cocinera dejó de recibir encargos antes de la muerte de Hitler. Frattini pregunta si el personal habría podido oír un disparo a través de las puertas del búnker.",
+            "evidence": {
+              "idea": "01:05:24",
+              "support": "01:06:25"
+            }
+          },
+          {
+            "title": "Río y submarinos",
+            "start": "01:07:19",
+            "end": "01:14:07",
+            "icon": "globe",
+            "body": "Frattini atribuye a Andrópov la orden de destruir los restos. Que dos submarinos alemanes llegaran a Mar del Plata no acredita que Hitler viajara en ellos.",
+            "evidence": {
+              "idea": "01:09:48",
+              "support": "01:12:38"
+            }
+          },
+          {
+            "title": "Dos restos distintos",
+            "start": "01:14:07",
+            "end": "01:19:48",
+            "icon": "magnifyingglass",
+            "body": "El invitado mezcla el cráneo y la mandíbula. El resultado de ADN femenino corresponde al fragmento craneal. La identificación dental se apoya en la comparación de las prótesis.",
+            "evidence": {
+              "idea": "01:14:31",
+              "support": "01:18:39"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De Roma a Beirut y Madrid",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "Quién elige obispos",
+            "start": "01:19:48",
+            "end": "01:29:04",
+            "icon": "building.columns",
+            "body": "El cónclave atrae miles de cámaras a Roma. Frattini sitúa otra forma de poder en la negociación entre la Santa Sede y Pekín sobre quién nombra a los obispos en China.",
+            "evidence": {
+              "idea": "01:21:51",
+              "support": "01:26:44"
+            }
+          },
+          {
+            "title": "Dos debates en España",
+            "start": "01:29:04",
+            "end": "01:45:52",
+            "icon": "map",
+            "body": "La posición sobre el Sáhara condiciona la relación con Marruecos y Argelia. En migración, el invitado cita la carga de los consulados a partir de una conversación en Madrid.",
+            "evidence": {
+              "idea": "01:34:45",
+              "support": "01:42:33"
+            }
+          },
+          {
+            "title": "Irán y el Líbano",
+            "start": "01:45:52",
+            "end": "01:57:55",
+            "icon": "globe",
+            "body": "Frattini señala el programa nuclear y los misiles como obstáculos para pactar. En Beirut recuerda cómo las tiendas de lujo sustituyeron el bazar y la vivienda se encareció.",
+            "evidence": {
+              "idea": "01:49:50",
+              "support": "01:55:47"
+            }
+          },
+          {
+            "title": "Dinero y memoria",
+            "start": "01:57:55",
+            "end": "02:02:30",
+            "icon": "banknote",
+            "body": "Ante las cifras de recaudación, Vaquero y Frattini preguntan en qué se gastó el dinero. El periodista cierra con dos recuerdos personales, sus visitas a los restos de Franco y Lenin.",
+            "evidence": {
+              "idea": "01:58:47",
+              "support": "02:00:43"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

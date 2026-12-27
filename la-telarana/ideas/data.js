@@ -111977,17 +111977,17 @@ window.IDEALAB_IDEAS_GRAPH = {
         "sourceId": "F74",
         "title": "La vida secreta de Hitler: adicciones, hombres y menores | Eric Frattini #98",
         "author": "Eric Frattini y Roberto Vaquero",
-        "location": "Transcripción manual de Drive, caracteres UTF-16 [147120, 151270)",
+        "location": "Transcripción manual de Drive, caracteres UTF-16 [147083, 149972)",
         "exactQuote": false
       },
       "inquiry": "¿Qué lecturas históricas permite cada lugar y qué actores decidieron su presentación?",
       "evidence": [
         {
           "sourceId": "F74",
-          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [147120, 151270)",
+          "anchor": "Transcripción manual de Drive, caracteres UTF-16 [147083, 149972)",
           "characterRange": [
-            147120,
-            151270
+            147083,
+            149972
           ],
           "speaker": "Eric Frattini y Roberto Vaquero",
           "role": "atribucion_textual",
