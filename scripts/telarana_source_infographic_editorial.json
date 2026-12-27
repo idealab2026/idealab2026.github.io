@@ -7377,5 +7377,217 @@
       }
     ],
     "orientation": "horizontal"
+  },
+  {
+    "code": "18",
+    "file": "f18-resumen-archivos-epstein-y-poder.png",
+    "tags": "PÓDCAST  ·  F18",
+    "title": "Los archivos Epstein\ny las redes de poder",
+    "credit": "Rubén Gisbert y Lorenzo Ramírez\nDel expediente a la economía digital",
+    "accent": "6E3445",
+    "tint": "F1E5E5",
+    "thesis": "Gisbert y Ramírez ven una pugna de poder en la difusión de los archivos Epstein. Un correo puede documentar un contacto. Probar quién tomó una decisión y por qué exige más pruebas.",
+    "outline": [
+      {
+        "heading": "Quién abre los archivos",
+        "icon": "doc.text",
+        "blocks": [
+          {
+            "start": "00:00:00",
+            "end": "00:05:46",
+            "title": "Rivales que se necesitan",
+            "body": "Ramírez descarta una ruptura rápida entre Washington y Pekín. Ambos necesitan tiempo para sustituir los suministros que compran al otro sin dañar su economía.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "00:02:22",
+              "support": "00:04:32"
+            }
+          },
+          {
+            "start": "00:05:46",
+            "end": "00:09:37",
+            "title": "Dos hipótesis",
+            "body": "Gisbert pregunta si la Casa Blanca intenta contener el daño o si alguien de dentro presiona a Trump. Ramírez cree que ambas motivaciones podrían coexistir.",
+            "icon": "questionmark.circle",
+            "evidence": {
+              "idea": "00:06:19",
+              "support": "00:07:20"
+            }
+          },
+          {
+            "start": "00:09:37",
+            "end": "00:11:45",
+            "title": "Una promesa pendiente",
+            "body": "Ramírez recuerda que parte de la base de Trump reclamó abrir los archivos. Cuestiona cuánto queda por divulgar y teme que la demora le cueste votos en las legislativas.",
+            "icon": "doc.text",
+            "evidence": {
+              "idea": "00:09:47",
+              "support": "00:11:03"
+            }
+          },
+          {
+            "start": "00:11:45",
+            "end": "00:15:12",
+            "title": "Un partido dividido",
+            "body": "Gisbert destaca que un congresista republicano de Kentucky impulsó la publicación. Ve en la reacción de Trump una fractura dentro de su propio partido.",
+            "icon": "building.columns",
+            "evidence": {
+              "idea": "00:12:25",
+              "support": "00:14:51"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Entre el contacto y la influencia",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "start": "00:15:12",
+            "end": "00:25:36",
+            "title": "Dinero y acceso",
+            "body": "Ramírez sigue los contactos de Epstein desde Wall Street hasta los científicos del MIT. Interpreta esos vínculos como una vía para ganar influencia sobre sus interlocutores.",
+            "icon": "person.3",
+            "evidence": {
+              "idea": "00:18:10",
+              "support": "00:21:37"
+            }
+          },
+          {
+            "start": "00:25:36",
+            "end": "00:33:39",
+            "title": "Qué llegó a portada",
+            "body": "Gisbert propone dedicar periodistas a revisar el archivo de Justicia. Ramírez reprocha a varios diarios que volvieran al príncipe Andrés y a Clinton, casos ya conocidos.",
+            "icon": "doc.text.magnifyingglass",
+            "evidence": {
+              "idea": "00:26:01",
+              "support": "00:27:37"
+            }
+          },
+          {
+            "start": "00:33:39",
+            "end": "00:43:13",
+            "title": "El coste de atacar a Irán",
+            "body": "Ramírez cuestiona que Washington pueda proteger a todos sus aliados frente a una respuesta iraní. Advierte de que perder credibilidad en la región afectaría también a Taiwán.",
+            "icon": "shield",
+            "evidence": {
+              "idea": "00:37:03",
+              "support": "00:39:15"
+            }
+          },
+          {
+            "start": "00:43:13",
+            "end": "00:56:05",
+            "title": "Avisos y petróleo",
+            "body": "Ramírez atribuye a Egipto un papel de intermediario en los avisos de ataques. Cree que una mayor oferta de crudo iraní pondría a prueba las cuotas de la OPEP.",
+            "icon": "drop",
+            "evidence": {
+              "idea": "00:47:27",
+              "support": "00:52:36"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Acuerdos y fronteras",
+        "icon": "globe",
+        "blocks": [
+          {
+            "start": "00:56:05",
+            "end": "01:02:33",
+            "title": "Vox y Marruecos",
+            "body": "Ramírez cuestiona cómo encaja el apoyo de Vox a Israel con sus críticas a Marruecos. Señala la cooperación militar entre ambos países como motivo de esa tensión.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "00:58:17",
+              "support": "01:00:14"
+            }
+          },
+          {
+            "start": "01:02:33",
+            "end": "01:09:06",
+            "title": "Negocios en Davos",
+            "body": "En los planes para Gaza, Ramírez pregunta quién gestionaría los servicios tras la reconstrucción. En Davos contrasta el discurso de Milei con el peso de banqueros en su equipo.",
+            "icon": "building.columns",
+            "evidence": {
+              "idea": "01:04:16",
+              "support": "01:07:23"
+            }
+          },
+          {
+            "start": "01:09:06",
+            "end": "01:14:19",
+            "title": "Deuda y diplomacia",
+            "body": "Ramírez plantea que China podría ganar influencia comprando deuda europea. También cree que Zelenski espera a ver cómo cambia la posición política de Trump.",
+            "icon": "banknote",
+            "evidence": {
+              "idea": "01:11:34",
+              "support": "01:12:45"
+            }
+          },
+          {
+            "start": "01:14:19",
+            "end": "01:18:37",
+            "title": "Las bases de Groenlandia",
+            "body": "Al buscar el texto del anuncio sobre Groenlandia, Ramírez vuelve al tratado de 1951. A su juicio, ese marco ya daba a EE. UU. amplias facultades sobre las bases.",
+            "icon": "map",
+            "evidence": {
+              "idea": "01:15:19",
+              "support": "01:15:34"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Tecnología y dinero",
+        "icon": "banknote",
+        "blocks": [
+          {
+            "start": "01:18:37",
+            "end": "01:25:45",
+            "title": "Un correo en inglés",
+            "body": "Gisbert lee un mensaje que atribuye a Peter Thiel sobre Obama y la primavera árabe. La frase invita a imaginar una intención. Ese condicional deja abierta la hipótesis.",
+            "icon": "envelope",
+            "evidence": {
+              "idea": "01:18:53",
+              "support": "01:19:42"
+            }
+          },
+          {
+            "start": "01:25:45",
+            "end": "01:32:34",
+            "title": "La disputa con Musk",
+            "body": "Ramírez cree que la pelea pública favorece tanto a Sánchez como a Musk. Alega que Europa sigue dependiendo de proveedores estadounidenses para operar sus plataformas.",
+            "icon": "bubble.left.and.bubble.right",
+            "evidence": {
+              "idea": "01:26:10",
+              "support": "01:28:46"
+            }
+          },
+          {
+            "start": "01:32:34",
+            "end": "01:41:13",
+            "title": "El coste de la nube",
+            "body": "Ramírez distingue la ubicación del servidor del control de los datos. Suma otro límite a los centros de datos en España, la necesidad de electricidad a todas horas.",
+            "icon": "bolt",
+            "evidence": {
+              "idea": "01:32:56",
+              "support": "01:36:05"
+            }
+          },
+          {
+            "start": "01:41:13",
+            "end": "01:52:46",
+            "title": "Pagar o ahorrar",
+            "body": "Una moneda estable intenta seguir al dólar mediante reservas. Para Bitcoin, Ramírez distingue guardar valor de pagar a diario, que exige aceptación y facilidad de uso.",
+            "icon": "banknote",
+            "evidence": {
+              "idea": "01:45:29",
+              "support": "01:50:25"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
