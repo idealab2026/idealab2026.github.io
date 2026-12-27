@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "55": "/la-telarana/infografias/f55-resumen-exodo-y-evidencia.png",
   "54": "/la-telarana/infografias/f54-resumen-dar-y-aprender.png",
   "53": "/la-telarana/infografias/f53-resumen-arqueologia-y-mitos.png",
   "52": "/la-telarana/infografias/f52-resumen-roma-martin.png",
@@ -70,6 +71,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "55": "https://drive.google.com/file/d/1PMdfsZYMJtp_7xtU4qvxPm05nxPH8ZRC/view?usp=drivesdk",
   "54": "https://drive.google.com/file/d/1uCjBXezYUYYkfArEijUabOBI4HGjQeW_/view?usp=drivesdk",
   "53": "https://drive.google.com/file/d/1Qck1BK99KHGZitcgbiBoy3IjCNHO2vl8/view?usp=drivesdk",
   "52": "https://drive.google.com/file/d/1Ebgs1k0NUKm7PhXpiNUtV-bnjdRE6ofZ/view?usp=drivesdk",
