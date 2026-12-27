@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "53": "/la-telarana/infografias/f53-resumen-arqueologia-y-mitos.png",
   "52": "/la-telarana/infografias/f52-resumen-roma-martin.png",
   "51": "/la-telarana/infografias/f51-resumen-atlantida-cadiz.png",
   "50": "/la-telarana/infografias/f50-resumen-mitos-en-la-historia.png",
@@ -68,6 +69,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "53": "https://drive.google.com/file/d/1Qck1BK99KHGZitcgbiBoy3IjCNHO2vl8/view?usp=drivesdk",
   "52": "https://drive.google.com/file/d/1Ebgs1k0NUKm7PhXpiNUtV-bnjdRE6ofZ/view?usp=drivesdk",
   "51": "https://drive.google.com/file/d/18Sr84lKTvcUXJ3jZPVxpMzR-apd2imbQ/view?usp=drivesdk",
   "50": "https://drive.google.com/file/d/1NuXADXJMcZq7Id4xDE-lj4t11idPXvK7/view?usp=drivesdk",

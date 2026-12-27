@@ -15947,5 +15947,129 @@
         ]
       }
     ]
+  },
+  {
+    "code": "53",
+    "file": "f53-resumen-arqueologia-y-mitos.png",
+    "title": "De Guiza a los mitos\ndel diluvio",
+    "tags": "PÓDCAST  ·  F53",
+    "credit": "Tito Vivas\nArqueología y memoria",
+    "accent": "88522E",
+    "tint": "F6E8D8",
+    "thesis": "Una pirámide puede cumplir una función funeraria aunque no contenga un entierro. Vivas insiste en preguntar qué permite afirmar cada objeto antes de decidir qué historia contar con él.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Con qué se construye una explicación",
+        "icon": "triangle",
+        "blocks": [
+          {
+            "title": "Peso y altura",
+            "start": "00:00:00",
+            "end": "00:03:38",
+            "icon": "triangle",
+            "body": "La base ancha reparte el peso y da estabilidad a la pirámide. La elevación hacia el cielo también expresaba la relación del rey con lo sagrado.",
+            "evidence": {
+              "idea": "00:01:18",
+              "support": "00:01:58"
+            }
+          },
+          {
+            "title": "Una tumba vacía",
+            "start": "00:03:38",
+            "end": "00:05:43",
+            "icon": "archivebox",
+            "body": "Una construcción concebida para el culto funerario podía cambiar de uso o quedar sin ocupar. La ausencia de un cuerpo no resuelve su función inicial.",
+            "evidence": {
+              "idea": "00:04:02",
+              "support": "00:04:13"
+            }
+          },
+          {
+            "title": "Visitantes del espacio",
+            "start": "00:05:43",
+            "end": "00:12:24",
+            "icon": "sparkles",
+            "body": "Erich von Däniken popularizó una idea anterior con Carros de los dioses. La carrera espacial hizo familiar imaginar astronautas al interpretar monumentos antiguos.",
+            "evidence": {
+              "idea": "00:07:29",
+              "support": "00:07:54"
+            }
+          },
+          {
+            "title": "Imágenes heredadas",
+            "start": "00:12:24",
+            "end": "00:20:56",
+            "icon": "eye",
+            "body": "La Cleopatra de Elizabeth Taylor familiariza al público con una época. También el relato de un colapso en Rapa Nui puede convertirse en advertencia antes de comprobar cómo cambió la población.",
+            "evidence": {
+              "idea": "00:13:54",
+              "support": "00:18:35"
+            }
+          },
+          {
+            "title": "A quién se recuerda",
+            "start": "00:20:56",
+            "end": "00:32:03",
+            "icon": "map",
+            "body": "Vivas recupera el viaje de Pedro Páez a las fuentes del Nilo Azul. Howard Carter llegó a Egipto con diecisiete años como dibujante, mucho antes de encontrar la tumba de Tutankamón.",
+            "evidence": {
+              "idea": "00:23:55",
+              "support": "00:28:26"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "El lugar cambia lo que se ve",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "La leona en la sombra",
+            "start": "00:32:03",
+            "end": "00:37:12",
+            "icon": "sun.max",
+            "body": "En una capilla de Karnak, los ojos tardan en adaptarse a la oscuridad. La aparición gradual de la estatua de Sejmet ayuda a explicar la intensidad de la experiencia.",
+            "evidence": {
+              "idea": "00:34:47",
+              "support": "00:35:23"
+            }
+          },
+          {
+            "title": "Reunirse para creer",
+            "start": "00:37:12",
+            "end": "00:41:38",
+            "icon": "building.columns",
+            "body": "Los recintos de Göbekli Tepe abren una posibilidad. Reunirse para celebrar ritos pudo contribuir a organizar la comunidad y a sostener el trabajo colectivo.",
+            "evidence": {
+              "idea": "00:38:34",
+              "support": "00:39:30"
+            }
+          },
+          {
+            "title": "La isla que aparece",
+            "start": "00:41:38",
+            "end": "00:51:45",
+            "icon": "water.waves",
+            "body": "En Canarias se contaba que San Borondón aparecía y desaparecía. La persistencia del relato permite estudiar su transmisión aunque las expediciones no localizaran la isla.",
+            "evidence": {
+              "idea": "00:48:27",
+              "support": "00:51:27"
+            }
+          },
+          {
+            "title": "El agua y el arca",
+            "start": "00:51:45",
+            "end": "01:00:05",
+            "icon": "book",
+            "body": "Los relatos de inundación admiten causas locales diferentes. En Etiopía, la leyenda de Salomón y Menelik vincula las tablas de la Alianza con la identidad del reino.",
+            "evidence": {
+              "idea": "00:51:58",
+              "support": "00:55:49"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
