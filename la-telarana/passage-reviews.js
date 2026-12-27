@@ -37834,6 +37834,4085 @@ const reviews = {
     "passageAudit": true
   }
 };
+// Identidades ya presentes en otras fuentes, con cada mención en su contexto.
+Object.assign(reviews, {
+  "11": {
+    "metadata": {
+      "id": "idealab-f11-source",
+      "title": "Fernando Paz · Secretos de la Guerra Civil española",
+      "url": "https://www.youtube.com/watch?v=ifklD4aJXv8",
+      "sourceOrder": 11
+    },
+    "nodes": [
+      {
+        "id": "f13-churchill",
+        "name": "Winston Churchill",
+        "kind": "Persona",
+        "subtitle": "Persona · F11",
+        "note": "Fernando Paz cuenta que Churchill retiró la mano al embajador español cuando este fue a saludarlo.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f102-mac",
+        "name": "Antonio Machado",
+        "kind": "Persona",
+        "subtitle": "Persona · F11",
+        "note": "Paz contrapone la postura de Antonio Machado, partidario de la República, a la de su hermano Manuel.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "libro-espana-solucion-c03-picasso",
+        "name": "Pablo Picasso",
+        "kind": "Persona",
+        "subtitle": "Persona · F11",
+        "note": "Paz menciona a Picasso al comparar las posiciones políticas de los artistas y al explicar el encargo del Guernica.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f12-maranon",
+        "name": "Gregorio Marañón",
+        "kind": "Persona",
+        "subtitle": "Persona · F11",
+        "note": "La referencia a la Agrupación al Servicio de la República permite identificar a Marañón junto a Pérez de Ayala y Ortega.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f78-ortega",
+        "name": "José Ortega y Gasset",
+        "kind": "Persona",
+        "subtitle": "Persona · F11",
+        "note": "Paz enumera a los integrantes de la Agrupación al Servicio de la República y utiliza el apellido Ortega.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "libro-espana-solucion-c04-miguel-de-unamuno",
+        "name": "Miguel de Unamuno",
+        "kind": "Persona",
+        "subtitle": "Persona · F11",
+        "note": "Paz incluye a Unamuno entre los autores del 98 al comentar sus posiciones al comienzo de la guerra.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f11-rev-f13-churchill",
+        "a": "f11-episodio",
+        "b": "f13-churchill",
+        "type": "Mención en el episodio",
+        "note": "Fernando Paz cuenta que Churchill retiró la mano al embajador español cuando este fue a saludarlo.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f11-rev-f102-mac",
+        "a": "f11-episodio",
+        "b": "f102-mac",
+        "type": "Mención en el episodio",
+        "note": "Paz contrapone la postura de Antonio Machado, partidario de la República, a la de su hermano Manuel.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f11-rev-libro-espana-solucion-c03-picasso",
+        "a": "f11-episodio",
+        "b": "libro-espana-solucion-c03-picasso",
+        "type": "Mención en el episodio",
+        "note": "Paz menciona a Picasso al comparar las posiciones políticas de los artistas y al explicar el encargo del Guernica.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f11-rev-f12-maranon",
+        "a": "f11-episodio",
+        "b": "f12-maranon",
+        "type": "Mención en el episodio",
+        "note": "La referencia a la Agrupación al Servicio de la República permite identificar a Marañón junto a Pérez de Ayala y Ortega.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f11-rev-f78-ortega",
+        "a": "f11-episodio",
+        "b": "f78-ortega",
+        "type": "Mención en el episodio",
+        "note": "Paz enumera a los integrantes de la Agrupación al Servicio de la República y utiliza el apellido Ortega.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f11-rev-libro-espana-solucion-c04-miguel-de-unamuno",
+        "a": "f11-episodio",
+        "b": "libro-espana-solucion-c04-miguel-de-unamuno",
+        "type": "Mención en el episodio",
+        "note": "Paz incluye a Unamuno entre los autores del 98 al comentar sus posiciones al comienzo de la guerra.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      }
+    ],
+    "passages": {
+      "f13-churchill": [
+        {
+          "range": [
+            2283,
+            2284
+          ],
+          "time": "01:26:11",
+          "spans": [
+            {
+              "index": 2283,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "«Winston Churchill» · Fernando Paz cuenta que Churchill retiró la mano al embajador español cuando este fue a saludarlo."
+        },
+        {
+          "range": [
+            2285,
+            2286
+          ],
+          "time": "01:26:16",
+          "spans": [
+            {
+              "index": 2285,
+              "start": 20,
+              "end": 29
+            }
+          ],
+          "observation": "«Churchill» · Fernando Paz cuenta que Churchill retiró la mano al embajador español cuando este fue a saludarlo."
+        },
+        {
+          "range": [
+            2293,
+            2294
+          ],
+          "time": "01:26:33",
+          "spans": [
+            {
+              "index": 2293,
+              "start": 13,
+              "end": 22
+            }
+          ],
+          "observation": "«Churchill» · Fernando Paz cuenta que Churchill retiró la mano al embajador español cuando este fue a saludarlo."
+        }
+      ],
+      "f11-rev-f13-churchill": [
+        {
+          "range": [
+            2283,
+            2284
+          ],
+          "time": "01:26:11",
+          "spans": [
+            {
+              "index": 2283,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "observation": "«Winston Churchill» · Fernando Paz cuenta que Churchill retiró la mano al embajador español cuando este fue a saludarlo."
+        },
+        {
+          "range": [
+            2285,
+            2286
+          ],
+          "time": "01:26:16",
+          "spans": [
+            {
+              "index": 2285,
+              "start": 20,
+              "end": 29
+            }
+          ],
+          "observation": "«Churchill» · Fernando Paz cuenta que Churchill retiró la mano al embajador español cuando este fue a saludarlo."
+        },
+        {
+          "range": [
+            2293,
+            2294
+          ],
+          "time": "01:26:33",
+          "spans": [
+            {
+              "index": 2293,
+              "start": 13,
+              "end": 22
+            }
+          ],
+          "observation": "«Churchill» · Fernando Paz cuenta que Churchill retiró la mano al embajador español cuando este fue a saludarlo."
+        }
+      ],
+      "f102-mac": [
+        {
+          "range": [
+            1716,
+            1717
+          ],
+          "time": "01:04:58",
+          "spans": [
+            {
+              "index": 1716,
+              "start": 11,
+              "end": 26
+            }
+          ],
+          "observation": "«Antonio Machado» · Paz contrapone la postura de Antonio Machado, partidario de la República, a la de su hermano Manuel."
+        }
+      ],
+      "f11-rev-f102-mac": [
+        {
+          "range": [
+            1716,
+            1717
+          ],
+          "time": "01:04:58",
+          "spans": [
+            {
+              "index": 1716,
+              "start": 11,
+              "end": 26
+            }
+          ],
+          "observation": "«Antonio Machado» · Paz contrapone la postura de Antonio Machado, partidario de la República, a la de su hermano Manuel."
+        }
+      ],
+      "libro-espana-solucion-c03-picasso": [
+        {
+          "range": [
+            30,
+            31
+          ],
+          "time": "00:01:07",
+          "spans": [
+            {
+              "index": 30,
+              "start": 17,
+              "end": 24
+            }
+          ],
+          "observation": "«Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            31,
+            32
+          ],
+          "time": "00:01:10",
+          "spans": [
+            {
+              "index": 31,
+              "start": 8,
+              "end": 15
+            }
+          ],
+          "observation": "«Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            32,
+            33
+          ],
+          "time": "00:01:12",
+          "spans": [
+            {
+              "index": 32,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            1774,
+            1775
+          ],
+          "time": "01:07:00",
+          "spans": [
+            {
+              "index": 1774,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · Paz explica el papel del cuadro de Picasso en la memoria del bombardeo de Guernica."
+        },
+        {
+          "range": [
+            1785,
+            1786
+          ],
+          "time": "01:07:27",
+          "spans": [
+            {
+              "index": 1785,
+              "start": 31,
+              "end": 38
+            }
+          ],
+          "observation": "«Picasso» · Paz matiza cómo entendía Picasso su militancia comunista y recuerda que vivía fuera de España."
+        },
+        {
+          "range": [
+            1786,
+            1787
+          ],
+          "time": "01:07:29",
+          "spans": [
+            {
+              "index": 1786,
+              "start": 3,
+              "end": 10
+            }
+          ],
+          "observation": "«Picasso» · Paz matiza cómo entendía Picasso su militancia comunista y recuerda que vivía fuera de España."
+        },
+        {
+          "range": [
+            1789,
+            1790
+          ],
+          "time": "01:07:34",
+          "spans": [
+            {
+              "index": 1789,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "«picaso» · Paz matiza cómo entendía Picasso su militancia comunista y recuerda que vivía fuera de España."
+        },
+        {
+          "range": [
+            1793,
+            1794
+          ],
+          "time": "01:07:41",
+          "spans": [
+            {
+              "index": 1793,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · Paz dice que Picasso cruzaba la frontera para asistir a corridas de toros."
+        },
+        {
+          "range": [
+            1798,
+            1799
+          ],
+          "time": "01:07:52",
+          "spans": [
+            {
+              "index": 1798,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            1801,
+            1802
+          ],
+          "time": "01:08:01",
+          "spans": [
+            {
+              "index": 1801,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1801,
+              "start": 29,
+              "end": 36
+            }
+          ],
+          "observation": "«Picasso Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            1802,
+            1803
+          ],
+          "time": "01:08:05",
+          "spans": [
+            {
+              "index": 1802,
+              "start": 19,
+              "end": 26
+            }
+          ],
+          "observation": "«Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            1803,
+            1804
+          ],
+          "time": "01:08:09",
+          "spans": [
+            {
+              "index": 1803,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            1812,
+            1813
+          ],
+          "time": "01:08:30",
+          "spans": [
+            {
+              "index": 1812,
+              "start": 28,
+              "end": 35
+            }
+          ],
+          "observation": "«Picasso» · Paz explica el papel del cuadro de Picasso en la memoria del bombardeo de Guernica."
+        },
+        {
+          "range": [
+            2453,
+            2454
+          ],
+          "time": "01:32:27",
+          "spans": [
+            {
+              "index": 2453,
+              "start": 28,
+              "end": 35
+            }
+          ],
+          "observation": "«Picasso» · Paz explica el papel del cuadro de Picasso en la memoria del bombardeo de Guernica."
+        },
+        {
+          "range": [
+            2682,
+            2683
+          ],
+          "time": "01:41:52",
+          "spans": [
+            {
+              "index": 2682,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · Paz explica el papel del cuadro de Picasso en la memoria del bombardeo de Guernica."
+        }
+      ],
+      "f11-rev-libro-espana-solucion-c03-picasso": [
+        {
+          "range": [
+            30,
+            31
+          ],
+          "time": "00:01:07",
+          "spans": [
+            {
+              "index": 30,
+              "start": 17,
+              "end": 24
+            }
+          ],
+          "observation": "«Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            31,
+            32
+          ],
+          "time": "00:01:10",
+          "spans": [
+            {
+              "index": 31,
+              "start": 8,
+              "end": 15
+            }
+          ],
+          "observation": "«Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            32,
+            33
+          ],
+          "time": "00:01:12",
+          "spans": [
+            {
+              "index": 32,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            1774,
+            1775
+          ],
+          "time": "01:07:00",
+          "spans": [
+            {
+              "index": 1774,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · Paz explica el papel del cuadro de Picasso en la memoria del bombardeo de Guernica."
+        },
+        {
+          "range": [
+            1785,
+            1786
+          ],
+          "time": "01:07:27",
+          "spans": [
+            {
+              "index": 1785,
+              "start": 31,
+              "end": 38
+            }
+          ],
+          "observation": "«Picasso» · Paz matiza cómo entendía Picasso su militancia comunista y recuerda que vivía fuera de España."
+        },
+        {
+          "range": [
+            1786,
+            1787
+          ],
+          "time": "01:07:29",
+          "spans": [
+            {
+              "index": 1786,
+              "start": 3,
+              "end": 10
+            }
+          ],
+          "observation": "«Picasso» · Paz matiza cómo entendía Picasso su militancia comunista y recuerda que vivía fuera de España."
+        },
+        {
+          "range": [
+            1789,
+            1790
+          ],
+          "time": "01:07:34",
+          "spans": [
+            {
+              "index": 1789,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "«picaso» · Paz matiza cómo entendía Picasso su militancia comunista y recuerda que vivía fuera de España."
+        },
+        {
+          "range": [
+            1793,
+            1794
+          ],
+          "time": "01:07:41",
+          "spans": [
+            {
+              "index": 1793,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · Paz dice que Picasso cruzaba la frontera para asistir a corridas de toros."
+        },
+        {
+          "range": [
+            1798,
+            1799
+          ],
+          "time": "01:07:52",
+          "spans": [
+            {
+              "index": 1798,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            1801,
+            1802
+          ],
+          "time": "01:08:01",
+          "spans": [
+            {
+              "index": 1801,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 1801,
+              "start": 29,
+              "end": 36
+            }
+          ],
+          "observation": "«Picasso Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            1802,
+            1803
+          ],
+          "time": "01:08:05",
+          "spans": [
+            {
+              "index": 1802,
+              "start": 19,
+              "end": 26
+            }
+          ],
+          "observation": "«Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            1803,
+            1804
+          ],
+          "time": "01:08:09",
+          "spans": [
+            {
+              "index": 1803,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · La broma enumera dos rasgos compartidos con Picasso, pintor y español, antes de ironizar sobre su militancia política."
+        },
+        {
+          "range": [
+            1812,
+            1813
+          ],
+          "time": "01:08:30",
+          "spans": [
+            {
+              "index": 1812,
+              "start": 28,
+              "end": 35
+            }
+          ],
+          "observation": "«Picasso» · Paz explica el papel del cuadro de Picasso en la memoria del bombardeo de Guernica."
+        },
+        {
+          "range": [
+            2453,
+            2454
+          ],
+          "time": "01:32:27",
+          "spans": [
+            {
+              "index": 2453,
+              "start": 28,
+              "end": 35
+            }
+          ],
+          "observation": "«Picasso» · Paz explica el papel del cuadro de Picasso en la memoria del bombardeo de Guernica."
+        },
+        {
+          "range": [
+            2682,
+            2683
+          ],
+          "time": "01:41:52",
+          "spans": [
+            {
+              "index": 2682,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · Paz explica el papel del cuadro de Picasso en la memoria del bombardeo de Guernica."
+        }
+      ],
+      "f12-maranon": [
+        {
+          "range": [
+            1654,
+            1655
+          ],
+          "time": "01:02:30",
+          "spans": [
+            {
+              "index": 1654,
+              "start": 9,
+              "end": 16
+            }
+          ],
+          "observation": "«marañón» · La referencia a la Agrupación al Servicio de la República permite identificar a Marañón junto a Pérez de Ayala y Ortega."
+        }
+      ],
+      "f11-rev-f12-maranon": [
+        {
+          "range": [
+            1654,
+            1655
+          ],
+          "time": "01:02:30",
+          "spans": [
+            {
+              "index": 1654,
+              "start": 9,
+              "end": 16
+            }
+          ],
+          "observation": "«marañón» · La referencia a la Agrupación al Servicio de la República permite identificar a Marañón junto a Pérez de Ayala y Ortega."
+        }
+      ],
+      "f78-ortega": [
+        {
+          "range": [
+            1654,
+            1655
+          ],
+          "time": "01:02:30",
+          "spans": [
+            {
+              "index": 1654,
+              "start": 32,
+              "end": 38
+            }
+          ],
+          "observation": "«Ortega» · Paz enumera a los integrantes de la Agrupación al Servicio de la República y utiliza el apellido Ortega."
+        }
+      ],
+      "f11-rev-f78-ortega": [
+        {
+          "range": [
+            1654,
+            1655
+          ],
+          "time": "01:02:30",
+          "spans": [
+            {
+              "index": 1654,
+              "start": 32,
+              "end": 38
+            }
+          ],
+          "observation": "«Ortega» · Paz enumera a los integrantes de la Agrupación al Servicio de la República y utiliza el apellido Ortega."
+        }
+      ],
+      "libro-espana-solucion-c04-miguel-de-unamuno": [
+        {
+          "range": [
+            1648,
+            1649
+          ],
+          "time": "01:02:14",
+          "spans": [
+            {
+              "index": 1648,
+              "start": 7,
+              "end": 14
+            }
+          ],
+          "observation": "«unamuno» · Paz incluye a Unamuno entre los autores del 98 al comentar sus posiciones al comienzo de la guerra."
+        }
+      ],
+      "f11-rev-libro-espana-solucion-c04-miguel-de-unamuno": [
+        {
+          "range": [
+            1648,
+            1649
+          ],
+          "time": "01:02:14",
+          "spans": [
+            {
+              "index": 1648,
+              "start": 7,
+              "end": 14
+            }
+          ],
+          "observation": "«unamuno» · Paz incluye a Unamuno entre los autores del 98 al comentar sus posiciones al comienzo de la guerra."
+        }
+      ]
+    },
+    "ideas": [],
+    "links": [],
+    "decisions": [
+      {
+        "id": "f13-churchill",
+        "name": "Winston Churchill",
+        "occurrences": 3
+      },
+      {
+        "id": "f102-mac",
+        "name": "Antonio Machado",
+        "occurrences": 1
+      },
+      {
+        "id": "libro-espana-solucion-c03-picasso",
+        "name": "Pablo Picasso",
+        "occurrences": 16
+      },
+      {
+        "id": "f12-maranon",
+        "name": "Gregorio Marañón",
+        "occurrences": 1
+      },
+      {
+        "id": "f78-ortega",
+        "name": "José Ortega y Gasset",
+        "occurrences": 1
+      },
+      {
+        "id": "libro-espana-solucion-c04-miguel-de-unamuno",
+        "name": "Miguel de Unamuno",
+        "occurrences": 1
+      }
+    ]
+  },
+  "12": {
+    "metadata": {
+      "id": "idealab-f12-source",
+      "title": "Juan Manuel de Prada · España, historia y memoria",
+      "url": "https://www.youtube.com/watch?v=TuWoahXCal0",
+      "sourceOrder": 12
+    },
+    "nodes": [
+      {
+        "id": "sf1821-albert-speer",
+        "name": "Albert Speer",
+        "kind": "Persona",
+        "subtitle": "Persona · F12",
+        "note": "De Prada identifica al arquitecto que aparece junto a Hitler y al escultor Arno Breker en una fotografía de París.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "libro-espana-solucion-c03-picasso",
+        "name": "Pablo Picasso",
+        "kind": "Persona",
+        "subtitle": "Persona · F12",
+        "note": "De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "libro-conde-montecristo-descartes",
+        "name": "René Descartes",
+        "kind": "Persona",
+        "subtitle": "Persona · F12",
+        "note": "De Prada cuestiona que se parta del pensamiento para establecer la existencia y cita la fórmula de Descartes.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f101-heg",
+        "name": "Georg Wilhelm Friedrich Hegel",
+        "kind": "Persona",
+        "subtitle": "Persona · F12",
+        "note": "De Prada menciona a Hegel al criticar la idea de que el pensamiento de quien observa da forma a la realidad.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f12-rev-sf1821-albert-speer",
+        "a": "f12-episodio",
+        "b": "sf1821-albert-speer",
+        "type": "Mención en el episodio",
+        "note": "De Prada identifica al arquitecto que aparece junto a Hitler y al escultor Arno Breker en una fotografía de París.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f12-rev-libro-espana-solucion-c03-picasso",
+        "a": "f12-episodio",
+        "b": "libro-espana-solucion-c03-picasso",
+        "type": "Mención en el episodio",
+        "note": "De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f12-rev-libro-conde-montecristo-descartes",
+        "a": "f12-episodio",
+        "b": "libro-conde-montecristo-descartes",
+        "type": "Mención en el episodio",
+        "note": "De Prada cuestiona que se parta del pensamiento para establecer la existencia y cita la fórmula de Descartes.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f12-rev-f101-heg",
+        "a": "f12-episodio",
+        "b": "f101-heg",
+        "type": "Mención en el episodio",
+        "note": "De Prada menciona a Hegel al criticar la idea de que el pensamiento de quien observa da forma a la realidad.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      }
+    ],
+    "passages": {
+      "sf1821-albert-speer": [
+        {
+          "range": [
+            585,
+            586
+          ],
+          "time": "00:25:54",
+          "spans": [
+            {
+              "index": 585,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "«Albert speer» · De Prada identifica al arquitecto que aparece junto a Hitler y al escultor Arno Breker en una fotografía de París."
+        }
+      ],
+      "f12-rev-sf1821-albert-speer": [
+        {
+          "range": [
+            585,
+            586
+          ],
+          "time": "00:25:54",
+          "spans": [
+            {
+              "index": 585,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "observation": "«Albert speer» · De Prada identifica al arquitecto que aparece junto a Hitler y al escultor Arno Breker en una fotografía de París."
+        }
+      ],
+      "libro-espana-solucion-c03-picasso": [
+        {
+          "range": [
+            552,
+            553
+          ],
+          "time": "00:24:30",
+          "spans": [
+            {
+              "index": 552,
+              "start": 22,
+              "end": 29
+            }
+          ],
+          "observation": "«Picasso» · Ante una pregunta sobre la Falange, De Prada rechaza que Picasso colaborase en sus actividades culturales."
+        },
+        {
+          "range": [
+            553,
+            554
+          ],
+          "time": "00:24:32",
+          "spans": [
+            {
+              "index": 553,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 553,
+              "start": 11,
+              "end": 18
+            },
+            {
+              "index": 553,
+              "start": 22,
+              "end": 29
+            }
+          ],
+          "observation": "«Picasso Picasso Picasso» · Ante una pregunta sobre la Falange, De Prada rechaza que Picasso colaborase en sus actividades culturales."
+        },
+        {
+          "range": [
+            554,
+            555
+          ],
+          "time": "00:24:36",
+          "spans": [
+            {
+              "index": 554,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · Ante una pregunta sobre la Falange, De Prada rechaza que Picasso colaborase en sus actividades culturales."
+        },
+        {
+          "range": [
+            556,
+            557
+          ],
+          "time": "00:24:41",
+          "spans": [
+            {
+              "index": 556,
+              "start": 7,
+              "end": 14
+            }
+          ],
+          "observation": "«Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            563,
+            564
+          ],
+          "time": "00:24:58",
+          "spans": [
+            {
+              "index": 563,
+              "start": 18,
+              "end": 25
+            }
+          ],
+          "observation": "«Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            564,
+            565
+          ],
+          "time": "00:25:00",
+          "spans": [
+            {
+              "index": 564,
+              "start": 15,
+              "end": 22
+            }
+          ],
+          "observation": "«Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            566,
+            567
+          ],
+          "time": "00:25:05",
+          "spans": [
+            {
+              "index": 566,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            571,
+            572
+          ],
+          "time": "00:25:18",
+          "spans": [
+            {
+              "index": 571,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "«picaso» · De Prada afirma que Picasso dispuso de un salvoconducto especial durante la ocupación."
+        },
+        {
+          "range": [
+            601,
+            602
+          ],
+          "time": "00:26:39",
+          "spans": [
+            {
+              "index": 601,
+              "start": 8,
+              "end": 20
+            }
+          ],
+          "observation": "«Pablo picaso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            601,
+            603
+          ],
+          "time": "00:26:39",
+          "spans": [
+            {
+              "index": 601,
+              "start": 30,
+              "end": 35
+            },
+            {
+              "index": 602,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "«Pablo picaso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            607,
+            608
+          ],
+          "time": "00:26:56",
+          "spans": [
+            {
+              "index": 607,
+              "start": 25,
+              "end": 38
+            }
+          ],
+          "observation": "«Pablo Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            624,
+            625
+          ],
+          "time": "00:27:39",
+          "spans": [
+            {
+              "index": 624,
+              "start": 16,
+              "end": 29
+            }
+          ],
+          "observation": "«Pablo Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            634,
+            635
+          ],
+          "time": "00:28:10",
+          "spans": [
+            {
+              "index": 634,
+              "start": 27,
+              "end": 34
+            }
+          ],
+          "observation": "«Picasso» · De Prada cuenta que los alemanes dejaron intacta la caja de Picasso en un banco de París."
+        },
+        {
+          "range": [
+            640,
+            641
+          ],
+          "time": "00:28:29",
+          "spans": [
+            {
+              "index": 640,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · De Prada cuenta que los alemanes dejaron intacta la caja de Picasso en un banco de París."
+        },
+        {
+          "range": [
+            643,
+            644
+          ],
+          "time": "00:28:38",
+          "spans": [
+            {
+              "index": 643,
+              "start": 19,
+              "end": 26
+            }
+          ],
+          "observation": "«Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            644,
+            645
+          ],
+          "time": "00:28:41",
+          "spans": [
+            {
+              "index": 644,
+              "start": 19,
+              "end": 26
+            }
+          ],
+          "observation": "«Picasso» · De Prada cuestiona la versión que presenta a Picasso como resistente durante la ocupación."
+        },
+        {
+          "range": [
+            646,
+            647
+          ],
+          "time": "00:28:52",
+          "spans": [
+            {
+              "index": 646,
+              "start": 19,
+              "end": 26
+            }
+          ],
+          "observation": "«Picasso» · De Prada cuestiona la versión que presenta a Picasso como resistente durante la ocupación."
+        },
+        {
+          "range": [
+            647,
+            648
+          ],
+          "time": "00:28:53",
+          "spans": [
+            {
+              "index": 647,
+              "start": 16,
+              "end": 23
+            }
+          ],
+          "observation": "«Picasso» · De Prada cuestiona la versión que presenta a Picasso como resistente durante la ocupación."
+        },
+        {
+          "range": [
+            669,
+            670
+          ],
+          "time": "00:29:46",
+          "spans": [
+            {
+              "index": 669,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · De Prada vincula la afiliación de Picasso al Partido Comunista a la derrota alemana."
+        }
+      ],
+      "f12-rev-libro-espana-solucion-c03-picasso": [
+        {
+          "range": [
+            552,
+            553
+          ],
+          "time": "00:24:30",
+          "spans": [
+            {
+              "index": 552,
+              "start": 22,
+              "end": 29
+            }
+          ],
+          "observation": "«Picasso» · Ante una pregunta sobre la Falange, De Prada rechaza que Picasso colaborase en sus actividades culturales."
+        },
+        {
+          "range": [
+            553,
+            554
+          ],
+          "time": "00:24:32",
+          "spans": [
+            {
+              "index": 553,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "index": 553,
+              "start": 11,
+              "end": 18
+            },
+            {
+              "index": 553,
+              "start": 22,
+              "end": 29
+            }
+          ],
+          "observation": "«Picasso Picasso Picasso» · Ante una pregunta sobre la Falange, De Prada rechaza que Picasso colaborase en sus actividades culturales."
+        },
+        {
+          "range": [
+            554,
+            555
+          ],
+          "time": "00:24:36",
+          "spans": [
+            {
+              "index": 554,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · Ante una pregunta sobre la Falange, De Prada rechaza que Picasso colaborase en sus actividades culturales."
+        },
+        {
+          "range": [
+            556,
+            557
+          ],
+          "time": "00:24:41",
+          "spans": [
+            {
+              "index": 556,
+              "start": 7,
+              "end": 14
+            }
+          ],
+          "observation": "«Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            563,
+            564
+          ],
+          "time": "00:24:58",
+          "spans": [
+            {
+              "index": 563,
+              "start": 18,
+              "end": 25
+            }
+          ],
+          "observation": "«Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            564,
+            565
+          ],
+          "time": "00:25:00",
+          "spans": [
+            {
+              "index": 564,
+              "start": 15,
+              "end": 22
+            }
+          ],
+          "observation": "«Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            566,
+            567
+          ],
+          "time": "00:25:05",
+          "spans": [
+            {
+              "index": 566,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            571,
+            572
+          ],
+          "time": "00:25:18",
+          "spans": [
+            {
+              "index": 571,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "«picaso» · De Prada afirma que Picasso dispuso de un salvoconducto especial durante la ocupación."
+        },
+        {
+          "range": [
+            601,
+            602
+          ],
+          "time": "00:26:39",
+          "spans": [
+            {
+              "index": 601,
+              "start": 8,
+              "end": 20
+            }
+          ],
+          "observation": "«Pablo picaso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            601,
+            603
+          ],
+          "time": "00:26:39",
+          "spans": [
+            {
+              "index": 601,
+              "start": 30,
+              "end": 35
+            },
+            {
+              "index": 602,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "observation": "«Pablo picaso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            607,
+            608
+          ],
+          "time": "00:26:56",
+          "spans": [
+            {
+              "index": 607,
+              "start": 25,
+              "end": 38
+            }
+          ],
+          "observation": "«Pablo Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            624,
+            625
+          ],
+          "time": "00:27:39",
+          "spans": [
+            {
+              "index": 624,
+              "start": 16,
+              "end": 29
+            }
+          ],
+          "observation": "«Pablo Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            634,
+            635
+          ],
+          "time": "00:28:10",
+          "spans": [
+            {
+              "index": 634,
+              "start": 27,
+              "end": 34
+            }
+          ],
+          "observation": "«Picasso» · De Prada cuenta que los alemanes dejaron intacta la caja de Picasso en un banco de París."
+        },
+        {
+          "range": [
+            640,
+            641
+          ],
+          "time": "00:28:29",
+          "spans": [
+            {
+              "index": 640,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · De Prada cuenta que los alemanes dejaron intacta la caja de Picasso en un banco de París."
+        },
+        {
+          "range": [
+            643,
+            644
+          ],
+          "time": "00:28:38",
+          "spans": [
+            {
+              "index": 643,
+              "start": 19,
+              "end": 26
+            }
+          ],
+          "observation": "«Picasso» · De Prada atribuye a la fama internacional de Picasso el margen del que disfrutó en el París ocupado."
+        },
+        {
+          "range": [
+            644,
+            645
+          ],
+          "time": "00:28:41",
+          "spans": [
+            {
+              "index": 644,
+              "start": 19,
+              "end": 26
+            }
+          ],
+          "observation": "«Picasso» · De Prada cuestiona la versión que presenta a Picasso como resistente durante la ocupación."
+        },
+        {
+          "range": [
+            646,
+            647
+          ],
+          "time": "00:28:52",
+          "spans": [
+            {
+              "index": 646,
+              "start": 19,
+              "end": 26
+            }
+          ],
+          "observation": "«Picasso» · De Prada cuestiona la versión que presenta a Picasso como resistente durante la ocupación."
+        },
+        {
+          "range": [
+            647,
+            648
+          ],
+          "time": "00:28:53",
+          "spans": [
+            {
+              "index": 647,
+              "start": 16,
+              "end": 23
+            }
+          ],
+          "observation": "«Picasso» · De Prada cuestiona la versión que presenta a Picasso como resistente durante la ocupación."
+        },
+        {
+          "range": [
+            669,
+            670
+          ],
+          "time": "00:29:46",
+          "spans": [
+            {
+              "index": 669,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Picasso» · De Prada vincula la afiliación de Picasso al Partido Comunista a la derrota alemana."
+        }
+      ],
+      "libro-conde-montecristo-descartes": [
+        {
+          "range": [
+            1592,
+            1593
+          ],
+          "time": "01:10:45",
+          "spans": [
+            {
+              "index": 1592,
+              "start": 27,
+              "end": 36
+            }
+          ],
+          "observation": "«Descartes» · De Prada cuestiona que se parta del pensamiento para establecer la existencia y cita la fórmula de Descartes."
+        },
+        {
+          "range": [
+            1597,
+            1598
+          ],
+          "time": "01:10:57",
+          "spans": [
+            {
+              "index": 1597,
+              "start": 29,
+              "end": 38
+            }
+          ],
+          "observation": "«Descartes» · De Prada cuestiona que se parta del pensamiento para establecer la existencia y cita la fórmula de Descartes."
+        },
+        {
+          "range": [
+            1598,
+            1599
+          ],
+          "time": "01:10:59",
+          "spans": [
+            {
+              "index": 1598,
+              "start": 21,
+              "end": 30
+            }
+          ],
+          "observation": "«Descartes» · De Prada cuestiona que se parta del pensamiento para establecer la existencia y cita la fórmula de Descartes."
+        }
+      ],
+      "f12-rev-libro-conde-montecristo-descartes": [
+        {
+          "range": [
+            1592,
+            1593
+          ],
+          "time": "01:10:45",
+          "spans": [
+            {
+              "index": 1592,
+              "start": 27,
+              "end": 36
+            }
+          ],
+          "observation": "«Descartes» · De Prada cuestiona que se parta del pensamiento para establecer la existencia y cita la fórmula de Descartes."
+        },
+        {
+          "range": [
+            1597,
+            1598
+          ],
+          "time": "01:10:57",
+          "spans": [
+            {
+              "index": 1597,
+              "start": 29,
+              "end": 38
+            }
+          ],
+          "observation": "«Descartes» · De Prada cuestiona que se parta del pensamiento para establecer la existencia y cita la fórmula de Descartes."
+        },
+        {
+          "range": [
+            1598,
+            1599
+          ],
+          "time": "01:10:59",
+          "spans": [
+            {
+              "index": 1598,
+              "start": 21,
+              "end": 30
+            }
+          ],
+          "observation": "«Descartes» · De Prada cuestiona que se parta del pensamiento para establecer la existencia y cita la fórmula de Descartes."
+        }
+      ],
+      "f101-heg": [
+        {
+          "range": [
+            1608,
+            1609
+          ],
+          "time": "01:11:31",
+          "spans": [
+            {
+              "index": 1608,
+              "start": 8,
+              "end": 13
+            }
+          ],
+          "observation": "«hegel» · De Prada menciona a Hegel al criticar la idea de que el pensamiento de quien observa da forma a la realidad."
+        }
+      ],
+      "f12-rev-f101-heg": [
+        {
+          "range": [
+            1608,
+            1609
+          ],
+          "time": "01:11:31",
+          "spans": [
+            {
+              "index": 1608,
+              "start": 8,
+              "end": 13
+            }
+          ],
+          "observation": "«hegel» · De Prada menciona a Hegel al criticar la idea de que el pensamiento de quien observa da forma a la realidad."
+        }
+      ]
+    },
+    "ideas": [],
+    "links": [],
+    "decisions": [
+      {
+        "id": "sf1821-albert-speer",
+        "name": "Albert Speer",
+        "occurrences": 1
+      },
+      {
+        "id": "libro-espana-solucion-c03-picasso",
+        "name": "Pablo Picasso",
+        "occurrences": 21
+      },
+      {
+        "id": "libro-conde-montecristo-descartes",
+        "name": "René Descartes",
+        "occurrences": 3
+      },
+      {
+        "id": "f101-heg",
+        "name": "Georg Wilhelm Friedrich Hegel",
+        "occurrences": 1
+      }
+    ]
+  },
+  "13": {
+    "metadata": {
+      "id": "idealab-f13-source",
+      "title": "The Wild Project #293 · Jesús Hernández y la Segunda Guerra Mundial",
+      "url": "https://www.youtube.com/watch?v=I5koBMBMXSc",
+      "sourceOrder": 13
+    },
+    "nodes": [
+      {
+        "id": "libro-sapiens-sigmund-freud",
+        "name": "Sigmund Freud",
+        "kind": "Persona",
+        "subtitle": "Persona · F13",
+        "note": "El diálogo identifica a Jung por su relación de discípulo con Freud.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-richard-nixon",
+        "name": "Richard Nixon",
+        "kind": "Persona",
+        "subtitle": "Persona · F13",
+        "note": "La referencia a Nixon delimita la serie de presidentes estadounidenses incluida en una estadística citada de memoria.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f13-rev-libro-sapiens-sigmund-freud",
+        "a": "f13-episodio",
+        "b": "libro-sapiens-sigmund-freud",
+        "type": "Mención en el episodio",
+        "note": "El diálogo identifica a Jung por su relación de discípulo con Freud.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f13-rev-sf1821-richard-nixon",
+        "a": "f13-episodio",
+        "b": "sf1821-richard-nixon",
+        "type": "Mención en el episodio",
+        "note": "La referencia a Nixon delimita la serie de presidentes estadounidenses incluida en una estadística citada de memoria.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      }
+    ],
+    "passages": {
+      "libro-sapiens-sigmund-freud": [
+        {
+          "range": [
+            4958,
+            4959
+          ],
+          "time": "03:11:25",
+          "spans": [
+            {
+              "index": 4958,
+              "start": 13,
+              "end": 18
+            }
+          ],
+          "observation": "«Freud» · El diálogo identifica a Jung por su relación de discípulo con Freud."
+        }
+      ],
+      "f13-rev-libro-sapiens-sigmund-freud": [
+        {
+          "range": [
+            4958,
+            4959
+          ],
+          "time": "03:11:25",
+          "spans": [
+            {
+              "index": 4958,
+              "start": 13,
+              "end": 18
+            }
+          ],
+          "observation": "«Freud» · El diálogo identifica a Jung por su relación de discípulo con Freud."
+        }
+      ],
+      "sf1821-richard-nixon": [
+        {
+          "range": [
+            6973,
+            6974
+          ],
+          "time": "04:31:33",
+          "spans": [
+            {
+              "index": 6973,
+              "start": 12,
+              "end": 17
+            }
+          ],
+          "observation": "«Nixon» · La referencia a Nixon delimita la serie de presidentes estadounidenses incluida en una estadística citada de memoria."
+        },
+        {
+          "range": [
+            6975,
+            6976
+          ],
+          "time": "04:31:37",
+          "spans": [
+            {
+              "index": 6975,
+              "start": 6,
+              "end": 11
+            }
+          ],
+          "observation": "«Nixon» · La referencia a Nixon delimita la serie de presidentes estadounidenses incluida en una estadística citada de memoria."
+        }
+      ],
+      "f13-rev-sf1821-richard-nixon": [
+        {
+          "range": [
+            6973,
+            6974
+          ],
+          "time": "04:31:33",
+          "spans": [
+            {
+              "index": 6973,
+              "start": 12,
+              "end": 17
+            }
+          ],
+          "observation": "«Nixon» · La referencia a Nixon delimita la serie de presidentes estadounidenses incluida en una estadística citada de memoria."
+        },
+        {
+          "range": [
+            6975,
+            6976
+          ],
+          "time": "04:31:37",
+          "spans": [
+            {
+              "index": 6975,
+              "start": 6,
+              "end": 11
+            }
+          ],
+          "observation": "«Nixon» · La referencia a Nixon delimita la serie de presidentes estadounidenses incluida en una estadística citada de memoria."
+        }
+      ]
+    },
+    "ideas": [],
+    "links": [],
+    "decisions": [
+      {
+        "id": "libro-sapiens-sigmund-freud",
+        "name": "Sigmund Freud",
+        "occurrences": 1
+      },
+      {
+        "id": "sf1821-richard-nixon",
+        "name": "Richard Nixon",
+        "occurrences": 2
+      }
+    ]
+  },
+  "14": {
+    "metadata": {
+      "id": "idealab-f14-source",
+      "title": "11-S: cronología de los atentados",
+      "url": "https://www.youtube.com/watch?v=iPwbiY1F3Rg",
+      "sourceOrder": 14
+    },
+    "nodes": [
+      {
+        "id": "on-donald-trump",
+        "name": "Donald Trump",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "Aparece al comparar administraciones de Estados Unidos y en el debate sobre los efectos políticos del 11-S.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "vf150-bill-clinton",
+        "name": "Bill Clinton",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "Se menciona a Clinton al comparar presidencias y en el relato de Lorenzo Ramírez sobre la etapa en que fue gobernador.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f18-lorenzo",
+        "name": "Lorenzo Ramírez",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "El presentador da la bienvenida a Lorenzo Ramírez como analista y le dirige las preguntas de la última parte.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f21-biden",
+        "name": "Joe Biden",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "Ramírez cita la expresión «orden basado en reglas» al referirse a Biden.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f75-huntington",
+        "name": "Samuel Huntington",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "Ramírez atribuye a Huntington la tesis del choque de civilizaciones.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f75-buffett",
+        "name": "Warren Buffett",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "Ramírez describe una cena benéfica organizada por Buffett al reconstruir la jornada de varios empresarios. El subtítulo inicial une el apellido a la palabra siguiente.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-ronald-reagan",
+        "name": "Ronald Reagan",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "El entrevistado atribuye a Reagan la firma de una orden ejecutiva sobre competencias de inteligencia.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-hillary-clinton",
+        "name": "Hillary Clinton",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "Ramírez sitúa su referencia a las filtraciones de WikiLeaks en la etapa de Clinton como secretaria de Estado.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f21-obama",
+        "name": "Barack Obama",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "El apellido identifica al presidente al comparar administraciones y al situar a John Brennan al frente de la CIA.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-francis-fukuyama",
+        "name": "Francis Fukuyama",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "Ramírez identifica por su apellido al autor de la tesis del fin de la historia.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "on-jeffrey-epstein",
+        "name": "Jeffrey Epstein",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "Ramírez usa el apellido para nombrar una red en su relato sobre vigilancia.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f29-tucker-carlson",
+        "name": "Tucker Carlson",
+        "kind": "Persona",
+        "subtitle": "Persona · F14",
+        "note": "Ramírez alude a una serie de Carlson sobre el 11-S. El subtítulo escribe «tacker Carlson».",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f14-rev-on-donald-trump",
+        "a": "f14-episodio",
+        "b": "on-donald-trump",
+        "type": "Mención en el episodio",
+        "note": "Aparece al comparar administraciones de Estados Unidos y en el debate sobre los efectos políticos del 11-S.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-vf150-bill-clinton",
+        "a": "f14-episodio",
+        "b": "vf150-bill-clinton",
+        "type": "Mención en el episodio",
+        "note": "Se menciona a Clinton al comparar presidencias y en el relato de Lorenzo Ramírez sobre la etapa en que fue gobernador.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-f18-lorenzo",
+        "a": "f14-episodio",
+        "b": "f18-lorenzo",
+        "type": "Mención en el episodio",
+        "note": "El presentador da la bienvenida a Lorenzo Ramírez como analista y le dirige las preguntas de la última parte.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-f21-biden",
+        "a": "f14-episodio",
+        "b": "f21-biden",
+        "type": "Mención en el episodio",
+        "note": "Ramírez cita la expresión «orden basado en reglas» al referirse a Biden.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-f75-huntington",
+        "a": "f14-episodio",
+        "b": "f75-huntington",
+        "type": "Mención en el episodio",
+        "note": "Ramírez atribuye a Huntington la tesis del choque de civilizaciones.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-f75-buffett",
+        "a": "f14-episodio",
+        "b": "f75-buffett",
+        "type": "Mención en el episodio",
+        "note": "Ramírez describe una cena benéfica organizada por Buffett al reconstruir la jornada de varios empresarios. El subtítulo inicial une el apellido a la palabra siguiente.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-sf1821-ronald-reagan",
+        "a": "f14-episodio",
+        "b": "sf1821-ronald-reagan",
+        "type": "Mención en el episodio",
+        "note": "El entrevistado atribuye a Reagan la firma de una orden ejecutiva sobre competencias de inteligencia.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-sf1821-hillary-clinton",
+        "a": "f14-episodio",
+        "b": "sf1821-hillary-clinton",
+        "type": "Mención en el episodio",
+        "note": "Ramírez sitúa su referencia a las filtraciones de WikiLeaks en la etapa de Clinton como secretaria de Estado.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-f21-obama",
+        "a": "f14-episodio",
+        "b": "f21-obama",
+        "type": "Mención en el episodio",
+        "note": "El apellido identifica al presidente al comparar administraciones y al situar a John Brennan al frente de la CIA.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-sf1821-francis-fukuyama",
+        "a": "f14-episodio",
+        "b": "sf1821-francis-fukuyama",
+        "type": "Mención en el episodio",
+        "note": "Ramírez identifica por su apellido al autor de la tesis del fin de la historia.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-on-jeffrey-epstein",
+        "a": "f14-episodio",
+        "b": "on-jeffrey-epstein",
+        "type": "Mención en el episodio",
+        "note": "Ramírez usa el apellido para nombrar una red en su relato sobre vigilancia.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f14-rev-f29-tucker-carlson",
+        "a": "f14-episodio",
+        "b": "f29-tucker-carlson",
+        "type": "Mención en el episodio",
+        "note": "Ramírez alude a una serie de Carlson sobre el 11-S. El subtítulo escribe «tacker Carlson».",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      }
+    ],
+    "passages": {
+      "on-donald-trump": [
+        {
+          "range": [
+            2254,
+            2255
+          ],
+          "time": "01:30:50",
+          "spans": [
+            {
+              "index": 2254,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "«Trump» · El apellido aparece en la enumeración de presidentes de Estados Unidos al comparar las agendas de sus gobiernos."
+        },
+        {
+          "range": [
+            3533,
+            3534
+          ],
+          "time": "02:20:18",
+          "spans": [
+            {
+              "index": 3533,
+              "start": 24,
+              "end": 36
+            }
+          ],
+          "observation": "«Donald Trump» · Ramírez cita los ataques a lanchas en el Caribe como ejemplo de las decisiones que critica en Trump."
+        },
+        {
+          "range": [
+            3695,
+            3696
+          ],
+          "time": "02:25:29",
+          "spans": [
+            {
+              "index": 3695,
+              "start": 22,
+              "end": 27
+            }
+          ],
+          "observation": "«Trump» · Ramírez vincula parte del éxito electoral de Trump al rechazo de sus votantes a las intervenciones en el extranjero."
+        }
+      ],
+      "f14-rev-on-donald-trump": [
+        {
+          "range": [
+            2254,
+            2255
+          ],
+          "time": "01:30:50",
+          "spans": [
+            {
+              "index": 2254,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "«Trump» · El apellido aparece en la enumeración de presidentes de Estados Unidos al comparar las agendas de sus gobiernos."
+        },
+        {
+          "range": [
+            3533,
+            3534
+          ],
+          "time": "02:20:18",
+          "spans": [
+            {
+              "index": 3533,
+              "start": 24,
+              "end": 36
+            }
+          ],
+          "observation": "«Donald Trump» · Ramírez cita los ataques a lanchas en el Caribe como ejemplo de las decisiones que critica en Trump."
+        },
+        {
+          "range": [
+            3695,
+            3696
+          ],
+          "time": "02:25:29",
+          "spans": [
+            {
+              "index": 3695,
+              "start": 22,
+              "end": 27
+            }
+          ],
+          "observation": "«Trump» · Ramírez vincula parte del éxito electoral de Trump al rechazo de sus votantes a las intervenciones en el extranjero."
+        }
+      ],
+      "vf150-bill-clinton": [
+        {
+          "range": [
+            2253,
+            2254
+          ],
+          "time": "01:30:48",
+          "spans": [
+            {
+              "index": 2253,
+              "start": 30,
+              "end": 37
+            }
+          ],
+          "observation": "«Clinton» · El apellido aparece en la enumeración de presidentes de Estados Unidos al comparar las agendas de sus gobiernos."
+        },
+        {
+          "range": [
+            3451,
+            3452
+          ],
+          "time": "02:17:36",
+          "spans": [
+            {
+              "index": 3451,
+              "start": 18,
+              "end": 30
+            }
+          ],
+          "observation": "«Bill Clinton» · Ramírez atribuye a Bill Clinton un papel en el encubrimiento de operaciones de Irán-Contra. La acusación queda atribuida al invitado."
+        }
+      ],
+      "f14-rev-vf150-bill-clinton": [
+        {
+          "range": [
+            2253,
+            2254
+          ],
+          "time": "01:30:48",
+          "spans": [
+            {
+              "index": 2253,
+              "start": 30,
+              "end": 37
+            }
+          ],
+          "observation": "«Clinton» · El apellido aparece en la enumeración de presidentes de Estados Unidos al comparar las agendas de sus gobiernos."
+        },
+        {
+          "range": [
+            3451,
+            3452
+          ],
+          "time": "02:17:36",
+          "spans": [
+            {
+              "index": 3451,
+              "start": 18,
+              "end": 30
+            }
+          ],
+          "observation": "«Bill Clinton» · Ramírez atribuye a Bill Clinton un papel en el encubrimiento de operaciones de Irán-Contra. La acusación queda atribuida al invitado."
+        }
+      ],
+      "f18-lorenzo": [
+        {
+          "range": [
+            2736,
+            2737
+          ],
+          "time": "01:54:49",
+          "spans": [
+            {
+              "index": 2736,
+              "start": 24,
+              "end": 39
+            }
+          ],
+          "observation": "«Lorenzo Ramírez» · El presentador da la bienvenida a Lorenzo Ramírez como analista y le dirige las preguntas de la última parte."
+        },
+        {
+          "range": [
+            2737,
+            2738
+          ],
+          "time": "01:54:54",
+          "spans": [
+            {
+              "index": 2737,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Lorenzo» · El presentador da la bienvenida a Lorenzo Ramírez como analista y le dirige las preguntas de la última parte."
+        },
+        {
+          "range": [
+            3943,
+            3944
+          ],
+          "time": "02:33:05",
+          "spans": [
+            {
+              "index": 3943,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Lorenzo» · El presentador da la bienvenida a Lorenzo Ramírez como analista y le dirige las preguntas de la última parte."
+        },
+        {
+          "range": [
+            4223,
+            4224
+          ],
+          "time": "02:41:42",
+          "spans": [
+            {
+              "index": 4223,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Lorenzo» · El presentador da la bienvenida a Lorenzo Ramírez como analista y le dirige las preguntas de la última parte."
+        }
+      ],
+      "f14-rev-f18-lorenzo": [
+        {
+          "range": [
+            2736,
+            2737
+          ],
+          "time": "01:54:49",
+          "spans": [
+            {
+              "index": 2736,
+              "start": 24,
+              "end": 39
+            }
+          ],
+          "observation": "«Lorenzo Ramírez» · El presentador da la bienvenida a Lorenzo Ramírez como analista y le dirige las preguntas de la última parte."
+        },
+        {
+          "range": [
+            2737,
+            2738
+          ],
+          "time": "01:54:54",
+          "spans": [
+            {
+              "index": 2737,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Lorenzo» · El presentador da la bienvenida a Lorenzo Ramírez como analista y le dirige las preguntas de la última parte."
+        },
+        {
+          "range": [
+            3943,
+            3944
+          ],
+          "time": "02:33:05",
+          "spans": [
+            {
+              "index": 3943,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Lorenzo» · El presentador da la bienvenida a Lorenzo Ramírez como analista y le dirige las preguntas de la última parte."
+        },
+        {
+          "range": [
+            4223,
+            4224
+          ],
+          "time": "02:41:42",
+          "spans": [
+            {
+              "index": 4223,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "observation": "«Lorenzo» · El presentador da la bienvenida a Lorenzo Ramírez como analista y le dirige las preguntas de la última parte."
+        }
+      ],
+      "f21-biden": [
+        {
+          "range": [
+            3545,
+            3546
+          ],
+          "time": "02:20:39",
+          "spans": [
+            {
+              "index": 3545,
+              "start": 8,
+              "end": 17
+            }
+          ],
+          "observation": "«Joe Biden» · Ramírez cita la expresión «orden basado en reglas» al referirse a Biden."
+        }
+      ],
+      "f14-rev-f21-biden": [
+        {
+          "range": [
+            3545,
+            3546
+          ],
+          "time": "02:20:39",
+          "spans": [
+            {
+              "index": 3545,
+              "start": 8,
+              "end": 17
+            }
+          ],
+          "observation": "«Joe Biden» · Ramírez cita la expresión «orden basado en reglas» al referirse a Biden."
+        }
+      ],
+      "f75-huntington": [
+        {
+          "range": [
+            2797,
+            2799
+          ],
+          "time": "01:56:51",
+          "spans": [
+            {
+              "index": 2797,
+              "start": 33,
+              "end": 39
+            },
+            {
+              "index": 2798,
+              "start": 0,
+              "end": 10
+            }
+          ],
+          "observation": "«Samuel Huntington» · Ramírez atribuye a Huntington la tesis del choque de civilizaciones."
+        }
+      ],
+      "f14-rev-f75-huntington": [
+        {
+          "range": [
+            2797,
+            2799
+          ],
+          "time": "01:56:51",
+          "spans": [
+            {
+              "index": 2797,
+              "start": 33,
+              "end": 39
+            },
+            {
+              "index": 2798,
+              "start": 0,
+              "end": 10
+            }
+          ],
+          "observation": "«Samuel Huntington» · Ramírez atribuye a Huntington la tesis del choque de civilizaciones."
+        }
+      ],
+      "f75-buffett": [
+        {
+          "range": [
+            3422,
+            3424
+          ],
+          "time": "02:16:35",
+          "spans": [
+            {
+              "index": 3422,
+              "start": 32,
+              "end": 38
+            },
+            {
+              "index": 3423,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "«Warren Buffetten» · Ramírez describe una cena benéfica organizada por Buffett al reconstruir la jornada de varios empresarios. El subtítulo inicial une el apellido a la palabra siguiente."
+        },
+        {
+          "range": [
+            3439,
+            3440
+          ],
+          "time": "02:17:09",
+          "spans": [
+            {
+              "index": 3439,
+              "start": 22,
+              "end": 36
+            }
+          ],
+          "observation": "«Warren Buffett» · Ramírez sitúa la cena de Buffett en una base aérea de Nebraska la noche anterior al 11-S."
+        },
+        {
+          "range": [
+            3724,
+            3725
+          ],
+          "time": "02:26:24",
+          "spans": [
+            {
+              "index": 3724,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "«Warren Buffett» · Ramírez vuelve a mencionar la reunión de Buffett al hablar de los avisos que, según él, recibieron empleados."
+        }
+      ],
+      "f14-rev-f75-buffett": [
+        {
+          "range": [
+            3422,
+            3424
+          ],
+          "time": "02:16:35",
+          "spans": [
+            {
+              "index": 3422,
+              "start": 32,
+              "end": 38
+            },
+            {
+              "index": 3423,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "«Warren Buffetten» · Ramírez describe una cena benéfica organizada por Buffett al reconstruir la jornada de varios empresarios. El subtítulo inicial une el apellido a la palabra siguiente."
+        },
+        {
+          "range": [
+            3439,
+            3440
+          ],
+          "time": "02:17:09",
+          "spans": [
+            {
+              "index": 3439,
+              "start": 22,
+              "end": 36
+            }
+          ],
+          "observation": "«Warren Buffett» · Ramírez sitúa la cena de Buffett en una base aérea de Nebraska la noche anterior al 11-S."
+        },
+        {
+          "range": [
+            3724,
+            3725
+          ],
+          "time": "02:26:24",
+          "spans": [
+            {
+              "index": 3724,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "observation": "«Warren Buffett» · Ramírez vuelve a mencionar la reunión de Buffett al hablar de los avisos que, según él, recibieron empleados."
+        }
+      ],
+      "sf1821-ronald-reagan": [
+        {
+          "range": [
+            2577,
+            2578
+          ],
+          "time": "01:46:48",
+          "spans": [
+            {
+              "index": 2577,
+              "start": 12,
+              "end": 25
+            }
+          ],
+          "observation": "«Ronald Reagan» · El entrevistado atribuye a Reagan la firma de una orden ejecutiva sobre competencias de inteligencia."
+        }
+      ],
+      "f14-rev-sf1821-ronald-reagan": [
+        {
+          "range": [
+            2577,
+            2578
+          ],
+          "time": "01:46:48",
+          "spans": [
+            {
+              "index": 2577,
+              "start": 12,
+              "end": 25
+            }
+          ],
+          "observation": "«Ronald Reagan» · El entrevistado atribuye a Reagan la firma de una orden ejecutiva sobre competencias de inteligencia."
+        }
+      ],
+      "sf1821-hillary-clinton": [
+        {
+          "range": [
+            3681,
+            3682
+          ],
+          "time": "02:25:02",
+          "spans": [
+            {
+              "index": 3681,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "«Hillary Clinton» · Ramírez sitúa su referencia a las filtraciones de WikiLeaks en la etapa de Clinton como secretaria de Estado."
+        }
+      ],
+      "f14-rev-sf1821-hillary-clinton": [
+        {
+          "range": [
+            3681,
+            3682
+          ],
+          "time": "02:25:02",
+          "spans": [
+            {
+              "index": 3681,
+              "start": 0,
+              "end": 15
+            }
+          ],
+          "observation": "«Hillary Clinton» · Ramírez sitúa su referencia a las filtraciones de WikiLeaks en la etapa de Clinton como secretaria de Estado."
+        }
+      ],
+      "f21-obama": [
+        {
+          "range": [
+            2253,
+            2254
+          ],
+          "time": "01:30:48",
+          "spans": [
+            {
+              "index": 2253,
+              "start": 23,
+              "end": 28
+            }
+          ],
+          "observation": "«Obama» · El apellido aparece en la enumeración de presidentes de Estados Unidos al comparar las agendas de sus gobiernos."
+        },
+        {
+          "range": [
+            2932,
+            2933
+          ],
+          "time": "02:01:03",
+          "spans": [
+            {
+              "index": 2932,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "«Obama» · Ramírez sitúa el nombramiento de Brennan al frente de la CIA durante la presidencia de Obama."
+        }
+      ],
+      "f14-rev-f21-obama": [
+        {
+          "range": [
+            2253,
+            2254
+          ],
+          "time": "01:30:48",
+          "spans": [
+            {
+              "index": 2253,
+              "start": 23,
+              "end": 28
+            }
+          ],
+          "observation": "«Obama» · El apellido aparece en la enumeración de presidentes de Estados Unidos al comparar las agendas de sus gobiernos."
+        },
+        {
+          "range": [
+            2932,
+            2933
+          ],
+          "time": "02:01:03",
+          "spans": [
+            {
+              "index": 2932,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "«Obama» · Ramírez sitúa el nombramiento de Brennan al frente de la CIA durante la presidencia de Obama."
+        }
+      ],
+      "sf1821-francis-fukuyama": [
+        {
+          "range": [
+            2818,
+            2819
+          ],
+          "time": "01:57:29",
+          "spans": [
+            {
+              "index": 2818,
+              "start": 31,
+              "end": 39
+            }
+          ],
+          "observation": "«Fukuyama» · Ramírez identifica por su apellido al autor de la tesis del fin de la historia."
+        }
+      ],
+      "f14-rev-sf1821-francis-fukuyama": [
+        {
+          "range": [
+            2818,
+            2819
+          ],
+          "time": "01:57:29",
+          "spans": [
+            {
+              "index": 2818,
+              "start": 31,
+              "end": 39
+            }
+          ],
+          "observation": "«Fukuyama» · Ramírez identifica por su apellido al autor de la tesis del fin de la historia."
+        }
+      ],
+      "on-jeffrey-epstein": [
+        {
+          "range": [
+            3516,
+            3517
+          ],
+          "time": "02:19:49",
+          "spans": [
+            {
+              "index": 3516,
+              "start": 24,
+              "end": 31
+            }
+          ],
+          "observation": "«Epstein» · Ramírez usa el apellido para nombrar una red en su relato sobre vigilancia."
+        }
+      ],
+      "f14-rev-on-jeffrey-epstein": [
+        {
+          "range": [
+            3516,
+            3517
+          ],
+          "time": "02:19:49",
+          "spans": [
+            {
+              "index": 3516,
+              "start": 24,
+              "end": 31
+            }
+          ],
+          "observation": "«Epstein» · Ramírez usa el apellido para nombrar una red en su relato sobre vigilancia."
+        }
+      ],
+      "f29-tucker-carlson": [
+        {
+          "range": [
+            3878,
+            3879
+          ],
+          "time": "02:31:05",
+          "spans": [
+            {
+              "index": 3878,
+              "start": 24,
+              "end": 38
+            }
+          ],
+          "observation": "«tacker Carlson» · Ramírez alude a una serie de Carlson sobre el 11-S. El subtítulo escribe «tacker Carlson»."
+        }
+      ],
+      "f14-rev-f29-tucker-carlson": [
+        {
+          "range": [
+            3878,
+            3879
+          ],
+          "time": "02:31:05",
+          "spans": [
+            {
+              "index": 3878,
+              "start": 24,
+              "end": 38
+            }
+          ],
+          "observation": "«tacker Carlson» · Ramírez alude a una serie de Carlson sobre el 11-S. El subtítulo escribe «tacker Carlson»."
+        }
+      ]
+    },
+    "ideas": [],
+    "links": [],
+    "decisions": [
+      {
+        "id": "on-donald-trump",
+        "name": "Donald Trump",
+        "occurrences": 3
+      },
+      {
+        "id": "vf150-bill-clinton",
+        "name": "Bill Clinton",
+        "occurrences": 2
+      },
+      {
+        "id": "f18-lorenzo",
+        "name": "Lorenzo Ramírez",
+        "occurrences": 4
+      },
+      {
+        "id": "f21-biden",
+        "name": "Joe Biden",
+        "occurrences": 1
+      },
+      {
+        "id": "f75-huntington",
+        "name": "Samuel Huntington",
+        "occurrences": 1
+      },
+      {
+        "id": "f75-buffett",
+        "name": "Warren Buffett",
+        "occurrences": 3
+      },
+      {
+        "id": "sf1821-ronald-reagan",
+        "name": "Ronald Reagan",
+        "occurrences": 1
+      },
+      {
+        "id": "sf1821-hillary-clinton",
+        "name": "Hillary Clinton",
+        "occurrences": 1
+      },
+      {
+        "id": "f21-obama",
+        "name": "Barack Obama",
+        "occurrences": 2
+      },
+      {
+        "id": "sf1821-francis-fukuyama",
+        "name": "Francis Fukuyama",
+        "occurrences": 1
+      },
+      {
+        "id": "on-jeffrey-epstein",
+        "name": "Jeffrey Epstein",
+        "occurrences": 1
+      },
+      {
+        "id": "f29-tucker-carlson",
+        "name": "Tucker Carlson",
+        "occurrences": 1
+      }
+    ]
+  },
+  "16": {
+    "metadata": {
+      "id": "idealab-f16-source",
+      "title": "Ceuta y política internacional · El Canal del Coronel",
+      "url": "https://www.youtube.com/watch?v=J4bqUufijTo",
+      "sourceOrder": 16
+    },
+    "nodes": [
+      {
+        "id": "on-elon-musk",
+        "name": "Elon Musk",
+        "kind": "Persona",
+        "subtitle": "Persona · F16",
+        "note": "Se menciona a Musk al explicar el lanzamiento de satélites de gran tamaño.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-saddam-hussein",
+        "name": "Saddam Hussein",
+        "kind": "Persona",
+        "subtitle": "Persona · F16",
+        "note": "Se compara el destino de Saddam Hussein con el de otros dirigentes que habían mantenido vínculos con Washington.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f78-trevijano",
+        "name": "Antonio García-Trevijano",
+        "kind": "Persona",
+        "subtitle": "Persona · F16",
+        "note": "García-Trevijano aparece como referente de la crítica a la representatividad de los partidos españoles.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f16-rev-on-elon-musk",
+        "a": "f16-episodio",
+        "b": "on-elon-musk",
+        "type": "Mención en el episodio",
+        "note": "Se menciona a Musk al explicar el lanzamiento de satélites de gran tamaño.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f16-rev-sf1821-saddam-hussein",
+        "a": "f16-episodio",
+        "b": "sf1821-saddam-hussein",
+        "type": "Mención en el episodio",
+        "note": "Se compara el destino de Saddam Hussein con el de otros dirigentes que habían mantenido vínculos con Washington.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f16-rev-f78-trevijano",
+        "a": "f16-episodio",
+        "b": "f78-trevijano",
+        "type": "Mención en el episodio",
+        "note": "García-Trevijano aparece como referente de la crítica a la representatividad de los partidos españoles.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      }
+    ],
+    "passages": {
+      "on-elon-musk": [
+        {
+          "range": [
+            1631,
+            1633
+          ],
+          "time": "01:01:29",
+          "spans": [
+            {
+              "index": 1631,
+              "start": 33,
+              "end": 37
+            },
+            {
+              "index": 1632,
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "observation": "«Elon Musk» · Se menciona a Musk al explicar el lanzamiento de satélites de gran tamaño."
+        }
+      ],
+      "f16-rev-on-elon-musk": [
+        {
+          "range": [
+            1631,
+            1633
+          ],
+          "time": "01:01:29",
+          "spans": [
+            {
+              "index": 1631,
+              "start": 33,
+              "end": 37
+            },
+            {
+              "index": 1632,
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "observation": "«Elon Musk» · Se menciona a Musk al explicar el lanzamiento de satélites de gran tamaño."
+        }
+      ],
+      "sf1821-saddam-hussein": [
+        {
+          "range": [
+            366,
+            367
+          ],
+          "time": "00:14:48",
+          "spans": [
+            {
+              "index": 366,
+              "start": 14,
+              "end": 28
+            }
+          ],
+          "observation": "«Saddam Hussein» · Se compara el destino de Saddam Hussein con el de otros dirigentes que habían mantenido vínculos con Washington."
+        },
+        {
+          "range": [
+            430,
+            431
+          ],
+          "time": "00:17:13",
+          "spans": [
+            {
+              "index": 430,
+              "start": 8,
+              "end": 22
+            }
+          ],
+          "observation": "«Saddam Jusseín» · Se compara el destino de Saddam Hussein con el de otros dirigentes que habían mantenido vínculos con Washington."
+        }
+      ],
+      "f16-rev-sf1821-saddam-hussein": [
+        {
+          "range": [
+            366,
+            367
+          ],
+          "time": "00:14:48",
+          "spans": [
+            {
+              "index": 366,
+              "start": 14,
+              "end": 28
+            }
+          ],
+          "observation": "«Saddam Hussein» · Se compara el destino de Saddam Hussein con el de otros dirigentes que habían mantenido vínculos con Washington."
+        },
+        {
+          "range": [
+            430,
+            431
+          ],
+          "time": "00:17:13",
+          "spans": [
+            {
+              "index": 430,
+              "start": 8,
+              "end": 22
+            }
+          ],
+          "observation": "«Saddam Jusseín» · Se compara el destino de Saddam Hussein con el de otros dirigentes que habían mantenido vínculos con Washington."
+        }
+      ],
+      "f78-trevijano": [
+        {
+          "range": [
+            565,
+            567
+          ],
+          "time": "00:22:06",
+          "spans": [
+            {
+              "index": 565,
+              "start": 19,
+              "end": 33
+            },
+            {
+              "index": 566,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "«Antonio García Trevijano» · García-Trevijano aparece como referente de la crítica a la representatividad de los partidos españoles."
+        }
+      ],
+      "f16-rev-f78-trevijano": [
+        {
+          "range": [
+            565,
+            567
+          ],
+          "time": "00:22:06",
+          "spans": [
+            {
+              "index": 565,
+              "start": 19,
+              "end": 33
+            },
+            {
+              "index": 566,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "«Antonio García Trevijano» · García-Trevijano aparece como referente de la crítica a la representatividad de los partidos españoles."
+        }
+      ]
+    },
+    "ideas": [],
+    "links": [],
+    "decisions": [
+      {
+        "id": "on-elon-musk",
+        "name": "Elon Musk",
+        "occurrences": 1
+      },
+      {
+        "id": "sf1821-saddam-hussein",
+        "name": "Saddam Hussein",
+        "occurrences": 2
+      },
+      {
+        "id": "f78-trevijano",
+        "name": "Antonio García-Trevijano",
+        "occurrences": 1
+      }
+    ]
+  },
+  "17": {
+    "metadata": {
+      "id": "idealab-f17-source",
+      "title": "El orden mundial ha cambiado · José Manuel García-Margallo",
+      "url": "https://www.youtube.com/watch?v=3DkVY51_CHs",
+      "sourceOrder": 17
+    },
+    "nodes": [
+      {
+        "id": "f10-prada",
+        "name": "Juan Manuel de Prada",
+        "kind": "Persona",
+        "subtitle": "Persona · F17",
+        "note": "La cuña publicitaria presenta a De Prada como uno de los docentes del programa anunciado.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f100-cal",
+        "name": "María Calvo",
+        "kind": "Persona",
+        "subtitle": "Persona · F17",
+        "note": "La cuña publicitaria cita a María Calvo entre los docentes de la formación anunciada.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f70-leon",
+        "name": "León XIV",
+        "kind": "Persona",
+        "subtitle": "Persona · F17",
+        "note": "García-Margallo alude a la intervención del papa ante los embajadores acreditados.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f76-cortes",
+        "name": "Hernán Cortés",
+        "kind": "Persona",
+        "subtitle": "Persona · F17",
+        "note": "García-Margallo cita a Cortés al explicar el papel de las alianzas indígenas en la conquista de México. El nombre reaparece en una recomendación de lectura.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "sf1821-hillary-clinton",
+        "name": "Hillary Clinton",
+        "kind": "Persona",
+        "subtitle": "Persona · F17",
+        "note": "García-Margallo recuerda su primera reunión con Clinton en Múnich tras tomar posesión como ministro.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f105-guadalupe",
+        "name": "Virgen de Guadalupe",
+        "kind": "Persona",
+        "subtitle": "Persona · F17",
+        "note": "García-Margallo menciona la devoción guadalupana en México como ejemplo de herencia religiosa.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "libro-espana-solucion-c04-miguel-de-unamuno",
+        "name": "Miguel de Unamuno",
+        "kind": "Persona",
+        "subtitle": "Persona · F17",
+        "note": "García-Margallo atribuye a Unamuno una reflexión sobre la posición de España ante la guerra.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f17-rev-f10-prada",
+        "a": "f17-episodio",
+        "b": "f10-prada",
+        "type": "Mención publicitaria",
+        "note": "La cuña publicitaria presenta a De Prada como uno de los docentes del programa anunciado.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f17-rev-f100-cal",
+        "a": "f17-episodio",
+        "b": "f100-cal",
+        "type": "Mención publicitaria",
+        "note": "La cuña publicitaria cita a María Calvo entre los docentes de la formación anunciada.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f17-rev-f70-leon",
+        "a": "f17-episodio",
+        "b": "f70-leon",
+        "type": "Mención en el episodio",
+        "note": "García-Margallo alude a la intervención del papa ante los embajadores acreditados.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f17-rev-f76-cortes",
+        "a": "f17-episodio",
+        "b": "f76-cortes",
+        "type": "Mención en el episodio",
+        "note": "García-Margallo cita a Cortés al explicar el papel de las alianzas indígenas en la conquista de México. El nombre reaparece en una recomendación de lectura.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f17-rev-sf1821-hillary-clinton",
+        "a": "f17-episodio",
+        "b": "sf1821-hillary-clinton",
+        "type": "Mención en el episodio",
+        "note": "García-Margallo recuerda su primera reunión con Clinton en Múnich tras tomar posesión como ministro.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f17-rev-f105-guadalupe",
+        "a": "f17-episodio",
+        "b": "f105-guadalupe",
+        "type": "Mención en el episodio",
+        "note": "García-Margallo menciona la devoción guadalupana en México como ejemplo de herencia religiosa.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f17-rev-libro-espana-solucion-c04-miguel-de-unamuno",
+        "a": "f17-episodio",
+        "b": "libro-espana-solucion-c04-miguel-de-unamuno",
+        "type": "Mención en el episodio",
+        "note": "García-Margallo atribuye a Unamuno una reflexión sobre la posición de España ante la guerra.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      }
+    ],
+    "passages": {
+      "f10-prada": [
+        {
+          "range": [
+            368,
+            369
+          ],
+          "time": "00:14:56",
+          "spans": [
+            {
+              "index": 368,
+              "start": 15,
+              "end": 35
+            }
+          ],
+          "observation": "«Juan Manuel de Prada» · La cuña publicitaria presenta a De Prada como uno de los docentes del programa anunciado."
+        }
+      ],
+      "f17-rev-f10-prada": [
+        {
+          "range": [
+            368,
+            369
+          ],
+          "time": "00:14:56",
+          "spans": [
+            {
+              "index": 368,
+              "start": 15,
+              "end": 35
+            }
+          ],
+          "observation": "«Juan Manuel de Prada» · La cuña publicitaria presenta a De Prada como uno de los docentes del programa anunciado."
+        }
+      ],
+      "f100-cal": [
+        {
+          "range": [
+            370,
+            371
+          ],
+          "time": "00:15:00",
+          "spans": [
+            {
+              "index": 370,
+              "start": 10,
+              "end": 21
+            }
+          ],
+          "observation": "«María Calvo» · La cuña publicitaria cita a María Calvo entre los docentes de la formación anunciada."
+        }
+      ],
+      "f17-rev-f100-cal": [
+        {
+          "range": [
+            370,
+            371
+          ],
+          "time": "00:15:00",
+          "spans": [
+            {
+              "index": 370,
+              "start": 10,
+              "end": 21
+            }
+          ],
+          "observation": "«María Calvo» · La cuña publicitaria cita a María Calvo entre los docentes de la formación anunciada."
+        }
+      ],
+      "f70-leon": [
+        {
+          "range": [
+            455,
+            456
+          ],
+          "time": "00:18:22",
+          "spans": [
+            {
+              "index": 455,
+              "start": 18,
+              "end": 26
+            }
+          ],
+          "observation": "«León XIV» · García-Margallo alude a la intervención del papa ante los embajadores acreditados."
+        }
+      ],
+      "f17-rev-f70-leon": [
+        {
+          "range": [
+            455,
+            456
+          ],
+          "time": "00:18:22",
+          "spans": [
+            {
+              "index": 455,
+              "start": 18,
+              "end": 26
+            }
+          ],
+          "observation": "«León XIV» · García-Margallo alude a la intervención del papa ante los embajadores acreditados."
+        }
+      ],
+      "f76-cortes": [
+        {
+          "range": [
+            1593,
+            1594
+          ],
+          "time": "01:05:52",
+          "spans": [
+            {
+              "index": 1593,
+              "start": 21,
+              "end": 34
+            }
+          ],
+          "observation": "«Hernán Cortés» · García-Margallo compara el pequeño contingente que acompañó a Hernán Cortés con la población del Imperio azteca."
+        },
+        {
+          "range": [
+            1604,
+            1605
+          ],
+          "time": "01:06:23",
+          "spans": [
+            {
+              "index": 1604,
+              "start": 29,
+              "end": 35
+            }
+          ],
+          "observation": "«Cortés» · García-Margallo atribuye un papel decisivo a los pueblos indígenas que se aliaron con Cortés."
+        },
+        {
+          "range": [
+            1661,
+            1662
+          ],
+          "time": "01:08:59",
+          "spans": [
+            {
+              "index": 1661,
+              "start": 27,
+              "end": 37
+            }
+          ],
+          "observation": "«Ran Cortés» · La referencia a la Malinche y a su hijo Martín permite reconocer a Hernán Cortés en la grafía «Ran Cortés»."
+        },
+        {
+          "range": [
+            1777,
+            1778
+          ],
+          "time": "01:13:43",
+          "spans": [
+            {
+              "index": 1777,
+              "start": 17,
+              "end": 30
+            }
+          ],
+          "observation": "«Hernán Cortés» · García-Margallo recomienda un libro sobre Hernán Cortés."
+        }
+      ],
+      "f17-rev-f76-cortes": [
+        {
+          "range": [
+            1593,
+            1594
+          ],
+          "time": "01:05:52",
+          "spans": [
+            {
+              "index": 1593,
+              "start": 21,
+              "end": 34
+            }
+          ],
+          "observation": "«Hernán Cortés» · García-Margallo compara el pequeño contingente que acompañó a Hernán Cortés con la población del Imperio azteca."
+        },
+        {
+          "range": [
+            1604,
+            1605
+          ],
+          "time": "01:06:23",
+          "spans": [
+            {
+              "index": 1604,
+              "start": 29,
+              "end": 35
+            }
+          ],
+          "observation": "«Cortés» · García-Margallo atribuye un papel decisivo a los pueblos indígenas que se aliaron con Cortés."
+        },
+        {
+          "range": [
+            1661,
+            1662
+          ],
+          "time": "01:08:59",
+          "spans": [
+            {
+              "index": 1661,
+              "start": 27,
+              "end": 37
+            }
+          ],
+          "observation": "«Ran Cortés» · La referencia a la Malinche y a su hijo Martín permite reconocer a Hernán Cortés en la grafía «Ran Cortés»."
+        },
+        {
+          "range": [
+            1777,
+            1778
+          ],
+          "time": "01:13:43",
+          "spans": [
+            {
+              "index": 1777,
+              "start": 17,
+              "end": 30
+            }
+          ],
+          "observation": "«Hernán Cortés» · García-Margallo recomienda un libro sobre Hernán Cortés."
+        }
+      ],
+      "sf1821-hillary-clinton": [
+        {
+          "range": [
+            1180,
+            1181
+          ],
+          "time": "00:48:44",
+          "spans": [
+            {
+              "index": 1180,
+              "start": 4,
+              "end": 19
+            }
+          ],
+          "observation": "«Hillary Clinton» · García-Margallo recuerda su primera reunión con Clinton en Múnich tras tomar posesión como ministro."
+        }
+      ],
+      "f17-rev-sf1821-hillary-clinton": [
+        {
+          "range": [
+            1180,
+            1181
+          ],
+          "time": "00:48:44",
+          "spans": [
+            {
+              "index": 1180,
+              "start": 4,
+              "end": 19
+            }
+          ],
+          "observation": "«Hillary Clinton» · García-Margallo recuerda su primera reunión con Clinton en Múnich tras tomar posesión como ministro."
+        }
+      ],
+      "f105-guadalupe": [
+        {
+          "range": [
+            1728,
+            1729
+          ],
+          "time": "01:11:40",
+          "spans": [
+            {
+              "index": 1728,
+              "start": 12,
+              "end": 31
+            }
+          ],
+          "observation": "«Virgen de Guadalupe» · García-Margallo menciona la devoción guadalupana en México como ejemplo de herencia religiosa."
+        }
+      ],
+      "f17-rev-f105-guadalupe": [
+        {
+          "range": [
+            1728,
+            1729
+          ],
+          "time": "01:11:40",
+          "spans": [
+            {
+              "index": 1728,
+              "start": 12,
+              "end": 31
+            }
+          ],
+          "observation": "«Virgen de Guadalupe» · García-Margallo menciona la devoción guadalupana en México como ejemplo de herencia religiosa."
+        }
+      ],
+      "libro-espana-solucion-c04-miguel-de-unamuno": [
+        {
+          "range": [
+            71,
+            72
+          ],
+          "time": "00:02:27",
+          "spans": [
+            {
+              "index": 71,
+              "start": 12,
+              "end": 29
+            }
+          ],
+          "observation": "«Miguel de Unamuno» · García-Margallo atribuye a Unamuno una reflexión sobre la posición de España ante la guerra."
+        }
+      ],
+      "f17-rev-libro-espana-solucion-c04-miguel-de-unamuno": [
+        {
+          "range": [
+            71,
+            72
+          ],
+          "time": "00:02:27",
+          "spans": [
+            {
+              "index": 71,
+              "start": 12,
+              "end": 29
+            }
+          ],
+          "observation": "«Miguel de Unamuno» · García-Margallo atribuye a Unamuno una reflexión sobre la posición de España ante la guerra."
+        }
+      ]
+    },
+    "ideas": [],
+    "links": [],
+    "decisions": [
+      {
+        "id": "f10-prada",
+        "name": "Juan Manuel de Prada",
+        "occurrences": 1
+      },
+      {
+        "id": "f100-cal",
+        "name": "María Calvo",
+        "occurrences": 1
+      },
+      {
+        "id": "f70-leon",
+        "name": "León XIV",
+        "occurrences": 1
+      },
+      {
+        "id": "f76-cortes",
+        "name": "Hernán Cortés",
+        "occurrences": 4
+      },
+      {
+        "id": "sf1821-hillary-clinton",
+        "name": "Hillary Clinton",
+        "occurrences": 1
+      },
+      {
+        "id": "f105-guadalupe",
+        "name": "Virgen de Guadalupe",
+        "occurrences": 1
+      },
+      {
+        "id": "libro-espana-solucion-c04-miguel-de-unamuno",
+        "name": "Miguel de Unamuno",
+        "occurrences": 1
+      }
+    ]
+  },
+  "18": {
+    "metadata": {
+      "id": "idealab-f18-epstein-lorenzo",
+      "title": "EPSTEIN, EEUU, Israel y élites occidentales | Lorenzo Ramírez",
+      "url": "https://www.youtube.com/watch?v=MljyjDGTxkk",
+      "sourceOrder": 18,
+      "publishedAt": "2026-02-08"
+    },
+    "nodes": [
+      {
+        "id": "f16-iturralde",
+        "name": "Alberto Iturralde",
+        "kind": "Persona",
+        "subtitle": "Persona · F18",
+        "note": "Ramírez recomienda seguir las explicaciones de Iturralde sobre operaciones financieras.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f82-yolanda-diaz",
+        "name": "Yolanda Díaz",
+        "kind": "Persona",
+        "subtitle": "Persona · F18",
+        "note": "Ramírez cuestiona las declaraciones de Díaz sobre su oposición a las grandes tecnológicas.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f18-rev-f16-iturralde",
+        "a": "f18-episodio",
+        "b": "f16-iturralde",
+        "type": "Mención en el episodio",
+        "note": "Ramírez recomienda seguir las explicaciones de Iturralde sobre operaciones financieras.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f18-rev-f82-yolanda-diaz",
+        "a": "f18-episodio",
+        "b": "f82-yolanda-diaz",
+        "type": "Mención en el episodio",
+        "note": "Ramírez cuestiona las declaraciones de Díaz sobre su oposición a las grandes tecnológicas.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      }
+    ],
+    "passages": {
+      "f16-iturralde": [
+        {
+          "range": [
+            3421,
+            3423
+          ],
+          "time": "01:48:01",
+          "spans": [
+            {
+              "index": 3421,
+              "start": 27,
+              "end": 34
+            },
+            {
+              "index": 3422,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "«Alberto Iturralde» · Ramírez recomienda seguir las explicaciones de Iturralde sobre operaciones financieras."
+        },
+        {
+          "range": [
+            3423,
+            3424
+          ],
+          "time": "01:48:03",
+          "spans": [
+            {
+              "index": 3423,
+              "start": 6,
+              "end": 23
+            }
+          ],
+          "observation": "«Alberto Iturralde» · Ramírez recomienda seguir las explicaciones de Iturralde sobre operaciones financieras."
+        }
+      ],
+      "f18-rev-f16-iturralde": [
+        {
+          "range": [
+            3421,
+            3423
+          ],
+          "time": "01:48:01",
+          "spans": [
+            {
+              "index": 3421,
+              "start": 27,
+              "end": 34
+            },
+            {
+              "index": 3422,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "observation": "«Alberto Iturralde» · Ramírez recomienda seguir las explicaciones de Iturralde sobre operaciones financieras."
+        },
+        {
+          "range": [
+            3423,
+            3424
+          ],
+          "time": "01:48:03",
+          "spans": [
+            {
+              "index": 3423,
+              "start": 6,
+              "end": 23
+            }
+          ],
+          "observation": "«Alberto Iturralde» · Ramírez recomienda seguir las explicaciones de Iturralde sobre operaciones financieras."
+        }
+      ],
+      "f82-yolanda-diaz": [
+        {
+          "range": [
+            2913,
+            2914
+          ],
+          "time": "01:32:05",
+          "spans": [
+            {
+              "index": 2913,
+              "start": 28,
+              "end": 40
+            }
+          ],
+          "observation": "«Yolanda Díaz» · Ramírez cuestiona las declaraciones de Díaz sobre su oposición a las grandes tecnológicas."
+        }
+      ],
+      "f18-rev-f82-yolanda-diaz": [
+        {
+          "range": [
+            2913,
+            2914
+          ],
+          "time": "01:32:05",
+          "spans": [
+            {
+              "index": 2913,
+              "start": 28,
+              "end": 40
+            }
+          ],
+          "observation": "«Yolanda Díaz» · Ramírez cuestiona las declaraciones de Díaz sobre su oposición a las grandes tecnológicas."
+        }
+      ]
+    },
+    "ideas": [],
+    "links": [],
+    "decisions": [
+      {
+        "id": "f16-iturralde",
+        "name": "Alberto Iturralde",
+        "occurrences": 2
+      },
+      {
+        "id": "f82-yolanda-diaz",
+        "name": "Yolanda Díaz",
+        "occurrences": 1
+      }
+    ]
+  },
+  "19": {
+    "metadata": {
+      "id": "idealab-f19-source",
+      "title": "Mesa de análisis · China y nuevo orden mundial",
+      "url": "https://www.youtube.com/watch?v=TS5c9NXubIs",
+      "sourceOrder": 19
+    },
+    "nodes": [
+      {
+        "id": "on-felipe-gonzalez",
+        "name": "Felipe González",
+        "kind": "Persona",
+        "subtitle": "Persona · F19",
+        "note": "El interlocutor atribuye con dudas a González la comparación entre las señales de deterioro de una democracia y las grietas de un edificio.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f19-rev-on-felipe-gonzalez",
+        "a": "f19-episodio",
+        "b": "on-felipe-gonzalez",
+        "type": "Mención en el episodio",
+        "note": "El interlocutor atribuye con dudas a González la comparación entre las señales de deterioro de una democracia y las grietas de un edificio.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      }
+    ],
+    "passages": {
+      "on-felipe-gonzalez": [
+        {
+          "range": [
+            946,
+            947
+          ],
+          "time": "00:32:59",
+          "spans": [
+            {
+              "index": 946,
+              "start": 13,
+              "end": 28
+            }
+          ],
+          "observation": "«Felipe González» · El interlocutor atribuye con dudas a González la comparación entre las señales de deterioro de una democracia y las grietas de un edificio."
+        }
+      ],
+      "f19-rev-on-felipe-gonzalez": [
+        {
+          "range": [
+            946,
+            947
+          ],
+          "time": "00:32:59",
+          "spans": [
+            {
+              "index": 946,
+              "start": 13,
+              "end": 28
+            }
+          ],
+          "observation": "«Felipe González» · El interlocutor atribuye con dudas a González la comparación entre las señales de deterioro de una democracia y las grietas de un edificio."
+        }
+      ]
+    },
+    "ideas": [],
+    "links": [],
+    "decisions": [
+      {
+        "id": "on-felipe-gonzalez",
+        "name": "Felipe González",
+        "occurrences": 1
+      }
+    ]
+  },
+  "20": {
+    "metadata": {
+      "id": "idealab-f20-source",
+      "title": "El experimento secreto y tecnología · Lorenzo Ramírez",
+      "url": "https://www.youtube.com/watch?v=meEH-MaGn24",
+      "sourceOrder": 20
+    },
+    "nodes": [
+      {
+        "id": "on-pedro-sanchez",
+        "name": "Pedro Sánchez",
+        "kind": "Persona",
+        "subtitle": "Persona · F20",
+        "note": "Ramírez pone a Sánchez como ejemplo al criticar la rapidez con que España adopta iniciativas de control digital.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      },
+      {
+        "id": "f75-cesar-vidal",
+        "name": "César Vidal",
+        "kind": "Persona",
+        "subtitle": "Persona · F20",
+        "note": "Ramírez atribuye a Vidal la imagen de quien ve gigantes porque los mira de rodillas.",
+        "claimStatus": "mencion_en_la_transcripcion",
+        "referenceOnly": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "f20-rev-on-pedro-sanchez",
+        "a": "f20-episodio",
+        "b": "on-pedro-sanchez",
+        "type": "Mención en el episodio",
+        "note": "Ramírez pone a Sánchez como ejemplo al criticar la rapidez con que España adopta iniciativas de control digital.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      },
+      {
+        "id": "f20-rev-f75-cesar-vidal",
+        "a": "f20-episodio",
+        "b": "f75-cesar-vidal",
+        "type": "Mención en el episodio",
+        "note": "Ramírez atribuye a Vidal la imagen de quien ve gigantes porque los mira de rodillas.",
+        "confidence": "documentado",
+        "claimStatus": "mencion_en_la_transcripcion"
+      }
+    ],
+    "passages": {
+      "on-pedro-sanchez": [
+        {
+          "range": [
+            1683,
+            1684
+          ],
+          "time": "00:55:18",
+          "spans": [
+            {
+              "index": 1683,
+              "start": 11,
+              "end": 24
+            }
+          ],
+          "observation": "«Pedro Sánchez» · Ramírez pone a Sánchez como ejemplo al criticar la rapidez con que España adopta iniciativas de control digital."
+        },
+        {
+          "range": [
+            1687,
+            1688
+          ],
+          "time": "00:55:25",
+          "spans": [
+            {
+              "index": 1687,
+              "start": 27,
+              "end": 34
+            }
+          ],
+          "observation": "«Sánchez» · Ramírez pone a Sánchez como ejemplo al criticar la rapidez con que España adopta iniciativas de control digital."
+        },
+        {
+          "range": [
+            3645,
+            3646
+          ],
+          "time": "01:59:10",
+          "spans": [
+            {
+              "index": 3645,
+              "start": 5,
+              "end": 18
+            }
+          ],
+          "observation": "«Pedro Sánchez» · Ramírez menciona a Sánchez junto a la presidenta de la Comisión Europea al comentar sus reacciones."
+        }
+      ],
+      "f20-rev-on-pedro-sanchez": [
+        {
+          "range": [
+            1683,
+            1684
+          ],
+          "time": "00:55:18",
+          "spans": [
+            {
+              "index": 1683,
+              "start": 11,
+              "end": 24
+            }
+          ],
+          "observation": "«Pedro Sánchez» · Ramírez pone a Sánchez como ejemplo al criticar la rapidez con que España adopta iniciativas de control digital."
+        },
+        {
+          "range": [
+            1687,
+            1688
+          ],
+          "time": "00:55:25",
+          "spans": [
+            {
+              "index": 1687,
+              "start": 27,
+              "end": 34
+            }
+          ],
+          "observation": "«Sánchez» · Ramírez pone a Sánchez como ejemplo al criticar la rapidez con que España adopta iniciativas de control digital."
+        },
+        {
+          "range": [
+            3645,
+            3646
+          ],
+          "time": "01:59:10",
+          "spans": [
+            {
+              "index": 3645,
+              "start": 5,
+              "end": 18
+            }
+          ],
+          "observation": "«Pedro Sánchez» · Ramírez menciona a Sánchez junto a la presidenta de la Comisión Europea al comentar sus reacciones."
+        }
+      ],
+      "f75-cesar-vidal": [
+        {
+          "range": [
+            3924,
+            3926
+          ],
+          "time": "02:08:12",
+          "spans": [
+            {
+              "index": 3924,
+              "start": 35,
+              "end": 40
+            },
+            {
+              "index": 3925,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "«César Vidal» · Ramírez atribuye a Vidal la imagen de quien ve gigantes porque los mira de rodillas."
+        }
+      ],
+      "f20-rev-f75-cesar-vidal": [
+        {
+          "range": [
+            3924,
+            3926
+          ],
+          "time": "02:08:12",
+          "spans": [
+            {
+              "index": 3924,
+              "start": 35,
+              "end": 40
+            },
+            {
+              "index": 3925,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "observation": "«César Vidal» · Ramírez atribuye a Vidal la imagen de quien ve gigantes porque los mira de rodillas."
+        }
+      ]
+    },
+    "ideas": [],
+    "links": [],
+    "decisions": [
+      {
+        "id": "on-pedro-sanchez",
+        "name": "Pedro Sánchez",
+        "occurrences": 3
+      },
+      {
+        "id": "f75-cesar-vidal",
+        "name": "César Vidal",
+        "occurrences": 1
+      }
+    ]
+  }
+});
 global.IDEA_TELARANA_PASSAGE_REVIEWS=reviews;
 // Las notas originales de F01 usaban un minuto orientativo. Sustituimos solo
 // esa nota editorial y conservamos las comprobaciones y documentos posteriores.

@@ -331,6 +331,33 @@ const nameBatch=["01","02","03","04","05","06","07","08","09","10"].map(code=>{
  return [decisions.length,decisions.reduce((sum,d)=>sum+d.occurrences,0)];
 });
 assert.deepEqual(nameBatch,[[2,2],[1,2],[8,15],[0,0],[9,32],[9,20],[21,41],[8,19],[3,7],[0,0]],"61 incidencias y 138 apariciones revisadas");
+// Cruce de las transcripciones F11–F20 con los perfiles existentes.
+// Cada persona cuenta una sola vez. Las apariciones en una misma línea pueden compartir conector.
+const reconciledPeople={"11":6,"12":4,"13":2,"14":12,"16":3,"17":7,"18":2,"19":1,"20":2};
+for(const [code,minimum] of Object.entries(reconciledPeople)){
+ const review=additions[code], decisions=review.decisions;
+ const lines=JSON.parse(fs.readFileSync(root+"analisis-fuente/f"+code+"-transcript.json","utf8")).captions;
+ assert(new Set(decisions.map(d=>d.id)).size===decisions.length&&decisions.length>=minimum, "Identidades revisadas en F"+code);
+ for(const {id,name,occurrences} of decisions){
+  const pins=review.passages[id];
+  const edge=review.edges.find(e=>e.a==="f"+code+"-episodio"&&e.b===id&&e.type.startsWith("Mención"));
+  assert(edge&&pins?.length>0&&occurrences>=pins.length, "F"+code+" · "+name);
+  assert.deepEqual(review.passages[edge.id],pins,"F"+code+" · falta cotejar la mención de "+name);
+  for(const {range:[a,b],time,spans,observation} of pins){
+   assert.equal(time,lines[a].time);
+   assert.equal(a,spans[0].index);
+   assert.equal(b,spans.at(-1).index+1);
+   const phrase=spans.map(s=>lines[s.index].text.slice(s.start,s.end)).join(" ");
+   assert(observation.includes("«"+phrase+"»"),"F"+code+" · palabras subrayadas de "+name);
+  }
+ }
+}
+assert(!additions["11"].decisions.some(d=>d.id==="f13-hernandez"),"El ministro y el historiador son personas distintas");
+assert(additions["16"].passages[additions["16"].decisions.find(d=>d.name==="Elon Musk").id].some(p=>p.range[1]===p.range[0]+2),"F16 · nombre partido entre dos subtítulos");
+for(const name of ["Juan Manuel de Prada","María Calvo"]){
+ const {id}=additions["17"].decisions.find(d=>d.name===name);
+ assert(additions["17"].edges.some(e=>e.b===id&&e.type==="Mención publicitaria"),"F17 · cuña de "+name);
+}
 for(const [code,review] of Object.entries(additions)){
  const source="F"+code;
  const map=JSON.parse(fs.readFileSync(root+"analisis-fuente/f"+code+"-analysis-map.json","utf8"));
