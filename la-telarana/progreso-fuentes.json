@@ -32722,7 +32722,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "verifiedMinuteReferences": 0,
-          "audioMatched": false
+          "audioMatched": false,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "4aeb501c59f836a150841433f4c15b8a8f8cf57b5e2c789c8793a8763cf33cdb",
+          "timecodedTranscriptSegments": 745,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 101768,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 99746
         },
         "analysisCoverage": {
           "percent": 20,
@@ -32853,6 +32862,81 @@
               "findings": "Mandato, guerras de 1948 y 1967, desplazamiento y reconocimientos de Palestina. Se conservan las notas anteriores y se distinguen proclamación, estatuto de observador, reconocimiento bilateral, actores políticos y medidas provisionales de la CIJ. Cierre del episodio centrado en el sufrimiento civil."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "mZkKtNLVEqA",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "4aeb501c59f836a150841433f4c15b8a8f8cf57b5e2c789c8793a8763cf33cdb",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 745,
+          "first": "00:00:00",
+          "last": "01:36:43",
+          "sourceTextSha256": "eed2c5f83e55fa02e7100f42e09dd4e14ed9189a91a380745133b53694960869",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "f016af25265d992c789bf281859914f8d3ffde29b31ca3049fae8038ce7531bc"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "60e54b4dc8a01da8ee59304a7ed93c9e91eaa6c83a61e0b19b62c770a63e39e4"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "df2812344ed3b8ec1b790750a61042b726cdfb2061394db2ab5265e6a5c1d8a2"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "c5fc7c3a5d7f234e1e3555e3346155fabdc0817e44eaef80ae8a2dadb21aec61"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "ffcb8da150c82d48b4aa6eceffde90f452c27f3a48b7f18b89df2e783065f54b"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "7ddf846fda13031974fb786fdeb41c8e2ca70c8b28e56f7e58e0ff0503edb20f"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "311e65cb9aa167f7e022dd4c31e4b62c375eabe4295e0e45ac2622769800be09"
+            },
+            {
+              "start": 700,
+              "end": 745,
+              "sha256": "7419b6eb4c87b38d47e172c877551ac47c72beae39aa1ca6fc5bff44af800389"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 16,
+            "relacion": 20,
+            "idea": 44,
+            "acontecimiento": 1
+          },
+          "nameCases": 10,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 26,
+            "relacion": 30,
+            "idea": 44,
+            "acontecimiento": 1
+          }
         }
       },
       {
@@ -41138,7 +41222,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 40,
+    "captionFilesWithTimecodes": 41,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,

@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "56": "/la-telarana/infografias/f56-resumen-identidades-y-fronteras.png",
   "55": "/la-telarana/infografias/f55-resumen-exodo-y-evidencia.png",
   "54": "/la-telarana/infografias/f54-resumen-dar-y-aprender.png",
   "53": "/la-telarana/infografias/f53-resumen-arqueologia-y-mitos.png",
@@ -71,6 +72,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "56": "https://drive.google.com/file/d/1BmPtdrJx0sFVT_MMav1ZYSUm7c25jQSP/view?usp=drivesdk",
   "55": "https://drive.google.com/file/d/1PMdfsZYMJtp_7xtU4qvxPm05nxPH8ZRC/view?usp=drivesdk",
   "54": "https://drive.google.com/file/d/1uCjBXezYUYYkfArEijUabOBI4HGjQeW_/view?usp=drivesdk",
   "53": "https://drive.google.com/file/d/1Qck1BK99KHGZitcgbiBoy3IjCNHO2vl8/view?usp=drivesdk",
