@@ -14844,5 +14844,140 @@
         ]
       }
     ]
+  },
+  {
+    "code": "42",
+    "file": "f42-resumen-jesus-arqueologia.png",
+    "title": "Jesús en la huella\nde Galilea",
+    "tags": "PÓDCAST  ·  F42",
+    "credit": "Tito Vivas\nHistoria y arqueología",
+    "accent": "71472D",
+    "tint": "F3E5D5",
+    "thesis": "Una inscripción identifica a Pilato. Una barca conserva la técnica de los pescadores. Vivas distingue lo que esos restos permiten reconstruir de lo que solo conocemos por los relatos.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Del nacimiento al lago de Galilea",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "Jesús y su entorno",
+            "start": "00:00:00",
+            "end": "00:12:28",
+            "icon": "book",
+            "body": "Vivas separa la existencia histórica de Jesús de la interpretación religiosa de sus actos. Una ciudad reconocible puede servir de escenario tanto a una crónica como a una leyenda.",
+            "evidence": {
+              "idea": "00:05:07",
+              "support": "00:09:29"
+            }
+          },
+          {
+            "title": "El pesebre",
+            "start": "00:12:28",
+            "end": "00:28:26",
+            "icon": "house",
+            "body": "Una familia podía alojar a sus animales en la parte excavada de la casa. Vivas propone leer el pesebre como parte de una vivienda familiar, aun si faltaba espacio para huéspedes.",
+            "evidence": {
+              "idea": "00:23:34",
+              "support": "00:25:28"
+            }
+          },
+          {
+            "title": "El oficio de José",
+            "start": "00:28:26",
+            "end": "00:47:16",
+            "icon": "hammer",
+            "body": "La palabra griega téktōn admite trabajos de construcción además de la carpintería. Séforis ofrecía obras cerca de Nazaret. Falta un testimonio de que Jesús trabajara allí.",
+            "evidence": {
+              "idea": "00:35:16",
+              "support": "00:37:09"
+            }
+          },
+          {
+            "title": "Un prefecto y un osario",
+            "start": "00:47:16",
+            "end": "00:56:51",
+            "icon": "building.columns",
+            "body": "Una piedra de Cesarea conserva el nombre de Pilato. La inscripción de un osario remite a la familia de Caifás. Ninguna de las dos piezas registra el proceso de Jesús.",
+            "evidence": {
+              "idea": "00:49:30",
+              "support": "00:50:35"
+            }
+          },
+          {
+            "title": "Los nombres y la barca",
+            "start": "00:56:51",
+            "end": "01:10:56",
+            "icon": "sailboat",
+            "body": "Los nombres de Santiago, José y Jesús podían repetirse en otra familia. La barca que dos hermanos hallaron junto al lago ilustra la pesca de la época y deja sin identificar a sus ocupantes.",
+            "evidence": {
+              "idea": "00:58:12",
+              "support": "01:07:58"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Qué se puede comprobar",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "El talón y la piscina",
+            "start": "01:10:56",
+            "end": "01:27:47",
+            "icon": "cross",
+            "body": "Un clavo atravesó el talón de un crucificado de Judea. Ese hallazgo documenta una técnica de ejecución. La piscina de Betesda permite situar la curación narrada en Juan, sin probar el milagro.",
+            "evidence": {
+              "idea": "01:12:04",
+              "support": "01:26:09"
+            }
+          },
+          {
+            "title": "El cáliz y el relato",
+            "start": "01:27:47",
+            "end": "01:51:18",
+            "icon": "wineglass",
+            "body": "En la leyenda del rey pescador, el grial aún carece de una conexión explícita con Jesús. Incluso una copa del siglo I necesitaría una historia de uso que la vinculara a la última cena.",
+            "evidence": {
+              "idea": "01:44:29",
+              "support": "01:48:55"
+            }
+          },
+          {
+            "title": "El lino de Turín",
+            "start": "01:51:18",
+            "end": "02:09:22",
+            "icon": "clock",
+            "body": "Las muestras de la sábana arrojaron fechas medievales próximas a sus primeras menciones escritas. Vivas pide explicar esa coincidencia a quienes atribuyen el resultado a una alteración.",
+            "evidence": {
+              "idea": "02:02:15",
+              "support": "02:04:39"
+            }
+          },
+          {
+            "title": "Cómo viaja una idea",
+            "start": "02:09:22",
+            "end": "02:32:20",
+            "icon": "person.2",
+            "body": "Pablo abrió el movimiento a los gentiles. Siglos después, la ciencia ficción prestó imágenes a las teorías sobre visitantes extraterrestres que atribuyen a otros las obras humanas.",
+            "evidence": {
+              "idea": "02:10:44",
+              "support": "02:22:32"
+            }
+          },
+          {
+            "title": "Del indicio a la causa",
+            "start": "02:32:20",
+            "end": "02:58:35",
+            "icon": "lightbulb",
+            "body": "Una patente de una máquina piramidal acredita el registro de una propuesta. Vivas aplica la misma cautela a un contacto que sintió a su espalda. Recuerda la sensación e ignora su causa.",
+            "evidence": {
+              "idea": "02:36:06",
+              "support": "02:53:16"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

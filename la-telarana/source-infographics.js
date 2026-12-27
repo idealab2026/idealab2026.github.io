@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "42": "/la-telarana/infografias/f42-resumen-jesus-arqueologia.png",
   "43": "/la-telarana/infografias/f43-resumen-caida-constantinopla.png",
   "41": "/la-telarana/infografias/f41-resumen-imperio-otomano.png",
   "40": "/la-telarana/infografias/f40-resumen-egipto-nilo-y-faraones.png",
@@ -60,6 +61,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "42": "https://drive.google.com/file/d/1fGozQmrWf1sNkMh3rbpms8eSuarjfPgj/view?usp=drivesdk",
   "43": "https://drive.google.com/file/d/1MeZyKvW3oN2PiHBYj9derOcNuC-Pr5FR/view?usp=drivesdk",
   "41": "https://drive.google.com/file/d/1ftP7A2nkBTgCeDKGB7ra6KevKEmwB8iG/view?usp=drivesdk",
   "40": "https://drive.google.com/file/d/1cBcoMsutBPYex5FXrQQcPXiB4gb5i8A7/view?usp=drivesdk",
