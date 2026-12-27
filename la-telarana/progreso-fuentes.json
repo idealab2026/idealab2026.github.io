@@ -38936,6 +38936,23 @@
               "findings": "Alegato final de campaña; los pronósticos sobre rivales internacionales no son hechos comprobados."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 36,
+            "relacion": 39,
+            "idea": 39,
+            "acontecimiento": 3
+          },
+          "nameCases": 117,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 153,
+            "relacion": 156,
+            "idea": 39,
+            "acontecimiento": 3
+          }
         }
       },
       {
