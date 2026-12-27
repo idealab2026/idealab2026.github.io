@@ -7589,5 +7589,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "19",
+    "file": "f19-resumen-china-energia-y-comercio.png",
+    "tags": "PÓDCAST  ·  F19",
+    "title": "China, energía y poder\nen el comercio mundial",
+    "credit": "Díaz Villanueva, Ramírez, Calero\ny Fernández · Inversión Racional",
+    "accent": "804219",
+    "tint": "F5E8D6",
+    "thesis": "China ganó peso al entrar en la Organización Mundial del Comercio. La pregunta para Europa es qué pasaría si mañana perdiera a su principal proveedor de energía, chips o materiales.",
+    "outline": [
+      {
+        "heading": "Quién puede cambiar las reglas",
+        "icon": "globe",
+        "blocks": [
+          {
+            "start": "00:00:00",
+            "end": "00:08:39",
+            "title": "Poder repartido",
+            "body": "Díaz Villanueva duda que una sola organización pueda gobernar a miles de millones de personas. Ramírez destaca los foros que reúnen a gobiernos, bancos y grandes empresas.",
+            "icon": "person.3",
+            "evidence": {
+              "idea": "00:03:38",
+              "support": "00:05:59"
+            }
+          },
+          {
+            "start": "00:08:39",
+            "end": "00:11:58",
+            "title": "La tecnología cambia de manos",
+            "body": "Las empresas pueden cambiar de mensaje publicitario y conservar sus intereses. Hoy algunas tecnológicas superan en recursos a los Estados que antes financiaban la innovación militar.",
+            "icon": "desktopcomputer",
+            "evidence": {
+              "idea": "00:09:01",
+              "support": "00:11:12"
+            }
+          },
+          {
+            "start": "00:11:58",
+            "end": "00:14:03",
+            "title": "La entrada en la OMC",
+            "body": "En diciembre de 2001 China accedió a la OMC con apoyo de EE. UU. En la mesa recuerdan el interés de Wall Street por abrir ese mercado y el crecimiento del nuevo competidor.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "00:12:33",
+              "support": "00:13:04"
+            }
+          },
+          {
+            "start": "00:14:03",
+            "end": "00:20:44",
+            "title": "Alianzas y ahorro",
+            "body": "Un país pequeño puede buscar protección aliándose con uno grande. En las finanzas, una gestora como BlackRock gana influencia al concentrar el ahorro de miles de inversores.",
+            "icon": "banknote",
+            "evidence": {
+              "idea": "00:17:34",
+              "support": "00:19:53"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Gobiernos y ciudadanos",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "start": "00:20:44",
+            "end": "00:26:45",
+            "title": "El plazo de los planes",
+            "body": "China puede planificar sin elecciones cada cuatro años. Los ponentes discuten cuánto cuesta corregir un error si el poder tampoco tiene rivales que denuncien la corrupción.",
+            "icon": "calendar",
+            "evidence": {
+              "idea": "00:20:54",
+              "support": "00:23:08"
+            }
+          },
+          {
+            "start": "00:26:45",
+            "end": "00:33:08",
+            "title": "Prosperidad y voto",
+            "body": "En una consulta a seguidores, unos cuatro de cada diez elegirían vivir en China si allí prosperasen más. Es la respuesta de ese público a un dilema hipotético.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "00:27:16",
+              "support": "00:32:14"
+            }
+          },
+          {
+            "start": "00:33:08",
+            "end": "00:35:59",
+            "title": "La seguridad de invertir",
+            "body": "Quien abre una fábrica quiere saber que las reglas se cumplirán. Al perder la memoria de una dictadura, advierten, resulta más fácil idealizar el orden que prometía.",
+            "icon": "lock",
+            "evidence": {
+              "idea": "00:33:39",
+              "support": "00:34:49"
+            }
+          },
+          {
+            "start": "00:35:59",
+            "end": "00:42:16",
+            "title": "El regreso de Trump",
+            "body": "Los ponentes atribuyen parte de la victoria de Trump al relevo tardío de Biden por Harris. Sus primeras órdenes sobre diversidad afectan al Gobierno federal y dejan margen a los estados.",
+            "icon": "building.columns",
+            "evidence": {
+              "idea": "00:38:03",
+              "support": "00:39:21"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De la Casa Blanca a la factura eléctrica",
+        "icon": "bolt",
+        "blocks": [
+          {
+            "start": "00:42:16",
+            "end": "00:50:00",
+            "title": "El reloj electoral",
+            "body": "Trump dispone de dos años antes de las elecciones de mitad de mandato. Una lectura de sus amenazas arancelarias es que sirven para abrir la negociación que luego concretan sus equipos.",
+            "icon": "clock",
+            "evidence": {
+              "idea": "00:43:11",
+              "support": "00:45:54"
+            }
+          },
+          {
+            "start": "00:50:00",
+            "end": "00:55:26",
+            "title": "Energía para competir",
+            "body": "Los ponentes ven en la energía barata una de las apuestas de Trump para contener los precios. Cuestionan el cierre nuclear alemán cuando la demanda tecnológica crece.",
+            "icon": "bolt",
+            "evidence": {
+              "idea": "00:50:34",
+              "support": "00:52:02"
+            }
+          },
+          {
+            "start": "00:55:26",
+            "end": "00:57:38",
+            "title": "Lo que tarda una central",
+            "body": "Mantener abierta una central aporta potencia desde hoy. Construir otra puede llevar quince años, de ahí el interés por combinar fotovoltaica y baterías en España.",
+            "icon": "sun.max",
+            "evidence": {
+              "idea": "00:55:56",
+              "support": "00:57:32"
+            }
+          },
+          {
+            "start": "00:57:38",
+            "end": "01:01:39",
+            "title": "Industria en España",
+            "body": "La mesa ve margen para atraer centros de datos y fábricas que consumen mucha electricidad. El gas argelino y las regasificadoras darían respaldo cuando falte el sol.",
+            "icon": "building.2",
+            "evidence": {
+              "idea": "00:57:55",
+              "support": "00:59:17"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Las dependencias de Europa",
+        "icon": "shippingbox",
+        "blocks": [
+          {
+            "start": "01:01:39",
+            "end": "01:10:30",
+            "title": "La salida al Pacífico",
+            "body": "Japón, Taiwán y Filipinas condicionan la salida de China al océano. Los ponentes ven en las rutas terrestres de la seda otra vía para asegurar sus suministros.",
+            "icon": "map",
+            "evidence": {
+              "idea": "01:05:24",
+              "support": "01:09:50"
+            }
+          },
+          {
+            "start": "01:10:30",
+            "end": "01:19:27",
+            "title": "Reservas en el exterior",
+            "body": "La congelación de reservas rusas plantea un dilema a otros bancos centrales. Ramírez cree que la medida puede acelerar la búsqueda de alternativas al dólar.",
+            "icon": "banknote",
+            "evidence": {
+              "idea": "01:10:41",
+              "support": "01:14:49"
+            }
+          },
+          {
+            "start": "01:19:27",
+            "end": "01:26:29",
+            "title": "El coste de las barreras",
+            "body": "Restringir la venta de chips a China también altera los pedidos de los fabricantes estadounidenses. Pekín afronta otro límite, una población que envejece con poca inmigración.",
+            "icon": "cpu",
+            "evidence": {
+              "idea": "01:21:59",
+              "support": "01:25:12"
+            }
+          },
+          {
+            "start": "01:26:29",
+            "end": "01:31:33",
+            "title": "Antes de una crisis",
+            "body": "La dependencia alemana del gas ruso sirve de aviso ante una crisis en Taiwán. La propuesta es buscar más proveedores mientras aún hay tiempo y filtrar el ruido de los anuncios.",
+            "icon": "shippingbox",
+            "evidence": {
+              "idea": "01:26:57",
+              "support": "01:29:31"
+            }
+          }
+        ]
+      }
+    ],
+    "orientation": "horizontal"
   }
 ]
