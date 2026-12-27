@@ -12774,5 +12774,129 @@
       }
     ],
     "locatorLabel": "Líneas del texto sin minutaje"
+  },
+  {
+    "code": "26",
+    "file": "f26-resumen-ia-informacion-y-control.png",
+    "title": "Quién filtra\nlo que leemos",
+    "tags": "PÓDCAST  ·  F26",
+    "credit": "Lorenzo Ramírez\nMinimal Design Talks · 72",
+    "accent": "384C76",
+    "tint": "E3EAF5",
+    "thesis": "Ramírez usa la inteligencia artificial para escoger libros, pero le preocupa que un solo sistema decida qué lee todo el mundo. Si la respuesta sustituye a la fuente, se pierde la oportunidad de contrastarla.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Del buscador a la redacción",
+        "icon": "newspaper",
+        "blocks": [
+          {
+            "title": "Elegir qué leer",
+            "start": "00:00:00",
+            "end": "00:10:40",
+            "icon": "magnifyingglass",
+            "body": "Una respuesta convincente puede esconder los criterios de quien diseñó el buscador. Ramírez pide resúmenes para decidir qué libros merecen una lectura completa.",
+            "evidence": {
+              "idea": "00:05:41",
+              "support": "00:09:10"
+            }
+          },
+          {
+            "title": "Quién paga al medio",
+            "start": "00:10:40",
+            "end": "00:17:59",
+            "icon": "mic",
+            "body": "Ramírez atribuye parte de la autocensura a la dependencia de los patrocinadores. Perder un anunciante pesa más cuando hay pocos que puedan sustituirlo.",
+            "evidence": {
+              "idea": "00:11:30",
+              "support": "00:16:00"
+            }
+          },
+          {
+            "title": "Lectores sin visitas",
+            "start": "00:17:59",
+            "end": "00:22:28",
+            "icon": "desktopcomputer",
+            "body": "Una máquina consulta el periódico y entrega una respuesta al usuario. La información circula, pero el medio pierde la visita y la oportunidad de cobrar por ella.",
+            "evidence": {
+              "idea": "00:19:06",
+              "support": "00:19:17"
+            }
+          },
+          {
+            "title": "La edad y el anonimato",
+            "start": "00:22:28",
+            "end": "00:37:56",
+            "icon": "lock",
+            "body": "Ramírez recela de los controles de edad en redes sociales. Teme que exigir una credencial a cada usuario convierta la protección del menor en identificación permanente.",
+            "evidence": {
+              "idea": "00:30:30",
+              "support": "00:30:48"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Empresas y gobiernos",
+        "icon": "network",
+        "blocks": [
+          {
+            "title": "Quién asesora al Estado",
+            "start": "00:37:56",
+            "end": "00:47:53",
+            "icon": "briefcase",
+            "body": "Ramírez cuestiona que la dirección técnica sea neutral. Ve un conflicto de intereses cuando los asesores proceden de empresas que dependen del gasto público.",
+            "evidence": {
+              "idea": "00:40:21",
+              "support": "00:44:20"
+            }
+          },
+          {
+            "title": "El margen de China",
+            "start": "00:47:53",
+            "end": "00:59:52",
+            "icon": "globe",
+            "body": "Ramírez contrasta el peso que atribuye a los empresarios tecnológicos en Washington con la cautela de Pekín. China, dice, prefiere dejar que sus rivales se desgasten.",
+            "evidence": {
+              "idea": "00:50:06",
+              "support": "00:57:00"
+            }
+          },
+          {
+            "title": "Palantir y los datos",
+            "start": "00:59:52",
+            "end": "01:02:42",
+            "icon": "cpu",
+            "body": "Ramírez lee las tesis de Alex Karp como una defensa del uso político de la tecnología. Cita el software que Palantir suministra a la inteligencia francesa.",
+            "evidence": {
+              "idea": "01:00:58",
+              "support": "01:02:00"
+            }
+          },
+          {
+            "title": "España como laboratorio",
+            "start": "01:02:42",
+            "end": "01:07:05",
+            "icon": "eye",
+            "body": "Ramírez cree que Bruselas observa qué ocurre cuando España ensaya una política. Menciona los controles a menores en redes y la regularización de inmigrantes.",
+            "evidence": {
+              "idea": "01:02:53",
+              "support": "01:03:26"
+            }
+          },
+          {
+            "title": "Un margen para elegir",
+            "start": "01:07:05",
+            "end": "01:11:06",
+            "icon": "book",
+            "body": "Poder discrepar en público le da motivos para el optimismo. Recomienda El imperio de la IA, de Karen Hao, para conocer OpenAI desde dentro, y la Biblia.",
+            "evidence": {
+              "idea": "01:08:14",
+              "support": "01:09:09"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
