@@ -3098,6 +3098,250 @@
           "reason": "Muletilla de respuesta en una réplica del intercambio oral."
         }
       ]
+    },
+    "F81": {
+      "decisions": [
+        {
+          "key": "F81/15/79/15/83/cf960d708117fe51",
+          "text": "José",
+          "discard": true,
+          "reason": "La mención a un antiguo invitado queda deformada y no permite identificar al personaje bíblico ni resolver el apellido."
+        },
+        {
+          "key": "F81/15/139/15/144/cf960d708117fe51",
+          "text": "Alien",
+          "entity": "f81-black-alien-project",
+          "reason": "Wild enumera invitados y dice Black Alien Project. No cita la película."
+        },
+        {
+          "key": "F81/125/69/125/79/7e3a6403d7a96c91",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Los interlocutores se refieren a los sistemas de ferrocarril y seguridad al hablar del transporte. No citan la obra de Mario Conde."
+        },
+        {
+          "key": "F81/140/99/140/109/812ba87a79a788ee",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Los interlocutores se refieren a los sistemas de ferrocarril y seguridad al hablar del transporte. No citan la obra de Mario Conde."
+        },
+        {
+          "key": "F81/150/69/150/79/76dac65c5d5a5cc6",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Los interlocutores se refieren a los sistemas de ferrocarril y seguridad al hablar del transporte. No citan la obra de Mario Conde."
+        },
+        {
+          "key": "F81/164/8/164/18/950fa65f6c5124f3",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Los interlocutores se refieren a los sistemas de ferrocarril y seguridad al hablar del transporte. No citan la obra de Mario Conde."
+        },
+        {
+          "key": "F81/173/155/174/7/c1c322679510dd6d",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Los interlocutores se refieren a los sistemas de ferrocarril y seguridad al hablar del transporte. No citan la obra de Mario Conde."
+        },
+        {
+          "key": "F81/174/32/174/42/6cf02850ec0c99b6",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Los interlocutores se refieren a los sistemas de ferrocarril y seguridad al hablar del transporte. No citan la obra de Mario Conde."
+        },
+        {
+          "key": "F81/192/91/192/99/f26ef3776ba0f9e4",
+          "text": "la clave",
+          "discard": true,
+          "reason": "Es la expresión que introduce el criterio de respuesta a una tragedia y no una mención del programa de televisión."
+        },
+        {
+          "key": "F81/192/101/192/109/f26ef3776ba0f9e4",
+          "text": "La clave",
+          "discard": true,
+          "reason": "Es la expresión que introduce el criterio de respuesta a una tragedia y no una mención del programa de televisión."
+        },
+        {
+          "key": "F81/227/134/227/144/81bc6fd934c945db",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Los interlocutores se refieren a los sistemas de ferrocarril y seguridad al hablar del transporte. No citan la obra de Mario Conde."
+        },
+        {
+          "key": "F81/334/0/334/11/8736314e4f6c3c85",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "La profesión se usa en plural común sin citar la obra asociada en el catálogo."
+        },
+        {
+          "key": "F81/561/74/561/78/2e2a5bd9addcd393",
+          "text": "José",
+          "entity": "twp312-jose-luis-abalos",
+          "reason": "En el relato de las primarias, los viajes y el relevo ministerial se refiere a José Luis Ábalos."
+        },
+        {
+          "key": "F81/564/54/564/62/afc08021a58dd70a",
+          "text": "Mercedes",
+          "entity": "f69-mercedes-benz",
+          "reason": "Las preguntas sobre los vehículos de la campaña distinguen las marcas de coche, entre ellas Mercedes."
+        },
+        {
+          "key": "F81/565/56/565/64/24e8149dfaad08d2",
+          "text": "Mercedes",
+          "entity": "f69-mercedes-benz",
+          "reason": "Las preguntas sobre los vehículos de la campaña distinguen las marcas de coche, entre ellas Mercedes."
+        },
+        {
+          "key": "F81/570/84/570/92/71b75d658d67a592",
+          "text": "Mercedes",
+          "entity": "f69-mercedes-benz",
+          "reason": "Las preguntas sobre los vehículos de la campaña distinguen las marcas de coche, entre ellas Mercedes."
+        },
+        {
+          "key": "F81/571/44/571/52/657a5525754365b5",
+          "text": "Mercedes",
+          "entity": "f69-mercedes-benz",
+          "reason": "Las preguntas sobre los vehículos de la campaña distinguen las marcas de coche, entre ellas Mercedes."
+        },
+        {
+          "key": "F81/572/159/572/167/e34c40be95bfa493",
+          "text": "Mercedes",
+          "entity": "f69-mercedes-benz",
+          "reason": "Las preguntas sobre los vehículos de la campaña distinguen las marcas de coche, entre ellas Mercedes."
+        },
+        {
+          "key": "F81/573/48/573/56/45a1743f8587b432",
+          "text": "Mercedes",
+          "entity": "f69-mercedes-benz",
+          "reason": "Las preguntas sobre los vehículos de la campaña distinguen las marcas de coche, entre ellas Mercedes."
+        },
+        {
+          "key": "F81/573/103/573/111/45a1743f8587b432",
+          "text": "Mercedes",
+          "entity": "f69-mercedes-benz",
+          "reason": "Las preguntas sobre los vehículos de la campaña distinguen las marcas de coche, entre ellas Mercedes."
+        },
+        {
+          "key": "F81/584/120/584/124/609c8ebb1edaa7af",
+          "text": "José",
+          "entity": "twp312-jose-luis-abalos",
+          "reason": "En el relato de las primarias, los viajes y el relevo ministerial se refiere a José Luis Ábalos."
+        },
+        {
+          "key": "F81/599/55/599/59/0f5a037e0baccf69",
+          "text": "José",
+          "entity": "twp312-jose-luis-abalos",
+          "reason": "En el relato de las primarias, los viajes y el relevo ministerial se refiere a José Luis Ábalos."
+        },
+        {
+          "key": "F81/630/9/630/13/f23e709bf68993c4",
+          "text": "José",
+          "entity": "twp312-jose-luis-abalos",
+          "reason": "En el relato de las primarias, los viajes y el relevo ministerial se refiere a José Luis Ábalos."
+        },
+        {
+          "key": "F81/631/31/631/35/cefb2a090a15f291",
+          "text": "José",
+          "entity": "twp312-jose-luis-abalos",
+          "reason": "En el relato de las primarias, los viajes y el relevo ministerial se refiere a José Luis Ábalos."
+        },
+        {
+          "key": "F81/631/122/631/126/cefb2a090a15f291",
+          "text": "José",
+          "entity": "twp312-jose-luis-abalos",
+          "reason": "En el relato de las primarias, los viajes y el relevo ministerial se refiere a José Luis Ábalos."
+        },
+        {
+          "key": "F81/631/153/631/157/cefb2a090a15f291",
+          "text": "José",
+          "entity": "twp312-jose-luis-abalos",
+          "reason": "En el relato de las primarias, los viajes y el relevo ministerial se refiere a José Luis Ábalos."
+        },
+        {
+          "key": "F81/632/145/632/149/7ae636d83e8d8bc1",
+          "text": "José",
+          "entity": "twp312-jose-luis-abalos",
+          "reason": "En el relato de las primarias, los viajes y el relevo ministerial se refiere a José Luis Ábalos."
+        },
+        {
+          "key": "F81/641/122/641/126/2ee0bb5cf27131dc",
+          "text": "José",
+          "entity": "twp312-jose-luis-abalos",
+          "reason": "En el relato de las primarias, los viajes y el relevo ministerial se refiere a José Luis Ábalos."
+        },
+        {
+          "key": "F81/652/14/652/18/0c60d9d79acbd498",
+          "text": "José",
+          "entity": "twp312-jose-luis-abalos",
+          "reason": "En el relato de las primarias, los viajes y el relevo ministerial se refiere a José Luis Ábalos."
+        },
+        {
+          "key": "F81/684/54/684/65/a3b9e5600a27264a",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "La profesión se usa en plural común sin citar la obra asociada en el catálogo."
+        },
+        {
+          "key": "F81/692/28/692/32/cce06230aea2ddc4",
+          "text": "José",
+          "entity": "on-jose-luis-rodriguez-zapatero",
+          "reason": "En las preguntas sobre Plus Ultra y las joyas retoma por su nombre de pila al expresidente Rodríguez Zapatero."
+        },
+        {
+          "key": "F81/692/83/692/87/cce06230aea2ddc4",
+          "text": "José",
+          "entity": "on-jose-luis-rodriguez-zapatero",
+          "reason": "En las preguntas sobre Plus Ultra y las joyas retoma por su nombre de pila al expresidente Rodríguez Zapatero."
+        },
+        {
+          "key": "F81/695/88/695/92/0b9122552f337b41",
+          "text": "José",
+          "entity": "on-jose-luis-rodriguez-zapatero",
+          "reason": "En las preguntas sobre Plus Ultra y las joyas retoma por su nombre de pila al expresidente Rodríguez Zapatero."
+        },
+        {
+          "key": "F81/795/13/795/24/ad92e3dc0b275881",
+          "text": "Juan Carlos",
+          "entity": "f81-juan-carlos-campo",
+          "reason": "La alusión al ministro de Justicia sitúa el nombre en Juan Carlos Campo."
+        },
+        {
+          "key": "F81/826/96/826/100/7c1f150fe47835fb",
+          "text": "José",
+          "entity": "f79-joseba-asiron",
+          "reason": "El contexto de la alcaldía de Pamplona permite relacionar el nombre cortado con Joseba Asiron."
+        },
+        {
+          "key": "F81/826/103/826/107/7c1f150fe47835fb",
+          "text": "José",
+          "entity": "f79-joseba-asiron",
+          "reason": "El contexto de la alcaldía de Pamplona permite relacionar el nombre cortado con Joseba Asiron."
+        },
+        {
+          "key": "F81/921/135/921/146/dd2700322960d003",
+          "text": "machos alfa",
+          "discard": true,
+          "reason": "Se discute un estereotipo de masculinidad en relación con El Fary. No se nombra una serie."
+        },
+        {
+          "key": "F81/316/65/316/69/e54977cd6f7d97ce",
+          "text": "Dedo",
+          "discard": true,
+          "reason": "Es una repetición de la expresión a dedo acerca de la fiabilidad de una cifra."
+        },
+        {
+          "key": "F81/663/111/663/118/5d010198164d3345",
+          "text": "The One",
+          "discard": true,
+          "reason": "La pregunta cita un apelativo cuya atribución a una persona queda expresamente en discusión. No identifica un sujeto adicional."
+        },
+        {
+          "key": "F81/792/143/793/7/f377f553d40a7e33",
+          "text": "Amnistía Pujamón",
+          "discard": true,
+          "reason": "La secuencia yuxtapone una medida legal y una variante de Puigdemont, ambos ya señalados de forma independiente."
+        }
+      ]
     }
   }
 }

@@ -20740,5 +20740,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "81",
+    "file": "f81-resumen-sanchez-balance-y-decisiones.png",
+    "title": "Ocho años en el Gobierno",
+    "tags": "PÓDCAST  ·  F81",
+    "credit": "Pedro Sánchez con Jordi Wild\nThe Wild Project · 393",
+    "accent": "843B44",
+    "tint": "F6E8E4",
+    "thesis": "Sánchez defiende que España vive mejor que en 2018. Wild le pide que explique qué falló en los trenes y en Ceuta, cuándo supo de los casos de corrupción y cuántas viviendas prometidas tienen ya inquilinos.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Un balance bajo examen",
+        "icon": "mic",
+        "blocks": [
+          {
+            "title": "Por qué sigue",
+            "start": "00:00:00",
+            "end": "00:07:30",
+            "icon": "person.2",
+            "body": "Wild pide cuentas a quien lleva ocho años gobernando. Sánchez recuerda a sus abuelos, la emigración familiar a Alemania y el compromiso contra la desigualdad que vincula a ese origen.",
+            "evidence": {
+              "idea": "00:02:30",
+              "support": "00:04:52"
+            }
+          },
+          {
+            "title": "Del cántico al insulto",
+            "start": "00:07:30",
+            "end": "00:14:04",
+            "icon": "mic",
+            "body": "Sánchez compara la difusión de los insultos con la motosierra de Milei. A su juicio, el ruido oculta el mensaje político. Wild replica que también se ha deshumanizado a Abascal.",
+            "evidence": {
+              "idea": "00:08:34",
+              "support": "00:11:55"
+            }
+          },
+          {
+            "title": "La red ferroviaria",
+            "start": "00:14:04",
+            "end": "00:19:35",
+            "icon": "doc",
+            "body": "Las nuevas líneas a Ourense y Murcia conviven con obras en la red antigua. Sánchez reconoce retrasos y cita una auditoría de la línea Madrid–Sevilla y más descansos para los maquinistas.",
+            "evidence": {
+              "idea": "00:15:37",
+              "support": "00:18:12"
+            }
+          },
+          {
+            "title": "Cuándo dimitir",
+            "start": "00:19:35",
+            "end": "00:28:50",
+            "icon": "shield",
+            "body": "Wild cita avisos de los maquinistas. Sánchez separa las investigaciones técnica y judicial de la respuesta política y sostiene que fue Óscar Puente quien planteó su dimisión.",
+            "evidence": {
+              "idea": "00:21:25",
+              "support": "00:27:10"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Ceuta y la acogida",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "Qué se sabía",
+            "start": "00:28:50",
+            "end": "00:35:39",
+            "icon": "map",
+            "body": "Wild señala mensajes contradictorios sobre las alertas del CNI. Sánchez dice que se esperaba un repunte de llegadas, pero que las previsiones quedaron muy por debajo de lo ocurrido.",
+            "evidence": {
+              "idea": "00:30:38",
+              "support": "00:34:33"
+            }
+          },
+          {
+            "title": "Entradas y salidas",
+            "start": "00:35:39",
+            "end": "00:40:20",
+            "icon": "person.2",
+            "body": "Sánchez defiende haber evitado víctimas entre los jóvenes que llegaban por mar. Wild pregunta por las cifras. Las salidas pueden incluir a personas que ya estaban en Ceuta.",
+            "evidence": {
+              "idea": "00:36:43",
+              "support": "00:38:40"
+            }
+          },
+          {
+            "title": "La intrusión en el móvil",
+            "start": "00:40:20",
+            "end": "00:44:37",
+            "icon": "shield",
+            "body": "Sánchez dice que denunció el acceso a su teléfono ante la Audiencia Nacional. Rechaza que el uso de Pegasus permita atribuir a Marruecos sus decisiones diplomáticas.",
+            "evidence": {
+              "idea": "00:41:29",
+              "support": "00:42:37"
+            }
+          },
+          {
+            "title": "El mando único",
+            "start": "00:44:37",
+            "end": "00:50:42",
+            "icon": "clock",
+            "body": "Wild pregunta por qué se tardó semanas en reunir al Consejo de Seguridad Nacional. Sánchez sostiene que Interior gestionaba la frontera e Inclusión y Defensa coordinaban la acogida.",
+            "evidence": {
+              "idea": "00:48:15",
+              "support": "00:49:27"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Integración y confianza",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "title": "La escala del barrio",
+            "start": "00:50:42",
+            "end": "00:58:10",
+            "icon": "house",
+            "body": "Sánchez distingue la petición de asilo y la tutela de menores. Wild contrapone a las cifras nacionales la presión sobre los servicios de algunos barrios y las dificultades de convivencia.",
+            "evidence": {
+              "idea": "00:54:21",
+              "support": "00:55:13"
+            }
+          },
+          {
+            "title": "Trabajo y pensiones",
+            "start": "00:58:10",
+            "end": "01:07:20",
+            "icon": "banknote",
+            "body": "Wild pregunta por una proyección a 50 años sobre residentes nacidos fuera de España. Sánchez responde que el envejecimiento exige más trabajadores y vincula la regularización a las cotizaciones.",
+            "evidence": {
+              "idea": "01:00:49",
+              "support": "01:06:00"
+            }
+          },
+          {
+            "title": "Los viajes y los mensajes",
+            "start": "01:07:20",
+            "end": "01:19:45",
+            "icon": "mic",
+            "body": "Los verificadores recuperan elogios a Koldo que Sánchez publicó durante las primarias. Él distingue el agradecimiento a un colaborador de la confianza que sí tuvo en Ábalos y Cerdán.",
+            "evidence": {
+              "idea": "01:13:48",
+              "support": "01:17:04"
+            }
+          },
+          {
+            "title": "Quién contrató a quién",
+            "start": "01:19:45",
+            "end": "01:24:24",
+            "icon": "doc",
+            "body": "Sánchez dice que el PSOE contrató despachos e ignoraba si estos recurrieron a Leire Díez. Sobre el préstamo a Plus Ultra, niega que Zapatero le pidiera intervenir en favor de la empresa.",
+            "evidence": {
+              "idea": "01:20:10",
+              "support": "01:23:19"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Vivienda, pactos y elecciones",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "Málaga y Manresa",
+            "start": "01:24:24",
+            "end": "01:29:21",
+            "icon": "house",
+            "body": "Sánchez atribuye parte de la diferencia de precios al alquiler turístico en Málaga. Defiende limitar las rentas en zonas tensionadas y dar incentivos fiscales a pequeños propietarios.",
+            "evidence": {
+              "idea": "01:25:56",
+              "support": "01:27:40"
+            }
+          },
+          {
+            "title": "¿Cuántas se habitan?",
+            "start": "01:29:21",
+            "end": "01:34:47",
+            "icon": "building.columns",
+            "body": "De las 184.000 viviendas anunciadas, Wild pregunta cuántas están ocupadas. Sánchez incluye obras en curso y cita el traslado de inmuebles de la Sareb a Casa 47. La cifra de ocupación queda abierta.",
+            "evidence": {
+              "idea": "01:30:09",
+              "support": "01:31:05"
+            }
+          },
+          {
+            "title": "Cambios de posición",
+            "start": "01:34:47",
+            "end": "01:42:05",
+            "icon": "doc",
+            "body": "Sánchez defiende la amnistía por la convivencia en Cataluña y alega que sigue el criterio de la ONU sobre el Sáhara. Wild le recuerda el acuerdo con Bildu en Pamplona.",
+            "evidence": {
+              "idea": "01:37:53",
+              "support": "01:39:45"
+            }
+          },
+          {
+            "title": "Pactar para gobernar",
+            "start": "01:42:05",
+            "end": "01:52:01",
+            "icon": "flag",
+            "body": "Sánchez justifica el pacto con Iglesias por el riesgo de volver a las urnas. En el cierre pide movilizarse y cita las victorias de Trump, Bolsonaro y Milei como ejemplos de lo que teme para España.",
+            "evidence": {
+              "idea": "01:46:57",
+              "support": "01:51:44"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
