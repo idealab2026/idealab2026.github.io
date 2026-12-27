@@ -21550,6 +21550,23 @@
               "findings": "Cierre y agradecimientos. El último segmento termina en 02:24:33. El texto minutado concluye con la despedida y queda completo."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 31,
+            "relacion": 30,
+            "idea": 98,
+            "acontecimiento": 1
+          },
+          "nameCases": 6,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 37,
+            "relacion": 36,
+            "idea": 98,
+            "acontecimiento": 1
+          }
         }
       },
       {
@@ -21730,6 +21747,23 @@
             }
           ],
           "readbackCharacters": 125106
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 10,
+            "relacion": 9,
+            "idea": 60,
+            "acontecimiento": 0
+          },
+          "nameCases": 4,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 14,
+            "relacion": 13,
+            "idea": 60,
+            "acontecimiento": 0
+          }
         }
       },
       {
@@ -21958,6 +21992,23 @@
             }
           ],
           "readbackCharacters": 434651
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 23,
+            "relacion": 22,
+            "idea": 106,
+            "acontecimiento": 4
+          },
+          "nameCases": 2,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 25,
+            "relacion": 24,
+            "idea": 106,
+            "acontecimiento": 4
+          }
         }
       },
       {
@@ -22208,6 +22259,23 @@
             }
           ],
           "readbackCharacters": 244705
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 22,
+            "relacion": 21,
+            "idea": 44,
+            "acontecimiento": 2
+          },
+          "nameCases": 12,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 34,
+            "relacion": 33,
+            "idea": 44,
+            "acontecimiento": 2
+          }
         }
       },
       {
@@ -22574,6 +22642,23 @@
               "findings": "Despedida y referencias a los canales. Último segmento hasta 01:48:56, con cierre del texto minutado."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 28,
+            "relacion": 27,
+            "idea": 36,
+            "acontecimiento": 0
+          },
+          "nameCases": 3,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 31,
+            "relacion": 30,
+            "idea": 36,
+            "acontecimiento": 0
+          }
         }
       },
       {
@@ -22698,6 +22783,23 @@
             }
           ],
           "readbackCharacters": 104190
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 22,
+            "relacion": 21,
+            "idea": 32,
+            "acontecimiento": 1
+          },
+          "nameCases": 7,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 29,
+            "relacion": 28,
+            "idea": 32,
+            "acontecimiento": 1
+          }
         }
       },
       {
@@ -23469,6 +23571,23 @@
               "findings": "Se revisan afirmaciones sobre divisas digitales, derivados y Bitcoin, conservando el carácter atribuido de hipótesis de mercado y coordinación. Se identifica la despedida e invitación a consultar fuentes. El último segmento termina en 01:52:49."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 46,
+            "relacion": 45,
+            "idea": 37,
+            "acontecimiento": 3
+          },
+          "nameCases": 2,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 48,
+            "relacion": 47,
+            "idea": 37,
+            "acontecimiento": 3
+          }
         }
       },
       {
@@ -23670,6 +23789,23 @@
             }
           ],
           "readbackCharacters": 154230
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 29,
+            "relacion": 28,
+            "idea": 34,
+            "acontecimiento": 2
+          },
+          "nameCases": 1,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 30,
+            "relacion": 29,
+            "idea": 34,
+            "acontecimiento": 2
+          }
         }
       },
       {
@@ -23839,6 +23975,23 @@
             }
           ],
           "readbackCharacters": 235112
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 33,
+            "relacion": 36,
+            "idea": 41,
+            "acontecimiento": 1
+          },
+          "nameCases": 2,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 35,
+            "relacion": 38,
+            "idea": 41,
+            "acontecimiento": 1
+          }
         }
       },
       {
