@@ -7802,5 +7802,268 @@
       }
     ],
     "orientation": "horizontal"
+  },
+  {
+    "code": "20",
+    "file": "f20-resumen-identidad-datos-y-control.png",
+    "tags": "PÓDCAST  ·  F20",
+    "title": "Quién decide sobre\nnuestros datos",
+    "credit": "Lorenzo Ramírez\nInversión Racional",
+    "accent": "005471",
+    "tint": "DDEEF1",
+    "thesis": "Un pago deja un registro. Miles de pagos dibujan un mapa de hábitos. Para Ramírez, el riesgo es que quien reúne esos datos pueda usarlos para decidir qué servicios recibe cada persona.",
+    "outline": [
+      {
+        "heading": "Cómo se concentra la información",
+        "icon": "network",
+        "blocks": [
+          {
+            "start": "00:00:00",
+            "end": "00:08:42",
+            "title": "Tres disputas",
+            "body": "Ramírez conecta la competencia tecnológica con la financiera y la monetaria. Ve en la vigilancia digital una capacidad en desarrollo y distingue ese riesgo de una dictadura ya implantada.",
+            "icon": "globe",
+            "evidence": {
+              "idea": "00:04:01",
+              "support": "00:07:34"
+            }
+          },
+          {
+            "start": "00:08:42",
+            "end": "00:13:29",
+            "title": "Información y poder",
+            "body": "Un gobierno puede recurrir a expertos para resolver problemas. Si una empresa conoce mejor que el gobierno los hábitos de los votantes, gana también poder al negociar con él.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "00:08:56",
+              "support": "00:12:21"
+            }
+          },
+          {
+            "start": "00:13:29",
+            "end": "00:17:22",
+            "title": "Google e In-Q-Tel",
+            "body": "Ramírez cita la llegada de Eric Schmidt a Google y la inversión tecnológica de In-Q-Tel. De esos vínculos infiere un control que los cargos y los contratos por sí solos no demuestran.",
+            "icon": "building.columns",
+            "evidence": {
+              "idea": "00:15:03",
+              "support": "00:16:46"
+            }
+          },
+          {
+            "start": "00:17:22",
+            "end": "00:23:20",
+            "title": "El coste de buscar",
+            "body": "Para investigar In-Q-Tel hay que saber antes que existe. Ramírez contrapone el esfuerzo de seguir esa pista con la facilidad de encadenar vídeos cortos sin decidir qué buscar.",
+            "icon": "magnifyingglass",
+            "evidence": {
+              "idea": "00:17:45",
+              "support": "00:19:31"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "El negocio de la predicción",
+        "icon": "cpu",
+        "blocks": [
+          {
+            "start": "00:23:20",
+            "end": "00:29:32",
+            "title": "Conversar con una IA",
+            "body": "El presentador gana tiempo con la IA, pero teme confiarle datos íntimos. Ramírez cuestiona que se pida a un asistente validar una noticia sin consultar el documento original.",
+            "icon": "bubble.left.and.bubble.right",
+            "evidence": {
+              "idea": "00:25:36",
+              "support": "00:28:04"
+            }
+          },
+          {
+            "start": "00:29:32",
+            "end": "00:42:38",
+            "title": "Un mapa de compras",
+            "body": "Predecir hábitos exige datos y capacidad de cálculo. Ramírez pone el ejemplo de los mapas de calor que los bancos generan al sumar las compras de sus clientes con tarjeta.",
+            "icon": "chart.bar",
+            "evidence": {
+              "idea": "00:29:53",
+              "support": "00:39:24"
+            }
+          },
+          {
+            "start": "00:42:38",
+            "end": "00:47:41",
+            "title": "El precio de aceptar",
+            "body": "Renunciar a WhatsApp puede dejar a alguien fuera de su grupo. Ramírez recoge la propuesta de cobrar por ceder datos cuando rechazar las condiciones tiene ese coste social.",
+            "icon": "message",
+            "evidence": {
+              "idea": "00:46:30",
+              "support": "00:46:46"
+            }
+          },
+          {
+            "start": "00:47:41",
+            "end": "00:54:34",
+            "title": "El peso de Nvidia",
+            "body": "Ramírez ve expectativas de beneficio muy altas en las grandes tecnológicas. Los interlocutores preguntan cuánto de la demanda de chips depende de inversiones cruzadas entre ellas.",
+            "icon": "cpu",
+            "evidence": {
+              "idea": "00:48:31",
+              "support": "00:51:41"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Identidad, pagos y libertad",
+        "icon": "person.crop.circle",
+        "blocks": [
+          {
+            "start": "00:54:34",
+            "end": "00:58:42",
+            "title": "¿Quién está detrás?",
+            "body": "Musk prometió reducir las cuentas automáticas al comprar Twitter. Ramírez defiende que un usuario pueda debatir con seudónimo sin exponer su cara y su nombre a todos.",
+            "icon": "person.crop.circle",
+            "evidence": {
+              "idea": "00:56:35",
+              "support": "00:57:00"
+            }
+          },
+          {
+            "start": "00:58:42",
+            "end": "01:03:01",
+            "title": "La cartera digital",
+            "body": "Una cartera electrónica permitiría acreditar la identidad. A Ramírez le preocupa que la comodidad de usar una sola aplicación anime a reunir allí hasta el historial sanitario.",
+            "icon": "creditcard",
+            "evidence": {
+              "idea": "00:59:07",
+              "support": "01:00:57"
+            }
+          },
+          {
+            "start": "01:03:01",
+            "end": "01:08:46",
+            "title": "Ayuda con condiciones",
+            "body": "Ramírez menciona un posible proyecto de ayudas llamado Madrid Coin y admite que podría no salir adelante. Le inquieta que el emisor pueda limitar dónde o cuándo gastar el dinero.",
+            "icon": "banknote",
+            "evidence": {
+              "idea": "01:03:48",
+              "support": "01:08:13"
+            }
+          },
+          {
+            "start": "01:08:46",
+            "end": "01:11:44",
+            "title": "Tiempo para decidir",
+            "body": "Un ahorrador puede aceptar la pérdida de poder adquisitivo a cambio de disponer de su dinero. Quien dedica todo el día a subsistir tiene menos margen para cuestionar decisiones.",
+            "icon": "clock",
+            "evidence": {
+              "idea": "01:09:19",
+              "support": "01:11:18"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Los límites del control",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "start": "01:11:44",
+            "end": "01:16:20",
+            "title": "Un centro que se aleja",
+            "body": "Ramírez recurre a Trántor, el planeta que gobierna el imperio en Fundación. La administración crece hasta perder eficacia y las regiones más lejanas se quedan sin servicios.",
+            "icon": "book",
+            "evidence": {
+              "idea": "01:12:41",
+              "support": "01:12:55"
+            }
+          },
+          {
+            "start": "01:16:20",
+            "end": "01:21:57",
+            "title": "El iris como documento",
+            "body": "Ramírez cita el escaneo del iris para identificar a personas sin documentos. Le preocupa que quien necesita ayuda apenas tenga margen para rechazarlo.",
+            "icon": "eye",
+            "evidence": {
+              "idea": "01:18:30",
+              "support": "01:19:03"
+            }
+          },
+          {
+            "start": "01:21:57",
+            "end": "01:36:32",
+            "title": "El fin y los medios",
+            "body": "Para Ramírez, apelar al bien común puede servir de excusa para causar un daño inmediato. Recurre a Orwell para subrayar el riesgo de deshumanizar al adversario.",
+            "icon": "person.2",
+            "evidence": {
+              "idea": "01:22:12",
+              "support": "01:32:10"
+            }
+          },
+          {
+            "start": "01:36:32",
+            "end": "01:41:12",
+            "title": "La última entrega",
+            "body": "Una empresa de mensajería puede reunir capital, permisos y datos sobre sus rutas. Ningún modelo le garantiza que mañana el repartidor se levante a tiempo.",
+            "icon": "shippingbox",
+            "evidence": {
+              "idea": "01:36:45",
+              "support": "01:37:09"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Qué puede hacer cada uno",
+        "icon": "hand.raised",
+        "blocks": [
+          {
+            "start": "01:41:12",
+            "end": "01:46:19",
+            "title": "Publicar y llegar",
+            "body": "Al subir un vídeo, el canal debe declarar si contiene publicidad electoral europea. Ramírez señala que una red puede mantener un mensaje publicado y reducir su audiencia.",
+            "icon": "video",
+            "evidence": {
+              "idea": "01:42:58",
+              "support": "01:44:53"
+            }
+          },
+          {
+            "start": "01:46:19",
+            "end": "01:51:27",
+            "title": "El precio del acceso",
+            "body": "Ramírez dice que rechaza invitaciones a congresos para conservar su independencia. Asume el coste de perder entrevistas con personas a las que lleva años estudiando.",
+            "icon": "mic",
+            "evidence": {
+              "idea": "01:47:06",
+              "support": "01:47:28"
+            }
+          },
+          {
+            "start": "01:51:27",
+            "end": "02:00:48",
+            "title": "Un margen propio",
+            "body": "Seguir cada conflicto mundial puede acabar en impotencia. Ramírez propone actuar en el entorno cercano y evitar que el malestar del trabajo se descargue sobre la familia.",
+            "icon": "house",
+            "evidence": {
+              "idea": "01:53:54",
+              "support": "01:54:43"
+            }
+          },
+          {
+            "start": "02:00:48",
+            "end": "02:10:42",
+            "title": "Verificar y elegir",
+            "body": "Ramírez propone comprobar el dato original y hablar con quienes discrepan. Reservaría tiempo fuera de las redes sin renunciar a una videollamada con una abuela que vive lejos.",
+            "icon": "checkmark.circle",
+            "evidence": {
+              "idea": "02:01:29",
+              "support": "02:08:36"
+            }
+          }
+        ]
+      }
+    ],
+    "orientation": "horizontal"
   }
 ]
