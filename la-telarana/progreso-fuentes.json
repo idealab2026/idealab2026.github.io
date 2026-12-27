@@ -30730,7 +30730,16 @@
           "untimedTranscriptNeedsPriorityIntegrityCheck": false,
           "untimedTranscriptNext": "Cotejar con el audio y completar la revisión editorial.",
           "untimedTranscriptEditorialAnalysisStarted": true,
-          "untimedTranscriptNotesReviewed": 108
+          "untimedTranscriptNotesReviewed": 108,
+          "timecodedTranscriptStoredInDrive": true,
+          "timecodedTranscriptSha256": "d16c0b76e224e049157e3defffbee93e2eec8ddbbe1c48198085dfdfb67672c4",
+          "timecodedTranscriptSegments": 1928,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 278675,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 272734
         },
         "analysisCoverage": {
           "percent": 27,
@@ -31022,6 +31031,141 @@
               "findings": "Se lee completa la conversación informal de cierre sobre Suecia, su clima, costumbres y trabajo; recuerdos familiares y afirmaciones sociales o de salud quedan fuera de las notas públicas. La despedida vuelve a la divulgación histórica y a planes mencionados en el episodio. Se registra la cobertura hasta el final del archivo."
             }
           ]
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "H841XyN9B_4",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "d16c0b76e224e049157e3defffbee93e2eec8ddbbe1c48198085dfdfb67672c4",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 1928,
+          "first": "00:00:01",
+          "last": "04:16:31",
+          "sourceTextSha256": "b5236bc8ccaa08fbc4181a3c408cbd53a1afead81f5c304196a00e41ed55b111",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "450db7ab7a9158636680213406568d0f7af69bc17e523931fd93976166ec3158"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "425a88a01c4a52199b023b3814a415c9a9fce216be507a82353e51cac63bc781"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "765de4ebac06c2331795aa39681fe27fbfd97c4b46969ed3a4fd56fa66bf80f4"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "4e3fca09e58daa0837c40e2c9ade8894494090790f010996cc4829508cfa21f0"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "046b03fa37fcff1e9fe73c51f5a20e636f6b7c1e0de56617050d441feec8634f"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "1977759bd8dbb0658b2ba36c8e73eec21f75975d07a7e97616d736eeb76513f7"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "3674547359ea01268d7559fe2504f1225c203d59022de2e984bf536dc4f2364e"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "c628096df0e3a4ef1056e63054c0b4376933e2ecd4f09d3512e3d2634b926d00"
+            },
+            {
+              "start": 800,
+              "end": 900,
+              "sha256": "12847214e5b1f017f92a70ade711f9cc8a1ab0f6245886058d619ad8e62ac99c"
+            },
+            {
+              "start": 900,
+              "end": 1000,
+              "sha256": "362b8e36a6210885c76673b90a2c5fa07713e0bddd0c9162781ea49a9037db61"
+            },
+            {
+              "start": 1000,
+              "end": 1100,
+              "sha256": "44d2b7461a1915a8e5e7fe38d88822221ea2b6fde09b151bd5e9d3badd3b3e57"
+            },
+            {
+              "start": 1100,
+              "end": 1200,
+              "sha256": "fe51f8a718ed3dc14541e1ade1d512df6aed4515fd0c799021622f4c47aaaf25"
+            },
+            {
+              "start": 1200,
+              "end": 1300,
+              "sha256": "f70ac8b99fbba08e608462555a0e4651b55dcfd3a23008e5d20b1635b03d12f3"
+            },
+            {
+              "start": 1300,
+              "end": 1400,
+              "sha256": "fdcabfe80ff6f59685271d0a489bfe788705a2b6c70eb7469e7599d2453f92ca"
+            },
+            {
+              "start": 1400,
+              "end": 1500,
+              "sha256": "f58563f84330257549520d5af4831f93a8541ffbdb481f218d6699b39804c24d"
+            },
+            {
+              "start": 1500,
+              "end": 1600,
+              "sha256": "63c8cab28315d5785f38721e513e7d7a32f3cb051a383499d2e093abb3d96247"
+            },
+            {
+              "start": 1600,
+              "end": 1700,
+              "sha256": "2bc6ec9a4db0406359e8c96ce81f243225a6b9a73fbcddc9ed48667d033ec369"
+            },
+            {
+              "start": 1700,
+              "end": 1800,
+              "sha256": "0c93c2528b6340c8672cd22caea8d649a79b702fda06761eff9de3330e3b790d"
+            },
+            {
+              "start": 1800,
+              "end": 1900,
+              "sha256": "9c524a5ab0a408491007822b83a5cf4fdf30734a74722a5d4867efc47a2287d7"
+            },
+            {
+              "start": 1900,
+              "end": 1928,
+              "sha256": "09f5d8c91e7ed479c2723813ffbfb52f03f94939238ca58f9d5560a021902e63"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 109,
+            "relacion": 222,
+            "idea": 76,
+            "acontecimiento": 13
+          },
+          "nameCases": 7,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 116,
+            "relacion": 229,
+            "idea": 76,
+            "acontecimiento": 13
+          }
         }
       },
       {
@@ -40489,7 +40633,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 34,
+    "captionFilesWithTimecodes": 35,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,

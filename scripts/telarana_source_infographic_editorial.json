@@ -15498,5 +15498,162 @@
       }
     ],
     "locatorLabel": "Apartados de la síntesis documental"
+  },
+  {
+    "code": "50",
+    "file": "f50-resumen-mitos-en-la-historia.png",
+    "title": "Historias que cambian\nal contarlas",
+    "tags": "PÓDCAST  ·  F50",
+    "credit": "Miguel de Lys y Jordi Wild\nThe Wild Project · 284",
+    "accent": "4A4060",
+    "tint": "EEE7F1",
+    "thesis": "La cultura popular fijó los cuernos de los vikingos, la hoguera de Salem y la tabla del pirata en la memoria popular. En cada caso, una imagen familiar ha acabado desplazando lo que se puede documentar.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "De las pirámides a las sagas",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "Construir en Guiza",
+            "start": "00:00:01",
+            "end": "00:30:38",
+            "icon": "triangle",
+            "body": "La cifra de trabajadores depende de los plazos y del reparto de tareas. De Lys presenta las rampas como una solución posible para llevar piedra a distintas alturas.",
+            "evidence": {
+              "idea": "00:15:24",
+              "support": "00:19:02"
+            }
+          },
+          {
+            "title": "La reina políglota",
+            "start": "00:30:38",
+            "end": "00:47:44",
+            "icon": "crown",
+            "body": "Cleopatra gobernó al final de la dinastía ptolemaica. Las historias sobre su aspecto y sus amantes suelen dejar fuera su dominio de varias lenguas y el paso de Egipto al poder romano.",
+            "evidence": {
+              "idea": "00:41:39",
+              "support": "00:43:30"
+            }
+          },
+          {
+            "title": "Dos cercos",
+            "start": "00:47:44",
+            "end": "01:01:27",
+            "icon": "shield",
+            "body": "En Alesia, César encerró a los defensores y levantó otra muralla contra los refuerzos. En Teutoburgo, las tropas de Arminio destruyeron tres legiones romanas.",
+            "evidence": {
+              "idea": "00:52:08",
+              "support": "01:00:13"
+            }
+          },
+          {
+            "title": "La mala fama",
+            "start": "01:01:27",
+            "end": "01:16:59",
+            "icon": "building.columns",
+            "body": "Promover a un caballo al Senado pudo ser una burla de Calígula a los senadores. De Lys también cuestiona que Nerón provocara el incendio de Roma.",
+            "evidence": {
+              "idea": "01:03:19",
+              "support": "01:05:41"
+            }
+          },
+          {
+            "title": "La isla de Platón",
+            "start": "01:16:59",
+            "end": "01:41:53",
+            "icon": "water.waves",
+            "body": "La Atlántida permite oponer dos modelos políticos. Autores posteriores como Francis Bacon reutilizaron la isla imaginaria para ensayar sus propias sociedades.",
+            "evidence": {
+              "idea": "01:35:13",
+              "support": "01:37:14"
+            }
+          },
+          {
+            "title": "Cruzar el Atlántico",
+            "start": "01:41:53",
+            "end": "02:07:35",
+            "icon": "sailboat",
+            "body": "Los cascos con cuernos deben su fama al romanticismo. La presencia nórdica en Terranova antes de Colón tiene respaldo arqueológico. Identificar al primer navegante plantea otra pregunta.",
+            "evidence": {
+              "idea": "02:01:00",
+              "support": "02:04:08"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Del personaje al estereotipo",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "Dos Dráculas",
+            "start": "02:07:35",
+            "end": "02:38:24",
+            "icon": "book",
+            "body": "Vlad fue un gobernante asociado al empalamiento. El vampiro de Bram Stoker pertenece a otra tradición, alimentada por el folclore y la literatura de terror.",
+            "evidence": {
+              "idea": "02:22:33",
+              "support": "02:23:07"
+            }
+          },
+          {
+            "title": "El código del guerrero",
+            "start": "02:38:24",
+            "end": "03:03:35",
+            "icon": "scroll",
+            "body": "Los textos sobre el deber del samurái se escribieron en circunstancias distintas. Proyectar una versión tardía del código sobre todos los guerreros borra esas diferencias.",
+            "evidence": {
+              "idea": "02:49:02",
+              "support": "02:58:28"
+            }
+          },
+          {
+            "title": "Piratas y corsarios",
+            "start": "03:03:35",
+            "end": "03:11:53",
+            "icon": "flag",
+            "body": "La patente autorizaba a un corsario a atacar objetivos concretos. En Charleston, Barbanegra exigió medicinas. Se desconoce si las necesitaba por la enfermedad que le atribuye el invitado.",
+            "evidence": {
+              "idea": "03:08:29",
+              "support": "03:08:53"
+            }
+          },
+          {
+            "title": "Una flota en China",
+            "start": "03:11:53",
+            "end": "03:16:13",
+            "icon": "person.2",
+            "body": "Tras la muerte de su marido, Zheng Yi Sao conservó el mando de una poderosa flota. Su fuerza le permitió negociar el retiro con las autoridades chinas.",
+            "evidence": {
+              "idea": "03:12:54",
+              "support": "03:14:55"
+            }
+          },
+          {
+            "title": "La horca de Salem",
+            "start": "03:16:13",
+            "end": "03:25:04",
+            "icon": "building.columns",
+            "body": "Las sospechas contra unas pocas personas se convirtieron en acusaciones cruzadas. En 1692 diecinueve personas murieron ahorcadas. La hoguera es una imagen equivocada del caso.",
+            "evidence": {
+              "idea": "03:19:19",
+              "support": "03:20:07"
+            }
+          },
+          {
+            "title": "Clima y decisiones",
+            "start": "03:25:04",
+            "end": "04:16:31",
+            "icon": "cloud.rain",
+            "body": "En Waterloo, el barro frenó a los cañones de Napoleón y dio tiempo a los prusianos. Al recordar su vida en el Ártico, De Lys relaciona el aislamiento y el clima con los hábitos sociales.",
+            "evidence": {
+              "idea": "03:39:08",
+              "support": "04:11:35"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
