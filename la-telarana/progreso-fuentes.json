@@ -35629,11 +35629,11 @@
             "idea": 37,
             "acontecimiento": 7
           },
-          "nameCases": 84,
+          "nameCases": 85,
           "audioVerified": false,
           "inventory": {
-            "entidad": 200,
-            "relacion": 244,
+            "entidad": 201,
+            "relacion": 245,
             "idea": 37,
             "acontecimiento": 7
           }
@@ -36284,7 +36284,7 @@
           "manualTranscriptTemplateCreated": true,
           "manualTranscriptPending": false,
           "transcriptCharactersReadBack": 217030,
-          "timecodedTranscriptStoredInDrive": false,
+          "timecodedTranscriptStoredInDrive": true,
           "untimedTranscriptStoredInDrive": false,
           "audioVerified": false,
           "verifiedMinuteReferences": 0,
@@ -36302,7 +36302,15 @@
           "crossSourceReferences": [
             69,
             73
-          ]
+          ],
+          "timecodedTranscriptSha256": "65b82be8c0b56d87cf53a263e3ac75885666728dcac88977a452c96cb3a7d256",
+          "timecodedTranscriptSegments": 1483,
+          "timecodedTranscriptSource": "YouTube",
+          "timecodedTranscriptReadbackVerified": true,
+          "timecodedTranscriptContentImported": true,
+          "timecodedTranscriptBytes": 182894,
+          "timecodedTranscriptAudioVerified": false,
+          "timecodedTranscriptCharactersReadBack": 179323
         },
         "analysisCoverage": {
           "percent": 27,
@@ -36560,6 +36568,116 @@
             "sha256": "7bd8fddd127d31cb0442911bdf9307b990ef4ff39b759d3433fcab251326f732",
             "totalCharacters": 217722,
             "textualTimestampMarkers": 1483
+          }
+        },
+        "timedTranscriptReview": {
+          "version": 1,
+          "source": "YouTube",
+          "videoId": "z-0I92HGceY",
+          "language": "es",
+          "unit": "caption_segments",
+          "readbackVerified": true,
+          "sha256": "65b82be8c0b56d87cf53a263e3ac75885666728dcac88977a452c96cb3a7d256",
+          "hashBasis": "[HH:MM:SS] texto · líneas UTF-8 separadas por LF",
+          "totalUnits": 1483,
+          "first": "00:00:00",
+          "last": "03:07:18",
+          "sourceTextSha256": "152f601086728e193ab1bab9215273abb43c69c9334d437de9ecffd271babfcd",
+          "readAt": "2026-12-27",
+          "audioVerified": false,
+          "batches": [
+            {
+              "start": 0,
+              "end": 100,
+              "sha256": "4f51b4ef763a18da76720b726461e8acf24cf252d2a62766213464f8e9f0ef3c"
+            },
+            {
+              "start": 100,
+              "end": 200,
+              "sha256": "fecee685368807b07a0822961990b3c8fa44cfe8e22538691856a6350327ab0e"
+            },
+            {
+              "start": 200,
+              "end": 300,
+              "sha256": "7007c13b8251ccf7ed9b47db90788198f38c15b7f1b4f386de11446874037bf6"
+            },
+            {
+              "start": 300,
+              "end": 400,
+              "sha256": "98be49f192900f01e751e162d1a8bbe238cce27cad3e8a9b7e015b20393d8090"
+            },
+            {
+              "start": 400,
+              "end": 500,
+              "sha256": "262be407691400d7ab4564f698ad0f5c7aa04ab0a24ad8fe788a6f18f698e03b"
+            },
+            {
+              "start": 500,
+              "end": 600,
+              "sha256": "9af1bb3270c3ff208511bd39e0f5c3f89a047e6cef006c369f5270b294bc3ede"
+            },
+            {
+              "start": 600,
+              "end": 700,
+              "sha256": "59c9f1fbf48bbc0d35337afcc7807a4124b4d98259ddcbe0888cef0c1ec12176"
+            },
+            {
+              "start": 700,
+              "end": 800,
+              "sha256": "7f7f97dd38de11af022bba587f65ebc905c5dafdac1e20dec423500094f15ae0"
+            },
+            {
+              "start": 800,
+              "end": 900,
+              "sha256": "3c122afae0e35366f3802b49e167b181d66e42b30f09d11a8be27d54c02881d0"
+            },
+            {
+              "start": 900,
+              "end": 1000,
+              "sha256": "a2249f4134c7db2920d9708679cc180fb39248d85b92906290591ecd15a479f8"
+            },
+            {
+              "start": 1000,
+              "end": 1100,
+              "sha256": "5faca5bd96cefd2b99eaf3bfeed2cceb96b86904477a99d10ca8e951ddfb85ff"
+            },
+            {
+              "start": 1100,
+              "end": 1200,
+              "sha256": "a73da77c65b594002878d2151a7d7946a32178fb3850a11faa5fe9239bb51dcd"
+            },
+            {
+              "start": 1200,
+              "end": 1300,
+              "sha256": "76afa3a15e64569e09a88a33a120985756f82d4ee10ad1c2998883f699ed4cae"
+            },
+            {
+              "start": 1300,
+              "end": 1400,
+              "sha256": "22d1356b2b38a3a26165f155e2674aaf09f6e74f3590b6223fcdc4e3ab96b9f8"
+            },
+            {
+              "start": 1400,
+              "end": 1483,
+              "sha256": "5d5ab6203fb345dbf66a2dc47e1f5427d268f7296f749cd38fb4d4a7607afdac"
+            }
+          ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 30,
+            "relacion": 38,
+            "idea": 54,
+            "acontecimiento": 2
+          },
+          "nameCases": 215,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 245,
+            "relacion": 253,
+            "idea": 54,
+            "acontecimiento": 2
           }
         }
       },
@@ -42268,7 +42386,7 @@
       "cronologia": 5,
       "qa": 5
     },
-    "captionFilesWithTimecodes": 55,
+    "captionFilesWithTimecodes": 56,
     "allAudioUnverified": true,
     "closedReviewFloor": 85,
     "closedReviewCap": 95,
