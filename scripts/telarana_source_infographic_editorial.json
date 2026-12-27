@@ -18004,5 +18004,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "68",
+    "file": "f68-resumen-la-vida-y-la-pasion.png",
+    "title": "Del nacimiento de Jesús\nal relato de la Pasión",
+    "tags": "PÓDCAST  ·  F68",
+    "credit": "Luis Antequera\nAladetres · 130",
+    "accent": "814634",
+    "tint": "F5E9DA",
+    "thesis": "Antequera compara los evangelios allí donde discrepan. El viaje a Belén depende del punto de partida de la familia y la fecha de la crucifixión cambia según cuándo se sitúe la cena pascual.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cómo fechar una vida",
+        "icon": "clock",
+        "blocks": [
+          {
+            "title": "Huellas escritas",
+            "start": "00:00:00",
+            "end": "00:04:45",
+            "icon": "book",
+            "body": "Antequera compara la documentación de Jesús con la de gobernantes antiguos. Para valorar los testimonios importa saber si un autor conocía la obra del otro.",
+            "evidence": {
+              "idea": "00:02:18",
+              "support": "00:03:44"
+            }
+          },
+          {
+            "title": "El año que falta",
+            "start": "00:04:45",
+            "end": "00:08:44",
+            "icon": "clock",
+            "body": "En la cuenta tradicional se pasa de 1 a. C. a 1 d. C. La presencia de Herodes el Grande en los relatos situaría el nacimiento antes del comienzo de nuestra era.",
+            "evidence": {
+              "idea": "00:05:42",
+              "support": "00:07:35"
+            }
+          },
+          {
+            "title": "Dos rutas a Belén",
+            "start": "00:08:44",
+            "end": "00:14:31",
+            "icon": "map",
+            "body": "Antequera propone un nacimiento en primavera. En Mateo la familia parte de Belén. En Lucas reside en Nazaret y viaja para empadronarse. La fecha del censo plantea dificultades.",
+            "evidence": {
+              "idea": "00:10:17",
+              "support": "00:12:40"
+            }
+          },
+          {
+            "title": "Magos y nombres",
+            "start": "00:14:31",
+            "end": "00:23:35",
+            "icon": "scroll",
+            "body": "Las tradiciones añadieron a los magos vínculos con los hijos de Noé. Otra identificación sigue abierta. El Chrestus mencionado por Suetonio podría aludir a más de una persona.",
+            "evidence": {
+              "idea": "00:16:59",
+              "support": "00:20:35"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Galilea, Judea y la entrada en Jerusalén",
+        "icon": "map",
+        "blocks": [
+          {
+            "title": "Dos autoridades",
+            "start": "00:23:35",
+            "end": "00:30:17",
+            "icon": "building.columns",
+            "body": "Antipas gobierna Galilea y Pilato ejerce la autoridad romana en Judea. La procedencia galilea de Jesús ayuda a entender por qué Lucas lo sitúa ante ambos.",
+            "evidence": {
+              "idea": "00:23:58",
+              "support": "00:26:25"
+            }
+          },
+          {
+            "title": "El apodo de Judas",
+            "start": "00:30:17",
+            "end": "00:34:40",
+            "icon": "person.2",
+            "body": "Simón recibe el sobrenombre de zelote. Para Judas, Antequera contrapone una posible militancia al origen geográfico del apodo Iscariote en la localidad de Queriot.",
+            "evidence": {
+              "idea": "00:32:53",
+              "support": "00:33:14"
+            }
+          },
+          {
+            "title": "La huida a Egipto",
+            "start": "00:34:40",
+            "end": "00:40:56",
+            "icon": "book",
+            "body": "Mateo es el único evangelista que relata la matanza de los niños. La tradición copta conserva lugares de la huida. El silencio de otros cronistas deja la matanza sin confirmación independiente.",
+            "evidence": {
+              "idea": "00:34:55",
+              "support": "00:39:07"
+            }
+          },
+          {
+            "title": "Aspecto y autoridad",
+            "start": "00:40:56",
+            "end": "00:53:06",
+            "icon": "magnifyingglass",
+            "body": "La altura que propone el invitado depende de aceptar que el lienzo de Turín envolvió a Jesús. En el terreno político destaca la respuesta que distingue lo debido al César y a Dios.",
+            "evidence": {
+              "idea": "00:42:19",
+              "support": "00:51:14"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De la cena a la condena",
+        "icon": "scroll",
+        "blocks": [
+          {
+            "title": "Dos viernes posibles",
+            "start": "00:53:06",
+            "end": "01:02:49",
+            "icon": "clock",
+            "body": "Los sinópticos presentan la última cena como pascual. Juan sitúa la preparación de la Pascua después. Al cruzar las fechas con el viernes aparecen los años 30 y 33. Antequera prefiere el 30.",
+            "evidence": {
+              "idea": "00:57:43",
+              "support": "01:00:07"
+            }
+          },
+          {
+            "title": "Quién podía condenar",
+            "start": "01:02:49",
+            "end": "01:13:29",
+            "icon": "building.columns",
+            "body": "Antequera atribuye a Roma la potestad de ejecutar la pena capital. Propone que Pilato y Jesús hablaron en griego porque considera improbable que el prefecto supiera arameo.",
+            "evidence": {
+              "idea": "01:08:14",
+              "support": "01:11:16"
+            }
+          },
+          {
+            "title": "El cuerpo en el arte",
+            "start": "01:13:29",
+            "end": "01:28:44",
+            "icon": "magnifyingglass",
+            "body": "La desnudez añadía humillación al suplicio. Antequera compara cómo la representan Miguel Ángel y el Cristo de El Escorial con las decisiones que tomó Mel Gibson en el cine.",
+            "evidence": {
+              "idea": "01:24:38",
+              "support": "01:25:34"
+            }
+          },
+          {
+            "title": "Barrabás y Antipas",
+            "start": "01:28:44",
+            "end": "01:34:35",
+            "icon": "person.2",
+            "body": "El entrevistado interpreta la oferta de liberar a Barrabás y el traslado a Antipas como intentos de Pilato de evitar la condena. La intención del prefecto es una inferencia.",
+            "evidence": {
+              "idea": "01:29:49",
+              "support": "01:30:38"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Del suplicio a las primeras comunidades",
+        "icon": "book",
+        "blocks": [
+          {
+            "title": "El camino y la cruz",
+            "start": "01:34:35",
+            "end": "01:46:09",
+            "icon": "map",
+            "body": "Simón de Cirene carga con la cruz. La tradición sobre la muerte de Andrés ayuda a explicar otro símbolo, el aspa que se incorporó a la heráldica de Borgoña.",
+            "evidence": {
+              "idea": "01:36:01",
+              "support": "01:42:34"
+            }
+          },
+          {
+            "title": "El rótulo y la hora",
+            "start": "01:46:09",
+            "end": "01:51:25",
+            "icon": "clock",
+            "body": "El título de rey de los judíos condensa el motivo político de la ejecución. Las horas consignadas en Marcos y en los otros relatos dificultan una cronología exacta.",
+            "evidence": {
+              "idea": "01:47:41",
+              "support": "01:48:32"
+            }
+          },
+          {
+            "title": "La tumba nueva",
+            "start": "01:51:25",
+            "end": "01:57:01",
+            "icon": "house",
+            "body": "José de Arimatea se encarga de la sepultura. El cómputo que incluye el viernes y el domingo explica la expresión de tres días. María Magdalena figura en el relato del hallazgo.",
+            "evidence": {
+              "idea": "01:52:29",
+              "support": "01:55:47"
+            }
+          },
+          {
+            "title": "La familia y el legado",
+            "start": "01:57:01",
+            "end": "02:10:33",
+            "icon": "person.2",
+            "body": "La mención de Santiago como hermano de Jesús admite lecturas distintas sobre la familia. Antequera encuentra otra huella del predicador en la difusión de su mensaje tras la muerte.",
+            "evidence": {
+              "idea": "01:57:56",
+              "support": "02:09:30"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

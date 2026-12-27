@@ -1,5 +1,6 @@
 /* Material gráfico editorial de fuentes; copias locales de respaldo, sin cambios de cobertura. */
 window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
+  "68": "/la-telarana/infografias/f68-resumen-la-vida-y-la-pasion.png",
   "67": "/la-telarana/infografias/f67-resumen-textos-y-lienzo.png",
   "66": "/la-telarana/infografias/f66-resumen-jesus-testigos-y-restos.png",
   "64": "/la-telarana/infografias/f64-resumen-de-canaan-a-herodes.png",
@@ -82,6 +83,7 @@ window.IDEA_TELARANA_SOURCE_INFOGRAPHICS = {
 
 // Solo copias PNG de lectura pública. La sustitución de una versión conserva el enlace.
 window.IDEA_TELARANA_PUBLIC_PNG = Object.freeze({
+  "68": "https://drive.google.com/file/d/1xegxf5mtYfpLq2QQbmHUvxtfBwvVN3PX/view?usp=drivesdk",
   "67": "https://drive.google.com/file/d/1s-UjNvi6V67GaqsElrtMwrolBiAr4vHa/view?usp=drivesdk",
   "66": "https://drive.google.com/file/d/1UqCCMnw_Avs11HSuh1a777bkYs79PoNq/view?usp=drivesdk",
   "64": "https://drive.google.com/file/d/12WKcAHFIVv4abD9QHFya25Pa5CDZKQnC/view?usp=drivesdk",
