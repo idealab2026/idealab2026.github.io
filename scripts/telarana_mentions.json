@@ -318,6 +318,88 @@
           "reason": "Se alude al pueblo de Israel en una tradición rabínica antigua. La entidad propuesta corresponde al Estado moderno."
         }
       ]
+    },
+    "F67": {
+      "decisions": [
+        {
+          "key": "F67/354/40/354/49/c3471ed37d7ee655",
+          "text": "pentágono",
+          "discard": true,
+          "reason": "Se discute la forma geométrica de una piscina, sin alusión al organismo estadounidense."
+        },
+        {
+          "key": "F67/431/46/431/50/12f7f75f270852d8",
+          "text": "José",
+          "entity": "f42-josefo",
+          "reason": "La segmentación «Flavio José Fo» corresponde al historiador Flavio Josefo."
+        },
+        {
+          "key": "F67/772/64/772/78/9126e2b811b7ab53",
+          "text": "esto no existe",
+          "discard": true,
+          "reason": "Negación coloquial en la discusión sobre los restos, sin referencia a un título."
+        },
+        {
+          "key": "F67/780/125/780/129/97071445469e1e58",
+          "text": "José",
+          "entity": "f105-arimatea",
+          "reason": "El relato del entierro empareja a José de Arimatea con Nicodemo."
+        },
+        {
+          "key": "F67/782/134/782/138/ed2959deda1ffcc5",
+          "text": "José",
+          "entity": "f105-arimatea",
+          "reason": "Es quien habría costeado la tela para enterrar a Jesús."
+        },
+        {
+          "key": "F67/795/54/795/58/8daf0174e4a8063b",
+          "text": "José",
+          "entity": "f58-jose",
+          "reason": "El oficio de Jesús y los recursos de su padre sitúan esta referencia en la familia de Nazaret."
+        },
+        {
+          "key": "F67/116/102/116/130/2ff8d0249759430e",
+          "text": "Antiguo del Nuevo Testamento",
+          "discard": true,
+          "reason": "La frase compara los dos Testamentos ya señalados, no designa un libro adicional."
+        },
+        {
+          "key": "F67/393/60/393/67/f711404f6c6e7b13",
+          "text": "Segundo",
+          "discard": true,
+          "reason": "Marcador ordinal en una enumeración de criterios."
+        },
+        {
+          "key": "F67/423/0/423/5/743689aa3f537940",
+          "text": "Dices",
+          "discard": true,
+          "reason": "Forma verbal que abre una respuesta."
+        },
+        {
+          "key": "F67/478/70/478/97/d171f1522f501a1a",
+          "text": "Dios del Antiguo Testamento",
+          "discard": true,
+          "reason": "Es una comparación entre la figura de Dios en los dos Testamentos, ambos identificados en el pasaje."
+        },
+        {
+          "key": "F67/478/107/478/132/d171f1522f501a1a",
+          "text": "Dios del Nuevo Testamento",
+          "discard": true,
+          "reason": "Se compara la misma figura divina en los dos Testamentos, marcados por separado."
+        },
+        {
+          "key": "F67/499/88/499/97/1aa386eb01ed3d4f",
+          "text": "Solo Dios",
+          "discard": true,
+          "reason": "El adverbio enfatiza la referencia ya señalada a Dios."
+        },
+        {
+          "key": "F67/504/59/504/86/e078ffaf283ac47b",
+          "text": "Incluso la Iglesia Católica",
+          "discard": true,
+          "reason": "La palabra inicial es un adverbio que introduce a la Iglesia ya marcada."
+        }
+      ]
     }
   }
 }
