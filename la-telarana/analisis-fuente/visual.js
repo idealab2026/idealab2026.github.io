@@ -27,7 +27,7 @@ document.getElementById("source-column-heading").textContent="Transcripción lit
 document.querySelector(".column-head").classList.add("native-head");
 rows.classList.add("native-rows");
 const video=document.getElementById("video-link");video.href=originalUrl;
-if(source.documentary)video.textContent="Abrir sitio original";
+if(source.documentary)video.textContent=source.publicDocument?"Abrir PDF original":"Abrir sitio original";
 const infographic=document.getElementById("infographic-link");
 if(source.infographic)infographic.href=source.infographic;
 else infographic.hidden=true;
@@ -40,8 +40,8 @@ async function renderTranscript(){
    const embedded=document.getElementById("private-published-transcript");
    let transcript={captionCount:0,captions:[]};
    if(embedded)transcript=JSON.parse(embedded.textContent);
-   else if(!source.documentary&&!source.referencesOnly)transcript=await readEvidenceJSON("./f"+code+"-transcript.json");
-   if(transcript.captions.length!==transcript.captionCount||(!source.documentary&&(embedded||!source.referencesOnly)&&(transcript.source!=="F"+code||transcript.captionCount!==source.captionCount)))throw Error("Transcripción incompleta: F"+code);
+   else if((!source.documentary||source.publicDocument)&&!source.referencesOnly)transcript=await readEvidenceJSON("./f"+code+"-transcript.json");
+   if(transcript.captions.length!==transcript.captionCount||((!source.documentary||source.publicDocument)&&(embedded||!source.referencesOnly)&&(transcript.source!=="F"+code||transcript.captionCount!==source.captionCount)))throw Error("Transcripción incompleta: F"+code);
    await renderPublishedEvidence(transcript);
    return;
   }
@@ -147,7 +147,7 @@ async function renderPublishedEvidence(transcript){
    related.get(item.id).push({item,time:item.locatorTime});
   }
  }
- document.getElementById("source-lead").textContent=hasText?`${source.documentary?"Copia documental privada":"Subtítulos completos"} y ${total} elementos del análisis publicado.`:`${total} elementos del análisis publicado, con localizadores, fuentes y contrastes.`;
+ document.getElementById("source-lead").textContent=hasText?`${source.publicDocument?"Texto íntegro del documento":source.documentary?"Copia documental privada":"Subtítulos completos"} y ${total} elementos del análisis publicado.`:`${total} elementos del análisis publicado, con localizadores, fuentes y contrastes.`;
  document.getElementById("method").textContent=hasText?`${source.method||"Subtítulos automáticos. Audio pendiente de cotejo."} La flecha marca una línea y la llave abarca un pasaje. Turquesa para entidades, violeta para ideas y ámbar para relaciones.`:
   source.referencesOnly?"La vista pública reúne las extracciones y enlaza al momento correspondiente del vídeo. El texto íntegro con las marcas se conserva en Drive institucional.":source.method;
  if(source.referencesOnly&&!hasText)document.getElementById("trace-title").textContent="Extracciones y localizadores";
@@ -185,8 +185,9 @@ async function renderPublishedEvidence(transcript){
   const spans=spansByIndex.get(caption.index)||[];
   const ranges=rangesByIndex.get(caption.index)||[];
   const line=node("article","native-row");line.id="segment-"+caption.index;
-  const time=source.documentary?node("span","native-time",caption.time):node("a","native-time","["+caption.time+"]");
-  if(!source.documentary){time.href=captionUrl(originalUrl,caption.time);time.target="_blank";time.rel="noopener noreferrer";}
+  const time=source.documentary&&!source.publicDocument?node("span","native-time",caption.time):node("a","native-time","["+caption.time+"]");
+  if(source.publicDocument){time.textContent=caption.time;time.href=originalUrl+"#page="+caption.page;time.target="_blank";time.rel="noopener noreferrer";}
+  else if(!source.documentary){time.href=captionUrl(originalUrl,caption.time);time.target="_blank";time.rel="noopener noreferrer";}
   const words=node("div","native-words");
   const gutter=node("span","evidence-gutter");gutter.setAttribute("aria-hidden","true");
   lineNodes.set(caption.index,{line,words,gutter,time});

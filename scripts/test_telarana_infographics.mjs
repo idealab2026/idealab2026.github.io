@@ -116,6 +116,14 @@ function locators(poster) {
     if (fs.existsSync(url)) {
         const {captions, source} = JSON.parse(fs.readFileSync(url));
         assert.equal(source, "F"+code);
+        if (window.IDEA_TELARANA_SOURCE_VISUALS[code].publicDocument) {
+            const pages = [...new Set(captions.map(c => c.time))];
+            assert.equal(pages.length, captions.at(-1).page);
+            assert(pages.every((name,i) => name === "Pág. "+(i+1)));
+            assert.equal(locatorLabel, "Páginas del PDF");
+            assert.deepEqual(locators, [...pages, "Fin p. "+pages.length]);
+            return {marks: locators.map((_,i) => i), position: value => locators.indexOf(value)};
+        }
         assert(!locators && !locatorLabel, `F${code}: usar el minutaje público de esta fuente`);
         return {marks: captions.map(c => seconds(c.time)), position: seconds};
     }
