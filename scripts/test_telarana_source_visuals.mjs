@@ -25,8 +25,9 @@ import {loadPassageReviews} from "./telarana_passages.mjs";
 const additions=loadPassageReviews(context);
 const config=window.IDEA_TELARANA_SOURCE_VISUALS;
 assert(!("privateVisual" in config["95"]),"La vista F95 ya no depende de la previsualización PDF de Drive");
+const archiveReadings=["11"];
 const newPublicSources=["104","103","102","101","100","99","107","108","106","98","105",];
-assert.deepEqual(Object.keys(config).sort(),["01","02","03","04","05","06","07","08","09","10","95","96","97",...newPublicSources].sort());
+assert.deepEqual(Object.keys(config).sort(),["01","02","03","04","05","06","07","08","09","10","95","96","97",...archiveReadings,...newPublicSources].sort());
 const graphIdeas=new Map(window.IDEALAB_IDEAS_GRAPH.nodes.map(item=>[item.id,item]));
 let count=0;
 for(const code of ["01","95","96","97"]){
@@ -384,6 +385,62 @@ assert.deepEqual(newPublicSources.slice().sort(),publicReadings.map(r=>String(r.
 const dateEvents=JSON.parse(fs.readFileSync("linea-historia/estudios-telarana.json","utf8")).items;
 const createReader=pages.indexOf("mkdir -p dist/la-telarana/analisis-fuente");
 assert(createReader>=0,"Falta crear el directorio de análisis de fuentes");
+// En las lecturas recuperadas se comprueban las identidades ya fusionadas,
+// el texto de cada lote y todas las referencias individuales de una misma idea.
+for(const code of archiveReadings){
+ const F="F"+code, data=config[code], prefix=root+"analisis-fuente/f"+code;
+ const transcript=JSON.parse(fs.readFileSync(prefix+"-transcript.json","utf8"));
+ const map=JSON.parse(fs.readFileSync(prefix+"-analysis-map.json","utf8"));
+ const canonical=progress.sourceCatalog.entries.find(s=>s.order===Number(code)).canonicalDriveReview;
+ const lines=transcript.captions;
+ assert(pages.includes("for source in 02 03 04 "+archiveReadings.join(" ")+"; do"));
+ assert(html.includes('data-source="'+code+'"')&&links.includes('/analisis-fuente/?f='+code+'&'));
+ assert.equal(map.source,F); assert.equal(transcript.source,F);
+ assert.equal(map.referenceCount,map.entries.length);
+ assert.equal(map.captionCount,lines.length); assert.equal(data.captionCount,lines.length);
+ assert.equal(transcript.captionCount,lines.length);
+ assert.equal(transcript.sourceTextSha256,canonical.sha256);
+ assert(data.evidence&&!data.referencesOnly&&data.infographic);
+ assert(!/drive\.google\.com|docs\.google\.com|\/Users\/|file:\/\//i.test(JSON.stringify([map,transcript])));
+ const document=data.documentary, raw=document?lines.map(x=>x.text+"\n").join(""):null;
+ assert.equal(document?raw.length:lines.length,canonical.totalUnits);
+ for(const b of canonical.batches){
+  const payload=document?raw.slice(b.start,b.end):lines.slice(b.start,b.end).map(x=>"["+x.time+" → "+x.end+"] "+x.text).join("\n");
+  assert.equal(createHash("sha256").update(payload).digest("hex"),b.sha256,F+" · lote "+b.start);
+ }
+ const active=joined.tracker.filter(joined.nodes,joined.edges,["f"+code]);
+ const ev=[...graphIdeas.values()].flatMap(i=>i.evidence.filter(e=>e.sourceId===F).map(e=>[i.id,e]));
+ const ids={entidad:active.nodes.map(x=>x.id),relacion:active.edges.map(x=>x.id),idea:ev.map(([id])=>id),acontecimiento:progress.timeline.eventsBySource[code]||[]};
+ const seen=new Set(),located=new Set();
+ for(const [type,expected] of Object.entries(ids)){
+  const found=map.entries.filter(e=>e.type===type);
+  assert.deepEqual(new Set(found.map(e=>e.id)),new Set(expected),F+" · "+type);
+  assert.equal(map.counts[type],new Set(expected).size);
+  if(type==="idea"){
+   assert.equal(found.length,ev.length);
+   for(const [id,e] of ev)assert(found.some(x=>x.id===id&&(document?x.detail===e.anchor:String(x.range)===String(e.segmentRange))),id+" · falta "+e.anchor);
+  }
+ }
+ for(const item of map.entries){
+  const key=item.id+"/"+item.reference;
+  assert(!seen.has(key),key); seen.add(key);
+  assert(item.url.startsWith("https://")&&item.observation);
+  if(item.index===null){
+   assert(["externo","ficha","documental"].includes(item.mode)&&item.sourceLabel&&!item.range);
+   continue;
+  }
+  located.add(item.id);
+  const [a,b]=item.range;
+  assert(item.index===a&&a>=0&&b>a&&b<=lines.length,key);
+  if(item.type!=="idea")assert(item.spans?.length,key);
+  for(const p of item.spans||[]){
+   assert(p.index>=a&&p.index<b&&p.start>=0&&p.start<p.end&&p.end<=lines[p.index].text.length,key);
+  }
+ }
+ assert.equal(map.passageAudit.linked,located.size);
+ assert.equal(map.passageAudit.documentary+located.size,Object.values(map.counts).reduce((a,b)=>a+b,0));
+ console.log(F, map.counts, map.referenceCount+" referencias cotejadas");
+}
 for(const item of publicReadings){
  const copyReader=pages.indexOf(`cp la-telarana/analisis-fuente/f${item.order}-transcript.json la-telarana/analisis-fuente/f${item.order}-analysis-map.json dist/la-telarana/analisis-fuente/`);
  assert(copyReader>createReader,`F${item.order} debe copiarse después de crear su directorio en Pages`);
