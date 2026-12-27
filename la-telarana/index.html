@@ -733,7 +733,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./archivos-medicos-f71-f74-20261120.js?v=20261120-1"></script>
 <script src="./fuente-37-contrastes-20261124.js?v=20261124-1"></script>
 <script src="./layout-seed-v2.js?v=20261109-1"></script>
-<script src="./entity-theme-review.js?v=variantes-f11-f20"></script>
+<script src="./entity-theme-review.js?v=menciones-f21-f41"></script>
 <script src="./graph-3d.js?v=solo-titulos1"></script>
 <script src="./source-infographics.js?v=lectura-f41"></script>
 <script src="./source-analysis-links.js?v=lectura-f41"></script>
@@ -767,7 +767,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-98-revision.js?v=pasajes-y-busqueda1"></script>
 <script src="./fuente-105-revision.js?v=pertenencia-sj1"></script>
 <script src="./source-catalog-public.js?v=lectura-f41"></script>
-<script src="./passage-reviews.js?v=variantes-f11-f20"></script>
+<script src="./passage-reviews.js?v=menciones-f21-f41"></script>
 <script src="./biblioteca-capitulos.js?v=f91-c04-c05"></script>
 <script src="./fuentes-biblioteca.js?v=f91-c04-c05"></script>
 <script src="./rankings.js?v=20261113-rankings-1"></script>
@@ -795,8 +795,11 @@ function sanitizePodcastNotes(value){
   if(Number.isInteger(n.sourceOrder)&&n.sourceOrder>0&&n.sourceOrder<=999)out.sourceOrder=n.sourceOrder;
   if(typeof n.transcriptSource==="string"&&/^https:\/\/(?:www\.|m\.)?(?:youtube\.com|youtu\.be)\//i.test(n.transcriptSource))
    out.transcriptSource=n.transcriptSource.slice(0,600);
-  if(n.transcriptLocator&&n.transcriptLocator.unit==="caption_segments"&&Number.isInteger(n.transcriptLocator.segmentIndex)&&n.transcriptLocator.segmentIndex>=0&&typeof n.transcriptLocator.timecode==="string")
-   out.transcriptLocator={unit:"caption_segments",segmentIndex:n.transcriptLocator.segmentIndex,timecode:n.transcriptLocator.timecode.slice(0,20),indexBasis:"zero_based"};
+  var loc=n.transcriptLocator;
+  if(loc&&["caption_segments","document_lines"].includes(loc.unit)&&Number.isSafeInteger(loc.segmentIndex)&&loc.segmentIndex>=0&&typeof loc.timecode==="string"){
+   out.transcriptLocator={unit:loc.unit,segmentIndex:loc.segmentIndex,timecode:loc.timecode.slice(0,20),indexBasis:"zero_based"};
+   if(Number.isSafeInteger(loc.endSegmentExclusive)&&loc.endSegmentExclusive>loc.segmentIndex)out.transcriptLocator.endSegmentExclusive=loc.endSegmentExclusive;
+  }
   // La procedencia de la transcripción y el cotejo NO se deben perder al fusionar fuentes.
   if(typeof n.transcriptSearch==="string"&&n.transcriptSearch.trim())out.transcriptSearch=n.transcriptSearch.slice(0,220);
   if(Number.isSafeInteger(n.transcriptCharOffset)&&n.transcriptCharOffset>=0)out.transcriptCharOffset=n.transcriptCharOffset;
@@ -813,19 +816,35 @@ function sanitizePodcastNotes(value){
 function appendPodcastNotes(target,entries){
  if(!target||!Array.isArray(entries)||!entries.length)return 0;
  var clean=sanitizePodcastNotes(entries),notes=Array.isArray(target.podcastNotes)?target.podcastNotes:[];
- var byKey=new Map(notes.map(function(n){return[n.episodeId+"|"+n.timeSec+"|"+n.text,n]}));
+ // Un nombre puede repetirse en líneas distintas sin reloj o con el mismo segundo.
+ function noteKey(n){return n.episodeId+"|"+n.timeSec+"|"+n.text}
+ function samePassage(a,b){
+  var x=a.transcriptLocator,y=b.transcriptLocator;
+  if(!x||!y)return true;
+  return x.unit===y.unit&&x.segmentIndex===y.segmentIndex&&
+   (x.endSegmentExclusive==null||y.endSegmentExclusive==null||x.endSegmentExclusive===y.endSegmentExclusive);
+ }
+ var byKey=new Map();
+ function indexNote(n){
+  var key=noteKey(n);
+  if(!byKey.has(key))byKey.set(key,[]);
+  byKey.get(key).push(n);
+ }
+ notes.forEach(indexNote);
  var added=0;
  clean.forEach(function(n){
-  var key=n.episodeId+"|"+n.timeSec+"|"+n.text,prior=byKey.get(key);
+  var prior=(byKey.get(noteKey(n))||[]).find(function(candidate){return samePassage(candidate,n)});
   if(prior){
    // Una segunda revisión puede aportar un localizador sin duplicar la declaración.
+   if(prior.transcriptLocator&&prior.transcriptLocator.endSegmentExclusive==null&&n.transcriptLocator?.endSegmentExclusive!=null)
+    prior.transcriptLocator=n.transcriptLocator;
    for(var k of ["transcriptSearch","transcriptCharOffset","audioVerified","minuteVerified",
                   "transcriptVerified","temporalStatus","speaker","excerpt","sourceOrder","transcriptSource","transcriptLocator"]){
     if((prior[k]===undefined||prior[k]===null||prior[k]==="")&&n[k]!==undefined)prior[k]=n[k];
    }
    return;
   }
-  byKey.set(key,n);notes.push(n);added++;
+  indexNote(n);notes.push(n);added++;
  });
  // Conservar la evidencia de todas las fuentes; un límite global ocultaba los lotes nuevos.
  target.podcastNotes=notes;return added

@@ -24794,6 +24794,23 @@
               "findings": "El cierre resume las posturas sobre movilización de ahorro y gasto en defensa, anuncia otro episodio y remite a la página del programa. La despedida completa el TXT a las 01:59:55."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 53,
+            "relacion": 52,
+            "idea": 47,
+            "acontecimiento": 24
+          },
+          "nameCases": 7,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 60,
+            "relacion": 59,
+            "idea": 47,
+            "acontecimiento": 24
+          }
         }
       },
       {
@@ -24932,6 +24949,23 @@
             }
           ],
           "readbackCharacters": 35501
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 19,
+            "relacion": 18,
+            "idea": 17,
+            "acontecimiento": 1
+          },
+          "nameCases": 1,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 20,
+            "relacion": 19,
+            "idea": 17,
+            "acontecimiento": 1
+          }
         }
       },
       {
@@ -25103,6 +25137,23 @@
             }
           ],
           "readbackCharacters": 243440
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 41,
+            "relacion": 45,
+            "idea": 43,
+            "acontecimiento": 2
+          },
+          "nameCases": 3,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 44,
+            "relacion": 48,
+            "idea": 43,
+            "acontecimiento": 2
+          }
         }
       },
       {
@@ -25299,6 +25350,23 @@
               "findings": "Se revisa la última pregunta sobre política española. Se distinguen declaraciones, calificaciones procesales y conjeturas sobre intenciones, sin reproducir acusaciones personales. La despedida y los aplausos completan el texto hasta 01:08:06."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 32,
+            "relacion": 31,
+            "idea": 35,
+            "acontecimiento": 2
+          },
+          "nameCases": 6,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 38,
+            "relacion": 37,
+            "idea": 35,
+            "acontecimiento": 2
+          }
         }
       },
       {
@@ -25640,6 +25708,23 @@
               "findings": "Salto de línea final que delimita el archivo original después de la despedida."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 20,
+            "relacion": 23,
+            "idea": 42,
+            "acontecimiento": 6
+          },
+          "nameCases": 12,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 32,
+            "relacion": 35,
+            "idea": 42,
+            "acontecimiento": 6
+          }
         }
       },
       {
@@ -25825,6 +25910,23 @@
             }
           ],
           "readbackCharacters": 134558
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 11,
+            "relacion": 11,
+            "idea": 35,
+            "acontecimiento": 2
+          },
+          "nameCases": 11,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 22,
+            "relacion": 22,
+            "idea": 35,
+            "acontecimiento": 2
+          }
         }
       },
       {
@@ -25995,6 +26097,23 @@
               "findings": "Cierre sobre rutas comerciales, África y Asia, abastecimiento de gas peninsular y el accionariado de Medgaz. Las recomendaciones bibliográficas y valoraciones sobre política monetaria, empresas y periodismo son opiniones atribuidas. El anuncio de un libro sobre el 11-M se contextualiza con la resolución judicial, sin incorporar hipótesis sobre autoría como hechos."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 8,
+            "relacion": 8,
+            "idea": 45,
+            "acontecimiento": 2
+          },
+          "nameCases": 14,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 22,
+            "relacion": 22,
+            "idea": 45,
+            "acontecimiento": 2
+          }
         }
       },
       {
@@ -26235,6 +26354,23 @@
               "findings": "Se revisan política española, verificación de edad, contratación tecnológica y el cierre. Los comentarios sobre terceros quedan atribuidos. Se comprueba el final del texto original a las 02:21:26."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 13,
+            "relacion": 14,
+            "idea": 39,
+            "acontecimiento": 3
+          },
+          "nameCases": 16,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 29,
+            "relacion": 30,
+            "idea": 39,
+            "acontecimiento": 3
+          }
         }
       },
       {
@@ -26402,6 +26538,23 @@
               "findings": "Se revisan la respuesta sobre su trayectoria en centros militares y académicos, la lectura de comentarios y el cierre. Los comentarios de usuarios se identifican como contenido referido sin relevancia probatoria y se excluyen de la capa pública. Se comprueba la distinción institucional entre JEMAD y EMAD. Se preservan las menciones ya publicadas, sin incorporar identificadores de usuarios o familiares ni datos accesorios sobre personas. La lectura alcanza la despedida."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 16,
+            "relacion": 14,
+            "idea": 20,
+            "acontecimiento": 5
+          },
+          "nameCases": 2,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 18,
+            "relacion": 16,
+            "idea": 20,
+            "acontecimiento": 5
+          }
         }
       },
       {
@@ -26579,6 +26732,23 @@
               "findings": "Tramo final sobre rivalidad entre potencias, financiadores y redes de influencia, Maquiavelo y publicaciones del invitado, privacidad, relaciones hispano-marroquíes y anécdotas de cierre. Se conserva el contraste previo sobre Open Society y se evita inferir autoridad conjunta a partir de pertenencias y fortunas. Las nuevas referencias documentan dos actuaciones concretas del Parlamento Europeo."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 16,
+            "relacion": 18,
+            "idea": 41,
+            "acontecimiento": 6
+          },
+          "nameCases": 10,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 26,
+            "relacion": 28,
+            "idea": 41,
+            "acontecimiento": 6
+          }
         }
       },
       {
@@ -26857,6 +27027,23 @@
               "findings": "Despedida y síntesis de las posiciones del invitado sobre defensa y disuasión. El registro de subtítulos termina en 03:19:44."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 7,
+            "relacion": 6,
+            "idea": 66,
+            "acontecimiento": 0
+          },
+          "nameCases": 8,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 15,
+            "relacion": 14,
+            "idea": 66,
+            "acontecimiento": 0
+          }
         }
       },
       {
@@ -27159,6 +27346,23 @@
               "findings": "Última despedida y referencias al público joven, la educación y la libertad de expresión. Se verifican el cierre íntegro del texto y el salto de línea final."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 18,
+            "relacion": 25,
+            "idea": 60,
+            "acontecimiento": 5
+          },
+          "nameCases": 4,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 22,
+            "relacion": 29,
+            "idea": 60,
+            "acontecimiento": 5
+          }
         }
       },
       {
@@ -27495,6 +27699,23 @@
               "findings": "Se lee el cierre completo de la despedida, que contiene un recuerdo de etapa televisiva y agradecimientos. No aporta un hecho pertinente adicional a la cronología vaticana."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 19,
+            "relacion": 29,
+            "idea": 46,
+            "acontecimiento": 7
+          },
+          "nameCases": 12,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 31,
+            "relacion": 41,
+            "idea": 46,
+            "acontecimiento": 7
+          }
         }
       },
       {
@@ -27618,6 +27839,23 @@
               "sha256": "0a86fffeda29fd0e8af559d4a8f4f0493ec3e7e785775ec5f8c96e7d4c746dbf"
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 14,
+            "relacion": 18,
+            "idea": 23,
+            "acontecimiento": 2
+          },
+          "nameCases": 2,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 16,
+            "relacion": 20,
+            "idea": 23,
+            "acontecimiento": 2
+          }
         }
       },
       {
@@ -27964,6 +28202,23 @@
               "findings": "Cierre sobre reproducibilidad del procedimiento de radar, propuesta de una segunda esfinge y valor probatorio de las tradiciones sobre contacto. Las posiciones quedan atribuidas al debate y sujetas al estado de la evidencia. Se registra el final del archivo, sin extrapolar a temas que los participantes aplazaron."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 45,
+            "relacion": 60,
+            "idea": 49,
+            "acontecimiento": 1
+          },
+          "nameCases": 8,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 53,
+            "relacion": 68,
+            "idea": 49,
+            "acontecimiento": 1
+          }
         }
       },
       {
@@ -28294,6 +28549,23 @@
               "findings": "Se revisa el cierre sobre maat, divulgación, financiación y prospectiva arqueológica. Las ubicaciones propuestas para tumbas aún no verificadas se mantienen como hipótesis. Se incluyeron el cierre editorial, los agradecimientos y la publicidad del episodio en el rango leído, sin incorporar sus promociones al corpus de hechos."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 29,
+            "relacion": 33,
+            "idea": 67,
+            "acontecimiento": 1
+          },
+          "nameCases": 11,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 40,
+            "relacion": 44,
+            "idea": 67,
+            "acontecimiento": 1
+          }
         }
       },
       {
@@ -28403,6 +28675,23 @@
               "findings": "Arquitectura funeraria, momificación, tríadas religiosas, escritura jeroglífica y organización social. Se conserva el contraste previo sobre Rosetta y Champollion. El diario de Merer aporta un registro directo de la logística material de Guiza; las técnicas de elevación precisas permanecen abiertas."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 18,
+            "relacion": 21,
+            "idea": 22,
+            "acontecimiento": 2
+          },
+          "nameCases": 1,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 19,
+            "relacion": 22,
+            "idea": 22,
+            "acontecimiento": 2
+          }
         }
       },
       {
@@ -28548,6 +28837,23 @@
               "findings": "Síntesis y anuncio final, con lectura del cierre íntegro. Las asociaciones entre legados imperiales y conflictos contemporáneos se atribuyen al argumento del episodio. La promoción editorial final se recoge como tal, sin incorporar sus enunciados al estudio histórico principal."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 15,
+            "relacion": 19,
+            "idea": 31,
+            "acontecimiento": 5
+          },
+          "nameCases": 4,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 19,
+            "relacion": 23,
+            "idea": 31,
+            "acontecimiento": 5
+          }
         }
       },
       {
