@@ -25,7 +25,7 @@ import {loadPassageReviews} from "./telarana_passages.mjs";
 const additions=loadPassageReviews(context);
 const config=window.IDEA_TELARANA_SOURCE_VISUALS;
 assert(!("privateVisual" in config["95"]),"La vista F95 ya no depende de la previsualización PDF de Drive");
-const archiveReadings=["11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","37","38","39","40","41","43","42","44","45","47","49","50","51","52","53","54","55","56","57","58","59","60","61","62","63","64","66","67","68","69","70","71","72","73","74"];
+const archiveReadings=["11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","37","38","39","40","41","43","42","44","45","47","49","50","51","52","53","54","55","56","57","58","59","60","61","62","63","64","66","67","68","69","70","71","72","73","74","75"];
 const newPublicSources=["104","103","102","101","100","99","107","108","106","98","105",];
 assert.deepEqual(Object.keys(config).sort(),["01","02","03","04","05","06","07","08","09","10","95","96","97",...archiveReadings,...newPublicSources].sort());
 const graphIdeas=new Map(window.IDEALAB_IDEAS_GRAPH.nodes.map(item=>[item.id,item]));
@@ -499,6 +499,26 @@ for(const code of archiveReadings){
  const document=data.documentary, untimed=untimedText[code];
   const raw=document?lines.map(x=>x.text+(untimed?"":"\n")).join(""):null;
   const offset=untimed?.[0]||0;
+ // Las ediciones con prefijos originales conservan la notación de YouTube
+ // para reconstruir cada lote de Drive, además de la hora normalizada del visor.
+ const prefixOffsets={
+  "75":"34652f4189d2b5ba51d77d2a9a2f0202417ee633a1b7c2dd5eebe5ba6c018d7c",
+ };
+ const prefixed=Object.hasOwn(prefixOffsets,code);
+ if(prefixed){
+  assert(!document&&!untimed&&!data.untimed&&!timed&&canonical.unit==="caption_segments");
+  assert.equal(data.url,"https://www.youtube.com/watch?v="+sourceRow.videoId);
+  assert.equal(createHash("sha256").update(JSON.stringify(lines.map(x=>x.sourceStart))).digest("hex"),prefixOffsets[code]);
+  for(const [i,x] of lines.entries()){
+   const m=/^\[?(\d+:\d\d(?::\d\d)?)/.exec(x.sourcePrefix);
+   assert(m&&x.index===i&&x.text.trim()&&!/[\r\n]/.test(x.sourcePrefix+x.text));
+   const parts=m[1].split(":").map(v=>v.padStart(2,"0"));
+   if(parts.length===2)parts.unshift("00");
+   assert.equal(x.time,parts.join(":"));
+   assert(/^\d\d:[0-5]\d:[0-5]\d$/.test(x.time)&&(!i||x.time>=lines[i-1].time));
+   assert(Number.isSafeInteger(x.sourceStart)&&x.sourceStart-x.sourcePrefix.length>=(!i?0:lines[i-1].sourceStart+lines[i-1].text.length+1));
+  }
+ }
  if(timed){
   // Conservar la edición leída por caracteres y comprobar por separado la edición minutada.
   assert(!document&&!untimed&&!data.untimed&&canonical.unit==="characters");
@@ -542,14 +562,14 @@ for(const code of archiveReadings){
   }
   assert.equal(document?raw.length+offset:lines.length,canonical.totalUnits);
   for(const b of canonical.batches){
-   const payload=document?raw.slice(Math.max(0,b.start-offset),b.end-offset):lines.slice(b.start,b.end).map(x=>"["+x.time+" → "+x.end+"] "+x.text).join("\n");
+   const payload=document?raw.slice(Math.max(0,b.start-offset),b.end-offset):lines.slice(b.start,b.end).map(x=>prefixed?x.sourcePrefix+x.text:"["+x.time+" → "+x.end+"] "+x.text).join("\n");
    const expectedHash=untimed&&b.start===0?untimed[1]:b.sha256;
    assert.equal(createHash("sha256").update(payload).digest("hex"),expectedHash,F+" · lote "+b.start);
   }
  }
  // Un nombre puede aparecer en las notas de una obra sin que se haya marcado a su autor.
  // Comprobar la identidad y el intervalo de cada referencia, además del recuento.
- if((timed||data.brief)&&sourceRow.passageReview){
+ if((prefixed||timed||data.brief)&&sourceRow.passageReview){
   const review=additions[code];
   assert.deepEqual(map.counts,sourceRow.passageReview.inventory);
   assert.equal(review.decisions.length,sourceRow.passageReview.nameCases);
@@ -602,7 +622,23 @@ for(const code of archiveReadings){
      assert.equal(text,raw.slice(a-offset,b-offset),id);
     }
    }
-   if(timed||data.brief){
+   if(prefixed){
+    for(const [id,e] of ev){
+     const x=found.find(x=>x.id===id&&String(x.originalRange)===String(e.characterRange||e.segmentRange));
+     assert(x?.range&&x.spans?.length,id);
+     // El texto puede incluir encabezados que no son subtítulos. Solo se
+     // marcan los caracteres que solapan el pasaje dentro de cada línea.
+     const [a,b]=x.originalRange;
+     assert(a>=0&&a<b);
+     const selected=e.characterRange?lines.filter(c=>c.sourceStart<b&&c.sourceStart+c.text.length>a):lines.slice(a,b);
+     assert(selected.length&&(!e.segmentRange||b<=lines.length),id);
+     assert.deepEqual(x.range,[selected[0].index,selected.at(-1).index+1],id);
+     assert.deepEqual(x.spans,selected.map(c=>({index:c.index,
+      start:e.characterRange?Math.max(0,a-c.sourceStart):0,
+      end:e.characterRange?Math.min(c.text.length,b-c.sourceStart):c.text.length
+     })),id);
+    }
+   }else if(timed||data.brief){
     for(const [id,e] of ev){
      const x=found.find(x=>x.id===id&&String(x.originalRange)===String(e.characterRange));
      assert(x?.range&&x.spans?.length&&x.spans[0].index===x.range[0]&&x.spans.at(-1).index===x.range[1]-1,id);
@@ -619,7 +655,7 @@ for(const code of archiveReadings){
    assert(["externo","ficha","documental"].includes(item.mode)&&item.sourceLabel&&!item.range);
    continue;
   }
-  if(timed){
+  if(timed||prefixed){
    const seconds=lines[item.index].time.split(":").reduce((v,t)=>60*v+Number(t),0);
    assert.equal(item.url,data.url+"&t="+seconds+"s",key);
   }

@@ -2084,6 +2084,262 @@
           "reason": "El conector o la respuesta contigua no forma parte del nombre ya marcado."
         }
       ]
+    },
+    "F75": {
+      "decisions": [
+        {
+          "key": "F75/7/158/7/168/419ca91fdba41c57",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Uso común de sistema en un contexto económico, político o informático. No se nombra el libro de Mario Conde."
+        },
+        {
+          "key": "F75/81/107/81/117/d673c368b2bfa7ef",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Uso común de sistema en un contexto económico, político o informático. No se nombra el libro de Mario Conde."
+        },
+        {
+          "key": "F75/113/0/113/4/52f489096ac5f88f",
+          "text": "bono",
+          "discard": true,
+          "reason": "Es una promoción de bienvenida y no el apellido del político."
+        },
+        {
+          "key": "F75/119/10/119/20/0aec1013daf0a6ea",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Uso común de sistema en un contexto económico, político o informático. No se nombra el libro de Mario Conde."
+        },
+        {
+          "key": "F75/182/13/182/24/9b3be18005377385",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Designa una profesión, sin alusión a una obra de ese nombre."
+        },
+        {
+          "key": "F75/206/26/206/44/5e9be4ff80ed3381",
+          "text": "historia de España",
+          "discard": true,
+          "reason": "Se refiere al pasado del país en general, no al título de la obra."
+        },
+        {
+          "key": "F75/315/150/315/158/d8ea7eb16fa75fb3",
+          "text": "la clave",
+          "discard": true,
+          "reason": "Es una expresión de uso común para introducir una interpretación."
+        },
+        {
+          "key": "F75/346/19/346/27/39ce291e7889677a",
+          "text": "la clave",
+          "discard": true,
+          "reason": "Es una expresión de uso común para introducir una interpretación."
+        },
+        {
+          "key": "F75/460/60/460/69/8ed9179a6464300d",
+          "text": "la misión",
+          "discard": true,
+          "reason": "Alude al objetivo de una negociación y no a la película."
+        },
+        {
+          "key": "F75/514/60/514/71/0ac934f1df02b3e0",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Designa una profesión, sin alusión a una obra de ese nombre."
+        },
+        {
+          "key": "F75/515/17/515/28/ecca4b0960d726ad",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Designa una profesión, sin alusión a una obra de ese nombre."
+        },
+        {
+          "key": "F75/531/111/531/116/4689d8c2db01b55b",
+          "text": "Orban",
+          "entity": "f75-orban",
+          "reason": "Es el apellido del político mencionado con el nombre Víctor."
+        },
+        {
+          "key": "F75/575/3/575/7/c36bf43151f259fa",
+          "text": "bono",
+          "discard": true,
+          "reason": "Se trata de deuda pública a diez años."
+        },
+        {
+          "key": "F75/611/141/611/148/f2462ffd4df90773",
+          "text": "Génesis",
+          "entity": "f75-genesis",
+          "reason": "Se cita un proyecto tecnológico junto a Stargate."
+        },
+        {
+          "key": "F75/661/22/661/30/9df5dd0250e256e3",
+          "text": "Hércules",
+          "entity": "f49-columnas",
+          "reason": "Se refiere a las columnas como punto geográfico del Estrecho."
+        },
+        {
+          "key": "F75/706/62/706/78/781776a82dda4102",
+          "text": "caballo de Troya",
+          "discard": true,
+          "reason": "Se usa como metáfora y no como referencia a una obra o personaje."
+        },
+        {
+          "key": "F75/768/176/768/186/8e9a45046dc0548e",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Uso común de sistema en un contexto económico, político o informático. No se nombra el libro de Mario Conde."
+        },
+        {
+          "key": "F75/896/77/896/87/20308483c3458b64",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Uso común de sistema en un contexto económico, político o informático. No se nombra el libro de Mario Conde."
+        },
+        {
+          "key": "F75/1094/76/1094/84/d0c908b982c57469",
+          "text": "la clave",
+          "discard": true,
+          "reason": "Es una expresión de uso común para introducir una interpretación."
+        },
+        {
+          "key": "F75/1109/33/1109/44/daec5b4fe307d593",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Designa una profesión, sin alusión a una obra de ese nombre."
+        },
+        {
+          "key": "F75/1168/140/1168/147/bd1f47bc6cbef8b9",
+          "text": "Salomon",
+          "entity": "f75-directiva-citada-como-salomon-en-f75",
+          "reason": "Se refiere a la supuesta directiva mencionada por el entrevistado."
+        },
+        {
+          "key": "F75/1171/26/1171/33/70d5ee0148872f48",
+          "text": "Salomon",
+          "entity": "f75-directiva-citada-como-salomon-en-f75",
+          "reason": "Se refiere a la supuesta directiva mencionada por el entrevistado."
+        },
+        {
+          "key": "F75/1182/140/1182/151/a412fb09d9d60d42",
+          "text": "periodistas",
+          "discard": true,
+          "reason": "Designa una profesión, sin alusión a una obra de ese nombre."
+        },
+        {
+          "key": "F75/1259/15/1259/25/28cb6f0f4d572311",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "Uso común de sistema en un contexto económico, político o informático. No se nombra el libro de Mario Conde."
+        },
+        {
+          "key": "F75/1298/69/1298/77/f6b247b1b3e8854b",
+          "text": "la clave",
+          "discard": true,
+          "reason": "Es una expresión de uso común para introducir una interpretación."
+        },
+        {
+          "key": "F75/152/0/152/21/05a49f30bd78969e",
+          "text": "Caso de Wonder Legend",
+          "discard": true,
+          "reason": "Es una expresión introductoria seguida de un nombre que ya lleva su marca."
+        },
+        {
+          "key": "F75/186/24/186/39/f2c143b7cd5fd720",
+          "text": "Sánchez Diabalo",
+          "discard": true,
+          "reason": "Concatenación de nombres distintos. Se muestran las referencias por separado."
+        },
+        {
+          "key": "F75/256/26/256/37/f36defad4110b346",
+          "text": "Alto Postín",
+          "discard": true,
+          "reason": "Expresión de rango social que no identifica a una persona concreta."
+        },
+        {
+          "key": "F75/277/3/277/46/87b3fee6359bda0d",
+          "text": "Consejo de Relaciones Exteriores de Estados",
+          "discard": true,
+          "reason": "El candidato solo recoge parte de la denominación. El organismo ya está vinculado."
+        },
+        {
+          "key": "F75/290/120/290/154/c3cc8be14848d22b",
+          "text": "Centros Nacionales de Inteligencia",
+          "discard": true,
+          "reason": "La expresión en plural no identifica un servicio concreto."
+        },
+        {
+          "key": "F75/379/0/379/26/55405f4edf0b29d8",
+          "text": "Evidentemente Arabia Saudí",
+          "discard": true,
+          "reason": "Es una expresión introductoria seguida de un nombre que ya lleva su marca."
+        },
+        {
+          "key": "F75/642/94/642/119/9c7669849fe152f5",
+          "text": "OpenI la Tierra del Fuego",
+          "discard": true,
+          "reason": "Concatenación de nombres distintos. Se muestran las referencias por separado."
+        },
+        {
+          "key": "F75/746/51/746/72/6ba2407189f766f3",
+          "text": "Caso de Fiedrick Mert",
+          "discard": true,
+          "reason": "Es una expresión introductoria seguida de un nombre que ya lleva su marca."
+        },
+        {
+          "key": "F75/818/119/819/7/a80ab5ba02964982",
+          "text": "Warren Buffett Ridalio",
+          "discard": true,
+          "reason": "Concatenación de nombres distintos. Se muestran las referencias por separado."
+        },
+        {
+          "key": "F75/861/110/861/137/caa909ca803c5e23",
+          "text": "Inteligencia Estados Unidos",
+          "discard": true,
+          "reason": "Describe el sector de inteligencia estadounidense sin designar otra entidad diferente de las citadas."
+        },
+        {
+          "key": "F75/894/122/894/145/c2aa90dd9f66364a",
+          "text": "Antropic de Dario Moday",
+          "discard": true,
+          "reason": "Concatenación de nombres distintos. Se muestran las referencias por separado."
+        },
+        {
+          "key": "F75/896/88/896/105/20308483c3458b64",
+          "text": "Maven de Palantir",
+          "discard": true,
+          "reason": "Concatenación de nombres distintos. Se muestran las referencias por separado."
+        },
+        {
+          "key": "F75/1005/17/1005/24/f4a111fdd1041dac",
+          "text": "Oriente",
+          "discard": true,
+          "reason": "Contraposición genérica entre Oriente y Occidente al hablar de China."
+        },
+        {
+          "key": "F75/1062/69/1062/86/c5038062cb42c44d",
+          "text": "Francia Marruecos",
+          "discard": true,
+          "reason": "Concatenación de nombres distintos. Se muestran las referencias por separado."
+        },
+        {
+          "key": "F75/1204/110/1205/6/d5f9644e4c030c10",
+          "text": "Gaz de Líbano",
+          "discard": true,
+          "reason": "Concatenación de nombres distintos. Se muestran las referencias por separado."
+        },
+        {
+          "key": "F75/1206/0/1206/13/aa58e66d19b154a2",
+          "text": "Caso de Siria",
+          "discard": true,
+          "reason": "Es una expresión introductoria seguida de un nombre que ya lleva su marca."
+        },
+        {
+          "key": "F75/1328/104/1328/116/b1c8405392dd2209",
+          "text": "Biden Europa",
+          "discard": true,
+          "reason": "Concatenación de nombres distintos. Se muestran las referencias por separado."
+        }
+      ]
     }
   }
 }

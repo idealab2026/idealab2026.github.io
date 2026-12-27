@@ -19495,5 +19495,218 @@
         ]
       }
     ]
+  },
+  {
+    "code": "75",
+    "file": "f75-resumen-poder-y-dinero.png",
+    "title": "El poder detrás\ndel dinero",
+    "tags": "PÓDCAST  ·  F75",
+    "credit": "Lorenzo Ramírez y Adrià Solà Pastor\nUna Palabra",
+    "accent": "234653",
+    "tint": "E3EDF0",
+    "thesis": "Ramírez propone seguir el dinero que sostiene a partidos, medios y grandes empresas. Un contrato aclara quién paga y qué compra. Atribuir a quien paga el control de una decisión exige más pruebas.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cómo se gana influencia",
+        "icon": "person.2",
+        "blocks": [
+          {
+            "title": "El valor de la verdad",
+            "start": "00:00:00",
+            "end": "00:14:55",
+            "icon": "book",
+            "body": "Ramírez lee la lucha por el poder a la luz de la carta a los Efesios. Para él, la mentira y la pérdida de criterios morales facilitan la manipulación de los ciudadanos.",
+            "evidence": {
+              "idea": "00:03:01",
+              "support": "00:05:41"
+            }
+          },
+          {
+            "title": "De la banca al gobierno",
+            "start": "00:14:55",
+            "end": "00:21:41",
+            "icon": "building.columns",
+            "body": "La trayectoria de Merz en BlackRock le sirve para plantear un posible conflicto de intereses. La relación laboral anterior por sí sola no determina a quién beneficia una decisión.",
+            "evidence": {
+              "idea": "00:16:23",
+              "support": "00:19:20"
+            }
+          },
+          {
+            "title": "El voto de protesta",
+            "start": "00:21:41",
+            "end": "00:33:11",
+            "icon": "person.2",
+            "body": "Ramírez atribuye a Podemos y Ciudadanos la capacidad de absorber el descontento de dos electorados distintos. Sitúa el origen de Podemos en el paso de la protesta del 15M a las urnas.",
+            "evidence": {
+              "idea": "00:25:19",
+              "support": "00:28:51"
+            }
+          },
+          {
+            "title": "La caída del sah",
+            "start": "00:33:11",
+            "end": "00:38:25",
+            "icon": "globe",
+            "body": "El periodista vincula la cumbre de Guadalupe de 1979 con la salida del sah de Irán. Que la reunión precediera a su salida no prueba que los asistentes la ordenaran.",
+            "evidence": {
+              "idea": "00:34:06",
+              "support": "00:35:10"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Información, privacidad y crédito",
+        "icon": "doc",
+        "blocks": [
+          {
+            "title": "El marco del debate",
+            "start": "00:38:25",
+            "end": "00:46:30",
+            "icon": "mic",
+            "body": "El invitado analiza cómo una propuesta llega a parecer aceptable. En política climática pide distinguir el coste de reducir las emisiones del coste de adaptarse a los cambios.",
+            "evidence": {
+              "idea": "00:41:47",
+              "support": "00:45:20"
+            }
+          },
+          {
+            "title": "Identidad y pagos",
+            "start": "00:46:30",
+            "end": "00:56:50",
+            "icon": "shield",
+            "body": "Ramírez imagina prestaciones públicas en dinero digital ligado a una identidad. Una cartera que acredita quién eres y una moneda de banco central cumplen funciones diferentes.",
+            "evidence": {
+              "idea": "00:50:34",
+              "support": "00:51:40"
+            }
+          },
+          {
+            "title": "La presión del anunciante",
+            "start": "00:56:50",
+            "end": "01:11:35",
+            "icon": "doc",
+            "body": "Perder un contrato publicitario puede costar puestos de trabajo en la redacción. A partir del libro de David Jiménez, Ramírez explica por qué ese riesgo condiciona al periodista.",
+            "evidence": {
+              "idea": "01:04:07",
+              "support": "01:10:32"
+            }
+          },
+          {
+            "title": "La ruta de la liquidez",
+            "start": "01:11:35",
+            "end": "01:16:50",
+            "icon": "banknote",
+            "body": "Ramírez sostiene que el dinero nuevo llega antes a los mercados que a los hogares. Menciona los programas de la Reserva Federal en los que BlackRock gestionó activos.",
+            "evidence": {
+              "idea": "01:13:46",
+              "support": "01:15:36"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "El precio de depender de otros",
+        "icon": "cpu",
+        "blocks": [
+          {
+            "title": "Chips y rescates",
+            "start": "01:16:50",
+            "end": "01:22:30",
+            "icon": "globe",
+            "body": "Las restricciones a los chips avanzados alentaron el uso de modelos más baratos en China. Ramírez pasa de las ayudas a la tecnología a la resolución del Popular y pregunta quién asume las pérdidas.",
+            "evidence": {
+              "idea": "01:17:35",
+              "support": "01:21:38"
+            }
+          },
+          {
+            "title": "El equipo de Milei",
+            "start": "01:22:30",
+            "end": "01:38:34",
+            "icon": "building.columns",
+            "body": "El periodista contrasta las ideas monetarias de Milei con el peso que atribuye a la banca en su equipo. En Europa describe una tensión parecida entre promesas y decisiones presupuestarias.",
+            "evidence": {
+              "idea": "01:27:29",
+              "support": "01:34:54"
+            }
+          },
+          {
+            "title": "Precio y expectativas",
+            "start": "01:38:34",
+            "end": "01:49:00",
+            "icon": "banknote",
+            "body": "Ramírez recuerda que amortizó deuda al prever subidas de tipos. En bolsa advierte que incluso una empresa con muchos pedidos puede resultar cara si el precio ya descuenta ese crecimiento.",
+            "evidence": {
+              "idea": "01:42:47",
+              "support": "01:45:16"
+            }
+          },
+          {
+            "title": "Datos en manos privadas",
+            "start": "01:49:00",
+            "end": "01:55:32",
+            "icon": "cpu",
+            "body": "Ramírez cita contratos de Palantir con gobiernos europeos y el debate sobre los usos militares de la IA. La capacidad de cruzar registros no demuestra qué datos se consultaron.",
+            "evidence": {
+              "idea": "01:52:04",
+              "support": "01:53:58"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Vigilancia, guerra y reservas",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "Quién fija la agenda",
+            "start": "01:55:32",
+            "end": "02:10:47",
+            "icon": "magnifyingglass",
+            "body": "La posibilidad de ser observado ya puede cambiar la conducta. Ramírez relaciona esta advertencia de Zuboff con el poder de las plataformas y los programas públicos del Foro de Davos.",
+            "evidence": {
+              "idea": "01:57:19",
+              "support": "02:06:15"
+            }
+          },
+          {
+            "title": "Dos preguntas distintas",
+            "start": "02:10:47",
+            "end": "02:25:17",
+            "icon": "doc",
+            "body": "En el 11M hay que separar la autoría de las dudas sobre las pruebas. En el 7 de octubre, una alerta fallida no demuestra que alguien permitiera el ataque. Ramírez propone hipótesis sobre ambos casos.",
+            "evidence": {
+              "idea": "02:17:46",
+              "support": "02:23:38"
+            }
+          },
+          {
+            "title": "El peso regional de Irán",
+            "start": "02:25:17",
+            "end": "02:36:12",
+            "icon": "map",
+            "body": "China medió entre Irán y Arabia Saudí. En el Líbano, Ramírez atribuye parte del arraigo de Hizbulá a las prestaciones que ofrece allí donde el Estado presta pocos servicios.",
+            "evidence": {
+              "idea": "02:26:05",
+              "support": "02:33:19"
+            }
+          },
+          {
+            "title": "Dólar y alianzas",
+            "start": "02:36:12",
+            "end": "02:51:11",
+            "icon": "globe",
+            "body": "Emitir la moneda de reserva exige suministrar dólares al exterior. Ramírez repasa la relación de Washington con Pekín y Moscú y pide contrastar su interpretación de la guerra en Ucrania.",
+            "evidence": {
+              "idea": "02:38:29",
+              "support": "02:48:53"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]
