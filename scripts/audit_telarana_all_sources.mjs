@@ -35,7 +35,7 @@ for(const row of rows){
  const transcriptStage=timedTranscript?"subtitulos_con_tiempos_en_drive_sin_cotejo":untimedTranscript?"notebooklm_sin_minutajes_integridad_por_verificar":legacyFullTranscript?"texto_en_doc_integridad_por_verificar":externalAsrPartial?"asr_externo_parcial":docCreated?"documento_sin_texto_registrado":"sin_transcripcion_registrada";
  if(closed){assert(docCreated&&textRecorded&&Number(t.transcriptCharactersReadBack)>10000,"Fuente cerrada sin texto registrado F"+row.order);}
  if(legacyFullTranscript)assert(docCreated,"Transcripción heredada importada sin Google Doc F"+row.order);
- if(timedTranscript)assert(t.timecodedTranscriptContentImported===true&&t.timecodedTranscriptBytes>10000&&t.timecodedTranscriptSegments>100,
+ if(timedTranscript)assert(t.timecodedTranscriptContentImported===true&&t.timecodedTranscriptBytes>10000&&(row.timedTranscriptReview?t.timecodedTranscriptSegments===row.timedTranscriptReview.totalUnits&&t.timecodedTranscriptSegments>0:t.timecodedTranscriptSegments>100),
   "TXT minutado sin archivo registrado F"+row.order);
  if(review.transcriptDocHasFullText===true)assert(legacyFullTranscript&&docCreated,"Ficha contradice el contenido del Google Doc heredado en F"+row.order);
  if(!textRecorded)assert(review.rawTranscriptAvailable!==true,"Texto indicado pero no registrado en F"+row.order);
