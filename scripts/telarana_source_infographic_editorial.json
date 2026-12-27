@@ -14312,5 +14312,141 @@
       }
     ],
     "locatorLabel": "Líneas del texto sin minutaje"
+  },
+  {
+    "code": "39",
+    "file": "f39-resumen-tito-vivas-egipto.png",
+    "title": "Las pruebas detrás\nde los mitos de Egipto",
+    "tags": "PÓDCAST  ·  F39",
+    "credit": "Tito Vivas\nPirámides, escritura y mitos funerarios",
+    "accent": "47395D",
+    "tint": "EAE5F2",
+    "thesis": "Leer la inscripción completa de Abidos aclara por qué allí parece verse un helicóptero. En Guiza, un diario identifica a quienes transportaban piedra, pero aún se discute cómo elevaron los bloques.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "La obra y sus constructores",
+        "icon": "building.columns",
+        "blocks": [
+          {
+            "title": "Por qué una pirámide",
+            "start": "L. 1",
+            "end": "L. 738",
+            "icon": "triangle",
+            "body": "Una base ancha y una cima cada vez más estrecha permiten ganar altura con estabilidad. Vivas explica así que pueblos alejados llegaran a formas semejantes.",
+            "evidence": {
+              "idea": "L. 167",
+              "support": "L. 194"
+            }
+          },
+          {
+            "title": "Las rampas que quedan",
+            "start": "L. 738",
+            "end": "L. 1184",
+            "icon": "gear",
+            "body": "Se conservan rampas parciales, trineos y restos de barro junto a algunas obras. La dificultad está en reconstruir qué recorrido siguió la piedra en cada fase de Guiza.",
+            "evidence": {
+              "idea": "L. 838",
+              "support": "L. 865"
+            }
+          },
+          {
+            "title": "Un poblado de oficios",
+            "start": "L. 1184",
+            "end": "L. 1571",
+            "icon": "person.3",
+            "body": "Entre las personas que sostenían la obra había cocineros, médicos y aguadores. El capataz Merer anotó además viajes para llevar piedra desde la cantera.",
+            "evidence": {
+              "idea": "L. 1196",
+              "support": "L. 1257"
+            }
+          },
+          {
+            "title": "Dos pendientes",
+            "start": "L. 1571",
+            "end": "L. 2073",
+            "icon": "sun.max",
+            "body": "La pirámide romboidal cambia de inclinación a media altura. Vivas propone relacionar los ángulos con la salida del sol en fechas distintas del calendario.",
+            "evidence": {
+              "idea": "L. 1683",
+              "support": "L. 1869"
+            }
+          },
+          {
+            "title": "La piedra sumergida",
+            "start": "L. 2073",
+            "end": "L. 3584",
+            "icon": "water.waves",
+            "body": "En Yonaguni, unos escalones bajo el agua evocan una construcción. Vivas pide buscar huellas de trabajo y distinguirlas de las fracturas naturales de la roca.",
+            "evidence": {
+              "idea": "L. 3185",
+              "support": "L. 3351"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Qué cambia al recuperar el contexto",
+        "icon": "magnifyingglass",
+        "blocks": [
+          {
+            "title": "Monumentos lejanos",
+            "start": "L. 3584",
+            "end": "L. 4491",
+            "icon": "map",
+            "body": "Stonehenge y los monumentos de Rapa Nui se levantaron en sociedades distintas. Una semejanza formal necesita fechas compatibles y rastros de contacto para indicar un origen compartido.",
+            "evidence": {
+              "idea": "L. 3646",
+              "support": "L. 4123"
+            }
+          },
+          {
+            "title": "La imagen incompleta",
+            "start": "L. 4491",
+            "end": "L. 5482",
+            "icon": "doc.text",
+            "body": "La simetría inspira la hipótesis de una segunda Esfinge. En Abidos, el supuesto helicóptero se entiende al leer juntos dos grupos de signos tallados uno sobre otro.",
+            "evidence": {
+              "idea": "L. 4806",
+              "support": "L. 5350"
+            }
+          },
+          {
+            "title": "La maldición de la tumba",
+            "start": "L. 5482",
+            "end": "L. 5909",
+            "icon": "newspaper",
+            "body": "Vivas explica que Carter no encontró la amenaza que publicó la prensa. La muerte de Carnarvon y la competencia por la exclusiva ayudaron a difundir la leyenda.",
+            "evidence": {
+              "idea": "L. 5533",
+              "support": "L. 5634"
+            }
+          },
+          {
+            "title": "Estrellas y erosión",
+            "start": "L. 5909",
+            "end": "L. 6718",
+            "icon": "eye",
+            "body": "La semejanza con el cinturón de Orión cambia según la época elegida. También el desgaste de la Esfinge admite varias causas y por sí solo resulta insuficiente para fecharla.",
+            "evidence": {
+              "idea": "L. 6016",
+              "support": "L. 6109"
+            }
+          },
+          {
+            "title": "Buscar una tumba",
+            "start": "L. 6718",
+            "end": "Fin L. 7391",
+            "icon": "book",
+            "body": "Vivas lee la Atlántida como un recurso de Platón. Para su propia hipótesis sobre una tumba de la dinastía XVIII propone excavar en el lugar donde calcula que se encuentra.",
+            "evidence": {
+              "idea": "L. 6814",
+              "support": "L. 7235"
+            }
+          }
+        ]
+      }
+    ],
+    "locatorLabel": "Líneas del texto sin minutaje"
   }
 ]
