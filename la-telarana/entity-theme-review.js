@@ -17468,4 +17468,9 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-conde-montecristo-barrois": ["cultura","ficcion: Servidor de Noirtier que conoce su forma de comunicarse tras años a su servicio."]
   ,"libro-conde-montecristo-notario-noirtier": ["cultura","ficcion: Valentine identifica la petición de que acuda un notario."]
   ,"libro-conde-montecristo-diccionario-noirtier": ["cultura","ficcion: Valentine recorre las columnas hasta que su abuelo le indica que se detenga."]
+  ,"libro-conde-montecristo-testamento-noirtier": ["cultura","ficcion: El notario propone recoger la voluntad del anciano ante siete testigos."]
+  ,"libro-conde-montecristo-linea-bayona": ["cultura","ficcion: El conde pide indicaciones para ver cómo funciona la línea."]
+  ,"libro-conde-montecristo-telegrafista-montlhery": ["cultura","ficcion: El empleado cultiva su jardín y repite señales cuyo contenido ignora."]
+  ,"libro-conde-montecristo-parte-bourges": ["cultura","ficcion: El Messager difunde la noticia y el Moniteur la desmiente."]
+  ,"libro-conde-montecristo-cofre-auteuil": ["cultura","ficcion: Montecristo asegura delante de los invitados que unos trabajadores hallaron restos de un cofre con un recién nacido."]
 };
