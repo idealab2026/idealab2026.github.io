@@ -17507,4 +17507,5 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-conde-montecristo-comisario-cavalcanti": ["cultura","ficcion: Ante los reunidos identifica al hombre que busca y comunica la acusación."]
   ,"libro-conde-montecristo-pasaporte-leon": ["cultura","ficcion: El documento describe a un artista de veinte años que viaja con su hermana."]
   ,"libro-conde-montecristo-posada-compiegne": ["cultura","ficcion: La disposición de la posada permite a los gendarmes cubrir las dos escaleras."]
+  ,"libro-conde-montecristo-despacho-detencion": ["cultura","ficcion: Un soldado lleva el comunicado y Villefort anuncia la detención al abrirlo."]
 };
