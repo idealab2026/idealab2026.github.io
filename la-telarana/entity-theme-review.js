@@ -17473,4 +17473,7 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-conde-montecristo-telegrafista-montlhery": ["cultura","ficcion: El empleado cultiva su jardín y repite señales cuyo contenido ignora."]
   ,"libro-conde-montecristo-parte-bourges": ["cultura","ficcion: El Messager difunde la noticia y el Moniteur la desmiente."]
   ,"libro-conde-montecristo-cofre-auteuil": ["cultura","ficcion: Montecristo asegura delante de los invitados que unos trabajadores hallaron restos de un cofre con un recién nacido."]
+  ,"libro-conde-montecristo-renta-caderousse": ["cultura","ficcion: Andrea entrega diez luises y promete repetir el pago mientras perciba su propia renta."]
+  ,"libro-conde-montecristo-cornelie-danglars": ["cultura","ficcion: La camarera de confianza interviene al regreso de la baronesa."]
+  ,"libro-conde-montecristo-toalla-hospicio": ["cultura","ficcion: Según Villefort, la tela que envolvía al niño llevaba parte de una corona y una H. Hermine reconoce la marca."]
 };

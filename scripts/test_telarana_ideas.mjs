@@ -188,14 +188,14 @@ assert.equal(monteChapters.sections[0].percent,100,"F83 capítulo 1 conceptual c
 assert.equal(monteChapters.sections[1].percent,100,"F83 capítulo 2 conceptual completo");
 assert.equal(monteChapters.sections[2].percent,100,"F83 capítulo 3 conceptual completo");
 for(let i=3;i<38;i++)assert.equal(monteChapters.sections[i].percent,100,"F83 capítulo "+(i+1)+" conceptual completo");
-for(let i=38;i<63;i++)assert.equal(monteChapters.sections[i].percent,100,"F83 capítulo "+(i+1)+" conceptual completo");
-assert.equal(monteChapters.sections[63].percent,0,"F83 capítulo 64 pendiente");
+for(let i=38;i<68;i++)assert.equal(monteChapters.sections[i].percent,100,"F83 capítulo "+(i+1)+" conceptual completo");
+assert.equal(monteChapters.sections[68].percent,0,"F83 capítulo 69 pendiente");
 assert.match(monteChapters.sections[1].title,/^2\./);
 assert.equal(progress[monte.id].batches[0].end,3400,"Conservar lote previo F83");
 assert.equal(progress[monte.id].batches[1].end,19056);
 assert.equal(progress[monte.id].batches[2].end,32795);
 assert.equal(progress[monte.id].batches[3].end,54594);
-assert.deepEqual(Array.from(progress[monte.id].batches.slice(4).map(b=>b.end)),[67750,94187,117431,140718,163285,176260,195433,212167,226074,246334,270442,308237,329827,368452,395230,417281,428173,454999,472262,490150,511185,525183,552938,584493,597791,626249,658170,716830,729603,801615,855409,890042,933053,970530,985128,1030468,1057649,1088485,1098083,1112885,1160843,1185670,1211750,1236738,1262460,1271336,1293394,1316940,1354734,1385223,1406637,1425259,1448356,1471519,1488279,1504151,1523242,1542607,1560709,1582738]);
+assert.deepEqual(Array.from(progress[monte.id].batches.slice(4).map(b=>b.end)),[67750,94187,117431,140718,163285,176260,195433,212167,226074,246334,270442,308237,329827,368452,395230,417281,428173,454999,472262,490150,511185,525183,552938,584493,597791,626249,658170,716830,729603,801615,855409,890042,933053,970530,985128,1030468,1057649,1088485,1098083,1112885,1160843,1185670,1211750,1236738,1262460,1271336,1293394,1316940,1354734,1385223,1406637,1425259,1448356,1471519,1488279,1504151,1523242,1542607,1560709,1582738,1600982,1622459,1641736,1667771,1683026]);
 assert(graph.nodes.some(n=>n.id==="idea-f83-testimonio-incentivo-patrimonial"&&n.evidence.some(e=>e.characterRange[0]>=525183)));
 assert(graph.nodes.some(n=>n.id==="idea-f83-registro-oficial-error"&&n.evidence.some(e=>e.characterRange[0]>=584493)));
 assert(graph.nodes.some(n=>n.id==="idea-f83-conocimiento-capital-inalienable"&&n.evidence.some(e=>e.characterRange[0]>=395230)));
