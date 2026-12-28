@@ -1,5 +1,6 @@
 /* Prueba independiente de identidades, citas y presentación de fichas. */
 import assert from "node:assert/strict";
+import {createHash} from "node:crypto";
 import fs from "node:fs";
 import vm from "node:vm";
 
@@ -67,6 +68,38 @@ context.showPersonBiography(curated,meir);
 assert(curated.textContent.includes("2002 y 2011"),"Meir Dagan must have verified biography");
 assert(curated.textContent.includes("Quién es / trayectoria"));
 assert.equal(fetchCalls,0,"curated biographies are available offline");
+// Una ficha de persona combina el retrato acreditado con una reseña independiente.
+const bios=window.IDEA_TELARANA_BIOGRAPHIES.curated;
+const media=window.IDEA_TELARANA_ENTITY_MEDIA;
+const condeId="f78-mario-conde";
+const condePanel=new Element("panel");
+context.showPersonBiography(condePanel,{id:condeId,kind:"Persona",name:"Mario Conde",subtitle:"Exbanquero mencionado en una comparación"});
+assert.match(condePanel.textContent,/Banesto.*1987.*1993/);
+assert.doesNotMatch(condePanel.textContent,/pendiente|Perfil profesional registrado/);
+assert.equal(fetchCalls,0);
+assert.equal(bios[condeId].source,"https://es.wikipedia.org/wiki/Mario_Conde");
+assert.equal(bios[condeId].role,"Expresidente de Banesto");
+assert.match(media[condeId].author,/José María Cuadrado/);
+assert.match(media[condeId].caption,/1988/);
+assert.match(media[condeId].source,/wiki\/File:Mario_Conde/);
+assert.match(media[condeId].image,/^\.\/entity-media\/wiki-q3326309-/);
+// Los homónimos se distinguen por el artículo y la profesión, sin resolver por nombre.
+assert.match(bios["f27-torres-bbva"].text,/BBVA/);
+assert.match(bios["f98-enr"].source,/Enrique_Sarasola_Lerchundi$/);
+assert.match(bios["f106-lai"].source,/jesuita/);
+assert.doesNotMatch(bios["f104-isa"]?.text||"",/actriz mexicana/i);
+for(const [id,item] of Object.entries(media)){
+ if(!item.image.startsWith("./entity-media/wiki-"))continue;
+ const parts=/^\.\/entity-media\/wiki-(q\d+)-([a-f0-9]{10})\.webp$/.exec(item.image);
+ assert(parts,id);
+ assert.match(item.source,/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+ assert(item.author.trim()&&item.license.trim(),id);
+ const bytes=fs.readFileSync("la-telarana/"+item.image);
+ assert.equal(createHash("sha256").update(bytes).digest("hex").slice(0,10),parts[2],id);
+ if(bios[id]?.alsoTitle==="Wikidata"){
+  assert.equal(bios[id].also,"https://www.wikidata.org/wiki/"+parts[1].toUpperCase(),id);
+ }
+}
 const quote=new Element("panel");
 context.showPersonResearch(quote,meir);
 assert(quote.textContent.includes("Declaraciones y menciones en las fuentes"));
