@@ -45410,7 +45410,12 @@
    [50,1271336,1293394,"519c88308107ea87c4492cfbb3129f4f988493fdca3aafef2f1fccc98f924a9c","Julie y Emmanuel explican su retiro. Las reliquias de la familia Morrel llevan a los visitantes de la hipótesis de Wilmore al recuerdo de Edmond."],
    [51,1293394,1316940,"a46e29f2971f7d2fb1b71b4e480e017069d5506ef3868945325188df11f85f05","Maximilien y Valentine hablan separados por la tapia. El compromiso con Franz condiciona sus encuentros y los gestos de Noirtier ofrecen una pista sobre sus simpatías."],
    [52,1316940,1354734,"73501335056a59ddb05ae3418ae3f080c45e454e81b76a3c12930345561f22dd","Un recuerdo de Perusa da paso a la conversación privada de Héloïse con el conde sobre la conciencia y la ambigüedad de un remedio. Él le envía lo prometido."],
-   [53,1354734,1385223,"85105d8557b0659a2496a36911d5f9169064e2c7b93ef12e0f7c0b5745e7465c","En la ópera, la copa de las carreras y el palco del conde atraen la atención. Haydée reconoce a Morcerf y cuestiona el origen de su fortuna."]
+   [53,1354734,1385223,"85105d8557b0659a2496a36911d5f9169064e2c7b93ef12e0f7c0b5745e7465c","En la ópera, la copa de las carreras y el palco del conde atraen la atención. Haydée reconoce a Morcerf y cuestiona el origen de su fortuna."],
+   [54,1385223,1406637,"f9f679f7902d7d787ea70e31d26e5a8269ca2900b9d0eb60885f13817c8a296b","En la conversación de Albert y Debray aparecen las operaciones de la baronesa. Montecristo cita al mayor Cavalcanti y encarga a Bertuccio preparar Auteuil."],
+   [55,1406637,1425259,"dbc6d7225b255f1166ade818d79477de3c5f7a2c1f5bae884fb103b32773fcad","Bartolomeo repasa su biografía con ayuda de Montecristo. La carta de Busoni, los certificados y el cambio de vestuario preparan la presentación de una familia."],
+   [56,1425259,1448356,"cbb683afb3e24f9ae6ffe01acb4e08bd98220f9175ceaa150382487a5e97ce85","Andrea y el mayor comparan a solas los pagos y las instrucciones que han recibido. El conde puede observar cómo preparan su actuación pública."],
+   [57,1448356,1471519,"5dad1f26fd838f70099dc2afe464140ebe494272f1b6c65b239da2d6d36b9abf","Valentine transmite los planes artísticos de Eugénie, recuerda la intervención de su abuelo y escucha a Maximilien explicar su confianza en el conde."],
+   [58,1471519,1488279,"51a485285b4b33739918608279dd616d5e1936815af7e3d7c20fda6c38fa4b28","La boda con Franz provoca la oposición de Noirtier. Valentine descifra una petición con el alfabeto y un diccionario. Barrois defiende la voluntad de su amo."]
   ];
   for(const [chapter,start,end,sha256,description] of batches){
    if(start!==book.canonicalDriveReview.batches.at(-1).end)throw Error("F83 · Falta un tramo en "+chapter);
@@ -45429,7 +45434,15 @@
    [51,"huerta-morrel","Huerta alquilada por Maximilien","Lugar ficticio","El alquiler permite al capitán acercarse a la tapia sin entrar en el jardín de los Villefort.",[1299908,1301106]],
    [52,"receta-villefort","Receta enviada a Héloïse","Documento ficticio","Montecristo cumple al día siguiente la promesa que hizo a la señora de Villefort.",[1354037,1354732]],
    [53,"louise","Louise de Armilly","Personaje ficticio","Compañera de estudios musicales de Eugénie con perspectivas de cantar en el teatro.",[1361926,1362587]],
-   [53,"vampa-caballo","Vampa, caballo de carreras","Animal ficticio","El nombre del vencedor hace que Albert recuerde al bandido que lo secuestró.",[1366066,1366437]]
+   [53,"vampa-caballo","Vampa, caballo de carreras","Animal ficticio","El nombre del vencedor hace que Albert recuerde al bandido que lo secuestró.",[1366066,1366437]],
+   [54,"mayor-cavalcanti","Bartolomeo Cavalcanti, supuesto mayor","Personaje ficticio","El conde anuncia la llegada del visitante italiano. Su rango forma parte de la identidad que va a representar.",[1401152,1402575]],
+   [55,"olivia-corsinari","Olivia Corsinari","Personaje ficticio","Figura como esposa de Bartolomeo en la historia que el conde le ayuda a repetir.",[1416526,1417018]],
+   [55,"andrea-cavalcanti","Andrea Cavalcanti","Personaje ficticio","La partida exhibida le asigna ese nombre al supuesto hijo del mayor.",[1418695,1419148]],
+   [55,"papeles-cavalcanti","Certificados de los Cavalcanti","Documentos ficticios","Los documentos de matrimonio y bautismo llegan por mediación del conde.",[1418428,1419148]],
+   [57,"medeah","Médéah","Animal ficticio","Maximilien recuerda cómo compró el caballo y salió a cabalgar.",[1469538,1470144]],
+   [58,"barrois","Barrois","Personaje ficticio","Servidor de Noirtier que conoce su forma de comunicarse tras años a su servicio.",[1474587,1475474]],
+   [58,"notario-noirtier","Notario requerido por Noirtier","Personaje ficticio","Valentine identifica la petición de que acuda un notario.",[1485575,1486374]],
+   [58,"diccionario-noirtier","Diccionario de Noirtier","Objeto ficticio","Valentine recorre las columnas hasta que su abuelo le indica que se detenga.",[1485575,1486116]]
   ]){
    if(byId.has(id))throw Error("F83 · Identidad repetida "+id);
    const item={id,name,kind,subtitle:"Universo narrativo · F83 · capítulo "+chapter,note:"Capítulo "+chapter+" · "+note,characterRange,archiveSha256,ontology:"fiction"};
@@ -45497,7 +45510,57 @@
    [53,"roma","",[[1357381,1357385],[1357462,1357466],[1378770,1378774]]],
    [53,"paris","",[[1355166,1355171],[1357420,1357425],[1363977,1363982],[1367053,1367058],[1367507,1367512],[1369065,1369070],[1372422,1372427],[1376222,1376227]]],
    [53,"ali-pacha","",[[1382134,1382145]]],
-   [53,"janina","",[[1382288,1382294]]]
+   [53,"janina","",[[1382288,1382294]]],
+   [54,"general-quesnel","Los interlocutores evocan la muerte del padre de Franz.",[[1402837,1403797]]],
+   [54,"debray","",[[1385748,1385761],[1391176,1391182],[1395052,1395058],[1395386,1395392],[1398643,1398649]]],
+   [54,"albert-morcerf","",[[1385436,1385453],[1385723,1385729],[1386621,1386638],[1388007,1388013],[1388152,1388158],[1389058,1389064],[1389941,1389947],[1392661,1392667],[1393733,1393739],[1395032,1395038],[1397889,1397895],[1401386,1401392],[1402185,1402191],[1402856,1402862],[1403892,1403898],[1404167,1404173],[1405418,1405424]]],
+   [54,"huesped-rico-hotel","",[[1385489,1385501],[1385616,1385628],[1387154,1387166],[1387725,1387737],[1388207,1388219],[1388380,1388392],[1389144,1389156],[1391105,1391117],[1391972,1391984],[1392174,1392186],[1392563,1392575],[1395263,1395275],[1397245,1397257],[1400756,1400768],[1403014,1403026],[1403416,1403428],[1404773,1404785],[1405385,1405397]]],
+   [54,"eugenie-danglars","",[[1387915,1387922],[1387965,1387972],[1390327,1390334]]],
+   [54,"madame-nargonne","",[[1385701,1385719],[1386123,1386138],[1392910,1392925],[1395642,1395657],[1396177,1396192],[1397412,1397427]]],
+   [54,"danglars","",[[1386593,1386607],[1387463,1387477],[1387536,1387550],[1387630,1387644],[1387787,1387801],[1392340,1392354],[1392760,1392774],[1395817,1395831],[1396469,1396483],[1398471,1398485],[1400427,1400441]]],
+   [54,"mercedes","",[[1389756,1389774],[1396290,1396308],[1396405,1396423]]],
+   [54,"franz-epinay","",[[1402981,1402986],[1403961,1403966]]],
+   [54,"villefort","",[[1395851,1395869]]],
+   [54,"bertuccio","",[[1405484,1405493],[1405515,1405524],[1405592,1405601],[1405995,1406004],[1406348,1406357],[1406606,1406615]]],
+   [54,"baptistin","",[[1400859,1400868],[1401163,1401172],[1401587,1401596],[1404471,1404480],[1404702,1404711]]],
+   [54,"italia","",[[1401762,1401768],[1402016,1402022],[1402284,1402290],[1403053,1403059]]],
+   [54,"florencia","",[[1402375,1402384]]],
+   [54,"beauchamp","",[[1394531,1394540]]],
+   [55,"identidad-abate-visitante","Busoni firma la recomendación. El mayor habla de los recursos que el abate conoce.",[[1409460,1410148]]],
+   [55,"mayor-cavalcanti","",[[1407992,1408008],[1409709,1409725],[1411703,1411719]]],
+   [55,"huesped-rico-hotel","",[[1407442,1407454],[1408641,1408653],[1408712,1408724],[1408936,1408948],[1409149,1409161],[1409462,1409474],[1409811,1409823],[1410480,1410492],[1410892,1410904],[1411097,1411109],[1411268,1411280],[1411593,1411605],[1411988,1412000],[1412637,1412649],[1413014,1413026],[1413455,1413467],[1413902,1413914],[1414446,1414458],[1415079,1415091],[1415275,1415287],[1415729,1415741],[1416017,1416029],[1416864,1416876],[1417149,1417161],[1418235,1418247],[1419222,1419234],[1419324,1419336],[1419565,1419577],[1419873,1419885],[1420042,1420054],[1420278,1420290],[1421342,1421354],[1421691,1421703],[1421926,1421938],[1424976,1424988],[1425190,1425202]]],
+   [55,"baptistin","",[[1407661,1407670],[1413487,1413496],[1413781,1413790],[1413918,1413927],[1414220,1414229]]],
+   [55,"francia","",[[1408979,1408986],[1417867,1417874],[1420379,1420386],[1424835,1424842]]],
+   [55,"italia","",[[1409011,1409017],[1416271,1416277],[1417948,1417954]]],
+   [55,"paris","",[[1412550,1412555],[1423789,1423794]]],
+   [56,"identidad-abate-visitante","El mayor enseña la carta firmada por Busoni.",[[1441527,1442359]]],
+   [56,"olivia-corsinari","La segunda carta asigna a Andrea una madre y un padre.",[[1443169,1443786]]],
+   [56,"andrea-cavalcanti","",[[1426213,1426219],[1427077,1427083],[1427474,1427491],[1428675,1428681],[1429705,1429711],[1430117,1430123],[1432859,1432876],[1434473,1434479],[1434809,1434815],[1435066,1435072],[1436155,1436161],[1436374,1436380],[1436634,1436640],[1436807,1436813],[1437250,1437256],[1437639,1437645],[1437778,1437784],[1437993,1437999],[1438143,1438149],[1438349,1438355],[1439074,1439080],[1439958,1439964],[1440067,1440073],[1440383,1440389],[1440521,1440527],[1441894,1441911],[1446011,1446017],[1446560,1446566],[1446794,1446800],[1447252,1447258]]],
+   [56,"huesped-rico-hotel","",[[1426019,1426031],[1426076,1426088],[1426371,1426383],[1428761,1428773],[1430304,1430316],[1430414,1430426],[1432789,1432801],[1433134,1433146],[1434030,1434042],[1434116,1434128],[1434551,1434563],[1434909,1434921],[1436693,1436705],[1436878,1436890],[1441734,1441746],[1442176,1442188],[1443351,1443363],[1443931,1443943],[1444705,1444717],[1444928,1444940],[1445392,1445404],[1445713,1445725],[1445941,1445953],[1446442,1446454],[1446647,1446659]]],
+   [56,"identidad-lord-wilmore","",[[1427018,1427030],[1431040,1431047],[1431578,1431585],[1434837,1434849],[1434929,1434941],[1436422,1436434],[1442655,1442667]]],
+   [56,"identidad-simbad","",[[1426752,1426768],[1426835,1426851],[1428000,1428016],[1428376,1428382],[1442696,1442712],[1444001,1444017]]],
+   [56,"danglars","",[[1436504,1436518],[1446997,1447011]]],
+   [56,"paris","",[[1428040,1428045],[1429958,1429963],[1435996,1436001],[1436031,1436036],[1436240,1436245],[1436556,1436561],[1436594,1436599],[1438568,1438573],[1441680,1441685],[1445259,1445264]]],
+   [56,"francia","",[[1429660,1429667],[1429763,1429770],[1438485,1438492],[1439828,1439835]]],
+   [56,"italia","",[[1429620,1429626],[1438651,1438657],[1439629,1439635]]],
+   [56,"baptistin","",[[1425420,1425429],[1425656,1425665],[1447460,1447469],[1447671,1447680]]],
+   [57,"valentine","",[[1449010,1449019],[1449142,1449151],[1449513,1449522],[1450264,1450273],[1450484,1450493],[1450761,1450770],[1451251,1451260],[1451422,1451431],[1451964,1451973],[1453240,1453249],[1453545,1453554],[1453614,1453623],[1453730,1453739],[1453983,1453992],[1454250,1454259],[1454700,1454709],[1455085,1455094],[1455250,1455259],[1455673,1455682],[1456095,1456104],[1457529,1457538],[1458728,1458737],[1459017,1459026],[1460050,1460059],[1460331,1460340],[1460446,1460455],[1460783,1460792],[1460891,1460900],[1461750,1461759],[1462433,1462442],[1463336,1463345],[1464353,1464362],[1464548,1464557],[1465504,1465513],[1466457,1466466],[1467053,1467062],[1467232,1467241],[1467370,1467379],[1467462,1467471],[1468191,1468200],[1468450,1468459],[1469475,1469484],[1470152,1470161],[1470319,1470328],[1470523,1470532],[1470840,1470849],[1470930,1470939],[1471266,1471275]]],
+   [57,"hijo-morrel","",[[1448668,1448678],[1449283,1449293],[1449552,1449562],[1449889,1449899],[1450353,1450363],[1450802,1450812],[1451012,1451022],[1451945,1451955],[1452208,1452218],[1452874,1452884],[1453098,1453108],[1453570,1453580],[1453681,1453691],[1453906,1453916],[1453937,1453947],[1454059,1454069],[1454619,1454629],[1455371,1455381],[1456078,1456088],[1456355,1456365],[1456545,1456555],[1456815,1456825],[1457185,1457195],[1457400,1457410],[1458363,1458373],[1459082,1459092],[1459970,1459980],[1460360,1460370],[1460504,1460514],[1461090,1461100],[1462567,1462577],[1463081,1463091],[1463391,1463401],[1463852,1463862],[1464017,1464027],[1466922,1466932],[1467108,1467118],[1467322,1467332],[1467921,1467931],[1468591,1468601],[1470302,1470312],[1470540,1470550],[1470724,1470734]]],
+   [57,"eugenie-danglars","",[[1449067,1449074],[1451521,1451528],[1452924,1452931]]],
+   [57,"albert-morcerf","",[[1461863,1461880]]],
+   [57,"louise","",[[1453456,1453473]]],
+   [57,"franz-epinay","",[[1451394,1451408],[1455505,1455510],[1455624,1455629]]],
+   [57,"heloise-villefort","",[[1454724,1454743],[1455915,1455934],[1456024,1456043],[1456404,1456423],[1457668,1457687],[1458131,1458150],[1461665,1461684],[1463759,1463778],[1466760,1466779]]],
+   [57,"villefort","",[[1448562,1448580]]],
+   [57,"huesped-rico-hotel","",[[1460739,1460751],[1461566,1461578],[1461625,1461637],[1461698,1461710],[1464740,1464752],[1469395,1469407]]],
+   [57,"chateau-renaud","",[[1469069,1469083]]],
+   [57,"debray","",[[1469094,1469100]]],
+   [58,"valentine","",[[1471940,1471949],[1473763,1473772],[1474040,1474049],[1474587,1474596],[1475301,1475310],[1475507,1475516],[1476178,1476187],[1476653,1476662],[1477684,1477693],[1477868,1477877],[1478018,1478027],[1480455,1480464],[1480699,1480708],[1480856,1480865],[1481346,1481355],[1481544,1481553],[1482992,1483001],[1483357,1483366],[1483745,1483754],[1484682,1484691],[1484777,1484786],[1484936,1484945],[1485394,1485403],[1486561,1486570],[1486637,1486646],[1487130,1487139]]],
+   [58,"noirtier","",[[1472444,1472452],[1473125,1473133],[1474993,1475001],[1475788,1475796],[1477209,1477217],[1478258,1478266],[1478629,1478637],[1479249,1479257],[1479716,1479724],[1480944,1480952],[1482515,1482523],[1483394,1483402],[1483830,1483838],[1484535,1484543],[1484702,1484710],[1485347,1485355],[1485655,1485663],[1485820,1485828],[1486076,1486084],[1487283,1487291],[1487812,1487820]]],
+   [58,"villefort","",[[1486800,1486818],[1487004,1487022]]],
+   [58,"heloise-villefort","",[[1475422,1475441],[1475707,1475726],[1476499,1476518],[1477147,1477166],[1478708,1478727],[1480054,1480073],[1480124,1480143],[1480572,1480591],[1480630,1480649],[1481288,1481307]]],
+   [58,"franz-epinay","",[[1476998,1477003],[1477190,1477195],[1477479,1477484],[1479651,1479665],[1483208,1483213],[1483512,1483526]]],
+   [58,"barrois","",[[1472045,1472052],[1475577,1475584],[1480520,1480527],[1486839,1486846],[1487589,1487596],[1487774,1487781],[1488210,1488217]]]
   ]){
    const item=byId.get(id);
    const note=detail||"Mención de "+item.name+" en el capítulo "+chapter+".";
@@ -45527,7 +45590,24 @@
    [53,"vampa-caballo","luigi-vampa","Nombre compartido","Albert asocia el nombre del caballo con el responsable de su cautiverio en Roma.",[[1366066,1366437]],0],
    [53,"huesped-rico-hotel","mujer-griega-roma","Palco compartido","Albert reconoce al conde y a la joven griega. El narrador da el nombre de Haydée.",[[1369337,1369908]],0],
    [53,"primo-mercedes","ali-pacha","Origen declarado de la fortuna","Morcerf atribuye sus recursos a la generosidad del bajá a cuyas tropas instruyó.",[[1382048,1382487]],1],
-   [53,"mujer-griega-roma","primo-mercedes","Acusación de traición","Haydée acusa a Morcerf de haberla vendido y de cobrar por traicionar a su padre.",[[1384132,1384757]],1]
+   [53,"mujer-griega-roma","primo-mercedes","Acusación de traición","Haydée acusa a Morcerf de haberla vendido y de cobrar por traicionar a su padre.",[[1384132,1384757]],1],
+   [54,"albert-morcerf","debray","Propuesta de una falsa noticia","Albert sugiere aprovechar el puesto de Lucien para hacer perder dinero a la baronesa. La conversación plantea una posibilidad.",[[1393684,1394582]],1],
+   [54,"huesped-rico-hotel","bertuccio","Preparativos de Auteuil","Montecristo encarga renovar la casa y preservar la habitación de damasco y el jardín.",[[1405484,1406141]],0],
+   [54,"bertuccio","casa-auteuil","Reforma selectiva","El conde le da instrucciones sobre qué transformar y qué dejar intacto.",[[1405484,1406141]],0],
+   [55,"huesped-rico-hotel","mayor-cavalcanti","Ensayo de identidad","El conde enuncia nombre y rango para que su visitante los confirme.",[[1408619,1409162]],0],
+   [55,"mayor-cavalcanti","olivia-corsinari","Matrimonio alegado","El mayor necesita ayuda para recordar el nombre de quien figura como su esposa.",[[1416204,1417018]],1],
+   [55,"papeles-cavalcanti","andrea-cavalcanti","Filiación documentada en el papel","El conde entrega la partida de bautismo como pieza de la identidad preparada para Andrea.",[[1418695,1419148]],0],
+   [56,"mayor-cavalcanti","andrea-cavalcanti","Parentesco representado","Los dos hombres se cuentan lo que cobran por representar a un padre y su hijo.",[[1439861,1441047]],0],
+   [56,"identidad-simbad","andrea-cavalcanti","Instrucciones escritas","La carta que enseña Andrea le indica dónde presentarse, el nombre de sus padres y la renta prometida.",[[1442938,1444019]],0],
+   [56,"identidad-abate-visitante","mayor-cavalcanti","Instrucciones por carta","La carta atribuida a Busoni ofrece al destinatario una salida a la pobreza a cambio de adoptar el papel indicado.",[[1441527,1442359]],0],
+   [57,"valentine","eugenie-danglars","Confidencia relatada","Valentine cuenta que Eugénie preferiría trabajar como artista a casarse.",[[1452782,1453474]],1],
+   [57,"eugenie-danglars","louise","Modelo profesional","En la versión de Valentine, su amiga Louise encarna la vida artística a la que aspira Eugénie.",[[1453171,1453474]],1],
+   [57,"valentine","noirtier","Decisión de ingresar en el convento","Valentine recuerda que su abuelo la disuadió de tomar los hábitos.",[[1456340,1456793]],1],
+   [57,"hijo-morrel","medeah","Compra","Maximilien cuenta que pagó 4.500 francos y se llevó el caballo.",[[1469538,1470034]],1],
+   [58,"barrois","noirtier","Servicio personal","Barrois insiste en que se respete la petición de su amo.",[[1487495,1488189]],0],
+   [58,"noirtier","franz-epinay","Oposición a la boda","Noirtier niega repetidas veces ante Valentine que quiera a Franz.",[[1483176,1483527]],0],
+   [58,"valentine","diccionario-noirtier","Lectura asistida","La joven combina letras y confirmaciones con la búsqueda en el diccionario.",[[1485108,1486166]],0],
+   [58,"noirtier","notario-noirtier","Solicitud","Noirtier confirma tanto la palabra como la urgencia de la visita.",[[1486054,1486374]],0]
   ]){
    const type="Ficción · "+label,claimStatus=attributed?"declaracion_en_ficcion":"relacion_narrativa";
    let prior=book.relationships.find(x=>x.a===a&&x.b===b);
