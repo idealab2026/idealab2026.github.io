@@ -609,6 +609,27 @@ for(const code of archiveReadings){
    }
   }
  }
+ if(code==="76"){
+  // El sultán y ambos monarcas se identifican por contexto. No convertir
+  // «Iglesia Armenia» en una mención del país ni perder variantes del subtítulo.
+  const refs=id=>map.entries.filter(e=>e.id===id);
+  const words=e=>e.spans.map(p=>lines[p.index].text.slice(p.start,p.end)).join(" ");
+  for(const id of ["f100-arm","f76-rev-f100-arm"]){
+   assert.deepEqual(refs(id).map(e=>e.index),[561]);
+  }
+  for(const id of ["f76-segunda-intifada","f76-ref-segunda-intifada"]){
+   assert(refs(id).some(e=>e.index===507&&words(e).includes("segunda intifada")));
+  }
+  for(const id of ["f76-drusos","f76-ref-drusos"]){
+   for(const i of [524,525])assert(refs(id).some(e=>e.spans?.some(p=>p.index===i&&lines[i].text.slice(p.start,p.end).includes("druzos"))));
+  }
+  for(const id of ["f76-universidad-ratisbona","f76-ref-universidad-ratisbona"]){
+   assert(refs(id).some(e=>String(e.range)==="753,755"&&/Ratisbona.*universidad/.test(words(e))&&e.documentEvidence?.url));
+  }
+  for(const id of ["f04-isabel-i","f04-fernando-ii","f76-bayezid-ii","f76-patriarcado-griego","f76-imprenta-1493","f76-sef-print","study-f76-imprenta-1493"]){
+   assert(refs(id).some(e=>e.range&&e.documentEvidence?.url&&e.support==="mixta"),F+" · falta el pasaje o el documento de "+id);
+  }
+ }
  if(code==="44"||code==="52"){
   const personas=map.entries.filter(e=>e.type==="entidad");
   for(const line of lines){
