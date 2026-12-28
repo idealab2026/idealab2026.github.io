@@ -17476,4 +17476,8 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-conde-montecristo-renta-caderousse": ["cultura","ficcion: Andrea entrega diez luises y promete repetir el pago mientras perciba su propia renta."]
   ,"libro-conde-montecristo-cornelie-danglars": ["cultura","ficcion: La camarera de confianza interviene al regreso de la baronesa."]
   ,"libro-conde-montecristo-toalla-hospicio": ["cultura","ficcion: Según Villefort, la tela que envolvía al niño llevaba parte de una corona y una H. Hermine reconoce la marca."]
+  ,"libro-conde-montecristo-zaccone": ["cultura","ficcion: Nombre que el abate da al visitante cuando este pregunta por Montecristo."]
+  ,"libro-conde-montecristo-franck-poulmann": ["cultura","ficcion: El conde anuncia en la fiesta la quiebra de los banqueros de Fráncfort."]
+  ,"libro-conde-montecristo-d-avrigny": ["cultura","ficcion: Médico al que comunican la agitación nocturna de la marquesa."]
+  ,"libro-conde-montecristo-vaso-marquesa": ["cultura","ficcion: Al médico le refieren el ruido que la enferma dice haber oído durante el sueño."]
 };
