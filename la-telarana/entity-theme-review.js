@@ -17498,4 +17498,7 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-conde-montecristo-venta-haydee": ["cultura","ficcion: El documento en árabe leído ante los pares consigna la venta de la hija de Alí e identifica a Fernand Mondego."]
   ,"libro-conde-montecristo-el-kobbir": ["cultura","ficcion: Mercader que figura como declarante del documento presentado a los pares."]
   ,"libro-conde-montecristo-duelo-albert": ["cultura","ficcion: Beauchamp fija el arma, la hora y el lugar de la cita."]
+  ,"libro-conde-montecristo-testamento-conde": ["cultura","ficcion: Maximilien recibe un legado y Haydée figura como heredera del resto."]
+  ,"libro-conde-montecristo-ahorros-meilhan": ["cultura","ficcion: Los ciento cincuenta luises proceden, según la carta, del trabajo del marinero antes de su detención."]
+  ,"libro-conde-montecristo-vaso-valentine": ["cultura","ficcion: Valentine recuerda que dejó la mitad del agua por su sabor amargo."]
 };

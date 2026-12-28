@@ -45445,7 +45445,12 @@
    [85,2078734,2102361,"9d2c4be01bf9222b214da26f9cfab768af9fc7b715876457520db0f45d3bee1a","La estancia de Albert en Normandía se interrumpe cuando Florentin llega con un aviso de Beauchamp. Un periódico identifica al oficial de Janina por el título que usa ahora y su puesto en la Cámara."],
    [86,2102361,2131485,"bad972f0d1a5179c6d107ae1465b283684bfca48d3093904211e5cd9216daa18","Según Beauchamp, Haydée comparece ante los pares, presenta un acta de venta e identifica a Morcerf. La comisión responde por unanimidad a la pregunta de su presidente."],
    [87,2131485,2144324,"12bf09756743f1fc51e754f425c5a1c8b567c9743d43d09187daeaf36c07f42a","Albert exige explicaciones a Danglars. El banquero admite que pidió antecedentes en Janina y revela quién le sugirió hacerlo. La atención de Albert se desplaza hacia Montecristo."],
-   [88,2144324,2163728,"4b991df28b25e4f1e296b54a47073a9bc96c7dcffd3a9dc722ebf49a7761f323","Albert pide una explicación en plena ópera. Sus amigos lo contienen y Beauchamp acuerda con Montecristo un duelo a pistola a las ocho en el bosque de Bolonia."]
+   [88,2144324,2163728,"4b991df28b25e4f1e296b54a47073a9bc96c7dcffd3a9dc722ebf49a7761f323","Albert pide una explicación en plena ópera. Sus amigos lo contienen y Beauchamp acuerda con Montecristo un duelo a pistola a las ocho en el bosque de Bolonia."],
+   [89,2163728,2180277,"876e0a3531bfba273261425e30c89abd002c635cd3aff86887a3d1cc36bba8ea","Mercédès llama Edmond al conde y le pide la vida de Albert. Montecristo le muestra la denuncia que lo llevó a prisión y resuelve exponerse él mismo en el duelo."],
+   [90,2180277,2203552,"97356b769d0cb467adc941a8599deb5b58a2396cd0f33094021933920af9c5f5","El conde prevé su muerte y dispone de su fortuna. Ante los testigos, Albert explica su cambio de postura y presenta excusas. Los dos se separan sin disparar."],
+   [91,2203552,2216404,"ab50e5f8cc84d7f08a8e07d8ca99f88c2cf07d7f2a739f70f47a889876739082","Albert y Mercédès se disponen a salir de casa sin llevarse nada. Una carta revela el lugar donde Edmond guardó los ciento cincuenta luises que había ahorrado para su prometida."],
+   [92,2216404,2233522,"b80cd980159b8ce631ab48b1f64a1d66a5718ce588dd0b0b83eb818c3cc82b81","Fernand exige al conde una explicación. El traje de marinero y la mención de Mercédès le hacen reconocer a Edmond. Al volver, ve partir a su familia y se oye un disparo en su habitación."],
+   [93,2233522,2247857,"2bb6cfc2051db538d24836ddefd104cc0c6e63dc5a4758ad11def3f9be42dc3d","Valentine se queja del sabor del agua azucarada. Noirtier manda buscar la botella y el vaso, que regresan vacíos. Tras la visita de Eugénie, Valentine cae en la escalera y sufre convulsiones."]
   ];
   for(const [chapter,start,end,sha256,description] of batches){
    if(start!==book.canonicalDriveReview.batches.at(-1).end)throw Error("F83 · Falta un tramo en "+chapter);
@@ -45502,7 +45507,10 @@
    [86,"comision-morcerf","Comisión de pares que examina a Morcerf","Órgano narrativo","Los pares que oyen a Haydée responden al presidente tras la marcha del conde.",[2131012,2131483]],
    [86,"venta-haydee","Acta de venta presentada por Haydée","Documento ficticio","El documento en árabe leído ante los pares consigna la venta de la hija de Alí e identifica a Fernand Mondego.",[2123226,2124482]],
    [86,"el-kobbir","El-Kobbir","Personaje ficticio","Mercader que figura como declarante del documento presentado a los pares.",[2123699,2124482]],
-   [88,"duelo-albert","Desafío de Albert a Montecristo","Suceso ficticio","Beauchamp fija el arma, la hora y el lugar de la cita.",[2161710,2162477]]
+   [88,"duelo-albert","Desafío de Albert a Montecristo","Suceso ficticio","Beauchamp fija el arma, la hora y el lugar de la cita.",[2161710,2162477]],
+   [90,"testamento-conde","Testamento del conde antes del duelo","Documento ficticio","Maximilien recibe un legado y Haydée figura como heredera del resto.",[2185494,2186349]],
+   [91,"ahorros-meilhan","Ahorros del jardín de la alameda de Meilhan","Objeto ficticio","Los ciento cincuenta luises proceden, según la carta, del trabajo del marinero antes de su detención.",[2214323,2215216]],
+   [93,"vaso-valentine","Vaso de agua azucarada de Valentine","Objeto ficticio","Valentine recuerda que dejó la mitad del agua por su sabor amargo.",[2237517,2238025]]
   ]){
    if(byId.has(id))throw Error("F83 · Identidad repetida "+id);
    const item={id,name,kind,subtitle:"Universo narrativo · F83 · capítulo "+chapter,note:"Capítulo "+chapter+" · "+note,characterRange,archiveSha256,ontology:"fiction"};
@@ -45883,7 +45891,53 @@
    [88,"hijo-morrel","",[[2158185,2158195],[2158550,2158560]]],
    [88,"chateau-renaud","",[[2147000,2147014],[2150965,2150979],[2151242,2151256],[2151451,2151465],[2151822,2151836],[2153417,2153431],[2155155,2155169],[2156465,2156479]]],
    [88,"beauchamp","",[[2144444,2144453],[2145921,2145930],[2146152,2146161],[2146746,2146755],[2147018,2147027],[2150940,2150949],[2151312,2151321],[2151839,2151848],[2153405,2153414],[2155143,2155152],[2156453,2156462],[2159003,2159012],[2159124,2159133],[2159227,2159236],[2159995,2160004],[2160285,2160294],[2160353,2160362],[2160416,2160425],[2161051,2161060],[2161738,2161747],[2162127,2162136],[2162448,2162457]]],
-   [88,"janina","",[[2159798,2159804]]]
+   [88,"janina","",[[2159798,2159804]]],
+   [89,"denuncia-dantes","Montecristo saca del escritorio la antigua denuncia para que Mercédès la lea.",[[2168892,2169895]]],
+   [89,"huesped-rico-hotel","",[[2163847,2163859],[2164537,2164549],[2166476,2166488],[2166582,2166594],[2167184,2167196],[2167479,2167491],[2168934,2168946],[2171959,2171971],[2173332,2173344],[2173622,2173634],[2174992,2175004],[2175912,2175924],[2176936,2176948],[2177094,2177106],[2177388,2177400],[2179386,2179398],[2179853,2179865],[2180174,2180186]]],
+   [89,"edmond-dantes","",[[2165722,2165728],[2166012,2166018],[2166732,2166738],[2167838,2167844],[2168339,2168345],[2168527,2168533],[2169252,2169265],[2169407,2169420],[2171667,2171673],[2172187,2172193],[2172244,2172250],[2173112,2173118],[2173187,2173193],[2173718,2173724],[2173746,2173752],[2174264,2174270],[2174622,2174628],[2174849,2174855],[2175977,2175983],[2176102,2176108],[2176175,2176181],[2176860,2176866],[2177138,2177144],[2177552,2177558],[2177907,2177913],[2178420,2178426],[2179321,2179327],[2179426,2179432],[2179706,2179712],[2179826,2179832]]],
+   [89,"mercedes","",[[2166072,2166080],[2166085,2166093],[2166153,2166161],[2166170,2166178],[2166650,2166658],[2167761,2167769],[2168202,2168210],[2168607,2168615],[2169031,2169039],[2169269,2169277],[2169820,2169828],[2170603,2170611],[2170659,2170667],[2171688,2171696],[2172313,2172321],[2172327,2172335],[2172358,2172366],[2172526,2172534],[2172894,2172902],[2173015,2173023],[2173735,2173743],[2175137,2175145],[2175228,2175236],[2175572,2175580],[2175884,2175892],[2176631,2176639],[2177055,2177063],[2177462,2177470],[2177518,2177526],[2177955,2177963],[2178508,2178516],[2179149,2179157],[2179334,2179342],[2179570,2179578],[2179882,2179890]]],
+   [89,"primo-mercedes","",[[2166434,2166441],[2166611,2166618],[2167140,2167147],[2167882,2167897],[2168135,2168151],[2168171,2168178],[2168848,2168855],[2170513,2170520],[2170713,2170720],[2170776,2170783]]],
+   [90,"huesped-rico-hotel","",[[2180462,2180474],[2185893,2185905],[2186982,2186994],[2187607,2187619],[2188618,2188630],[2190364,2190376],[2190974,2190986],[2191103,2191115],[2191278,2191290],[2191881,2191893],[2192833,2192845],[2192969,2192981],[2193477,2193489],[2193806,2193818],[2193960,2193972],[2194164,2194176],[2195881,2195893],[2198357,2198369],[2198556,2198568],[2198931,2198943],[2199279,2199291],[2199343,2199355],[2199853,2199865],[2200751,2200763],[2201881,2201893],[2202089,2202101],[2202754,2202766],[2203046,2203058]]],
+   [90,"albert-morcerf","",[[2189267,2189273],[2191218,2191224],[2191845,2191851],[2196683,2196689],[2197188,2197194],[2197702,2197708],[2198258,2198264],[2198881,2198887],[2199025,2199031],[2199595,2199601],[2199749,2199755],[2200000,2200006],[2200729,2200735],[2200938,2200944],[2201334,2201340],[2201974,2201980],[2202607,2202613],[2203076,2203082]]],
+   [90,"primo-mercedes","",[[2200172,2200188],[2200318,2200333],[2200407,2200414]]],
+   [90,"mujer-griega-roma","",[[2184944,2184950],[2185347,2185353],[2185985,2185991],[2186218,2186224],[2186585,2186591],[2187255,2187261],[2187871,2187877],[2194239,2194245]]],
+   [90,"hijo-morrel","",[[2185578,2185595],[2188102,2188112],[2188909,2188919],[2192347,2192357],[2192799,2192809],[2193093,2193103],[2193545,2193555],[2193582,2193592],[2193892,2193902],[2195212,2195222],[2195611,2195621],[2197111,2197121],[2198325,2198335],[2199483,2199493]]],
+   [90,"mercedes","",[[2180406,2180414],[2182393,2182401],[2190775,2190783],[2201104,2201112]]],
+   [90,"pretendiente-hija-morrel","",[[2185750,2185758],[2188115,2188123],[2188876,2188884],[2191066,2191074],[2192812,2192820],[2193106,2193114],[2193534,2193542],[2193750,2193758],[2199237,2199245],[2199499,2199507]]],
+   [90,"franz-epinay","",[[2196429,2196434],[2197008,2197013],[2199057,2199062],[2202706,2202711]]],
+   [90,"janina","",[[2186014,2186020],[2202857,2202863]]],
+   [90,"marsella","",[[2185670,2185678]]],
+   [90,"beauchamp","",[[2189957,2189966],[2195153,2195162],[2195586,2195595],[2196040,2196049],[2196217,2196226],[2196746,2196755],[2197046,2197055],[2197279,2197288],[2197476,2197485],[2198798,2198807],[2202493,2202502],[2203090,2203099]]],
+   [90,"chateau-renaud","",[[2189969,2189983],[2195165,2195179],[2195676,2195690],[2196362,2196376],[2196547,2196561],[2196758,2196772],[2197243,2197257],[2198511,2198525],[2202505,2202519],[2203107,2203121]]],
+   [90,"debray","",[[2196437,2196443],[2196983,2196989],[2199065,2199071],[2202697,2202703]]],
+   [91,"albert-morcerf","",[[2203818,2203824],[2204215,2204221],[2204931,2204937],[2205917,2205923],[2206497,2206503],[2206755,2206761],[2207263,2207269],[2208362,2208368],[2208530,2208536],[2208794,2208800],[2208953,2208959],[2209332,2209338],[2209645,2209651],[2209783,2209789],[2210094,2210100],[2210230,2210236],[2210744,2210750],[2211490,2211496],[2211676,2211682],[2211800,2211806],[2211975,2211981],[2212774,2212780],[2213110,2213116],[2213260,2213266],[2213324,2213330],[2213596,2213602],[2213816,2213822],[2214333,2214339],[2214427,2214433],[2214774,2214780],[2215230,2215236],[2215633,2215639],[2215970,2215976]]],
+   [91,"mercedes","",[[2209465,2209473],[2210112,2210120],[2211503,2211511],[2212762,2212770],[2213516,2213524],[2213579,2213587],[2216129,2216137]]],
+   [91,"huesped-rico-hotel","",[[2203681,2203693],[2204993,2205005],[2208722,2208734]]],
+   [91,"primo-mercedes","",[[2208476,2208492]]],
+   [91,"marsella","",[[2214721,2214729],[2214872,2214880]]],
+   [91,"paris","",[[2207089,2207094],[2214851,2214856]]],
+   [91,"beauchamp","",[[2203826,2203835],[2204054,2204063],[2204437,2204446],[2204639,2204648],[2205067,2205076],[2206249,2206258],[2206521,2206530]]],
+   [91,"chateau-renaud","",[[2203838,2203852],[2204283,2204297],[2204597,2204611],[2204848,2204862],[2205758,2205772],[2206232,2206246],[2206690,2206704]]],
+   [91,"bertuccio","",[[2213311,2213320],[2213395,2213404]]],
+   [92,"huesped-rico-hotel","",[[2216525,2216537],[2217062,2217074],[2217589,2217601],[2218381,2218393],[2218805,2218817],[2220180,2220192],[2220800,2220812],[2220919,2220931],[2221103,2221115],[2221772,2221784],[2222108,2222120],[2222710,2222722],[2222990,2223002],[2223050,2223062],[2223367,2223379],[2223779,2223791],[2224699,2224711],[2225972,2225984],[2226373,2226385],[2226563,2226575],[2227363,2227375],[2228120,2228132],[2228305,2228317],[2229158,2229170],[2229364,2229376],[2230285,2230297],[2230662,2230674]]],
+   [92,"primo-mercedes","",[[2223612,2223628],[2224342,2224358],[2225481,2225497],[2226389,2226405],[2229435,2229442],[2229506,2229513],[2229592,2229599],[2229659,2229666],[2229703,2229719],[2231122,2231129]]],
+   [92,"edmond-dantes","",[[2231769,2231782]]],
+   [92,"albert-morcerf","",[[2218542,2218548],[2218838,2218844],[2219058,2219064],[2223940,2223946],[2224530,2224536],[2224690,2224696],[2224805,2224811],[2225347,2225353],[2228075,2228092],[2228406,2228412],[2233083,2233089]]],
+   [92,"mercedes","",[[2222206,2222214],[2223859,2223867],[2224262,2224270],[2231453,2231461],[2232421,2232429],[2232594,2232602],[2233066,2233074]]],
+   [92,"mujer-griega-roma","",[[2221274,2221280],[2221662,2221668],[2222350,2222356],[2222634,2222640],[2222866,2222872],[2223121,2223127],[2226429,2226435]]],
+   [92,"hijo-morrel","",[[2216586,2216596],[2217895,2217905],[2218317,2218334],[2219969,2219979]]],
+   [92,"pretendiente-hija-morrel","",[[2216575,2216583],[2216623,2216631],[2217197,2217205],[2217521,2217529],[2218010,2218018]]],
+   [92,"baptistin","",[[2222448,2222457],[2223649,2223658],[2226341,2226350]]],
+   [92,"bertuccio","",[[2216978,2216987],[2220836,2220845],[2220948,2220957],[2221124,2221133],[2221516,2221525]]],
+   [93,"valentine","",[[2234030,2234039],[2234211,2234220],[2234468,2234477],[2235047,2235056],[2235427,2235436],[2235942,2235951],[2236055,2236064],[2236206,2236215],[2236493,2236502],[2236586,2236595],[2236768,2236777],[2237153,2237162],[2237807,2237816],[2238028,2238037],[2238432,2238441],[2238466,2238475],[2239272,2239281],[2239578,2239587],[2239978,2239987],[2240122,2240131],[2240317,2240326],[2240790,2240799],[2240908,2240917],[2241263,2241272],[2242889,2242898],[2243660,2243669],[2244191,2244200],[2244640,2244649],[2244719,2244728],[2245203,2245212],[2245335,2245344],[2245575,2245584],[2245973,2245982],[2246142,2246151],[2246488,2246497],[2246734,2246743],[2246789,2246798],[2247350,2247359],[2247511,2247520]]],
+   [93,"noirtier","",[[2234085,2234093],[2235593,2235601],[2235789,2235797],[2236446,2236454],[2237186,2237194],[2237633,2237641],[2237737,2237745],[2237971,2237979],[2238082,2238090],[2238395,2238403],[2238526,2238534],[2238694,2238702],[2239183,2239191],[2239503,2239511],[2239712,2239720],[2239877,2239885],[2240239,2240247],[2240525,2240533],[2244309,2244317]]],
+   [93,"hijo-morrel","",[[2235460,2235470],[2235530,2235540],[2236868,2236878],[2238555,2238565],[2238935,2238945],[2238971,2238981],[2246162,2246172],[2246846,2246856]]],
+   [93,"heloise-villefort","",[[2239121,2239140],[2240368,2240387],[2240842,2240861],[2240989,2241008],[2241199,2241218],[2241674,2241693],[2242327,2242346],[2242430,2242449],[2244021,2244040],[2245152,2245171],[2245541,2245560],[2246384,2246403],[2247817,2247836]]],
+   [93,"madame-nargonne","",[[2238784,2238799],[2240752,2240767],[2244070,2244085],[2244534,2244552],[2245375,2245393],[2247695,2247713]]],
+   [93,"albert-morcerf","",[[2243184,2243201],[2243501,2243507],[2243716,2243722],[2243834,2243840]]],
+   [93,"eugenie-danglars","",[[2241427,2241434],[2242284,2242291],[2242534,2242541],[2242821,2242828],[2243824,2243831],[2245066,2245073],[2245354,2245361],[2247716,2247723]]],
+   [93,"edouard-villefort","",[[2240474,2240481],[2240970,2240977]]],
+   [93,"barrois","",[[2239668,2239675],[2247388,2247395]]]
   ]){
    const item=byId.get(id);
    const note=detail||"Mención de "+item.name+" en el capítulo "+chapter+".";
@@ -46014,7 +46068,20 @@
    [87,"albert-morcerf","danglars","Interrogatorio sobre la consulta","Albert empieza atribuyendo al banquero conocimiento previo de la respuesta y acaba preguntando quién lo incitó.",[[2140363,2141165]],0],
    [88,"mercedes","albert-morcerf","Ruego de prudencia","Mercédès recuerda a su hijo la intervención del conde para salvarlo y le pide que conserve su amistad.",[[2148322,2149194]],0],
    [88,"beauchamp","duelo-albert","Condiciones de la cita","Beauchamp responde a la petición del conde de precisar el arma y la hora.",[[2161710,2162477]],0],
-   [88,"chateau-renaud","albert-morcerf","Intervención en el palco","Château-Renaud y Beauchamp sujetan a Albert cuando reacciona al oír su apellido.",[[2155881,2156567]],0]
+   [88,"chateau-renaud","albert-morcerf","Intervención en el palco","Château-Renaud y Beauchamp sujetan a Albert cuando reacciona al oír su apellido.",[[2155881,2156567]],0],
+   [89,"mercedes","edmond-dantes","Reconocimiento del antiguo prometido","Mercédès se dirige al conde como Edmond y deja a un lado su título de casada.",[[2165451,2166577]],0],
+   [89,"huesped-rico-hotel","denuncia-dantes","Presentación de la carta","El conde deja leer a Mercédès el papel del expediente de Dantès.",[[2168892,2169895]],0],
+   [89,"huesped-rico-hotel","mercedes","Promesa sobre Albert","Montecristo promete que Albert vivirá y declara que el duelo seguirá adelante.",[[2176332,2177515]],0],
+   [90,"testamento-conde","hijo-morrel","Legado","El conde deja a Maximilien veinte millones y expresa como esperanza una unión con Haydée.",[[2185571,2186178]],0],
+   [90,"testamento-conde","mujer-griega-roma","Institución de heredera","El documento reserva a Haydée el resto de la fortuna.",[[2185938,2186349]],0],
+   [90,"albert-morcerf","huesped-rico-hotel","Disculpa ante testigos","Albert explica por qué retira su desafío y da las gracias al conde.",[[2199453,2200736],[2201869,2202405]],0],
+   [91,"mercedes","albert-morcerf","Salida de la casa","La carta que lee Mercédès va dirigida a Albert y anticipa su decisión de abandonar la casa con su madre.",[[2213579,2214320]],0],
+   [91,"edmond-dantes","ahorros-meilhan","Destino del ahorro","La carta recuerda para quién se ahorró el dinero y dónde quedó enterrado.",[[2214323,2215407]],1],
+   [91,"huesped-rico-hotel","albert-morcerf","Petición a través de una carta","El remitente pide a Albert que su negativa a aceptar ayuda no imponga sacrificios a su madre.",[[2213606,2214320],[2215219,2215943]],1],
+   [92,"primo-mercedes","edmond-dantes","Reconocimiento de Edmond","El general pronuncia el nombre de Dantès tras verlo con la ropa de marinero.",[[2230662,2231783]],0],
+   [92,"primo-mercedes","residencia-morcerf","Último regreso","Fernand llega a casa, presencia la marcha del coche y se oye un disparo en el dormitorio.",[[2231959,2233201],[2233290,2233520]],0],
+   [93,"noirtier","vaso-valentine","Petición de comprobación","Noirtier pide recuperar el vaso y la botella y pregunta por qué están vacíos.",[[2239415,2239721],[2239810,2240164]],0],
+   [93,"hijo-morrel","valentine","Auxilio en la escalera","Maximilien encuentra a Valentine caída y presencia una segunda crisis mientras conversan.",[[2245711,2247095]],0]
   ]){
    const type="Ficción · "+label,claimStatus=attributed?"declaracion_en_ficcion":"relacion_narrativa";
    let prior=book.relationships.find(x=>x.a===a&&x.b===b);
