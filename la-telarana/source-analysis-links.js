@@ -118,6 +118,15 @@ function cell(source){
   a.setAttribute("aria-label",privateViews[source.order]?"Abrir el análisis visual privado de "+label+" · capítulo 3 en otra pestaña":source.order===15?"Abrir el análisis y el texto por páginas de F15":source.order===5?"Abrir el análisis y las referencias documentales de "+label:locatorsOnly?"Abrir las extracciones y localizadores de "+label:"Abrir la vista pública de "+label+" con transcripción íntegra");
   td.appendChild(a);
  }
+ if(source.book && source.readings?.length){
+  const first=document.createElement("a");
+  first.href=source.readings[0].url;
+  first.target="_blank";first.rel="noopener noreferrer";
+  first.className="sources-open-link";
+  first.textContent="Análisis por capítulos ↗";
+  first.setAttribute("aria-label","Ver referencias por capítulos de "+source.title);
+  td.appendChild(first);
+ }
  var note=document.createElement("small");
  note.className="sources-analysis-note";
  note.textContent=source.book?"Texto no público por derechos de autor; acceso solo del propietario.":source.order===15?"Documento íntegro con referencias por página.":source.order===5?"Análisis documental público. La copia literal se conserva en privado.":locatorsOnly?"Localizadores públicos. La transcripción íntegra está en Drive institucional.":url?"Transcripción íntegra pública con extracciones señaladas.":"Vista de análisis en preparación.";

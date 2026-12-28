@@ -1,3 +1,4 @@
+import {bookReadings,chapterMap,packageBook,publicChapter} from "./telarana-book-readings.mjs";
 import {libraryChapters} from "./build-telarana-sources.mjs";
 /* Regresión del catálogo público y tabla de fuentes: porcentajes, enlaces, roles y diseño sin salto. */
 import assert from "node:assert/strict";
@@ -222,6 +223,40 @@ assert.equal(atChapter(90,15).length,2);
 assert.equal(atChapter(90,26).length,0);
 assert.match(atChapter(91,5)[0].label,/Capítulo 5/);
 console.log("Biblioteca de Montecristo · "+linked.size+" infografías enlazadas por capítulo.");
+
+// Una ficha de capítulo no revela el libro ni duplica el gráfico de la Biblioteca.
+{
+ const fixture={id:"libro-prueba",slug:"prueba",order:990,title:"Ejemplo",sourceUrl:"https://example.org/?libro=prueba",
+  canonicalDriveReview:{readbackVerified:true,totalUnits:100,sha256:"edicion"},
+  entities:[{id:"a",name:"A",kind:"Persona",note:"Mención",characterRange:[2,8],text:"FRAGMENTO_RESERVADO",
+    chapterReferences:[{characterRange:[61,64]}]},{id:"b",name:"B",kind:"Persona",note:"Mención",characterRange:[68,71]}],
+  relationships:[{a:"a",b:"b",source:"https://example.org/documento",type:"Contraste",note:"Fuente independiente"}]};
+ const sections=[["Uno",0,30],["Dos",30,60],["Tres",60,100]];
+ const figures=[{id:"video",label:"Uno",sections:[0]}];
+ const ideas=[{id:"concepto",title:"Idea",statement:"Tesis",evidence:[{sourceId:fixture.id,characterRange:[65,77]}]}];
+ const view=bookReadings(fixture,sections,ideas,figures);
+ const [first,third,other]=view.chapters;
+ assert.deepEqual(view.chapters.map(c=>c.number),[1,3,0]);
+ assert.deepEqual(packageBook(view).map(r=>r.section),[0,2]);
+ assert.equal(chapterMap(view,third).counts.idea,1);
+ assert.equal(chapterMap(view,third).counts.entidad,2);
+ assert.equal(chapterMap(view,other).entries[0].mode,"externo");
+ assert.deepEqual(chapterMap(view,first).entries[0].offset,[2,8]);
+ const html=publicChapter(view,first);
+ assert(!/private-published-transcript|FRAGMENTO_RESERVADO|data:image/.test(html));
+ assert(html.includes("&amp;video=video#infografia-capitulo"));
+ assert(!publicChapter(view,third).includes("#infografia-capitulo"));
+ assert.throws(()=>bookReadings(fixture,[["Uno",0,101]],ideas,figures),/fuera de la edición/);
+ assert.throws(()=>bookReadings({...fixture,order:83},sections,ideas,figures),/Revisar posiciones/);
+ const sample=sourceBooks.find(b=>b.order===83);
+ const routes=[{section:0,url:"/la-telarana/lectura/libros/f83/1.html"}];
+ const body=new Elem("tbody");
+ table.mount({engine:{entries:()=>[{...sample,readings:routes}]},body,search:new Elem("input"),
+  type:booksType,sort:new Elem("select"),count:new Elem("p")});
+ const row=body.children[0];
+ assert(row.children[1].children[0].children[1].children[0].children[0].children.some(c=>c.href===routes[0].url));
+ assert(row.children[7].children.some(c=>c.href===routes[0].url));
+}
 
 const f91Analysis=booksBody.children.find(row=>row.children[0].children[0].textContent==="F91").children[7];
 assert.equal(f91Analysis.children[0].href,"/la-telarana/lectura/f91-03/");

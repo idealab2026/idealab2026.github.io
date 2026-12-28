@@ -1,5 +1,6 @@
 // Proyección de los dos grafos publicados. No hay un tercer inventario que mantener.
 import assert from "node:assert/strict";
+import {bookReadings,packageBook} from "./telarana-book-readings.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
@@ -60,7 +61,7 @@ function chapterSections(label,slug,sections) {
  return new RegExp("^(?:Capítulo )?"+n+"(?:\\.|$)").test(sections[n-1]?.title)?[n-1]:[];
 }
 
-export function buildSources(base, graph) {
+export function buildSources(base, graph, output) {
  const graphicsFor = libraryChapters(path.join(base,"..","biblioteca-montecristo"));
  const read = name => fs.readFileSync(path.join(base, name), "utf8");
  const {window:w, filters, entries} = graph;
@@ -96,8 +97,11 @@ export function buildSources(base, graph) {
   ]));
   const {order,book,title,duplicateOf,progress,percent,percentInherited,sourceUrl,type,creator,
          participants,chapterEntitiesByNumber} = s;
+  const info=books.get(id);
+  const graphics=book?graphicsFor(info,progress.sections):undefined;
+  const readings=book?packageBook(bookReadings(info,w.IdeaLabBookChapters.bounds(info.slug),ideas,graphics),output):undefined;
   return {order,book,title,duplicateOf,progress,percent,percentInherited,sourceUrl,type,creator,
-          graphics:book?graphicsFor(books.get(id),progress.sections):undefined,
+          graphics,readings,
           participants,chapterEntitiesByNumber,ideaSource:id,chapterIdeas,
           entities:members.map(n=>n.name),entityIds:members.map(n=>n.id),
           ideas:ideas.map(n=>n.title),ideaIds:ideas.map(n=>n.id),ideaCoverage:filters.ideaCoverage(p,chapters)};
