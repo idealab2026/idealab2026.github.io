@@ -45420,7 +45420,12 @@
    [60,1504151,1523242,"cf3147551b0a75bf35bb9abe3393bec8a171c9e61d21172945e0cb38c65f3e48","Montecristo aconseja cerrar el compromiso con Franz. La dirección de la casa de Auteuil altera a Villefort. El conde averigua cómo visitar una estación de la línea telegráfica de España."],
    [61,1523242,1542607,"c85958bab82bfc0b69f1a19b57181746aa2e80cccb30db46c601234561eea6b1","El conde paga al empleado del telégrafo para sustituir tres señales. Danglars vende al circular una falsa noticia sobre don Carlos. El desmentido invierte el movimiento de los fondos españoles."],
    [62,1542607,1560709,"6e1ee27a103efc469082c67dabc5b2097319bf997aaecb7e2d5b90b17b6c9c3d","En la cena de Auteuil, Bertuccio reconoce a la mujer del jardín en la baronesa, ve vivo a Villefort y pronuncia el nombre de Benedetto al mirar a Andrea."],
-   [63,1560709,1582738,"939a32e4778be44108341f27964cbc4ed86f7d67ad9e671c8c26c5c6e2a0ad62","Tras servir peces transportados vivos desde muy lejos, Montecristo lleva a sus invitados al jardín. Relata el hallazgo de un recién nacido en un cofre. Villefort y la baronesa conciertan una cita."]
+   [63,1560709,1582738,"939a32e4778be44108341f27964cbc4ed86f7d67ad9e671c8c26c5c6e2a0ad62","Tras servir peces transportados vivos desde muy lejos, Montecristo lleva a sus invitados al jardín. Relata el hallazgo de un recién nacido en un cofre. Villefort y la baronesa conciertan una cita."],
+   [64,1582738,1600982,"5a2866edd1b7f6f0e5742509ee0bf1ea228ad95c7d5990c2e75fb64cdf491f07","Caderousse reconoce a Benedetto bajo el nombre de Andrea Cavalcanti. Obtiene diez luises y la promesa de cobrar personalmente la misma suma cada mes."],
+   [65,1600982,1622459,"ea1a3cf6803a576931bd6df654cfcda40ca6b76e2a0d853f851b65459382be76","Danglars reclama a Hermine la cuarta parte de una pérdida de setecientos mil francos. La discusión sobre las noticias de Debray termina con una alusión a Villefort y al primer marido de la baronesa."],
+   [66,1622459,1641736,"173766e19e93e109719f9f5c466207a0781ec44d1362f5ca77646e8c92fec06b","Danglars manifiesta su preferencia por Andrea frente a Albert. Montecristo le sugiere que investigue en Janina la actuación de Fernand durante la caída de Alí Tebelin."],
+   [67,1641736,1667771,"c64cf33a1b232554b9fad0209f661012bc1b843aa2813c6c2b9253929833bfe7","Villefort cuenta a Hermine que no encontró el cofre. La marca de media toalla conduce a un niño dejado en el hospicio. Otra mujer presentó la mitad restante y el rastro se perdió."],
+   [68,1667771,1683026,"80081fe1d31e162cc67967f4d21d2e6ad07ef369b432c82e1120c04d3dd529f9","Albert admite sus reservas ante la boda y quiere llevar a Andrea al baile. Montecristo acepta una invitación indirecta y rehúsa responder por un hombre al que acaba de conocer."]
   ];
   for(const [chapter,start,end,sha256,description] of batches){
    if(start!==book.canonicalDriveReview.batches.at(-1).end)throw Error("F83 · Falta un tramo en "+chapter);
@@ -45452,7 +45457,10 @@
    [60,"linea-bayona","Telégrafo óptico de la línea de Bayona","Infraestructura en la novela","El conde pide indicaciones para ver cómo funciona la línea.",[1521971,1522169]],
    [61,"telegrafista-montlhery","Telegrafista de Montlhéry","Personaje ficticio","El empleado cultiva su jardín y repite señales cuyo contenido ignora.",[1523596,1524636]],
    [61,"parte-bourges","Falso despacho sobre la fuga de don Carlos","Documento ficticio","El Messager difunde la noticia y el Moniteur la desmiente.",[1541097,1541613]],
-   [63,"cofre-auteuil","Cofre del jardín de Auteuil","Objeto ficticio","Montecristo asegura delante de los invitados que unos trabajadores hallaron restos de un cofre con un recién nacido.",[1579936,1580419]]
+   [63,"cofre-auteuil","Cofre del jardín de Auteuil","Objeto ficticio","Montecristo asegura delante de los invitados que unos trabajadores hallaron restos de un cofre con un recién nacido.",[1579936,1580419]],
+   [64,"renta-caderousse","Asignación mensual de Caderousse","Acuerdo ficticio","Andrea entrega diez luises y promete repetir el pago mientras perciba su propia renta.",[1595941,1595983]],
+   [65,"cornelie-danglars","Cornélie, camarera de la baronesa Danglars","Personaje ficticio","La camarera de confianza interviene al regreso de la baronesa.",[1603269,1603640]],
+   [67,"toalla-hospicio","Toalla partida del hospicio","Objeto ficticio","Según Villefort, la tela que envolvía al niño llevaba parte de una corona y una H. Hermine reconoce la marca.",[1663295,1663784]]
   ]){
    if(byId.has(id))throw Error("F83 · Identidad repetida "+id);
    const item={id,name,kind,subtitle:"Universo narrativo · F83 · capítulo "+chapter,note:"Capítulo "+chapter+" · "+note,characterRange,archiveSha256,ontology:"fiction"};
@@ -45626,7 +45634,48 @@
    [63,"mayor-cavalcanti","",[[1564721,1564737],[1581268,1581284]]],
    [63,"baptistin","",[[1566137,1566146]]],
    [63,"paris","",[[1565694,1565699]]],
-   [63,"roma","",[[1566946,1566950],[1567512,1567516]]]
+   [63,"roma","",[[1566946,1566950],[1567512,1567516]]],
+   [64,"renta-caderousse","Andrea entrega diez luises y promete repetir el pago mientras perciba su propia renta.",[[1596103,1596468]]],
+   [64,"andrea-cavalcanti","",[[1584090,1584096],[1586910,1586916],[1587329,1587335],[1588267,1588273],[1589113,1589119],[1589643,1589649],[1590329,1590335],[1590574,1590580],[1591002,1591008],[1591248,1591254],[1591871,1591877],[1593122,1593128],[1593697,1593703],[1594703,1594709],[1595137,1595143],[1595220,1595226],[1595931,1595937],[1597460,1597466],[1597927,1597933],[1598765,1598771],[1599351,1599357],[1600163,1600169],[1600323,1600329],[1600513,1600519],[1600591,1600597],[1600898,1600904]]],
+   [64,"caderousse","",[[1592009,1592019],[1593620,1593630],[1593978,1593988],[1594590,1594600],[1595542,1595552],[1595953,1595963],[1596003,1596013],[1598020,1598030],[1599076,1599086],[1599466,1599476],[1599900,1599910],[1600230,1600240],[1600541,1600551],[1600661,1600671]]],
+   [64,"benedetto","",[[1589864,1589873],[1592466,1592475],[1593766,1593775],[1600808,1600817]]],
+   [64,"huesped-rico-hotel","",[[1583373,1583385],[1587672,1587684],[1597043,1597055]]],
+   [64,"madame-nargonne","",[[1582977,1582992],[1583157,1583172],[1583486,1583501],[1583604,1583619]]],
+   [64,"villefort","",[[1583061,1583079],[1583442,1583460]]],
+   [64,"heloise-villefort","",[[1582880,1582899],[1583409,1583428]]],
+   [64,"danglars","",[[1583221,1583235]]],
+   [64,"paris","",[[1582937,1582942],[1584593,1584598],[1589359,1589364],[1589634,1589639],[1591743,1591748],[1599743,1599748]]],
+   [65,"madame-nargonne","",[[1601978,1601993],[1602133,1602140],[1602434,1602441],[1602804,1602819],[1602940,1602955],[1603540,1603555],[1603781,1603796],[1603882,1603897],[1603969,1603984],[1604434,1604449],[1605154,1605169],[1605219,1605234],[1605429,1605436],[1605899,1605914],[1607689,1607704],[1607948,1607963],[1609390,1609397],[1617012,1617019],[1618681,1618688],[1621839,1621854],[1622391,1622406]]],
+   [65,"danglars","",[[1601634,1601648],[1602544,1602558]]],
+   [65,"villefort","",[[1619858,1619876],[1620703,1620721]]],
+   [65,"debray","",[[1601265,1601271],[1601394,1601400],[1601841,1601847],[1602097,1602103],[1602148,1602154],[1602448,1602454],[1603115,1603121],[1603844,1603850],[1604909,1604915],[1605684,1605690],[1605816,1605822],[1606043,1606049],[1606331,1606337],[1606350,1606356],[1606622,1606628],[1606652,1606658],[1607600,1607606],[1607934,1607940],[1608191,1608197],[1608391,1608397],[1608831,1608837],[1614301,1614307],[1614947,1614953],[1615111,1615117],[1615287,1615293],[1617694,1617700],[1618730,1618736],[1618911,1618917],[1619892,1619898],[1621427,1621433]]],
+   [65,"espana","",[[1613575,1613581],[1614373,1614379]]],
+   [66,"danglars","",[[1623723,1623737],[1630125,1630139],[1631277,1631291],[1633103,1633117],[1637134,1637148]]],
+   [66,"huesped-rico-hotel","",[[1623652,1623664],[1624165,1624177],[1624955,1624967],[1627482,1627494],[1627663,1627675],[1627827,1627839],[1628896,1628908],[1629133,1629145],[1631298,1631310],[1632036,1632048],[1638276,1638288],[1639146,1639158],[1640071,1640083]]],
+   [66,"andrea-cavalcanti","",[[1636483,1636489],[1637126,1637132],[1639086,1639103]]],
+   [66,"albert-morcerf","",[[1637322,1637328],[1637350,1637356],[1637600,1637606],[1638403,1638409],[1639106,1639123]]],
+   [66,"primo-mercedes","",[[1639428,1639444],[1640231,1640238],[1640330,1640337],[1640354,1640369],[1640525,1640532],[1640804,1640819],[1641307,1641314]]],
+   [66,"ali-pacha","",[[1641276,1641287]]],
+   [66,"madame-nargonne","",[[1622665,1622680],[1622770,1622785]]],
+   [66,"janina","",[[1641138,1641144],[1641218,1641224]]],
+   [66,"espana","",[[1625755,1625761],[1625846,1625852],[1626103,1626109],[1627041,1627047],[1630520,1630526]]],
+   [66,"francia","",[[1628025,1628032],[1635658,1635665]]],
+   [66,"italia","",[[1635588,1635594]]],
+   [67,"toalla-hospicio","Según Villefort, la tela que envolvía al niño llevaba parte de una corona y una H. Hermine reconoce la marca.",[[1664036,1664210]]],
+   [67,"villefort","",[[1643327,1643345],[1643639,1643657],[1650475,1650493]]],
+   [67,"madame-nargonne","",[[1641962,1641977],[1642043,1642058],[1642795,1642810],[1643147,1643162],[1643367,1643382],[1644253,1644268],[1645144,1645159],[1645596,1645611],[1645780,1645795],[1648422,1648437],[1649110,1649117],[1650070,1650085],[1650445,1650460],[1651505,1651520],[1657052,1657067],[1658249,1658256],[1660241,1660256],[1660546,1660561],[1660781,1660788],[1660952,1660967],[1661193,1661208],[1661785,1661800],[1661914,1661929],[1663047,1663062],[1663610,1663625],[1663706,1663713],[1664551,1664566],[1665177,1665192],[1667588,1667603]]],
+   [67,"huesped-rico-hotel","",[[1649340,1649352],[1650228,1650240],[1662069,1662081],[1665152,1665164],[1667168,1667180]]],
+   [67,"casa-auteuil","",[[1654048,1654055]]],
+   [68,"eugenie-danglars","Albert habla de la hija de Danglars como posible esposa.",[[1671412,1671864]]],
+   [68,"huesped-rico-hotel","",[[1668442,1668454],[1668862,1668874],[1669253,1669265],[1669525,1669537],[1669815,1669827],[1671792,1671804],[1672635,1672647],[1674204,1674216],[1675142,1675154],[1675330,1675342],[1676286,1676298],[1676495,1676507],[1679483,1679495]]],
+   [68,"albert-morcerf","",[[1668271,1668277],[1669581,1669587],[1672667,1672673],[1674270,1674276],[1674734,1674740],[1676450,1676456],[1676845,1676851],[1677243,1677249],[1679534,1679540],[1681561,1681567],[1682362,1682368]]],
+   [68,"mercedes","",[[1679455,1679473]]],
+   [68,"andrea-cavalcanti","",[[1670186,1670203],[1670263,1670269],[1670710,1670727],[1670745,1670751],[1678533,1678550]]],
+   [68,"danglars","",[[1670036,1670050],[1670579,1670593],[1670785,1670799],[1675646,1675660],[1676358,1676372],[1677072,1677086],[1677383,1677397],[1677683,1677697],[1677763,1677777],[1680845,1680859],[1681769,1681783]]],
+   [68,"madame-nargonne","",[[1667933,1667948],[1671210,1671225]]],
+   [68,"villefort","",[[1668004,1668022],[1675555,1675573],[1676194,1676212],[1680965,1680983]]],
+   [68,"hijo-morrel","",[[1670844,1670861]]],
+   [68,"bertuccio","",[[1682457,1682466],[1682747,1682756],[1682900,1682909]]]
   ]){
    const item=byId.get(id);
    const note=detail||"Mención de "+item.name+" en el capítulo "+chapter+".";
@@ -45688,7 +45737,21 @@
    [62,"bertuccio","villefort","Rectificación de un recuerdo","La presencia de Villefort obliga a Bertuccio a reconocer que sobrevivió a la cuchillada.",[[1558370,1558484],[1558573,1559407]],0],
    [62,"bertuccio","andrea-cavalcanti","Reconocimiento de Andrea","Cuando el conde le señala al joven Cavalcanti, Bertuccio lo llama Benedetto.",[[1559543,1559982]],1],
    [63,"huesped-rico-hotel","cofre-auteuil","Hallazgo alegado","El conde atribuye el descubrimiento a los obreros que removieron la tierra.",[[1579936,1580419]],1],
-   [63,"villefort","madame-nargonne","Cita en el tribunal","Villefort pide hablar con la baronesa al día siguiente y ella acepta.",[[1582292,1582571]],0]
+   [63,"villefort","madame-nargonne","Cita en el tribunal","Villefort pide hablar con la baronesa al día siguiente y ella acepta.",[[1582292,1582571]],0],
+   [64,"andrea-cavalcanti","benedetto","Identidad asumida","Andrea responde al nombre de Benedetto y reconoce a su antiguo compañero.",[[1593467,1594365]],0],
+   [64,"caderousse","andrea-cavalcanti","Presión sobre un antiguo compañero","Caderousse advierte a Andrea que una detención revelaría el origen del dinero y su fuga de Tolón.",[[1597999,1598762]],0],
+   [64,"andrea-cavalcanti","renta-caderousse","Pago condicionado","Andrea accede a entregar la cantidad en persona.",[[1595941,1595983],[1596103,1596468]],0],
+   [65,"danglars","madame-nargonne","Reclamación de 175.000 francos","El banquero exige a su esposa la misma proporción que dice repartir con ella al ganar.",[[1614184,1614761],[1614850,1615134]],1],
+   [65,"danglars","debray","Atribución de la información","Danglars dice que Hermine dedujo la entrada de don Carlos en España de una conversación con Debray.",[[1614184,1614573]],1],
+   [66,"danglars","andrea-cavalcanti","Preferencia matrimonial","Danglars dice preferir a Andrea antes que a Albert al comparar el prestigio de sus apellidos.",[[1638638,1639225]],0],
+   [66,"huesped-rico-hotel","danglars","Propuesta de indagación","El conde propone escribir al corresponsal de Janina y el banquero acepta.",[[1641133,1641414]],0],
+   [66,"danglars","primo-mercedes","Consulta sobre el pasado","Danglars se dispone a averiguar el papel de Fernand en el desastre de Alí. Todavía no hay respuesta del corresponsal.",[[1640107,1640239],[1641133,1641414]],1],
+   [67,"villefort","cofre-auteuil","Búsqueda infructuosa","Villefort dice que el cofre ya no estaba en el jardín cuando volvió a buscarlo.",[[1655692,1657092]],1],
+   [67,"villefort","madame-nargonne","Noticia del hijo","Villefort explica a Hermine cómo identificó la tela y dónde se perdió el rastro del niño.",[[1663295,1664545]],1],
+   [67,"villefort","huesped-rico-hotel","Propósito de investigación","El procurador se da menos de ocho días para averiguar quién es su anfitrión y por qué habló del jardín.",[[1666953,1667391]],1],
+   [68,"albert-morcerf","andrea-cavalcanti","Propuesta de invitación","Albert pide al conde que lleve a Andrea Cavalcanti.",[[1678398,1678592]],0],
+   [68,"albert-morcerf","mercedes","Petición transmitida","Albert invoca el deseo de su madre para que Montecristo acuda al baile.",[[1679122,1679688]],1],
+   [68,"huesped-rico-hotel","bertuccio","Viaje a Normandía","Tras recibir su informe, el conde sugiere a Bertuccio buscar un terreno y el mayordomo sale esa noche.",[[1682579,1683024]],0]
   ]){
    const type="Ficción · "+label,claimStatus=attributed?"declaracion_en_ficcion":"relacion_narrativa";
    let prior=book.relationships.find(x=>x.a===a&&x.b===b);
