@@ -45425,7 +45425,12 @@
    [65,1600982,1622459,"ea1a3cf6803a576931bd6df654cfcda40ca6b76e2a0d853f851b65459382be76","Danglars reclama a Hermine la cuarta parte de una pérdida de setecientos mil francos. La discusión sobre las noticias de Debray termina con una alusión a Villefort y al primer marido de la baronesa."],
    [66,1622459,1641736,"173766e19e93e109719f9f5c466207a0781ec44d1362f5ca77646e8c92fec06b","Danglars manifiesta su preferencia por Andrea frente a Albert. Montecristo le sugiere que investigue en Janina la actuación de Fernand durante la caída de Alí Tebelin."],
    [67,1641736,1667771,"c64cf33a1b232554b9fad0209f661012bc1b843aa2813c6c2b9253929833bfe7","Villefort cuenta a Hermine que no encontró el cofre. La marca de media toalla conduce a un niño dejado en el hospicio. Otra mujer presentó la mitad restante y el rastro se perdió."],
-   [68,1667771,1683026,"80081fe1d31e162cc67967f4d21d2e6ad07ef369b432c82e1120c04d3dd529f9","Albert admite sus reservas ante la boda y quiere llevar a Andrea al baile. Montecristo acepta una invitación indirecta y rehúsa responder por un hombre al que acaba de conocer."]
+   [68,1667771,1683026,"80081fe1d31e162cc67967f4d21d2e6ad07ef369b432c82e1120c04d3dd529f9","Albert admite sus reservas ante la boda y quiere llevar a Andrea al baile. Montecristo acepta una invitación indirecta y rehúsa responder por un hombre al que acaba de conocer."],
+   [69,1683026,1703222,"8e5eca4d69b221b04518430d008dad7b83c3379bb74cc051289f87c30bc34350","Villefort se presenta como enviado del prefecto para interrogar a Busoni y a Wilmore. Tras la visita, Wilmore se quita los postizos y reaparece Montecristo."],
+   [70,1703222,1721066,"9009d4576c5c960e5bc34e4e67d99dc112f8f325b48f3ecf5de5c5ed31c87d12","Montecristo da a Danglars la noticia de una quiebra. En los salones de los Morcerf, Mercédès advierte que el conde rehúsa cuanto le ofrecen y pide a Albert que repare en ello."],
+   [71,1721066,1729295,"b1c75baecfc2ebcdd329df0fe49aacb613b57dd3bedc159bc0deef535e51746d","Mercédès ofrece fruta y pide una señal de amistad. Montecristo alude al perdón concedido a una mujer de Malta. Albert comunica la muerte del marqués de Saint-Méran."],
+   [72,1729295,1753982,"48b3417b55afaaecdde9530812b99f3d313709fd697f7011f7d6a71b5d66a688","La marquesa llega viuda y reclama que Valentine se case cuanto antes. La salud de la abuela empeora y la familia avisa al médico de un episodio nocturno junto al vaso."],
+   [73,1753982,1811532,"41fdd70a02ed325d79cbcf1add894bd002faef6dadf34c97833a78316d880d1a","Tras la muerte de la marquesa, d’Avrigny comunica sus sospechas a Villefort. Maximilien oye la conversación y obtiene de Noirtier la promesa de impedir la firma del contrato."]
   ];
   for(const [chapter,start,end,sha256,description] of batches){
    if(start!==book.canonicalDriveReview.batches.at(-1).end)throw Error("F83 · Falta un tramo en "+chapter);
@@ -45460,7 +45465,11 @@
    [63,"cofre-auteuil","Cofre del jardín de Auteuil","Objeto ficticio","Montecristo asegura delante de los invitados que unos trabajadores hallaron restos de un cofre con un recién nacido.",[1579936,1580419]],
    [64,"renta-caderousse","Asignación mensual de Caderousse","Acuerdo ficticio","Andrea entrega diez luises y promete repetir el pago mientras perciba su propia renta.",[1595941,1595983]],
    [65,"cornelie-danglars","Cornélie, camarera de la baronesa Danglars","Personaje ficticio","La camarera de confianza interviene al regreso de la baronesa.",[1603269,1603640]],
-   [67,"toalla-hospicio","Toalla partida del hospicio","Objeto ficticio","Según Villefort, la tela que envolvía al niño llevaba parte de una corona y una H. Hermine reconoce la marca.",[1663295,1663784]]
+   [67,"toalla-hospicio","Toalla partida del hospicio","Objeto ficticio","Según Villefort, la tela que envolvía al niño llevaba parte de una corona y una H. Hermine reconoce la marca.",[1663295,1663784]],
+   [69,"zaccone","Señor de Zaccone","Identidad atribuida en la ficción","Nombre que el abate da al visitante cuando este pregunta por Montecristo.",[1689243,1689338]],
+   [70,"franck-poulmann","Casa Franck y Poulmann","Casa bancaria en la novela","El conde anuncia en la fiesta la quiebra de los banqueros de Fráncfort.",[1716099,1716344]],
+   [72,"d-avrigny","Doctor d’Avrigny","Personaje ficticio","Médico al que comunican la agitación nocturna de la marquesa.",[1752217,1752818]],
+   [72,"vaso-marquesa","Vaso de la marquesa de Saint-Méran","Objeto ficticio","Al médico le refieren el ruido que la enferma dice haber oído durante el sueño.",[1752217,1752818]]
   ]){
    if(byId.has(id))throw Error("F83 · Identidad repetida "+id);
    const item={id,name,kind,subtitle:"Universo narrativo · F83 · capítulo "+chapter,note:"Capítulo "+chapter+" · "+note,characterRange,archiveSha256,ontology:"fiction"};
@@ -45675,7 +45684,44 @@
    [68,"madame-nargonne","",[[1667933,1667948],[1671210,1671225]]],
    [68,"villefort","",[[1668004,1668022],[1675555,1675573],[1676194,1676212],[1680965,1680983]]],
    [68,"hijo-morrel","",[[1670844,1670861]]],
-   [68,"bertuccio","",[[1682457,1682466],[1682747,1682756],[1682900,1682909]]]
+   [68,"bertuccio","",[[1682457,1682466],[1682747,1682756],[1682900,1682909]]],
+   [69,"zaccone","Nombre que el abate da al visitante cuando este pregunta por Montecristo.",[[1689427,1689744]]],
+   [69,"identidad-lord-wilmore","",[[1683749,1683756],[1685807,1685819],[1692934,1692941],[1695299,1695311],[1695346,1695358],[1695516,1695528],[1696161,1696173],[1696445,1696457],[1697136,1697148],[1697393,1697405],[1698525,1698537],[1698845,1698857],[1699793,1699805],[1700045,1700057],[1700295,1700307],[1702449,1702461],[1702576,1702583]]],
+   [69,"huesped-rico-hotel","",[[1683264,1683276],[1683696,1683708],[1689272,1689284],[1689454,1689466],[1689471,1689483],[1689628,1689640],[1691129,1691141],[1693334,1693346],[1694001,1694013],[1698897,1698909],[1698977,1698989],[1702877,1702889]]],
+   [69,"villefort","",[[1683157,1683175],[1683616,1683634],[1683997,1684015],[1695131,1695149],[1702994,1703012]]],
+   [69,"identidad-abate-visitante","",[[1683874,1683880],[1686438,1686444],[1687653,1687659],[1698827,1698833]]],
+   [69,"paris","",[[1683786,1683791],[1684244,1684249],[1685257,1685262],[1685443,1685448],[1687912,1687917],[1692965,1692970],[1693584,1693589]]],
+   [69,"casa-auteuil","",[[1683303,1683310],[1694026,1694033],[1700463,1700470],[1700674,1700681],[1703212,1703219]]],
+   [69,"malta","",[[1689843,1689848]]],
+   [70,"franck-poulmann","El conde anuncia en la fiesta la quiebra de los banqueros de Fráncfort.",[[1716433,1716676]]],
+   [70,"huesped-rico-hotel","",[[1707352,1707364],[1707697,1707709],[1707730,1707742],[1709519,1709531],[1710520,1710532],[1712264,1712276],[1712565,1712577],[1713228,1713240],[1713698,1713710],[1714670,1714682],[1715392,1715404],[1716120,1716132],[1716836,1716848],[1716977,1716989],[1717247,1717259],[1717404,1717416],[1717602,1717614],[1720377,1720389]]],
+   [70,"albert-morcerf","",[[1706969,1706975],[1707101,1707107],[1709247,1709253],[1709292,1709298],[1712294,1712300],[1712382,1712388],[1714845,1714851],[1715866,1715872],[1717749,1717755],[1718390,1718396],[1718415,1718421],[1718531,1718537],[1718615,1718621],[1718803,1718809]]],
+   [70,"mercedes","",[[1704797,1704815],[1704966,1704984],[1718035,1718043],[1718158,1718166],[1718403,1718411],[1719438,1719446],[1719928,1719936],[1720320,1720328],[1720611,1720619]]],
+   [70,"madame-nargonne","",[[1705148,1705163],[1705606,1705621],[1706988,1707006]]],
+   [70,"paris","",[[1707544,1707549],[1708225,1708230],[1708606,1708611]]],
+   [70,"francia","",[[1714561,1714568],[1716190,1716197]]],
+   [71,"huesped-rico-hotel","",[[1721725,1721737],[1721969,1721981],[1722228,1722240],[1722772,1722784],[1723407,1723419],[1723797,1723809],[1724727,1724739],[1725024,1725036],[1726642,1726654],[1726758,1726770],[1726961,1726973],[1728435,1728447]]],
+   [71,"mercedes","",[[1721532,1721540],[1721891,1721899],[1722727,1722735],[1722848,1722856],[1723016,1723024],[1723388,1723396],[1728558,1728566]]],
+   [71,"albert-morcerf","",[[1727070,1727076],[1728222,1728228],[1728231,1728237],[1729023,1729029]]],
+   [71,"marsella","",[[1727559,1727567]]],
+   [71,"malta","",[[1725555,1725560],[1726273,1726278],[1726375,1726380],[1726406,1726411]]],
+   [71,"francia","",[[1722529,1722536],[1723622,1723629],[1723651,1723658]]],
+   [72,"marquesa-saint-meran","",[[1734611,1734632],[1736915,1736936],[1737465,1737486],[1738763,1738784],[1739343,1739364],[1739975,1739996],[1741092,1741113],[1742491,1742512],[1742815,1742836],[1743947,1743968],[1748836,1748857],[1749207,1749228],[1749472,1749493],[1749634,1749655],[1749821,1749842],[1752503,1752524]]],
+   [72,"villefort","",[[1737901,1737919],[1737973,1737991],[1748452,1748470]]],
+   [72,"valentine","",[[1734786,1734795],[1736371,1736380],[1737757,1737766],[1737882,1737891],[1738066,1738075],[1738471,1738480],[1738643,1738652],[1739391,1739400],[1739494,1739503],[1740361,1740370],[1740854,1740863],[1741008,1741017],[1741425,1741434],[1741598,1741607],[1741758,1741767],[1742034,1742043],[1742405,1742414],[1742624,1742633],[1742675,1742684],[1743844,1743853],[1744116,1744125],[1744595,1744604],[1744921,1744930],[1745980,1745989],[1746523,1746532],[1747776,1747785],[1747815,1747824],[1748175,1748184],[1748478,1748487],[1748958,1748967],[1749156,1749165],[1749802,1749811],[1750163,1750172],[1750305,1750314],[1750498,1750507],[1751094,1751103],[1751420,1751429],[1752116,1752125],[1752182,1752191],[1752611,1752620],[1752853,1752862],[1753126,1753135],[1753310,1753319],[1753541,1753550]]],
+   [72,"noirtier","",[[1733923,1733931],[1738525,1738533],[1739704,1739712],[1740059,1740067],[1740236,1740244],[1740389,1740397],[1740529,1740537],[1741044,1741052],[1741361,1741369],[1743574,1743582],[1751943,1751951]]],
+   [72,"franz-epinay","",[[1743071,1743085]]],
+   [72,"heloise-villefort","",[[1729624,1729643],[1738139,1738158],[1739075,1739094],[1739472,1739491],[1746456,1746475],[1750887,1750906]]],
+   [72,"d-avrigny","",[[1750527,1750534],[1750663,1750670],[1750710,1750717],[1751148,1751155],[1751397,1751404],[1751749,1751756]]],
+   [73,"hijo-morrel","",[[1754986,1754996],[1755397,1755407],[1757188,1757198],[1758277,1758287],[1758633,1758643],[1759099,1759109],[1759940,1759950],[1760473,1760483],[1761036,1761046],[1761333,1761343],[1761754,1761764],[1763546,1763556],[1764045,1764055],[1764737,1764747],[1764815,1764825],[1764844,1764854],[1764881,1764891],[1767012,1767022],[1767202,1767212],[1767221,1767231],[1767811,1767821],[1768713,1768723],[1768865,1768875],[1769341,1769351],[1769582,1769592],[1769930,1769940],[1771454,1771464],[1774466,1774476],[1775170,1775180],[1775343,1775353],[1778165,1778175],[1779509,1779519],[1799835,1799845],[1801619,1801629],[1801797,1801814],[1801961,1801971],[1802219,1802229],[1802440,1802457],[1802796,1802806],[1803266,1803276],[1805419,1805429],[1810110,1810120]]],
+   [73,"valentine","",[[1754545,1754554],[1754966,1754975],[1755085,1755094],[1755359,1755368],[1756188,1756197],[1756453,1756462],[1757159,1757168],[1757211,1757220],[1757323,1757332],[1757937,1757946],[1757999,1758008],[1758299,1758308],[1758515,1758524],[1759018,1759027],[1759134,1759143],[1759879,1759888],[1759999,1760008],[1760309,1760318],[1760611,1760620],[1760973,1760982],[1761314,1761323],[1761771,1761780],[1762570,1762579],[1763079,1763088],[1763101,1763110],[1763616,1763625],[1763675,1763684],[1763777,1763786],[1763790,1763799],[1764637,1764646],[1764832,1764841],[1765042,1765051],[1765707,1765716],[1766755,1766764],[1767107,1767116],[1767411,1767420],[1767456,1767465],[1768115,1768124],[1768471,1768480],[1768794,1768803],[1769229,1769238],[1770048,1770057],[1770198,1770207],[1770721,1770730],[1771036,1771045],[1771422,1771431],[1771594,1771603],[1771655,1771664],[1771888,1771897],[1772033,1772042],[1772552,1772561],[1773083,1773105],[1773557,1773566],[1774547,1774556],[1774755,1774764],[1775127,1775136],[1775611,1775620],[1776407,1776416],[1777606,1777615],[1778512,1778521],[1780637,1780646],[1780955,1780964],[1781043,1781052],[1781654,1781663],[1787958,1787967],[1792636,1792645],[1792648,1792657],[1793586,1793595],[1793925,1793934],[1794368,1794377],[1795223,1795232],[1795882,1795891],[1796544,1796553],[1796765,1796774],[1797026,1797035],[1797378,1797387],[1797838,1797847],[1797937,1797946],[1797988,1797997],[1798314,1798323],[1798572,1798581],[1798820,1798829],[1798945,1798954],[1799145,1799154],[1799665,1799674],[1799691,1799700],[1799939,1799948],[1800097,1800106],[1800259,1800268],[1800388,1800397],[1800577,1800586],[1800809,1800818],[1800868,1800877],[1801057,1801066],[1801594,1801603],[1801668,1801677],[1802149,1802158],[1803054,1803063],[1803379,1803388],[1803652,1803661],[1803874,1803883],[1804378,1804387],[1805035,1805044],[1806093,1806102],[1806265,1806274],[1806311,1806320],[1807160,1807169],[1807524,1807533],[1810518,1810527],[1810986,1810995]]],
+   [73,"villefort","",[[1759310,1759328],[1782936,1782954],[1785860,1785878],[1791516,1791534],[1798056,1798074],[1805129,1805147]]],
+   [73,"noirtier","",[[1768843,1768851],[1768909,1768917],[1773449,1773457],[1789025,1789033],[1789260,1789268],[1789488,1789496],[1799907,1799915],[1800667,1800675],[1800894,1800902],[1801483,1801491],[1802718,1802726],[1802988,1802996],[1803616,1803624],[1803955,1803963],[1804966,1804974],[1805161,1805169],[1805625,1805633],[1806344,1806352],[1806619,1806627],[1807001,1807009],[1808862,1808870],[1808925,1808933],[1809640,1809648],[1809875,1809883],[1810743,1810751],[1810889,1810897]]],
+   [73,"franz-epinay","",[[1756907,1756921],[1761593,1761607],[1764235,1764240],[1764321,1764326],[1764527,1764532],[1766095,1766100],[1773734,1773739],[1774110,1774115],[1799453,1799458],[1805440,1805454],[1807608,1807622]]],
+   [73,"marquesa-saint-meran","",[[1754277,1754298],[1770312,1770333],[1774159,1774180],[1780447,1780468],[1784009,1784030],[1784854,1784875],[1786752,1786773],[1787025,1787046],[1787667,1787688],[1787821,1787842],[1788684,1788705],[1789508,1789529],[1791632,1791653],[1798251,1798272],[1806886,1806907]]],
+   [73,"d-avrigny","",[[1782208,1782215],[1782510,1782517],[1784701,1784708],[1788130,1788137],[1790444,1790451],[1792343,1792350]]],
+   [73,"albert-morcerf","",[[1756717,1756734]]],
+   [73,"barrois","",[[1788563,1788570],[1789533,1789540],[1800795,1800802],[1803443,1803450]]]
   ]){
    const item=byId.get(id);
    const note=detail||"Mención de "+item.name+" en el capítulo "+chapter+".";
@@ -45751,7 +45797,20 @@
    [67,"villefort","huesped-rico-hotel","Propósito de investigación","El procurador se da menos de ocho días para averiguar quién es su anfitrión y por qué habló del jardín.",[[1666953,1667391]],1],
    [68,"albert-morcerf","andrea-cavalcanti","Propuesta de invitación","Albert pide al conde que lleve a Andrea Cavalcanti.",[[1678398,1678592]],0],
    [68,"albert-morcerf","mercedes","Petición transmitida","Albert invoca el deseo de su madre para que Montecristo acuda al baile.",[[1679122,1679688]],1],
-   [68,"huesped-rico-hotel","bertuccio","Viaje a Normandía","Tras recibir su informe, el conde sugiere a Bertuccio buscar un terreno y el mayordomo sale esa noche.",[[1682579,1683024]],0]
+   [68,"huesped-rico-hotel","bertuccio","Viaje a Normandía","Tras recibir su informe, el conde sugiere a Bertuccio buscar un terreno y el mayordomo sale esa noche.",[[1682579,1683024]],0],
+   [69,"identidad-abate-visitante","zaccone","Nombre atribuido al conde","El abate separa el nombre del terreno del apellido que atribuye al conde y lo presenta como hijo de un naviero de Malta.",[[1689243,1689338],[1689427,1689849]],1],
+   [69,"identidad-abate-visitante","identidad-lord-wilmore","Enemistad declarada","El abate designa a Wilmore como único enemigo del conde.",[[1692767,1692958]],1],
+   [69,"identidad-lord-wilmore","huesped-rico-hotel","Disfraz retirado","Al marcharse su visitante, Wilmore se desprende de la caracterización y recupera el aspecto del conde.",[[1702387,1702890]],0],
+   [69,"villefort","identidad-lord-wilmore","Visita de incógnito","La narración identifica al supuesto enviado del prefecto como el propio Villefort.",[[1702387,1703220]],0],
+   [70,"danglars","franck-poulmann","Pérdida estimada","Danglars calcula que perderá por lo menos doscientos mil francos.",[[1716099,1716344],[1716433,1716676]],1],
+   [70,"mercedes","albert-morcerf","Observación en el baile","Mercédès distingue entre el almuerzo en casa de Albert y aceptar comida de los anfitriones de esa noche.",[[1717289,1718091]],0],
+   [71,"mercedes","huesped-rico-hotel","Oferta de amistad","Mercédès invoca la costumbre de compartir el pan y la sal. El conde acaba ofreciéndole sus respetos.",[[1722383,1722700],[1723262,1724109],[1728435,1728966]],0],
+   [71,"albert-morcerf","marques-saint-meran","Noticia familiar","Albert anuncia la muerte del marqués en la primera parada del viaje.",[[1727148,1727917]],1],
+   [72,"marquesa-saint-meran","marques-saint-meran","Muerte durante el viaje","La viuda cuenta las circunstancias del fallecimiento de su marido y lo que le dijo el médico.",[[1734474,1735857]],1],
+   [72,"marquesa-saint-meran","valentine","Petición de acelerar la boda","La abuela opone el precedente de su propio matrimonio a las objeciones de Valentine sobre el luto.",[[1744383,1745036],[1745125,1745351]],0],
+   [73,"d-avrigny","marquesa-saint-meran","Sospecha sobre la muerte","El médico atribuye las convulsiones a un posible envenenamiento y plantea una autopsia.",[[1786384,1787216],[1789840,1790298]],1],
+   [73,"villefort","d-avrigny","Petición de reserva","El médico acepta guardar el secreto y pide a Villefort que siga investigando.",[[1791028,1792301]],0],
+   [73,"noirtier","hijo-morrel","Compromiso recíproco","Noirtier asegura que el contrato no se firmará y exige a Morrel que espere.",[[1808217,1808285],[1808937,1810382]],0]
   ]){
    const type="Ficción · "+label,claimStatus=attributed?"declaracion_en_ficcion":"relacion_narrativa";
    let prior=book.relationships.find(x=>x.a===a&&x.b===b);
