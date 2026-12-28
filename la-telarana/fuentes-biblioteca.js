@@ -45419,7 +45419,7 @@
   const byId=new Map(book.entities.map(e=>[e.id,e]));
   for(const [id,name] of [
    ["mujer-griega-roma","Haydée (joven griega del teatro Argentina)"],
-   ["pretendiente-hija-morrel","Emmanuel (Raymond y Herbault en la edición)"]
+   ["pretendiente-hija-morrel","Emmanuel Raymond (Emmanuel Herbault en el capítulo 50)"]
   ])byId.get(id).name=name;
   for(const [chapter,id,name,kind,note,characterRange] of [
    [49,"myrto","Myrto","Personaje ficticio","El conde la pone junto con Ali al servicio de Haydée para sus salidas.",[1268478,1268660]],
