@@ -129,8 +129,11 @@ export function publicChapter(book,c){
  const options=book.chapters.map(a=>'<option value="'+url(a.number)+'"'+(a===c?" selected":"")+'>'+escape(a.label)+'</option>').join("");
  const graphics=c.figures.map(f=>'<a rel="noopener noreferrer" target="_blank" href="'+escape(book.sourceUrl+"&video="+f.id+"#infografia-capitulo")+'">Infografía · '+escape(f.label)+' ↗</a>').join("");
  const cfg={title:c.label,captionCount:0,evidence:true,documentary:true,referencesOnly:true,book:true,url:book.sourceUrl};
+ const start='window.IDEA_TELARANA_SOURCE_VISUALS='+json({[code]:cfg})+';document.getElementById("chapter").onchange=function(){location.href=this.value}';
+ const hash=createHash("sha256").update(start).digest("base64");
+ const isolation=`<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-${hash}'; style-src 'self' 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">`;
  const here=book.chapters.indexOf(c), jump=(index,text)=>book.chapters[index]?'<a href="'+url(book.chapters[index].number)+'">'+text+'</a>':"";
- return '<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'+
+ return '<!doctype html><html lang="es"><head><meta charset="utf-8">'+isolation+'<meta name="viewport" content="width=device-width, initial-scale=1">'+
   '<title>'+escape(fullTitle)+'</title><link rel="stylesheet" href="../../../analisis-fuente/styles.css?v=capitulos-1"><link rel="stylesheet" href="../../../analisis-fuente/private-view.css?v=capitulos-1"><style>'+css+'</style></head>'+
   '<body class="book-view" data-private-source="'+code+'"><header class="topbar"><a class="brand" href="../../../">La Telaraña</a><a class="back" href="../../../fuentes/?fuente=F'+code+'">Volver a Fuentes</a></header>'+
   '<main><nav class="bookbar" aria-label="Lectura por capítulos">'+jump(here-1,"← Anterior")+'<select aria-label="Elegir capítulo" id="chapter">'+options+'</select>'+jump(here+1,"Siguiente →")+'<span class="away"></span>'+graphics+'</nav>'+
@@ -138,7 +141,7 @@ export function publicChapter(book,c){
   '<section id="trace"><div class="column-head"><span id="source-column-heading">Texto</span><span></span><span>Elemento incorporado</span></div><div id="rows" class="rows"></div></section></main>'+
   '<footer>La Telaraña · IDEA LAB · '+([83,90].includes(code)?"Ficción. Los sucesos narrados pertenecen a la obra.":"Las afirmaciones del libro se atribuyen a su autor.")+'</footer>'+
   '<script type="application/json" id="private-published-analysis">'+json(map)+'</script>'+
-  '<script>window.IDEA_TELARANA_SOURCE_VISUALS='+json({[code]:cfg})+';document.getElementById("chapter").onchange=function(){location.href=this.value}</script>'+
+  '<script>'+start+'</script>'+
   '<script src="../../../analisis-fuente/visual.js?v=capitulos-1"></script></body></html>';
 }
 
@@ -146,6 +149,7 @@ export function packageBook(book,output){
  const routes=[];
  for(const c of book.chapters){
   const html=publicChapter(book,c);
+  assert(html.includes("connect-src 'none'")&&!/<script[^>]+src="[^"]*audiencia-v/i.test(html),"El lector debe quedar aislado");
   assert(!/drive\.google\.com|docs\.google\.com|\/Users\/|file:\/\/|id="private-published-transcript"/i.test(html));
   const filename="lectura/libros/f"+book.order+"/"+c.number+".html";
   if(output){
