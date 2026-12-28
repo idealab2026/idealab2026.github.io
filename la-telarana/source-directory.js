@@ -37,14 +37,15 @@ function el(tag,cls,value){
  return item;
 }
 function renderCount(row,source,kind){
- var isIdea=kind==="ideas",title=isIdea?"Ideas":"Entidades",items=source[kind]||[];
+ var isIdea=kind==="ideas",isGraphic=kind==="graphics",items=source[kind]||[];
+ var title=isGraphic?"Infografías":isIdea?"Ideas":"Entidades";
  var cell=el("td","sources-"+kind);
  if(!items.length){
   cell.appendChild(el("span","zero",0));
   return cell;
  }
  var code=label(source),id="list-"+code+"-"+kind;
- var button=el("button","total",items.length);
+ var button=el("button","total",isGraphic?items.length+" fichas":items.length);
  button.type="button";
  button.setAttribute("aria-label",items.length+" "+title.toLowerCase()+" de "+code);
  button.setAttribute("aria-expanded","false");
@@ -60,27 +61,36 @@ function renderCount(row,source,kind){
   var isOpen=button.getAttribute("aria-expanded")==="true";
   if(row.closeList)row.closeList();
   if(isOpen)return;
-  var panel=el("tr","detail-row "+(isIdea?"idea-list":"entity-list"));
+  var panel=el("tr","detail-row "+(isGraphic?"graphic-list":isIdea?"idea-list":"entity-list"));
   var content=el("td"),head=el("div","detail-top"),list=el("ul");
   var heading=el("strong"),link=el("a",null,"Ver en el mapa de "+title.toLowerCase());
   var path=(isIdea?"../ideas/":"../")+"?fuente="+encodeURIComponent(source.ideaSource||code);
   link.href=path;
+  if(isGraphic){
+   link.textContent="Abrir el libro en la Biblioteca ↗";
+   link.href=source.sourceUrl;link.rel="noopener noreferrer";link.target="_blank";
+  }
   panel.id=id;
   content.colSpan=8;
   function show(selection){
    var names=selection||items;
-   heading.textContent=code+" · "+title+" ("+names.length+")";
+   heading.textContent=code+" · "+title+(isGraphic?" de la Biblioteca de Montecristo":"")+" ("+names.length+")";
    list.replaceChildren();
    var ids=isIdea?source.ideaIds:source.entityIds;
    names.forEach(function(name,i){
-    var li=el("li"),a=el("a",null,name);
-    var key=ids?.[selection?items.indexOf(name):i];
-    a.href=key?path+(isIdea?"&idea=":"&entidad=")+encodeURIComponent(key):path+"&buscar="+encodeURIComponent(name);
+    var li=el("li"),a=el("a",null,isGraphic?name.label+"\u00a0↗":name);
+    if(isGraphic){
+     a.href=source.sourceUrl+"&video="+name.id+"#infografia-capitulo";
+     a.target="_blank";a.rel="noopener noreferrer";
+    }else{
+     var key=ids?.[selection?items.indexOf(name):i];
+     a.href=key?path+(isIdea?"&idea=":"&entidad=")+encodeURIComponent(key):path+"&buscar="+encodeURIComponent(name);
+    }
     li.appendChild(a);list.appendChild(li);
    });
   }
   head.appendChild(heading);
-  var chapters=isIdea?source.chapterIdeas:source.chapterEntitiesByNumber;
+  var chapters=isGraphic?null:isIdea?source.chapterIdeas:source.chapterEntitiesByNumber;
   if(chapters&&Object.keys(chapters).length)global.IdeaLabSourceFilters.chapterSwitch(head,chapters,show);
   head.appendChild(link);
   var dismiss=el("button",null,"Cerrar ×");dismiss.type="button";
@@ -114,7 +124,7 @@ function mount(opts){
    permalink.href="?fuente="+code;permalink.setAttribute("aria-label","Ver solo "+code);
    number.appendChild(permalink);tr.appendChild(number);
    var name=el("td","sources-title-cell");
-   if(s.book&&s.progress?.sections&&window.IdeaLabBookChapters)name.appendChild(window.IdeaLabBookChapters.render(s.title,s.progress,s.sourceUrl));
+   if(s.book&&s.progress?.sections&&window.IdeaLabBookChapters)name.appendChild(window.IdeaLabBookChapters.render(s.title,s.progress,s.sourceUrl,s.graphics));
    else name.appendChild(el("strong",null,s.title));
    if(s.duplicateOf)name.appendChild(el("small","sources-duplicate","Duplicada de F"+String(s.duplicateOf).padStart(2,"0")));
    name.appendChild(el("span","sources-type",[s.type,s.creator].filter(Boolean).join(" · ")));
@@ -162,7 +172,8 @@ function mount(opts){
     anchor.setAttribute("aria-label",s.book?"Abrir ficha de biblioteca: "+s.title:"Abrir fuente original "+label(s));
     linkCell.appendChild(anchor);
    }else linkCell.appendChild(el("span","sources-unknown","Sin URL pública"));
-   tr.appendChild(linkCell);tr.appendChild(global.IdeaLabSourceFilters.infographicCell(s.order));
+   tr.appendChild(linkCell);
+   tr.appendChild(s.book&&s.graphics?.length?renderCount(tr,s,"graphics"):global.IdeaLabSourceFilters.infographicCell(s.order));
    tr.appendChild(global.IdeaLabSourceAnalysis.cell(s));body.appendChild(tr);
   });
  }

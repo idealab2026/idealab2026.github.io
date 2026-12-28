@@ -5,7 +5,63 @@ import path from "node:path";
 import vm from "node:vm";
 import {createHash} from "node:crypto";
 
+// Solo enlaces. El lector de la Biblioteca elige el PNG y su revisión vigente.
+export function libraryChapters(root) {
+ const read = file => JSON.parse(fs.readFileSync(path.join(root,file),"utf8")).books;
+ const books = new Map(read("catalogo.json").map(b=>[b.slug,b.chapters]));
+ const graphics = read("infografias/index.json");
+ return (book, sections) => {
+  const {slug} = book;
+  assert(books.has(slug) && graphics[slug], "Libro sin ficha en la Biblioteca: "+slug);
+  const seen = new Set(), links = [];
+  for (const {id,title} of books.get(slug)) {
+   const image = graphics[slug].chapters?.[id];
+   if (!image) continue;
+   assert(/^[\w-]{11}$/.test(id) && !seen.has(id), "Vídeo inválido o repetido en "+slug);
+   seen.add(id);
+   const name = "./infografias/"+slug+"/"+id;
+   assert.equal(image,name+".png");
+   const revision = graphics[slug].revisions?.[id];
+   if (revision) assert(revision.startsWith(name+"-") && /^[a-f0-9]{12}\.png$/.test(revision.slice(name.length+1)));
+   assert(fs.statSync(path.join(root,revision||image)).size>0,"Falta la imagen de "+id);
+   const label = title.split(" — ").at(-1);
+   const indices = chapterSections(label, slug, sections);
+   assert(indices.length && indices.every(i=>i>=0 && i<sections.length), "Revisar correspondencia de "+title);
+   links.push({id,label,sections:indices});
+  }
+  return links.sort((a,b)=>a.sections[0]-b.sections[0] || a.label.localeCompare(b.label,"es",{numeric:true}));
+ };
+}
+
+// No usar el orden de subida. Hay lotes, versiones, tomos y partes con la misma numeración.
+function chapterSections(label,slug,sections) {
+ const index = re => sections.findIndex(s=>re.test(s.title));
+ const group = label.match(/^Capítulos (\d+)[–-](\d+)$/);
+ if (group) return Array.from({length:Number(group[2])-Number(group[1])+1},(_,i)=>Number(group[1])+i-1);
+ if (/^(Epílogo|Introducción)\b/u.test(label)) return [index(new RegExp("^"+label.split(":")[0]))];
+ if (slug==="utopia") {
+  if (label==="Libro 1") return [index(/^Libro primero/)];
+  const n=Number(label.match(/^Libro 2 · Capítulo (\d+)/)?.[1]);
+  return sections[n]?.title.startsWith("Libro segundo")?[n]:[];
+ }
+ if (slug==="1984") {
+  if (label.includes("Libro de Goldstein") || label.includes("libro de Goldstein"))
+   return [index(/Libro de Goldstein \(anexo/)];
+  const part=label.match(/^Parte (\d+) · Capítulo (\d+)/);
+  return part?[index(new RegExp("Parte "+part[1]+"\\. Capítulo "+part[2]+"$"))]:[];
+ }
+ const ch=label.match(/^Capítulo (\d+)(?: · Parte (\d+))?/);
+ if(!ch)return [];
+ if(slug==="esto-no-existe"){
+  const roman=["","I","II","III","IV","V","VI"];
+  return [index(new RegExp("^"+roman[ch[1]]+"\\. "+(ch[2]?".* · Parte "+roman[ch[2]]+"$":"")))];
+ }
+ const n=Number(ch[1]);
+ return new RegExp("^(?:Capítulo )?"+n+"(?:\\.|$)").test(sections[n-1]?.title)?[n-1]:[];
+}
+
 export function buildSources(base, graph) {
+ const graphicsFor = libraryChapters(path.join(base,"..","biblioteca-montecristo"));
  const read = name => fs.readFileSync(path.join(base, name), "utf8");
  const {window:w, filters, entries} = graph;
  const context = vm.createContext({window:{}, URL});
@@ -41,6 +97,7 @@ export function buildSources(base, graph) {
   const {order,book,title,duplicateOf,progress,percent,percentInherited,sourceUrl,type,creator,
          participants,chapterEntitiesByNumber} = s;
   return {order,book,title,duplicateOf,progress,percent,percentInherited,sourceUrl,type,creator,
+          graphics:book?graphicsFor(books.get(id),progress.sections):undefined,
           participants,chapterEntitiesByNumber,ideaSource:id,chapterIdeas,
           entities:members.map(n=>n.name),entityIds:members.map(n=>n.id),
           ideas:ideas.map(n=>n.title),ideaIds:ideas.map(n=>n.id),ideaCoverage:filters.ideaCoverage(p,chapters)};

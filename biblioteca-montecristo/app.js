@@ -359,6 +359,10 @@ if(selected){
   const current=nav.querySelector('[aria-current="true"]');
   if(current)nav.scrollTop+=current.getBoundingClientRect().top-nav.getBoundingClientRect().top-(nav.clientHeight-current.clientHeight)/2;
   $('episode').scrollIntoView({block:'start'});
+  if(location.hash==='#infografia-capitulo' && graphicPath(b,selected)){
+    const image=$('episode').querySelector('.chapter-visual .notebooklm-image');
+    if(image)openInfographic([{path:image.src,alt:image.alt,title:selected.title}]);
+  }
 }else{
   if(chs.length)showEpisode(chs[0]);
   window.scrollTo({top:0,behavior:'smooth'});
