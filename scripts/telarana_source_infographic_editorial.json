@@ -21379,5 +21379,268 @@
         ]
       }
     ]
+  },
+  {
+    "code": "93",
+    "file": "f93-resumen-espana-trabajo-y-ahorro.png",
+    "title": "España, trabajo y ahorro",
+    "tags": "PÓDCAST  ·  F93",
+    "credit": "Iván Espinosa de los Monteros\nAladetres · 213",
+    "accent": "284C49",
+    "tint": "DEEEE7",
+    "thesis": "Espinosa propone medir el progreso por la riqueza por habitante y la producción por hora. Para elevar ambas quiere facilitar que las empresas crezcan, invertir en energía y transporte y reservar parte de las cotizaciones para el ahorro de cada trabajador.",
+    "orientation": "horizontal",
+    "outline": [
+      {
+        "heading": "Cuánto se produce en una hora",
+        "icon": "cpu",
+        "blocks": [
+          {
+            "title": "La medida del trabajo",
+            "start": "00:00:00",
+            "end": "00:03:53",
+            "icon": "clock",
+            "body": "Espinosa cree que la riqueza por habitante lleva dos décadas estancada en España. Una hora de trabajo puede rendir más si quien la dedica aprende una técnica nueva o dispone de mejores herramientas.",
+            "evidence": {
+              "idea": "00:01:46",
+              "support": "00:02:45"
+            }
+          },
+          {
+            "title": "Los límites del poder",
+            "start": "00:03:53",
+            "end": "00:08:35",
+            "icon": "building.columns",
+            "body": "Un directivo responde a inversores y un ministro se expone a diario al escrutinio público. Espinosa propone combinar sus experiencias y cita el plan de Atenea para reforzar la independencia de los jueces.",
+            "evidence": {
+              "idea": "00:04:43",
+              "support": "00:06:32"
+            }
+          },
+          {
+            "title": "Poder y tecnología",
+            "start": "00:08:35",
+            "end": "00:15:31",
+            "icon": "globe",
+            "body": "En El Salvador, Espinosa contrapone el retroceso de las pandillas a la pérdida de garantías judiciales. Entre las empresas destaca a Tesla por su apuesta de llevar los robots de las fábricas a los hogares.",
+            "evidence": {
+              "idea": "00:09:56",
+              "support": "00:12:12"
+            }
+          },
+          {
+            "title": "Cinco piezas de la IA",
+            "start": "00:15:31",
+            "end": "00:21:04",
+            "icon": "cpu",
+            "body": "La carrera exige electricidad, centros de datos, chips, modelos y aplicaciones. Espinosa distingue el diseño de Nvidia, la maquinaria neerlandesa y la fabricación taiwanesa dentro de un solo eslabón.",
+            "evidence": {
+              "idea": "00:15:58",
+              "support": "00:20:20"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "De la fábrica a la política exterior",
+        "icon": "globe",
+        "blocks": [
+          {
+            "title": "De Nueva York a Castellón",
+            "start": "00:21:04",
+            "end": "00:27:31",
+            "icon": "map",
+            "body": "Su hija arquitecta se fue a Nueva York por las oportunidades de trabajo. En Castellón, los fabricantes de cerámica se enfrentaron primero a una energía más cara y luego a la escasez de arcilla ucraniana.",
+            "evidence": {
+              "idea": "00:21:55",
+              "support": "00:26:54"
+            }
+          },
+          {
+            "title": "Prioridades de España",
+            "start": "00:27:31",
+            "end": "00:31:15",
+            "icon": "shield",
+            "body": "Espinosa pide recuperar la relación con Washington al margen de quién lo gobierne. Cree que la tensión con Marruecos por Ceuta y el Sáhara absorberá buena parte de la atención del próximo Gobierno.",
+            "evidence": {
+              "idea": "00:28:14",
+              "support": "00:30:11"
+            }
+          },
+          {
+            "title": "Empresas medianas",
+            "start": "00:31:15",
+            "end": "00:36:05",
+            "icon": "building.columns",
+            "body": "Cita la espera para autorizar la fusión de Orange y MásMóvil como un coste para competir. En la carretera de Malpensa a Milán observa fábricas medianas que echa en falta entre las microempresas españolas.",
+            "evidence": {
+              "idea": "00:32:42",
+              "support": "00:34:41"
+            }
+          },
+          {
+            "title": "Crecer y repartir",
+            "start": "00:36:05",
+            "end": "00:44:16",
+            "icon": "book",
+            "body": "Espinosa defiende que crear riqueza permite después discutir cómo repartirla. Al hablar de las independencias americanas, atribuye peso a las decisiones de las élites locales junto a la presión exterior.",
+            "evidence": {
+              "idea": "00:36:36",
+              "support": "00:41:54"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Influencia, seguridad e infraestructuras",
+        "icon": "shield",
+        "blocks": [
+          {
+            "title": "El alcance del español",
+            "start": "00:44:16",
+            "end": "00:47:06",
+            "icon": "mic",
+            "body": "Compara a Rosalía y Bad Bunny con la Academia y el Cervantes. El español llega al descanso de la Super Bowl y, en familias de Miami, pasa de padres a hijos durante varias generaciones.",
+            "evidence": {
+              "idea": "00:45:16",
+              "support": "00:46:08"
+            }
+          },
+          {
+            "title": "Fronteras y redes",
+            "start": "00:47:06",
+            "end": "00:52:15",
+            "icon": "shield",
+            "body": "Espinosa teme que aceptar cambios de frontera por la fuerza en Ucrania ponga en riesgo a otros vecinos de Rusia. Describe también cómo combinar ataques a la red eléctrica y campañas de desinformación.",
+            "evidence": {
+              "idea": "00:49:38",
+              "support": "00:51:57"
+            }
+          },
+          {
+            "title": "Quién financia a quién",
+            "start": "00:52:15",
+            "end": "00:56:35",
+            "icon": "magnifyingglass",
+            "body": "Distingue las campañas individuales en EE. UU. del control de donaciones a partidos en España. Duda de que Israel financie a partidos españoles y plantea el riesgo de depender de equipos de Huawei.",
+            "evidence": {
+              "idea": "00:52:59",
+              "support": "00:56:02"
+            }
+          },
+          {
+            "title": "Puertos y concesiones",
+            "start": "00:56:35",
+            "end": "01:03:40",
+            "icon": "banknote",
+            "body": "Contrasta la expansión de Tánger Med con los límites de Algeciras. Propone que inversores adelanten el coste de las obras y lo recuperen durante décadas mediante peajes o tarifas de uso.",
+            "evidence": {
+              "idea": "01:00:03",
+              "support": "01:02:37"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Agua, energía y empleo",
+        "icon": "house",
+        "blocks": [
+          {
+            "title": "Del regadío a las riadas",
+            "start": "01:03:40",
+            "end": "01:07:51",
+            "icon": "map",
+            "body": "En Murcia vincula el trasvase Tajo-Segura con el regadío, la transformación de alimentos y el transporte. En Valencia pide canalizar las avenidas del barranco del Poyo. Estimar qué daños se habrían evitado exige otro cálculo.",
+            "evidence": {
+              "idea": "01:04:37",
+              "support": "01:06:49"
+            }
+          },
+          {
+            "title": "Electricidad de noche",
+            "start": "01:07:51",
+            "end": "01:10:23",
+            "icon": "cpu",
+            "body": "Espinosa lamenta la paralización de Lemóniz y la negativa a renovar Garoña. Propone aprovechar el sol del día para bombear agua a un embalse y dejarla caer por la noche para generar electricidad.",
+            "evidence": {
+              "idea": "01:08:58",
+              "support": "01:09:53"
+            }
+          },
+          {
+            "title": "Listas de espera",
+            "start": "01:10:23",
+            "end": "01:12:12",
+            "icon": "person.2",
+            "body": "Propone contratar ciertas intervenciones con centros privados para acortar esperas. Reconoce que en algunas provincias las inversiones más costosas dejan servicios que solo presta la red pública.",
+            "evidence": {
+              "idea": "01:10:55",
+              "support": "01:11:48"
+            }
+          },
+          {
+            "title": "Oficios y natalidad",
+            "start": "01:12:12",
+            "end": "01:15:15",
+            "icon": "figure.walk",
+            "body": "Ante la automatización, prioriza la llegada de especialistas como ingenieros de riego. Admite que pueden faltar albañiles y electricistas y duda de que los incentivos económicos basten para elevar la natalidad.",
+            "evidence": {
+              "idea": "01:12:54",
+              "support": "01:14:49"
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Quién paga las pensiones",
+        "icon": "banknote",
+        "blocks": [
+          {
+            "title": "Quién cotiza hoy",
+            "start": "01:15:15",
+            "end": "01:20:12",
+            "icon": "person.2",
+            "body": "El trabajador de hoy paga la pensión de quien ya se jubiló. Al aumentar los años de jubilación y reducirse el relevo de cotizantes, Espinosa teme que crezca la necesidad de transferencias del Estado.",
+            "evidence": {
+              "idea": "01:16:53",
+              "support": "01:18:10"
+            }
+          },
+          {
+            "title": "Dos usos de la cotización",
+            "start": "01:20:12",
+            "end": "01:24:19",
+            "icon": "clock",
+            "body": "Dividiría la cotización entre reparto y ahorro individual. Su ejemplo invierte 3.000 euros al nacer hasta los 67 años. El resultado depende del rendimiento supuesto del 7,6 % y de la inflación.",
+            "evidence": {
+              "idea": "01:21:54",
+              "support": "01:23:25"
+            }
+          },
+          {
+            "title": "Una cuenta al nacer",
+            "start": "01:24:19",
+            "end": "01:27:42",
+            "icon": "banknote",
+            "body": "Espinosa cita las aportaciones de Michael Dell y propone invertir el cheque bebé español hasta la edad adulta. Recuerda una ayuda de 3.000 euros, aunque la ley de 2007 fijó 2.500.",
+            "evidence": {
+              "idea": "01:24:46",
+              "support": "01:26:51"
+            }
+          },
+          {
+            "title": "Dos vías de influencia",
+            "start": "01:27:42",
+            "end": "01:30:23",
+            "icon": "globe",
+            "body": "Ve a España como potencia mediana con voz en la UE y vínculos culturales en Iberoamérica. Explica su compromiso público por las oportunidades que recibió y las que desea para sus hijos.",
+            "evidence": {
+              "idea": "01:27:56",
+              "support": "01:29:54"
+            }
+          }
+        ]
+      }
+    ]
   }
 ]

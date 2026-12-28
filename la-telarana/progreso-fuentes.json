@@ -39636,7 +39636,24 @@
           }
         },
         "episodeDurationSeconds": 5423,
-        "fullTranscriptAvailable": true
+        "fullTranscriptAvailable": true,
+        "passageReview": {
+          "readAt": "2026-12-27",
+          "priorCounts": {
+            "entidad": 52,
+            "relacion": 64,
+            "idea": 49,
+            "acontecimiento": 11
+          },
+          "nameCases": 130,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 182,
+            "relacion": 194,
+            "idea": 49,
+            "acontecimiento": 11
+          }
+        }
       },
       {
         "order": 94,

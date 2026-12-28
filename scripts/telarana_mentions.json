@@ -3476,6 +3476,76 @@
           "reason": "El adverbio introduce el nombre del país ya identificado en el texto."
         }
       ]
+    },
+    "F93": {
+      "decisions": [
+        {
+          "key": "F93/107/46/107/64/7faaefb33a2a9776",
+          "text": "historia de España",
+          "discard": true,
+          "reason": "Se usa en sentido general para situar una comparación temporal. No se menciona una obra de ese título."
+        },
+        {
+          "key": "F93/341/91/341/109/14df3578dc90a006",
+          "text": "historia de España",
+          "discard": true,
+          "reason": "Se usa en sentido general para situar una comparación temporal. No se menciona una obra de ese título."
+        },
+        {
+          "key": "F93/417/115/417/125/97bbd31f165d63b7",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "El sintagma describe las reglas de financiación, los servicios de inteligencia o las pensiones. No hay alusión al libro de Mario Conde."
+        },
+        {
+          "key": "F93/435/18/435/28/52d5baf6f8e1ec0f",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "El sintagma describe las reglas de financiación, los servicios de inteligencia o las pensiones. No hay alusión al libro de Mario Conde."
+        },
+        {
+          "key": "F93/606/97/606/107/80e699ce294d9c23",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "El sintagma describe las reglas de financiación, los servicios de inteligencia o las pensiones. No hay alusión al libro de Mario Conde."
+        },
+        {
+          "key": "F93/613/72/613/82/46647bbfd32e9346",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "El sintagma describe las reglas de financiación, los servicios de inteligencia o las pensiones. No hay alusión al libro de Mario Conde."
+        },
+        {
+          "key": "F93/617/18/617/28/176051cd56b0b1e5",
+          "text": "el sistema",
+          "discard": true,
+          "reason": "El sintagma describe las reglas de financiación, los servicios de inteligencia o las pensiones. No hay alusión al libro de Mario Conde."
+        },
+        {
+          "key": "F93/150/10/150/15/3b29640ad5f8286a",
+          "text": "Farch",
+          "discard": true,
+          "reason": "En el pasaje sobre la dificultad de fabricar chips el subtítulo aislado carece de información para atribuir un nombre propio."
+        },
+        {
+          "key": "F93/161/139/161/150/5668f81cbec8d334",
+          "text": "Europa Nist",
+          "discard": true,
+          "reason": "Europa ya está señalada. El final dudoso del subtítulo no identifica al instituto estadounidense de estándares ni a otra institución concreta."
+        },
+        {
+          "key": "F93/238/144/238/162/ed417ab4aa7ddd72",
+          "text": "Marruecos de Ceuta",
+          "discard": true,
+          "reason": "Los dos topónimos se enlazan por separado en una enumeración. No forman un nombre compuesto."
+        },
+        {
+          "key": "F93/438/106/439/9/a0ec82b272eb57e3",
+          "text": "Visabis Marruecos",
+          "discard": true,
+          "reason": "El subtítulo refleja la locución vis a vis al hablar de la posición española frente a Marruecos, ya identificado."
+        }
+      ]
     }
   }
 }
