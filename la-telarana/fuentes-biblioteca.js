@@ -45401,6 +45401,147 @@
   [1211750,1236738,"5b0dcaf57eefa3d92103ef01c5ad744176be9c9e25d8188655973382a0581a27","Capítulo 47 · El tiro de caballos tordos: regalo, rescate por Ali y reputación difundida por carta y prensa."],
   [1236738,1262460,"26d5ec44c5b4b0e5706f6f295cac9aca9ca5e3babe9540e100a2782d5f8117eb","Capítulo 48 · Ideología: diálogo atribuido sobre justicia, Providencia, poder y limitación humana."]
  ].map(([start,end,sha256,findings])=>({start,end,sha256,readAt:"2026-12-15",method:"Lectura directa del TXT canónico institucional; SHA-256 íntegro y lote verificados, índices UTF-16. Narración, testimonio y notas editoriales separados.",findings})));
+ // F83 · Lectura por capítulos desde el 49.
+ (function extendMontecristo(book){
+  const archiveSha256=book.canonicalDriveReview.sha256, readAt="2026-12-28";
+  if(archiveSha256!==monteSha||book.canonicalDriveReview.batches.at(-1).end!==1262460)throw Error("F83 · Revisar el original anterior al capítulo 49");
+  const batches=[
+   [49,1262460,1271336,"1be263b84f9ccae2359041e7ed09c6cdd8393a42f2ffba8bd4b5cfcd10089c06","Haydée recibe al conde antes de su visita a los Morrel. Puede irse, pero él le pide que reserve su origen y ella distingue dos clases de amor."],
+   [50,1271336,1293394,"519c88308107ea87c4492cfbb3129f4f988493fdca3aafef2f1fccc98f924a9c","Julie y Emmanuel explican su retiro. Las reliquias de la familia Morrel llevan a los visitantes de la hipótesis de Wilmore al recuerdo de Edmond."],
+   [51,1293394,1316940,"a46e29f2971f7d2fb1b71b4e480e017069d5506ef3868945325188df11f85f05","Maximilien y Valentine hablan separados por la tapia. El compromiso con Franz condiciona sus encuentros y los gestos de Noirtier ofrecen una pista sobre sus simpatías."],
+   [52,1316940,1354734,"73501335056a59ddb05ae3418ae3f080c45e454e81b76a3c12930345561f22dd","Un recuerdo de Perusa da paso a la conversación privada de Héloïse con el conde sobre la conciencia y la ambigüedad de un remedio. Él le envía lo prometido."],
+   [53,1354734,1385223,"85105d8557b0659a2496a36911d5f9169064e2c7b93ef12e0f7c0b5745e7465c","En la ópera, la copa de las carreras y el palco del conde atraen la atención. Haydée reconoce a Morcerf y cuestiona el origen de su fortuna."]
+  ];
+  for(const [chapter,start,end,sha256,description] of batches){
+   if(start!==book.canonicalDriveReview.batches.at(-1).end)throw Error("F83 · Falta un tramo en "+chapter);
+   book.canonicalDriveReview.batches.push({start,end,sha256,readAt,method:"Lectura asistida del TXT de Drive con revisión de los pasajes. Índices UTF-16 y huellas por capítulo. La extracción sigue abierta.",findings:"Capítulo "+chapter+" · "+description});
+  }
+  const byId=new Map(book.entities.map(e=>[e.id,e]));
+  for(const [id,name] of [
+   ["mujer-griega-roma","Haydée (joven griega del teatro Argentina)"],
+   ["pretendiente-hija-morrel","Emmanuel Raymond (Emmanuel Herbault en el capítulo 50)"]
+  ])byId.get(id).name=name;
+  for(const [chapter,id,name,kind,note,characterRange] of [
+   [49,"myrto","Myrto","Personaje ficticio","El conde la pone junto con Ali al servicio de Haydée para sus salidas.",[1268478,1268660]],
+   [50,"baptistin","Baptistin","Personaje ficticio","Criado que se apea del coche y pregunta por los Herbault y Maximilien.",[1273502,1273698]],
+   [50,"delaunay-morrel","Señor Delaunay","Personaje ficticio","Ofrece comprar la clientela del negocio familiar.",[1279540,1279896]],
+   [51,"valentine","Valentine de Villefort","Personaje ficticio","En la tapia reconoce a Maximilien y teme que su ausencia revele el encuentro.",[1298091,1299298]],
+   [51,"huerta-morrel","Huerta alquilada por Maximilien","Lugar ficticio","El alquiler permite al capitán acercarse a la tapia sin entrar en el jardín de los Villefort.",[1299908,1301106]],
+   [52,"receta-villefort","Receta enviada a Héloïse","Documento ficticio","Montecristo cumple al día siguiente la promesa que hizo a la señora de Villefort.",[1354037,1354732]],
+   [53,"louise","Louise de Armilly","Personaje ficticio","Compañera de estudios musicales de Eugénie con perspectivas de cantar en el teatro.",[1361926,1362587]],
+   [53,"vampa-caballo","Vampa, caballo de carreras","Animal ficticio","El nombre del vencedor hace que Albert recuerde al bandido que lo secuestró.",[1366066,1366437]]
+  ]){
+   if(byId.has(id))throw Error("F83 · Identidad repetida "+id);
+   const item={id,name,kind,subtitle:"Universo narrativo · F83 · capítulo "+chapter,note:"Capítulo "+chapter+" · "+note,characterRange,archiveSha256,ontology:"fiction"};
+   book.entities.push(item);
+   byId.set(id,item);
+  }
+  for(const [chapter,id,detail,refs] of [
+   [49,"mujer-griega-roma","La griega a quien el conde visita se llama Haydée.",[[1263318,1263737]]],
+   [49,"mujer-griega-roma","",[[1264074,1264080],[1264467,1264473],[1266439,1266445],[1266546,1266552],[1266979,1266985],[1267263,1267269],[1267752,1267758],[1268013,1268019],[1268259,1268265],[1268339,1268345],[1268980,1268986],[1269566,1269572],[1270437,1270443],[1270920,1270926]]],
+   [49,"huesped-rico-hotel","",[[1262680,1262692],[1264392,1264404],[1266474,1266486],[1266952,1266964],[1267765,1267777],[1268173,1268185],[1269387,1269399],[1270978,1270990]]],
+   [49,"hijo-morrel","",[[1262725,1262742]]],
+   [49,"hija-morrel","",[[1262744,1262749]]],
+   [49,"pretendiente-hija-morrel","",[[1262752,1262760]]],
+   [49,"paris","",[[1269038,1269043]]],
+   [49,"roma","",[[1269119,1269123]]],
+   [49,"florencia","",[[1269128,1269137]]],
+   [49,"milan","",[[1269142,1269147]]],
+   [49,"madrid-destino","",[[1269153,1269159]]],
+   [49,"francia","",[[1267316,1267323]]],
+   [49,"ali-criado","",[[1263067,1263070],[1268568,1268571]]],
+   [50,"pretendiente-hija-morrel","El antiguo empleado figura aquí con el apellido Herbault y como esposo de Julie.",[[1274483,1274958]]],
+   [50,"monedero-morrel","El bolsillo que conserva la familia se exhibe como reliquia.",[[1284209,1284836]]],
+   [50,"diamante-dote-julie","Maximilien recuerda que el diamante se destinó a la dote de su hermana.",[[1285810,1286115]]],
+   [50,"hija-morrel","",[[1273117,1273122],[1274824,1274829],[1275956,1275961],[1276445,1276450],[1276534,1276539],[1276641,1276646],[1279248,1279253],[1281474,1281479],[1282548,1282553],[1282983,1282988],[1283124,1283129],[1286254,1286259],[1286787,1286792],[1287435,1287440],[1288302,1288307],[1288445,1288450],[1288518,1288523],[1288901,1288906],[1289263,1289268],[1289725,1289730],[1290378,1290383],[1290560,1290565],[1290740,1290745],[1291196,1291201],[1293277,1293282]]],
+   [50,"hijo-morrel","",[[1273195,1273205],[1273633,1273650],[1274180,1274190],[1275015,1275025],[1276715,1276725],[1277099,1277109],[1277744,1277754],[1280898,1280908],[1281000,1281010],[1282793,1282803],[1283993,1284003],[1284396,1284406],[1285482,1285492],[1285880,1285890],[1286504,1286514],[1287477,1287487],[1289819,1289829],[1290045,1290055],[1291489,1291499],[1292438,1292448],[1292801,1292811],[1293172,1293182]]],
+   [50,"pretendiente-hija-morrel","",[[1272454,1272462],[1273063,1273071],[1276670,1276678],[1279167,1279175],[1280140,1280148],[1280625,1280633],[1281121,1281129],[1283455,1283463],[1289671,1289679],[1289837,1289845],[1292790,1292798],[1293145,1293153]]],
+   [50,"cocles","",[[1271654,1271660],[1273502,1273508],[1279314,1279320]]],
+   [50,"penelon","",[[1276042,1276049],[1276055,1276062],[1276477,1276484],[1276627,1276634],[1286907,1286914],[1286934,1286941],[1287089,1287096]]],
+   [50,"huesped-rico-hotel","",[[1273486,1273498],[1273685,1273697],[1273720,1273732],[1275550,1275562],[1276789,1276801],[1276994,1277006],[1277700,1277712],[1283108,1283120],[1283664,1283676],[1284056,1284068],[1284586,1284598],[1284931,1284943],[1285433,1285445],[1286118,1286130],[1287379,1287391],[1288220,1288232],[1288955,1288967],[1289420,1289432],[1289909,1289921],[1290468,1290480],[1293104,1293116]]],
+   [50,"edmond-dantes","",[[1292454,1292467]]],
+   [50,"identidad-lord-wilmore","",[[1289021,1289033],[1290190,1290202],[1290571,1290583],[1290836,1290848],[1291034,1291046]]],
+   [50,"identidad-simbad","",[[1286271,1286287],[1288369,1288385]]],
+   [50,"thomson-french","",[[1274906,1274922],[1287560,1287576],[1287667,1287683],[1287871,1287887]]],
+   [50,"marsella","",[[1279087,1279095]]],
+   [50,"paris","",[[1275838,1275843]]],
+   [50,"roma","",[[1287581,1287585]]],
+   [50,"chateau-renaud","",[[1282769,1282783]]],
+   [51,"valentine","",[[1300324,1300333],[1300511,1300520],[1301109,1301118],[1302403,1302412],[1303180,1303189],[1303774,1303783],[1304646,1304655],[1305385,1305394],[1305709,1305718],[1306017,1306026],[1306028,1306037],[1306429,1306438],[1306542,1306551],[1306565,1306574],[1307615,1307624],[1307705,1307714],[1308416,1308425],[1308914,1308923],[1309761,1309770],[1310251,1310260],[1310380,1310389],[1310488,1310497],[1310604,1310613],[1311016,1311025],[1312000,1312009],[1313117,1313126],[1314890,1314899],[1316227,1316236],[1316493,1316502],[1316644,1316653],[1316734,1316743]]],
+   [51,"hijo-morrel","",[[1299196,1299206],[1301285,1301295],[1302697,1302707],[1303014,1303024],[1303880,1303890],[1304009,1304019],[1304553,1304563],[1304565,1304575],[1306248,1306258],[1306300,1306310],[1306510,1306520],[1308795,1308805],[1308932,1308942],[1309858,1309868],[1310149,1310159],[1310269,1310279],[1310581,1310591],[1310786,1310796],[1313064,1313074],[1313200,1313210],[1313689,1313699],[1314427,1314437],[1314778,1314788],[1315634,1315644],[1315761,1315771],[1316038,1316048],[1316272,1316282],[1316814,1316824]]],
+   [51,"edouard-villefort","",[[1307843,1307850]]],
+   [51,"villefort","",[[1302166,1302184],[1307218,1307236],[1308323,1308341],[1313751,1313769],[1316919,1316937]]],
+   [51,"franz-epinay","",[[1302048,1302062],[1305173,1305187]]],
+   [51,"noirtier","",[[1311228,1311236]]],
+   [51,"marsella","",[[1309818,1309826],[1309848,1309856],[1310741,1310749],[1312879,1312887]]],
+   [52,"heloise-villefort","",[[1317326,1317345],[1318393,1318412],[1318966,1318985],[1319804,1319823],[1321032,1321051],[1321294,1321313],[1322827,1322846],[1323824,1323843],[1324713,1324732],[1325317,1325336],[1326214,1326233],[1326647,1326666],[1327954,1327973],[1328868,1328887],[1328985,1329004],[1329058,1329077],[1329424,1329443],[1331525,1331544],[1331745,1331764],[1333082,1333101],[1334571,1334590],[1339726,1339745],[1341333,1341352],[1344873,1344892],[1345276,1345295],[1346615,1346634],[1346933,1346952],[1348875,1348894],[1350330,1350349],[1351585,1351604],[1351829,1351848],[1353477,1353496],[1353633,1353652],[1354277,1354296],[1354679,1354698]]],
+   [52,"villefort","",[[1317138,1317156],[1317949,1317967],[1318676,1318694],[1327232,1327250]]],
+   [52,"valentine","",[[1318373,1318382],[1319933,1319942],[1320102,1320111],[1321121,1321130],[1323033,1323042],[1323993,1324002],[1326747,1326756],[1326968,1326977],[1328078,1328087]]],
+   [52,"edouard-villefort","",[[1317488,1317495],[1318415,1318422],[1318812,1318819],[1319022,1319029],[1319337,1319344],[1319543,1319550],[1321417,1321424],[1324060,1324067],[1324382,1324389],[1327919,1327926],[1328548,1328555],[1328906,1328913]]],
+   [52,"noirtier","",[[1319456,1319464],[1327089,1327097],[1328111,1328119]]],
+   [52,"huesped-rico-hotel","",[[1317085,1317097],[1317647,1317659],[1321054,1321066],[1321155,1321167],[1323093,1323105],[1323353,1323365],[1324044,1324056],[1327630,1327642],[1330732,1330744],[1331575,1331587],[1332001,1332013],[1333856,1333868],[1334679,1334691],[1345565,1345577],[1346889,1346901],[1348947,1348959],[1350786,1350798],[1352431,1352443],[1352967,1352979],[1353857,1353869],[1354243,1354255],[1354400,1354412]]],
+   [52,"italia","",[[1323008,1323014],[1323061,1323067],[1323128,1323134]]],
+   [52,"paris","",[[1322307,1322312],[1352215,1352220]]],
+   [52,"francia","",[[1335935,1335942],[1339389,1339396],[1344230,1344237],[1352144,1352151]]],
+   [53,"mujer-griega-roma","",[[1369901,1369907],[1378808,1378814],[1379710,1379716],[1381968,1381974],[1382699,1382705],[1383328,1383334],[1384157,1384163],[1384502,1384508],[1384887,1384893]]],
+   [53,"huesped-rico-hotel","",[[1367491,1367503],[1367822,1367834],[1368426,1368438],[1369846,1369858],[1371263,1371275],[1371611,1371623],[1375026,1375038],[1376199,1376211],[1379640,1379652],[1381026,1381038],[1381520,1381532],[1381819,1381831],[1381986,1381998],[1382254,1382266],[1382582,1382594],[1384223,1384235],[1384655,1384667]]],
+   [53,"albert-morcerf","",[[1356867,1356873],[1357236,1357242],[1357351,1357357],[1358175,1358181],[1358785,1358791],[1359511,1359517],[1359913,1359919],[1360721,1360727],[1363286,1363292],[1363925,1363931],[1364548,1364554],[1364606,1364612],[1367115,1367121],[1367420,1367426],[1368880,1368886],[1369837,1369843],[1370505,1370511],[1372311,1372317],[1372792,1372798],[1385094,1385100]]],
+   [53,"primo-mercedes","",[[1355606,1355622],[1377496,1377512],[1379399,1379415],[1380924,1380940],[1382028,1382044],[1384357,1384373]]],
+   [53,"mercedes","",[[1355656,1355664]]],
+   [53,"madame-nargonne","",[[1355839,1355854],[1359295,1359310],[1359578,1359595],[1362955,1362970],[1363228,1363243],[1367551,1367566],[1370469,1370484],[1372199,1372214],[1373328,1373343],[1374297,1374312],[1374901,1374916],[1377180,1377195],[1379434,1379449],[1380273,1380290],[1382068,1382083],[1382521,1382536],[1384113,1384128]]],
+   [53,"eugenie-danglars","",[[1356148,1356155],[1359659,1359666],[1360674,1360690],[1361587,1361594],[1363538,1363545],[1370842,1370849],[1372534,1372541],[1374139,1374146],[1374375,1374382],[1374491,1374498],[1374775,1374782],[1375073,1375080],[1381443,1381450],[1381769,1381776],[1383166,1383173]]],
+   [53,"debray","",[[1355523,1355536],[1359322,1359335],[1370782,1370788],[1370903,1370909],[1373554,1373560],[1374429,1374435],[1384081,1384087]]],
+   [53,"chateau-renaud","",[[1355378,1355392],[1356988,1357002],[1357125,1357139],[1357320,1357334],[1357685,1357699],[1359380,1359394],[1359782,1359796],[1360142,1360156],[1361671,1361685],[1363172,1363186],[1364080,1364094],[1364237,1364251],[1364490,1364504],[1366012,1366026],[1367313,1367327],[1368195,1368209]]],
+   [53,"beauchamp","",[[1355429,1355438],[1377301,1377310]]],
+   [53,"franz-epinay","",[[1357390,1357395],[1357445,1357450]]],
+   [53,"roma","",[[1357381,1357385],[1357462,1357466],[1378770,1378774]]],
+   [53,"paris","",[[1355166,1355171],[1357420,1357425],[1363977,1363982],[1367053,1367058],[1367507,1367512],[1369065,1369070],[1372422,1372427],[1376222,1376227]]],
+   [53,"ali-pacha","",[[1382134,1382145]]],
+   [53,"janina","",[[1382288,1382294]]]
+  ]){
+   const item=byId.get(id);
+   const note=detail||"Mención de "+item.name+" en el capítulo "+chapter+".";
+   for(const characterRange of refs)(item.chapterReferences??=[]).push({chapter,characterRange,archiveSha256,note,readAt});
+  }
+  for(const [chapter,a,b,label,note,refs,attributed] of [
+   [49,"huesped-rico-hotel","mujer-griega-roma","Libertad ofrecida","El conde afirma que Haydée es libre de marcharse de su lado.",[[1267262,1267474]],0],
+   [49,"huesped-rico-hotel","mujer-griega-roma","Reserva solicitada","Le ofrece el carruaje y le pide silencio sobre sus padres.",[[1268331,1268835]],0],
+   [49,"ali-criado","mujer-griega-roma","Acompañamiento previsto","Ali queda disponible para acompañarla en sus salidas.",[[1268331,1268660]],0],
+   [49,"myrto","mujer-griega-roma","Acompañamiento previsto","Myrto recibe el mismo encargo que Ali.",[[1268331,1268660]],0],
+   [49,"mujer-griega-roma","huesped-rico-hotel","Declaración afectiva","Haydée distingue su amor por él del que sintió por su padre.",[[1270543,1270848]],1],
+   [50,"carta-simbad-julie","identidad-simbad","Firma","El conde reconoce la carta a Julie firmada con el nombre de Simbad.",[[1285810,1286289]],0],
+   [50,"hija-morrel","pretendiente-hija-morrel","Matrimonio","El narrador identifica a Julie al presentar a los Herbault.",[[1274483,1274958]],0],
+   [50,"pretendiente-hija-morrel","delaunay-morrel","Traspaso","Emmanuel comunica la oferta por la clientela y decide dejar el negocio.",[[1279148,1280753]],0],
+   [50,"morrel","edmond-dantes","Identificación al morir","Según Maximilien, su padre murió convencido de que Edmond era su bienhechor.",[[1291465,1292472]],1],
+   [50,"huesped-rico-hotel","identidad-lord-wilmore","Conjetura","El conde admite que atribuir la ayuda a Wilmore era solo una suposición.",[[1290719,1291462]],1],
+   [51,"hijo-morrel","huerta-morrel","Arrendamiento","Maximilien alquila el terreno al vencer el contrato anterior.",[[1299908,1301106]],0],
+   [51,"hijo-morrel","valentine","Encuentro en secreto","Maximilien y Valentine hablan a través de la separación entre las dos propiedades.",[[1297624,1299298]],0],
+   [51,"valentine","franz-epinay","Promesa matrimonial","Maximilien recuerda que el padre de Valentine decidió su enlace con Franz.",[[1301779,1302217]],1],
+   [51,"valentine","heloise-villefort","Sospecha sobre la herencia","Valentine atribuye a los bienes maternos y a lo que heredará de los Saint-Méran parte de la hostilidad que percibe en su madrastra.",[[1307409,1308405]],1],
+   [51,"noirtier","hijo-morrel","Reacción a la condecoración","Según Valentine, Noirtier contesta afirmativamente cuando pregunta por la distinción de Morrel.",[[1315168,1315743]],1],
+   [52,"huesped-rico-hotel","valentine","Recuerdo de Perusa","Valentine ayuda al conde a situar el anterior encuentro en Italia.",[[1322734,1323900]],0],
+   [52,"valentine","noirtier","Cuidados cotidianos","La señora de Villefort explica la salida de Valentine por la hora en que atienden a Noirtier.",[[1326589,1327300]],0],
+   [52,"huesped-rico-hotel","receta-villefort","Envío","El narrador confirma el envío al día siguiente de la visita.",[[1354274,1354732]],0],
+   [52,"receta-villefort","heloise-villefort","Destinataria","Héloïse recibe la receta después del diálogo privado.",[[1354634,1354732]],0],
+   [53,"louise","eugenie-danglars","Estudios de música","Eugénie estudia música con Louise y evita dejarse ver en público con ella.",[[1361926,1362587]],0],
+   [53,"vampa-caballo","luigi-vampa","Nombre compartido","Albert asocia el nombre del caballo con el responsable de su cautiverio en Roma.",[[1366066,1366437]],0],
+   [53,"huesped-rico-hotel","mujer-griega-roma","Palco compartido","Albert reconoce al conde y a la joven griega. El narrador da el nombre de Haydée.",[[1369337,1369908]],0],
+   [53,"primo-mercedes","ali-pacha","Origen declarado de la fortuna","Morcerf atribuye sus recursos a la generosidad del bajá a cuyas tropas instruyó.",[[1382048,1382487]],1],
+   [53,"mujer-griega-roma","primo-mercedes","Acusación de traición","Haydée acusa a Morcerf de haberla vendido y de cobrar por traicionar a su padre.",[[1384132,1384757]],1]
+  ]){
+   const type="Ficción · "+label,claimStatus=attributed?"declaracion_en_ficcion":"relacion_narrativa";
+   let prior=book.relationships.find(x=>x.a===a&&x.b===b);
+   for(const characterRange of refs){
+    const ref={chapter,characterRange,archiveSha256,readAt,type,note,claimStatus};
+    if(prior)(prior.chapterReferences??=[]).push(ref);
+    else {
+     prior={a,b,...ref,source:monteSource,confidence:"documentado"};
+     book.relationships.push(prior);
+    }
+   }
+  }
+ })(monte44);
+
  // F91 · Revisión de las menciones y relaciones del capítulo 3.
  (function addChapter3(){
   const book=records.find(item=>item.slug==="espana-solucion");

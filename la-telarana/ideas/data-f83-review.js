@@ -33421,7 +33421,7 @@ applyF83Ch39to43();
 const graph=window.IDEALAB_IDEAS_GRAPH,progress=graph.sourceProgress["libro-conde-montecristo"];
 const book=window.IdeaLabBibliography.find(b=>b.slug==="conde-montecristo");
 const sha="68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731";
-if(!progress||progress.batches.at(-1).end!==1112885||book.canonicalDriveReview.batches.at(-1).end!==1262460)throw Error("F83: cursor 44–48 no reconciliado");
+if(!progress||progress.batches.at(-1).end!==1112885||!book.canonicalDriveReview.batches.some(b=>b.end===1262460))throw Error("F83: cursor 44–48 no reconciliado");
 const specs=[
  ["agravio-relato-bertuccio","Un agravio histórico citado dentro de la ficción necesita atribución","Bertuccio sitúa el asesinato de su hermano entre violencias de 1815; la muerte familiar es parte de su relato novelado, y las notas históricas no la acreditan.",44,1112885,1121500],
  ["venganza-justicia-distinta","La omisión judicial alegada no convierte la vendetta en justicia","Bertuccio recuerda la respuesta que atribuye a Villefort y decide perseguirlo; la decisión de apuñalarlo es propia del personaje.",44,1119000,1128000],
@@ -33451,6 +33451,50 @@ const pairs=[
  ["providencia-autorizacion","talion-vs-justicia","La misión proclamada por el conde se opone a la justicia institucional en el diálogo."]
 ];
 graph.edges.push(...pairs.map(([a,b,note],i)=>({id:`r-f83-c44-48-${i+1}`,from:`idea-f83-${a}`,to:`idea-f83-${b}`,kind:"relaciona",note,evidence:nodes.find(n=>n.id===`idea-f83-${b}`).evidence})));
-progress.batches.push(...book.canonicalDriveReview.batches.slice(-5).map(b=>({...b})));
+progress.batches.push(...book.canonicalDriveReview.batches.filter(b=>b.start>=1112885&&b.end<=1262460).map(b=>({...b})));
 progress.lastRead="2026-12-15";
+})();
+/* F83 · Interpretaciones desde el capítulo 49. */
+(function(){
+ "use strict";
+ const graph=window.IDEALAB_IDEAS_GRAPH,sourceId="libro-conde-montecristo";
+ const progress=graph.sourceProgress[sourceId],review=window.IdeaLabBibliography.find(b=>b.id===sourceId).canonicalDriveReview;
+ if(progress.batches.at(-1).end!==1262460||progress.sha256!==review.sha256)throw Error("F83 · Revisar la lectura conceptual");
+ const byId=new Map(graph.nodes.map(n=>[n.id,n]));
+ const specs=[
+   [49,"libertad-y-reserva","La libertad de salir y la de contar la propia historia","El conde deja en manos de Haydée la decisión de salir. Al pedirle que calle el nombre de sus padres intenta conservar el control sobre otra decisión.",[[1268331,1268881]],""],
+   [49,"afecto-no-simetrico","Dos vínculos distintos bajo la palabra hija","Montecristo interpreta el afecto como filial. Haydée lo corrige al comparar la muerte de su padre con la pérdida que supondría para ella la del conde.",[[1270543,1270848]],"libertad-y-reserva>Haydée formula por sí misma el sentido del vínculo que la retiene."],
+   [50,"fortuna-suficiente","El límite de la ganancia lo fija la familia","Emmanuel calcula cuánto produce el negocio, cuánto ofrece Delaunay y qué ingresos bastarían para vivir con Julie. Aceptar el traspaso les devuelve su tiempo.",[[1279148,1280990]],""],
+   [50,"gratitud-anonima","","Julie y Maximilien conservan el recuerdo del rescate y desean agradecerlo en persona, aunque siguen buscando al firmante de la carta.",[[1284443,1286556]],""],
+   [50,"atribucion-bienhechor","La firma de una carta y la identidad del benefactor","La firma remite a Simbad. El conde rebaja a conjetura el nombre de Wilmore y Maximilien recuerda que su padre murió convencido de que era Dantès.",[[1285810,1286289],[1290719,1291462],[1291465,1292472]],"gratitud-anonima>La familia distingue lo que conserva de quien cree que lo entregó."],
+   [51,"huerta-acceso","El alquiler convierte una intrusión en una visita permitida","Maximilien puede trabajar junto a la tapia sin que una patrulla lo tome por un intruso. La separación física entre los enamorados sigue en pie.",[[1299387,1301106]],""],
+   [51,"herencia-valentine","La herencia como explicación de la hostilidad familiar","Valentine preferiría ceder la mitad de sus bienes a cambio de sentirse aceptada. Ella misma duda al atribuir los celos a su madrastra.",[[1307409,1308405]],""],
+   [51,"preguntas-noirtier","Las preguntas sucesivas acotan el significado de un gesto","Valentine descarta dos noticias por las negativas de su abuelo antes de identificar la que lo alegró. El orden de las preguntas da sentido a la última señal.",[[1315168,1315743]],""],
+   [52,"conciencia-abogado","La conciencia puede actuar como abogada de uno mismo","En respuesta a Héloïse, Montecristo distingue las excusas que permiten dormir de las razones que podrían convencer a un tribunal.",[[1348840,1349307]],""],
+   [52,"intencion-siembra","La sorpresa fingida como instrumento de persuasión","El narrador advierte que el conde finge sorpresa. Al despedirse, el propio conde piensa en la conversación como una siembra cuyo resultado espera observar.",[[1330161,1330335],[1354274,1354732]],""],
+   [52,"receta-atribucion","El alcance de una promesa cumplida","La insistencia de Héloïse desemboca en el envío de la receta. El relato de la entrega deja abierta la cuestión de qué hará con ella.",[[1352704,1353412],[1354037,1354732]],"intencion-siembra>El envío prolonga la conversación más allá de la visita."],
+   [53,"palco-audiencia","El público de la ópera se convierte en espectáculo","El palco de Montecristo y Haydée concentra la atención. Los espectadores se observan entre sí mientras la función continúa.",[[1369337,1370578]],""],
+   [53,"versiones-janina","Dos explicaciones incompatibles para una fortuna","Morcerf habla de recompensas por su servicio. Haydée reconoce al hombre y sostiene que cobró por traicionar a su padre. Cada relato sitúa el dinero en una relación moral distinta.",[[1382048,1382487],[1384132,1384757]],""],
+   [53,"visibilidad-louise","El coste social de una posible carrera en la escena","Eugénie comparte la formación musical de Louise, pero el posible futuro teatral de su amiga condiciona la visibilidad pública de esa amistad.",[[1361771,1362587]],"palco-audiencia>En ambos casos aparecer en público tiene consecuencias para la reputación."]
+  ];
+ for(const [chapter,key,title,description,ranges,link] of specs){
+  const id="idea-f83-"+key,anchor="Capítulo "+chapter;
+  const evidence=ranges.map(characterRange=>({sourceId,anchor,characterRange,archiveSha256:review.sha256,readAt:"2026-12-28",role:"interpretacion_literaria",description,verifiedFromCanonical:true,speaker:"Narrador y personajes de la novela de Alejandro Dumas"}));
+  if(!title){
+   byId.get(id).evidence.push(...evidence);
+  }else{
+   if(byId.has(id))throw Error("F83 · Concepto repetido "+id);
+   const item={id,title,statement:description,kind:"mecanismo",domain:"Psicología y cultura",status:"marco_analitico",origin:"desglose_editorial",source:{sourceId,title:"El conde de Montecristo",author:"Alejandro Dumas",location:anchor,exactQuote:false},inquiry:"¿Qué parte de la interpretación se apoya en la escena y qué depende de la perspectiva del personaje?",ontology:"literary_interpretation",evidence};
+   graph.nodes.push(item);
+   byId.set(id,item);
+  }
+  if(link){
+   const [other,note]=link.split(">");
+   const from="idea-f83-"+other;
+   if(!byId.has(from)||!note||from===id)throw Error("F83 · Revisar conexión "+link);
+   graph.edges.push({id:"r-f83-c"+chapter+"-"+key,from,to:id,kind:"relaciona",note,evidence});
+  }
+ }
+ progress.batches.push(...review.batches.filter(b=>b.start>=1262460).map(b=>({...b})));
+ progress.lastRead="2026-12-28";
 })();
