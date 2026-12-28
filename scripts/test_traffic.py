@@ -21,11 +21,16 @@ class Audience(unittest.TestCase):
             for name, previous in inputs.items():
                 current = (dist/name).read_text()
                 if name in PUBLIC:
-                    self.assertEqual(current.count('/audiencia-v1.js"'), 1)
+                    self.assertEqual(current.count('/audiencia-v2.js"'), 1)
                     self.assertIn('integrity="sha384-', current)
                     self.assertIn('referrerpolicy="no-referrer"', current)
                 else:
                     self.assertEqual((dist/name).read_bytes(), previous)
+            self.assertEqual((dist/JS).read_bytes(), (ROOT/JS).read_bytes())
+            prefs = (dist/"preferencias-audiencia"/"index.html").read_text()
+            self.assertIn("connect-src 'none'", prefs)
+            self.assertNotIn("audiencia-v", prefs)
+            self.assertTrue((dist/"preferencias-audiencia"/"preferencia.js").is_file())
             with self.assertRaises(AssertionError):
                 package(dist)
 

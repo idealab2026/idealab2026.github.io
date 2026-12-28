@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="/favicon.svg">
+  <title>Mis visitas · IDEA LAB</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;color:#122f47;background:#f6f7f5;font:17px/1.55 system-ui,sans-serif}
+    main{max-width:680px;margin:0 auto;padding:clamp(28px,8vh,80px) 25px 48px}
+    img{display:block;width:174px;height:auto;margin-bottom:clamp(38px,9vh,86px)}
+    .label{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:750;color:#28645f;border-top:1px solid #b2c4c6;padding-top:18px}
+    h1{font:500 clamp(36px,6vw,51px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:19px 0}
+    p{margin:12px 0}
+    button{font:650 16px system-ui,sans-serif;cursor:pointer;margin:15px 0;padding:14px 21px;border-radius:8px;color:white;background:#093955;border:1px solid #093955}
+    button:hover{background:#14536e}button:focus-visible{outline:3px solid #b88436;outline-offset:4px}
+    button.secondary{background:none;color:#153a50;border-color:#7893a2}
+    .note{border-top:1px solid #ced8d9;margin-top:27px;padding-top:18px;color:#475f6e;font-size:14px}
+    #aviso{color:#8e4613;font-weight:600}
+  </style>
+  <script defer src="./preferencia.js"></script>
+</head>
+<body>
+  <main>
+    <img src="/logo-idea-lab.svg" alt="IDEA LAB" width="660" height="156">
+    <div class="label">Audiencia &nbsp; / &nbsp; Mis visitas</div>
+    <section aria-live="polite">
+      <h1 id="titulo">Este navegador</h1>
+      <p id="estado">Comprobando la preferencia de este navegador…</p>
+      <p id="aviso" hidden></p>
+      <noscript>Activa JavaScript para consultar o cambiar esta preferencia.</noscript>
+    </section>
+    <button type="button" id="accion" hidden></button>
+    <p class="note">La preferencia se guarda solo en este perfil del navegador. Si borras los datos del sitio o cambias de navegador, vuelve a abrir el enlace del panel. Esta página de ajustes no suma visitas.</p>
+  </main>
+</body>
+</html>
