@@ -17491,4 +17491,11 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-conde-montecristo-aviso-robo": ["cultura","ficcion: La carta anticipa una intrusión e indica que aumentar la vigilancia ahuyentaría al autor."]
   ,"libro-conde-montecristo-denuncia-danglars": ["cultura","ficcion: Bajo presión, Caderousse firma una advertencia sobre el pasado del pretendiente de la hija de Danglars."]
   ,"libro-conde-montecristo-declaracion-caderousse": ["cultura","ficcion: El conde redacta la acusación y el herido la firma. Después añade oralmente el nombre de Cavalcanti."]
+  ,"libro-conde-montecristo-declaracion-janina": ["cultura","ficcion: Los firmantes atribuyen a Fernand la entrega del castillo a cambio de dos mil bolsas."]
+  ,"libro-conde-montecristo-florentin-morcerf": ["cultura","ficcion: Lleva una carta de Beauchamp tras quince horas de viaje."]
+  ,"libro-conde-montecristo-segunda-nota-janina": ["cultura","ficcion: La publicación vincula el nombre de Fernand al título de conde de Morcerf y a la Cámara de los Pares."]
+  ,"libro-conde-montecristo-comision-morcerf": ["cultura","ficcion: Los pares que oyen a Haydée responden al presidente tras la marcha del conde."]
+  ,"libro-conde-montecristo-venta-haydee": ["cultura","ficcion: El documento en árabe leído ante los pares consigna la venta de la hija de Alí e identifica a Fernand Mondego."]
+  ,"libro-conde-montecristo-el-kobbir": ["cultura","ficcion: Mercader que figura como declarante del documento presentado a los pares."]
+  ,"libro-conde-montecristo-duelo-albert": ["cultura","ficcion: Beauchamp fija el arma, la hora y el lugar de la cita."]
 };
