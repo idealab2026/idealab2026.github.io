@@ -17480,4 +17480,10 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-conde-montecristo-franck-poulmann": ["cultura","ficcion: El conde anuncia en la fiesta la quiebra de los banqueros de Fráncfort."]
   ,"libro-conde-montecristo-d-avrigny": ["cultura","ficcion: Médico al que comunican la agitación nocturna de la marquesa."]
   ,"libro-conde-montecristo-vaso-marquesa": ["cultura","ficcion: Al médico le refieren el ruido que la enferma dice haber oído durante el sueño."]
+  ,"libro-conde-montecristo-contrato-epinay": ["cultura","ficcion: La reunión de los Villefort con el notario se interrumpe antes de firmar."]
+  ,"libro-conde-montecristo-acta-quesnel": ["cultura","ficcion: El documento leído a Franz expone la versión de los firmantes y omite el nombre del presidente."]
+  ,"libro-conde-montecristo-vasiliki": ["cultura","ficcion: Montecristo identifica a la madre y Haydée recuerda cómo la despertó a los cuatro años."]
+  ,"libro-conde-montecristo-selim": ["cultura","ficcion: En el relato de Haydée exige la señal convenida antes de creer el anuncio del perdón."]
+  ,"libro-conde-montecristo-anillo-visir": ["cultura","ficcion: El mensajero exhibe la señal de reconocimiento que Sélim reclama."]
+  ,"libro-conde-montecristo-suelto-janina": ["cultura","ficcion: La breve noticia que Albert enseña al conde identifica a un oficial francés por el nombre de Fernand."]
 };
