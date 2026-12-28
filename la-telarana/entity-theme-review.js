@@ -17451,4 +17451,13 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-conde-montecristo-edouard-villefort": ["cultura","ficcion: hijo de Héloïse presente en el incidente."]
   ,"libro-conde-montecristo-rescate-carruaje-villefort": ["cultura","ficcion: Ali detiene el carruaje; causa de la estampida no revelada."]
   ,"libro-conde-montecristo-debate-justicia-providencia": ["cultura","ficcion: posiciones contrapuestas de Villefort y el conde."]
+  // F83 · A partir del capítulo 49
+  ,"libro-conde-montecristo-myrto": ["cultura","ficcion: El conde la pone junto con Ali al servicio de Haydée para sus salidas."]
+  ,"libro-conde-montecristo-baptistin": ["cultura","ficcion: Criado que se apea del coche y pregunta por los Herbault y Maximilien."]
+  ,"libro-conde-montecristo-delaunay-morrel": ["cultura","ficcion: Ofrece comprar la clientela del negocio familiar."]
+  ,"libro-conde-montecristo-valentine": ["cultura","ficcion: En la tapia reconoce a Maximilien y teme que su ausencia revele el encuentro."]
+  ,"libro-conde-montecristo-huerta-morrel": ["cultura","ficcion: El alquiler permite al capitán acercarse a la tapia sin entrar en el jardín de los Villefort."]
+  ,"libro-conde-montecristo-receta-villefort": ["cultura","ficcion: Montecristo cumple al día siguiente la promesa que hizo a la señora de Villefort."]
+  ,"libro-conde-montecristo-louise": ["cultura","ficcion: Compañera de estudios musicales de Eugénie con perspectivas de cantar en el teatro."]
+  ,"libro-conde-montecristo-vampa-caballo": ["cultura","ficcion: El nombre del vencedor hace que Albert recuerde al bandido que lo secuestró."]
 };
