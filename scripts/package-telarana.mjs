@@ -45,7 +45,7 @@ const packaged = packageInfographics(base,{publish:dest === "dist"});
 const graph = loadTelaranaGraph(root);
 const {html, nodes, edges, context} = graph;
 verifyDriveBindings(context.window, {packaged});
-const directory = buildSources(base,graph);
+const directory = buildSources(base,graph,dest==="dist"?base:null);
 if (dest==="dist") fs.writeFileSync(path.join(base,"fuentes/index.html"),directory);
 assert(context.loadAudit.every(row=>row.available), "Faltan módulos en el inventario");
 const tags = [...html.matchAll(/<script src="\.\/([\w.-]+\.js)(?:\?[^"]*)?"><\/script>/g)];

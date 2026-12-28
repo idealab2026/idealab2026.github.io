@@ -1,0 +1,13450 @@
+{
+ "83": {
+  "digest": "68cd6de03555314479f9fdc66befb3a58220043600365db519e989a172da4731",
+  "locators": {
+   "castillo-if@400,1800": {
+    "ranges": [
+     [
+      428,
+      442
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "morrel@3000,3500": {
+    "ranges": [
+     [
+      3205,
+      3217
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@3000,6100": {
+    "ranges": [
+     [
+      3009,
+      3318
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "danglars@5600,9000": {
+    "ranges": [
+     [
+      5771,
+      5779
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "leclere@3100,5000": {
+    "ranges": [
+     [
+      3300,
+      3315
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "padre-dantes@13300,15300": {
+    "ranges": [
+     [
+      13416,
+      13704
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mercedes@14100,14900": {
+    "ranges": [
+     [
+      14409,
+      14417
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "policar-morrel@10300,10725": {
+    "ranges": [
+     [
+      10498,
+      10512
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "viuda-leclere@4400,4800": {
+    "ranges": [
+     [
+      4713,
+      4718
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "socio-morrel@16100,16700": {
+    "ranges": [
+     [
+      16400,
+      16405
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "comandante-napoles@4050,4600": {
+    "ranges": [
+     [
+      4264,
+      4285
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pharaon@150,800": {
+    "ranges": [
+     [
+      271,
+      278
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "morrel-e-hijos@9900,10700": {
+    "ranges": [
+     [
+      10243,
+      10262
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "paquete-leclere@9250,9600": {
+    "ranges": [
+     [
+      9331,
+      9479
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "carta-leclere@12250,13050": {
+    "ranges": [
+     [
+      12653,
+      12662
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "llegada-pharaon@150,800": {
+    "ranges": [
+     [
+      150,
+      836
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "napoleon@9603,10725": {
+    "ranges": [
+     [
+      9602,
+      9821
+     ],
+     [
+      10783,
+      10791
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "bertrand@10650,11200": {
+    "ranges": [
+     [
+      9460,
+      9477
+     ],
+     [
+      10734,
+      10761
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "francisco-i@1400,1750": {
+    "ranges": [
+     [
+      1593,
+      1604
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "legion-honor@4500,4800": {
+    "ranges": [
+     [
+      4649,
+      4664
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "marsella@500,850": {
+    "ranges": [
+     [
+      629,
+      637
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "notre-dame-garde@150,400": {
+    "ranges": [
+     [
+      188,
+      215
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "esmirna@150,450": {
+    "ranges": [
+     [
+      293,
+      300
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "trieste@150,450": {
+    "ranges": [
+     [
+      302,
+      309
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "napoles@150,450": {
+    "ranges": [
+     [
+      312,
+      319
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "rion@350,550": {
+    "ranges": [
+     [
+      479,
+      491
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "morgiou@350,550": {
+    "ranges": [
+     [
+      497,
+      509
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "saint-jean@480,850": {
+    "ranges": [
+     [
+      595,
+      617
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "calasareigne@850,1200": {
+    "ranges": [
+     [
+      980,
+      992
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jaros@850,1200": {
+    "ranges": [
+     [
+      998,
+      1003
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pomegue@900,1300": {
+    "ranges": [
+     [
+      1023,
+      1030
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "muelle-reserva@2400,2900": {
+    "ranges": [
+     [
+      2563,
+      2583
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "civitavecchia@3100,3500": {
+    "ranges": [
+     [
+      3263,
+      3277
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "giglio@4100,4800": {
+    "ranges": [
+     [
+      4619,
+      4633
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "elba@7300,9600": {
+    "ranges": [
+     [
+      7758,
+      7770
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "portoferraio@11800,12800": {
+    "ranges": [
+     [
+      12415,
+      12428
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "valence@10150,10725": {
+    "ranges": [
+     [
+      10425,
+      10432
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "catalans@14100,14650": {
+    "ranges": [
+     [
+      14298,
+      14320
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "paris@15300,16000": {
+    "ranges": [
+     [
+      15694,
+      15699
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "monte-cristo@17000,17550": {
+    "ranges": [
+     [
+      17364,
+      17384
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "canebiere@18000,18750": {
+    "ranges": [
+     [
+      18666,
+      18678
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "muelle-orleans@18000,18750": {
+    "ranges": [
+     [
+      18427,
+      18444
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "santa-elena@10650,11200": {
+    "ranges": [
+     [
+      10878,
+      10891
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "waterloo@10650,11200": {
+    "ranges": [
+     [
+      10976,
+      10984
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cien-dias@10650,11200": {
+    "ranges": [
+     [
+      10964,
+      10973
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "frioul@1300,1750": {
+    "ranges": [
+     [
+      1524,
+      1546
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r0@3200,9300": {
+    "ranges": [
+     [
+      3637,
+      4040
+     ],
+     [
+      7639,
+      7987
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1@3100,5000": {
+    "ranges": [
+     [
+      3166,
+      3418
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r2@9500,16650": {
+    "ranges": [
+     [
+      10070,
+      10543
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r3@9900,10500": {
+    "ranges": [
+     [
+      9937,
+      10434
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r4@5600,7200": {
+    "ranges": [
+     [
+      5634,
+      5959
+     ],
+     [
+      6346,
+      6634
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r5@15500,16800": {
+    "ranges": [
+     [
+      15703,
+      16605
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r6@6400,9000": {
+    "ranges": [
+     [
+      7500,
+      8124
+     ],
+     [
+      8610,
+      8983
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r7@13300,15300": {
+    "ranges": [
+     [
+      13368,
+      13704
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r8@14200,14850": {
+    "ranges": [
+     [
+      14247,
+      14756
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r9@10300,10725": {
+    "ranges": [
+     [
+      10243,
+      10727
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r10@10150,10725": {
+    "ranges": [
+     [
+      9845,
+      10543
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r11@16200,16700": {
+    "ranges": [
+     [
+      16249,
+      16605
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r12@4500,4800": {
+    "ranges": [
+     [
+      4452,
+      4719
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r13@4100,4600": {
+    "ranges": [
+     [
+      4129,
+      4451
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r14@9250,9560": {
+    "ranges": [
+     [
+      9331,
+      9479
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r15@9250,9600": {
+    "ranges": [
+     [
+      9262,
+      9479
+     ],
+     [
+      12252,
+      12429
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r16@9250,9600": {
+    "ranges": [
+     [
+      9331,
+      9479
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r17@9650,10500": {
+    "ranges": [
+     [
+      9602,
+      10242
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r18@12250,13050": {
+    "ranges": [
+     [
+      12207,
+      12663
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r19@12250,13050": {
+    "ranges": [
+     [
+      12432,
+      12663
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r20@14100,14650": {
+    "ranges": [
+     [
+      14247,
+      14418
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r21@150,790": {
+    "ranges": [
+     [
+      150,
+      320
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r22@150,790": {
+    "ranges": [
+     [
+      150,
+      836
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r23@150,450": {
+    "ranges": [
+     [
+      150,
+      320
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r24@150,450": {
+    "ranges": [
+     [
+      150,
+      320
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r25@150,450": {
+    "ranges": [
+     [
+      150,
+      320
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r26@7350,9550": {
+    "ranges": [
+     [
+      7500,
+      7987
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r27@11900,12700": {
+    "ranges": [
+     [
+      12252,
+      12429
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r28@3080,3500": {
+    "ranges": [
+     [
+      3166,
+      3318
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r29@4100,4800": {
+    "ranges": [
+     [
+      4188,
+      4634
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r30@4450,4780": {
+    "ranges": [
+     [
+      4452,
+      4719
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r31@15300,16000": {
+    "ranges": [
+     [
+      15513,
+      15700
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r32@17000,17550": {
+    "ranges": [
+     [
+      17040,
+      17491
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r33@18000,18750": {
+    "ranges": [
+     [
+      18125,
+      18792
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-2750@839,3322": {
+    "ranges": [
+     [
+      839,
+      1318
+     ],
+     [
+      3009,
+      3318
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-merito-antiguedad@6900,9080": {
+    "ranges": [
+     [
+      6958,
+      7497
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-rivalidad-estatus@6400,9200": {
+    "ranges": [
+     [
+      8610,
+      8983
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-trato-jerarquico@6300,6760": {
+    "ranges": [
+     [
+      6346,
+      6634
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-interes-empatia@3070,5200": {
+    "ranges": [
+     [
+      3166,
+      3418
+     ],
+     [
+      4722,
+      5276
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-deber-riesgo@9250,11750": {
+    "ranges": [
+     [
+      9262,
+      9479
+     ],
+     [
+      11153,
+      11575
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-atribucion-intencion@7300,9600": {
+    "ranges": [
+     [
+      7500,
+      8124
+     ],
+     [
+      9262,
+      9479
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-informacion-selectiva@11900,13100": {
+    "ranges": [
+     [
+      12207,
+      12876
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-deber-familia@13200,15350": {
+    "ranges": [
+     [
+      13368,
+      13704
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-orgullo-ayuda@13750,14130": {
+    "ranges": [
+     [
+      13707,
+      14052
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-compromiso@14200,14900": {
+    "ranges": [
+     [
+      14247,
+      14756
+     ],
+     [
+      14845,
+      14924
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-control-decision@15800,16800": {
+    "ranges": [
+     [
+      16069,
+      16605
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-enemistad-profesional@16900,17720": {
+    "ranges": [
+     [
+      17040,
+      17720
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "morrel@20870,27980": {
+    "ranges": [
+     [
+      21163,
+      21175
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@20870,27980": {
+    "ranges": [
+     [
+      19313,
+      19319
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "danglars@29830,32793": {
+    "ranges": [
+     [
+      19217,
+      19225
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "leclere@20870,21420": {
+    "ranges": [
+     [
+      21095,
+      21110
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "padre-dantes@21950,24050": {
+    "ranges": [
+     [
+      19972,
+      20459
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mercedes@28100,31980": {
+    "ranges": [
+     [
+      28118,
+      28126
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pharaon@19800,20100": {
+    "ranges": [
+     [
+      19779,
+      19786
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "muelle-reserva@31990,32793": {
+    "ranges": [
+     [
+      32059,
+      32066
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "catalans@28100,32793": {
+    "ranges": [
+     [
+      28342,
+      28350
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "canebiere@19200,19550": {
+    "ranges": [
+     [
+      19355,
+      19364
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "caderousse@22450,24750": {
+    "ranges": [
+     [
+      22526,
+      22536
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "primo-mercedes@31530,31980": {
+    "ranges": [
+     [
+      31586,
+      31927
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pamphile@32000,32680": {
+    "ranges": [
+     [
+      32080,
+      32097
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "deuda-caderousse@22360,22980": {
+    "ranges": [
+     [
+      22437,
+      22961
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "reencuentro-padre@19300,24050": {
+    "ranges": [
+     [
+      19972,
+      20659
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "noailles@19350,19650": {
+    "ranges": [
+     [
+      19402,
+      19419
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "meilhan@19350,19650": {
+    "ranges": [
+     [
+      19474,
+      19493
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "vivienda-padre@19370,19900": {
+    "ranges": [
+     [
+      19376,
+      19746
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "saint-nicolas@27940,28200": {
+    "ranges": [
+     [
+      28086,
+      28112
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "senac@29830,30100": {
+    "ranges": [
+     [
+      29974,
+      29988
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "vieilles-infirmeries@31230,31530": {
+    "ranges": [
+     [
+      31446,
+      31466
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "establecimiento-reserva@31990,32793": {
+    "ranges": [
+     [
+      32071,
+      32097
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "la-malgue@32070,32280": {
+    "ranges": [
+     [
+      32129,
+      32138
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r34@22450,25620": {
+    "ranges": [
+     [
+      22437,
+      22686
+     ],
+     [
+      25294,
+      25434
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r35@22420,23020": {
+    "ranges": [
+     [
+      22437,
+      22824
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r36@22420,22980": {
+    "ranges": [
+     [
+      22297,
+      22824
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r37@22420,25620": {
+    "ranges": [
+     [
+      22437,
+      22618
+     ],
+     [
+      25294,
+      25434
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r38@22360,23020": {
+    "ranges": [
+     [
+      22437,
+      22961
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r39@19350,19900": {
+    "ranges": [
+     [
+      19376,
+      19913
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r40@19800,20800": {
+    "ranges": [
+     [
+      19972,
+      20459
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r41@19300,23020": {
+    "ranges": [
+     [
+      19972,
+      20659
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r42@19300,19900": {
+    "ranges": [
+     [
+      19376,
+      20195
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r43@19350,19650": {
+    "ranges": [
+     [
+      19376,
+      19746
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r44@19200,19650": {
+    "ranges": [
+     [
+      19203,
+      19543
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r45@29830,31980": {
+    "ranges": [
+     [
+      29821,
+      30220
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r46@22420,23020": {
+    "ranges": [
+     [
+      22437,
+      22686
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r47@28300,31980": {
+    "ranges": [
+     [
+      31297,
+      31467
+     ],
+     [
+      31556,
+      31927
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r48@31530,31980": {
+    "ranges": [
+     [
+      31586,
+      31748
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r49@31530,31980": {
+    "ranges": [
+     [
+      31556,
+      31927
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r50@29830,30100": {
+    "ranges": [
+     [
+      29821,
+      29989
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r51@29830,30100": {
+    "ranges": [
+     [
+      29821,
+      29989
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r52@31990,32680": {
+    "ranges": [
+     [
+      32004,
+      32169
+     ],
+     [
+      32389,
+      32576
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r53@32420,32680": {
+    "ranges": [
+     [
+      32389,
+      32576
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r54@31990,32793": {
+    "ranges": [
+     [
+      32004,
+      32302
+     ],
+     [
+      32354,
+      32750
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r55@31990,32793": {
+    "ranges": [
+     [
+      32004,
+      32576
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r56@31990,32320": {
+    "ranges": [
+     [
+      32004,
+      32169
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r57@31990,32320": {
+    "ranges": [
+     [
+      32004,
+      32169
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r58@27940,28200": {
+    "ranges": [
+     [
+      27981,
+      28351
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-merito-antiguedad@27350,27980": {
+    "ranges": [
+     [
+      27615,
+      27978
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-rivalidad-estatus@29900,31000": {
+    "ranges": [
+     [
+      30511,
+      30926
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-atribucion-intencion@30180,31980": {
+    "ranges": [
+     [
+      30326,
+      30707
+     ],
+     [
+      31586,
+      31927
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-informacion-selectiva@29900,32400": {
+    "ranges": [
+     [
+      29821,
+      30747
+     ],
+     [
+      30944,
+      31467
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-deber-familia@22360,24050": {
+    "ranges": [
+     [
+      22437,
+      22961
+     ],
+     [
+      27162,
+      27526
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-orgullo-ayuda@23700,24050": {
+    "ranges": [
+     [
+      23696,
+      23992
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-compromiso@28300,29700": {
+    "ranges": [
+     [
+      28976,
+      29452
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-ambivalencia-beneficio@20870,21420": {
+    "ranges": [
+     [
+      20880,
+      21345
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-deuda-terceros@22360,23020": {
+    "ranges": [
+     [
+      22297,
+      22961
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-reputacion-presion@22420,23020": {
+    "ranges": [
+     [
+      22437,
+      22686
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-gratitud-deuda@25200,25620": {
+    "ranges": [
+     [
+      25294,
+      25559
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-riqueza-senal@25950,26900": {
+    "ranges": [
+     [
+      26195,
+      26404
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-adulacion-merito@27350,27980": {
+    "ranges": [
+     [
+      27615,
+      27978
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-celos-insinuacion@28300,29700": {
+    "ranges": [
+     [
+      28763,
+      29269
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-amor-estatus@28750,29550": {
+    "ranges": [
+     [
+      28976,
+      29452
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-generosidad-insolencia@30180,30780": {
+    "ranges": [
+     [
+      26407,
+      27004
+     ],
+     [
+      30326,
+      30466
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-alianza-hostilidad@29900,31350": {
+    "ranges": [
+     [
+      30750,
+      31243
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-observacion-inferencia@31350,31980": {
+    "ranges": [
+     [
+      31556,
+      31927
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@41150,54300": {
+    "ranges": [
+     [
+      40806,
+      40819
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "danglars@44400,54400": {
+    "ranges": [
+     [
+      44433,
+      44441
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "leclere@53500,54060": {
+    "ranges": [
+     [
+      53848,
+      53863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mercedes@35700,44100": {
+    "ranges": [
+     [
+      35600,
+      35608
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pharaon@48500,53500": {
+    "ranges": [
+     [
+      46784,
+      46791
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "carta-leclere@53800,54400": {
+    "ranges": [
+     [
+      53979,
+      54292
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "morgiou@43260,43610": {
+    "ranges": [
+     [
+      43591,
+      43607
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "catalans@33190,37580": {
+    "ranges": [
+     [
+      38595,
+      38767
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "paris@53500,54060": {
+    "ranges": [
+     [
+      53698,
+      53703
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "caderousse@44400,51700": {
+    "ranges": [
+     [
+      44410,
+      44420
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "primo-mercedes@35650,44080": {
+    "ranges": [
+     [
+      36637,
+      36644
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "establecimiento-reserva@44400,52810": {
+    "ranges": [
+     [
+      52512,
+      52522
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "colonia-catalans@33190,34500": {
+    "ranges": [
+     [
+      33195,
+      34275
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jefe-colonia-catalans@33200,33880": {
+    "ranges": [
+     [
+      33386,
+      33402
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "municipalidad-marsella@33250,33880": {
+    "ranges": [
+     [
+      33475,
+      33500
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "espana@33190,34480": {
+    "ranges": [
+     [
+      33244,
+      33250
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "madre-mercedes@35850,37560": {
+    "ranges": [
+     [
+      37064,
+      37072
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "padre-mercedes@36900,37580": {
+    "ranges": [
+     [
+      37272,
+      37280
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "padre-fernand@37180,37430": {
+    "ranges": [
+     [
+      37261,
+      37280
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cabana-mercedes@34500,44400": {
+    "ranges": [
+     [
+      36764,
+      37041
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "venus-arles@34950,35120": {
+    "ranges": [
+     [
+      35048,
+      35062
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "museo-louvre@37570,37820": {
+    "ranges": [
+     [
+      37618,
+      37634
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "himeto@37570,37820": {
+    "ranges": [
+     [
+      37665,
+      37671
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "reencuentro-mercedes@40750,44300": {
+    "ranges": [
+     [
+      41211,
+      41630
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "boda-prevista@52200,53700": {
+    "ranges": [
+     [
+      52237,
+      52648
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r59@33190,34500": {
+    "ranges": [
+     [
+      33195,
+      34275
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r60@33190,34500": {
+    "ranges": [
+     [
+      33195,
+      33385
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r61@33200,33880": {
+    "ranges": [
+     [
+      33195,
+      33556
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r62@33200,33880": {
+    "ranges": [
+     [
+      33386,
+      33726
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r63@33200,33880": {
+    "ranges": [
+     [
+      33386,
+      33762
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r64@36900,37300": {
+    "ranges": [
+     [
+      36938,
+      37150
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r65@36900,37580": {
+    "ranges": [
+     [
+      36764,
+      37322
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r66@37180,37430": {
+    "ranges": [
+     [
+      37151,
+      37322
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r67@37180,37430": {
+    "ranges": [
+     [
+      37151,
+      37322
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r68@34500,37580": {
+    "ranges": [
+     [
+      36764,
+      37150
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r69@33190,34580": {
+    "ranges": [
+     [
+      34109,
+      34617
+     ],
+     [
+      36764,
+      37041
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r70@40750,44300": {
+    "ranges": [
+     [
+      40658,
+      41098
+     ],
+     [
+      41473,
+      42221
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r71@44400,47550": {
+    "ranges": [
+     [
+      44302,
+      45028
+     ],
+     [
+      46430,
+      46946
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r72@44300,45900": {
+    "ranges": [
+     [
+      44302,
+      44743
+     ],
+     [
+      52350,
+      52953
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r73@40750,42550": {
+    "ranges": [
+     [
+      41211,
+      41630
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r74@40750,42550": {
+    "ranges": [
+     [
+      41211,
+      41630
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r75@41150,44300": {
+    "ranges": [
+     [
+      41473,
+      42131
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r76@40750,44300": {
+    "ranges": [
+     [
+      41211,
+      41630
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r77@43260,43610": {
+    "ranges": [
+     [
+      43388,
+      43674
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r78@52200,53300": {
+    "ranges": [
+     [
+      51942,
+      52648
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r79@52200,53300": {
+    "ranges": [
+     [
+      52237,
+      52648
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r80@52200,52810": {
+    "ranges": [
+     [
+      52350,
+      52523
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r81@52200,52810": {
+    "ranges": [
+     [
+      52350,
+      52648
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r82@52200,52810": {
+    "ranges": [
+     [
+      52350,
+      52648
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r83@52700,53100": {
+    "ranges": [
+     [
+      52651,
+      52730
+     ],
+     [
+      52819,
+      53066
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r84@52200,52600": {
+    "ranges": [
+     [
+      52350,
+      52523
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r85@53500,54060": {
+    "ranges": [
+     [
+      53619,
+      53976
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-rivalidad-estatus@48500,51600": {
+    "ranges": [
+     [
+      48528,
+      48975
+     ],
+     [
+      53979,
+      54292
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-deber-riesgo@53500,54060": {
+    "ranges": [
+     [
+      53619,
+      53976
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-informacion-selectiva@53500,54400": {
+    "ranges": [
+     [
+      53619,
+      54292
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-compromiso@35700,40750": {
+    "ranges": [
+     [
+      36171,
+      36424
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-control-decision@52800,53500": {
+    "ranges": [
+     [
+      53069,
+      53497
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-gratitud-deuda@36900,38350": {
+    "ranges": [
+     [
+      37042,
+      37545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-celos-insinuacion@38800,40270": {
+    "ranges": [
+     [
+      38840,
+      39572
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-amor-estatus@37800,39460": {
+    "ranges": [
+     [
+      37998,
+      38837
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-generosidad-insolencia@51600,52020": {
+    "ranges": [
+     [
+      51531,
+      51851
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-alianza-hostilidad@44400,51600": {
+    "ranges": [
+     [
+      44302,
+      45028
+     ],
+     [
+      50667,
+      51528
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-observacion-inferencia@42550,43300": {
+    "ranges": [
+     [
+      42599,
+      43131
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-costumbre-ley@36300,37580": {
+    "ranges": [
+     [
+      36427,
+      36763
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-endogamia-identidad@33190,34500": {
+    "ranges": [
+     [
+      33195,
+      34275
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-autonomia-afectiva@35700,37580": {
+    "ranges": [
+     [
+      36171,
+      36424
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-ayuda-sin-contraprestacion@36900,38350": {
+    "ranges": [
+     [
+      37042,
+      37545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-promesa-limites@37900,38360": {
+    "ranges": [
+     [
+      37795,
+      38300
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-adaptacion-rechazo@38300,39460": {
+    "ranges": [
+     [
+      37998,
+      38592
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-restriccion-militar@36640,38860": {
+    "ranges": [
+     [
+      36622,
+      37041
+     ],
+     [
+      38595,
+      38837
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-violencia-afecto@39550,40270": {
+    "ranges": [
+     [
+      39609,
+      40194
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-apariencia-hostilidad@42550,44300": {
+    "ranges": [
+     [
+      42599,
+      43131
+     ],
+     [
+      43677,
+      44299
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-provocacion-identidad@47000,47570": {
+    "ranges": [
+     [
+      47121,
+      47472
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-instrumentalizar-celos@44400,51600": {
+    "ranges": [
+     [
+      48377,
+      48975
+     ],
+     [
+      50667,
+      51528
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-embriaguez-coordinacion@47580,51600": {
+    "ranges": [
+     [
+      50292,
+      51325
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-felicidad-atencion@41200,42550": {
+    "ranges": [
+     [
+      51531,
+      51851
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-sufrimiento-urgencia@53300,53980": {
+    "ranges": [
+     [
+      53325,
+      53704
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-titulo-anticipado@51900,53450": {
+    "ranges": [
+     [
+      51854,
+      52648
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@63472,64640": {
+    "ranges": [
+     [
+      54751,
+      54757
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "danglars@63472,64640": {
+    "ranges": [
+     [
+      54719,
+      54727
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mercedes@55680,56856": {
+    "ranges": [
+     [
+      54762,
+      54770
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "carta-leclere@63762,64939": {
+    "ranges": [
+     [
+      63722,
+      64040
+     ],
+     [
+      64380,
+      64545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "caderousse@64810,65977": {
+    "ranges": [
+     [
+      56813,
+      56823
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "primo-mercedes@60117,61280": {
+    "ranges": [
+     [
+      54719,
+      55099
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pamphile@56731,57903": {
+    "ranges": [
+     [
+      56985,
+      56993
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "saint-nicolas@54594,55746": {
+    "ranges": [
+     [
+      54823,
+      54846
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "vieilles-infirmeries@67234,67750": {
+    "ranges": [
+     [
+      67498,
+      67518
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "establecimiento-reserva@61659,62816": {
+    "ranges": [
+     [
+      56940,
+      57066
+     ],
+     [
+      61497,
+      61983
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "denuncia-dantes@63472,64640": {
+    "ranges": [
+     [
+      63386,
+      64040
+     ],
+     [
+      64380,
+      64545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "procurador-rey@63517,64694": {
+    "ranges": [
+     [
+      63776,
+      63794
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "conspiracion-bonapartista@63762,64939": {
+    "ranges": [
+     [
+      64012,
+      64039
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "murat@63797,64960": {
+    "ranges": [
+     [
+      63893,
+      64214
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "caroline-bonaparte@63858,65026": {
+    "ranges": [
+     [
+      64108,
+      64126
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "evangelio-mateo@57238,58397": {
+    "ranges": [
+     [
+      57488,
+      57493
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "evangelio-lucas@57249,58408": {
+    "ranges": [
+     [
+      57499,
+      57504
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "noe-biblico@57423,58587": {
+    "ranges": [
+     [
+      57684,
+      57687
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "campanario-accoules@65851,67027": {
+    "ranges": [
+     [
+      65964,
+      66156
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "rive-neuve@66714,67750": {
+    "ranges": [
+     [
+      66808,
+      67080
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "saint-victor@66751,67750": {
+    "ranges": [
+     [
+      67001,
+      67023
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pillon@67003,67750": {
+    "ranges": [
+     [
+      67259,
+      67265
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mozo-reserva@61527,62694": {
+    "ranges": [
+     [
+      61497,
+      61983
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "complot-dantes@64555,65721": {
+    "ranges": [
+     [
+      55997,
+      56110
+     ],
+     [
+      58408,
+      58722
+     ],
+     [
+      63386,
+      64040
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r86@63472,64640": {
+    "ranges": [
+     [
+      63386,
+      64040
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r87@66930,67750": {
+    "ranges": [
+     [
+      66808,
+      67415
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r88@64810,65977": {
+    "ranges": [
+     [
+      64825,
+      65401
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r89@63472,64640": {
+    "ranges": [
+     [
+      63722,
+      64040
+     ],
+     [
+      64380,
+      64545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r90@63517,64694": {
+    "ranges": [
+     [
+      63722,
+      63892
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r91@63762,64939": {
+    "ranges": [
+     [
+      63722,
+      64040
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r92@63681,64851": {
+    "ranges": [
+     [
+      63893,
+      64214
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r93@63714,64881": {
+    "ranges": [
+     [
+      63722,
+      64040
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r94@64555,65721": {
+    "ranges": [
+     [
+      63386,
+      64040
+     ],
+     [
+      64380,
+      64822
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r95@55824,57007": {
+    "ranges": [
+     [
+      55997,
+      56110
+     ],
+     [
+      63386,
+      64040
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r96@66930,67750": {
+    "ranges": [
+     [
+      60278,
+      60539
+     ],
+     [
+      66808,
+      67415
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r97@64810,65977": {
+    "ranges": [
+     [
+      64825,
+      65692
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r98@55843,57007": {
+    "ranges": [
+     [
+      58408,
+      58722
+     ],
+     [
+      63722,
+      63892
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r99@61659,62816": {
+    "ranges": [
+     [
+      56940,
+      57066
+     ],
+     [
+      61497,
+      61983
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r100@61527,62694": {
+    "ranges": [
+     [
+      61497,
+      61983
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r101@63858,65026": {
+    "ranges": [
+     [
+      64043,
+      64214
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r102@63858,65026": {
+    "ranges": [
+     [
+      64043,
+      64214
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-atribucion-intencion@63472,64640": {
+    "ranges": [
+     [
+      63722,
+      64040
+     ],
+     [
+      64380,
+      64545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-informacion-selectiva@63472,64640": {
+    "ranges": [
+     [
+      63386,
+      64040
+     ],
+     [
+      64380,
+      64545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-alianza-hostilidad@66930,67750": {
+    "ranges": [
+     [
+      59764,
+      60539
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-violencia-afecto@55680,56856": {
+    "ranges": [
+     [
+      55708,
+      56220
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-instrumentalizar-celos@55680,56856": {
+    "ranges": [
+     [
+      58408,
+      58954
+     ],
+     [
+      62889,
+      63559
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-embriaguez-coordinacion@62342,63520": {
+    "ranges": [
+     [
+      61986,
+      62502
+     ],
+     [
+      65812,
+      66282
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-coalicion-motivos@55824,57007": {
+    "ranges": [
+     [
+      55004,
+      55404
+     ],
+     [
+      55997,
+      56110
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-denuncia-interesada@63472,64640": {
+    "ranges": [
+     [
+      63722,
+      64040
+     ],
+     [
+      64380,
+      64545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-responsabilidad-delegada@66930,67750": {
+    "ranges": [
+     [
+      65122,
+      65401
+     ],
+     [
+      66808,
+      67748
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-broma-negacion@64924,66109": {
+    "ranges": [
+     [
+      64825,
+      65692
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-objecion-ineficaz@64810,65977": {
+    "ranges": [
+     [
+      64825,
+      65692
+     ],
+     [
+      66808,
+      67748
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-riesgo-terceros@55680,56856": {
+    "ranges": [
+     [
+      55708,
+      56220
+     ],
+     [
+      62935,
+      63383
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-anonimato-atribucion@63472,64640": {
+    "ranges": [
+     [
+      62889,
+      63892
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-poder-palabra@61907,63091": {
+    "ranges": [
+     [
+      61986,
+      62241
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-proyeccion-odio@59670,60844": {
+    "ranges": [
+     [
+      59764,
+      59978
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-falsa-compasion@59817,60996": {
+    "ranges": [
+     [
+      55997,
+      56110
+     ],
+     [
+      59981,
+      60275
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-incapacitacion-objecion@62342,63520": {
+    "ranges": [
+     [
+      62244,
+      62502
+     ],
+     [
+      66977,
+      67748
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "morrel@90961,92132": {
+    "ranges": [
+     [
+      69121,
+      69127
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@81112,82293": {
+    "ranges": [
+     [
+      72880,
+      72886
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "danglars@93504,94187": {
+    "ranges": [
+     [
+      68923,
+      68931
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "padre-dantes@81624,82787": {
+    "ranges": [
+     [
+      69916,
+      70254
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mercedes@87005,88177": {
+    "ranges": [
+     [
+      69961,
+      69969
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "policar-morrel@89373,90547": {
+    "ranges": [
+     [
+      89658,
+      89672
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pharaon@90961,92132": {
+    "ranges": [
+     [
+      68591,
+      68598
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "catalans@88434,89609": {
+    "ranges": [
+     [
+      88701,
+      88709
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "caderousse@87468,88639": {
+    "ranges": [
+     [
+      68949,
+      68959
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "primo-mercedes@84536,85714": {
+    "ranges": [
+     [
+      70119,
+      70126
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pamphile@73926,75108": {
+    "ranges": [
+     [
+      74183,
+      74191
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "establecimiento-reserva@67821,69001": {
+    "ranges": [
+     [
+      68123,
+      68133
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "boda-prevista@77297,78477": {
+    "ranges": [
+     [
+      76016,
+      76465
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "denuncia-dantes@92495,93673": {
+    "ranges": [
+     [
+      82536,
+      83030
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "banquete-compromiso@67821,69001": {
+    "ranges": [
+     [
+      67910,
+      68692
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "arresto-dantes@81112,82293": {
+    "ranges": [
+     [
+      81083,
+      81394
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "comisario-marsella@80439,81613": {
+    "ranges": [
+     [
+      80692,
+      80701
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "villefort@88919,90087": {
+    "ranges": [
+     [
+      88913,
+      89251
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ayuntamiento-marsella@76027,77195": {
+    "ranges": [
+     [
+      76283,
+      76295
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "alcalde-marsella@75993,77165": {
+    "ranges": [
+     [
+      76246,
+      76265
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "contrato-matrimonio@76721,77896": {
+    "ranges": [
+     [
+      76926,
+      77169
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "palacio-justicia@91791,92971": {
+    "ranges": [
+     [
+      92052,
+      92071
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "alejandria@85692,86863": {
+    "ranges": [
+     [
+      85953,
+      85963
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pastret@85717,86882": {
+    "ranges": [
+     [
+      85967,
+      85982
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pascal@85750,86914": {
+    "ranges": [
+     [
+      85837,
+      86037
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jardines-luxemburgo@70756,71928": {
+    "ranges": [
+     [
+      71006,
+      71028
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tuilerias@70781,71947": {
+    "ranges": [
+     [
+      71038,
+      71047
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "chipre@71844,73013": {
+    "ranges": [
+     [
+      72097,
+      72103
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ceos@71844,73013": {
+    "ranges": [
+     [
+      72109,
+      72113
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "arles@73445,74616": {
+    "ranges": [
+     [
+      73711,
+      73716
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "francia@68053,69222": {
+    "ranges": [
+     [
+      68315,
+      68322
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "amigas-mercedes@69686,70869": {
+    "ranges": [
+     [
+      69936,
+      69988
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "marineros-pharaon@68313,69498": {
+    "ranges": [
+     [
+      68563,
+      68598
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r103@67821,69001": {
+    "ranges": [
+     [
+      67910,
+      68323
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r104@77297,78477": {
+    "ranges": [
+     [
+      75501,
+      76465
+     ],
+     [
+      77242,
+      77784
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r105@75352,76529": {
+    "ranges": [
+     [
+      69916,
+      70254
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r106@69686,70869": {
+    "ranges": [
+     [
+      69916,
+      70086
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r107@72859,74025": {
+    "ranges": [
+     [
+      69916,
+      70254
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r108@72559,73726": {
+    "ranges": [
+     [
+      68854,
+      69566
+     ],
+     [
+      72652,
+      72993
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r109@73276,74450": {
+    "ranges": [
+     [
+      68693,
+      69083
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r110@69847,71026": {
+    "ranges": [
+     [
+      69916,
+      70345
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r111@70941,72129": {
+    "ranges": [
+     [
+      68693,
+      69083
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r112@69686,70869": {
+    "ranges": [
+     [
+      69916,
+      70086
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r113@68313,69498": {
+    "ranges": [
+     [
+      68416,
+      68692
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r114@73926,75108": {
+    "ranges": [
+     [
+      74086,
+      74221
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r115@81112,82293": {
+    "ranges": [
+     [
+      81083,
+      81394
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r116@81112,82293": {
+    "ranges": [
+     [
+      80647,
+      81394
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r117@81112,82293": {
+    "ranges": [
+     [
+      79737,
+      80558
+     ],
+     [
+      80647,
+      81394
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r118@81112,82293": {
+    "ranges": [
+     [
+      76016,
+      76465
+     ],
+     [
+      79737,
+      80558
+     ],
+     [
+      81083,
+      81394
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r119@87005,88177": {
+    "ranges": [
+     [
+      82463,
+      83030
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r120@87005,88177": {
+    "ranges": [
+     [
+      87009,
+      87278
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r121@84041,85221": {
+    "ranges": [
+     [
+      80791,
+      81082
+     ],
+     [
+      84256,
+      84449
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r122@81624,82787": {
+    "ranges": [
+     [
+      81729,
+      82242
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r123@83647,84812": {
+    "ranges": [
+     [
+      83896,
+      84253
+     ],
+     [
+      84542,
+      84762
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r124@80605,81770": {
+    "ranges": [
+     [
+      80791,
+      81082
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r125@88919,90087": {
+    "ranges": [
+     [
+      91434,
+      91670
+     ],
+     [
+      91997,
+      92072
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r126@88885,90067": {
+    "ranges": [
+     [
+      88913,
+      89251
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r127@76027,77195": {
+    "ranges": [
+     [
+      76016,
+      76465
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r128@75993,77165": {
+    "ranges": [
+     [
+      76016,
+      76465
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r129@76721,77896": {
+    "ranges": [
+     [
+      76848,
+      77169
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r130@76721,77896": {
+    "ranges": [
+     [
+      76848,
+      77169
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r131@76748,77920": {
+    "ranges": [
+     [
+      76848,
+      77169
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r132@85692,86863": {
+    "ranges": [
+     [
+      85606,
+      86037
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r133@85717,86882": {
+    "ranges": [
+     [
+      85837,
+      86007
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r134@85750,86914": {
+    "ranges": [
+     [
+      85837,
+      86037
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r135@85717,86882": {
+    "ranges": [
+     [
+      85837,
+      86007
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r136@85750,86914": {
+    "ranges": [
+     [
+      85837,
+      86037
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r137@68313,69498": {
+    "ranges": [
+     [
+      68416,
+      68692
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r138@69147,70331": {
+    "ranges": [
+     [
+      69086,
+      69566
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r139@90961,92132": {
+    "ranges": [
+     [
+      89956,
+      90546
+     ],
+     [
+      90896,
+      91372
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-merito-antiguedad@69147,70331": {
+    "ranges": [
+     [
+      69086,
+      69566
+     ],
+     [
+      72652,
+      72993
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-rivalidad-estatus@93504,94187": {
+    "ranges": [
+     [
+      90645,
+      91372
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-informacion-selectiva@85453,86639": {
+    "ranges": [
+     [
+      85606,
+      86321
+     ],
+     [
+      87571,
+      88397
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-deber-familia@84439,85625": {
+    "ranges": [
+     [
+      84542,
+      84762
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-felicidad-atencion@70000,71176": {
+    "ranges": [
+     [
+      69916,
+      70345
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-denuncia-interesada@87005,88177": {
+    "ranges": [
+     [
+      87009,
+      87278
+     ],
+     [
+      87571,
+      88082
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-responsabilidad-delegada@85000,86174": {
+    "ranges": [
+     [
+      85072,
+      85294
+     ],
+     [
+      85383,
+      85526
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-broma-negacion@91967,93173": {
+    "ranges": [
+     [
+      82536,
+      83030
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-objecion-ineficaz@87468,88639": {
+    "ranges": [
+     [
+      87571,
+      88397
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-legitimidad-liderazgo@69147,70331": {
+    "ranges": [
+     [
+      69086,
+      69566
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-fragilidad-bienestar@74486,75671": {
+    "ranges": [
+     [
+      74561,
+      75079
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-autoridad-rol@81390,82583": {
+    "ranges": [
+     [
+      80647,
+      81728
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-complicidad-omision@87468,88639": {
+    "ranges": [
+     [
+      87571,
+      88397
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-miedo-asociacion@87804,88981": {
+    "ranges": [
+     [
+      87743,
+      88397
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-explicacion-alternativa-interesada@85453,86639": {
+    "ranges": [
+     [
+      85606,
+      86321
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-culpa-desplazada@85000,86174": {
+    "ranges": [
+     [
+      85072,
+      85294
+     ],
+     [
+      85383,
+      85526
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-beneficio-conflicto@93504,94187": {
+    "ranges": [
+     [
+      90645,
+      91372
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-recuerdo-contextual@82397,83581": {
+    "ranges": [
+     [
+      82463,
+      83030
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-solidaridad-afliccion@84439,85625": {
+    "ranges": [
+     [
+      84542,
+      84762
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-confianza-asimetrica@83214,84391": {
+    "ranges": [
+     [
+      81397,
+      82242
+     ],
+     [
+      83448,
+      83653
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "luis-xviii@176260,195433": {
+    "ranges": [
+     [
+      176712,
+      176877
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "villefort@212167,226074": {
+    "ranges": [
+     [
+      212809,
+      212955
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "noirtier@212167,226074": {
+    "ranges": [
+     [
+      212296,
+      212469
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "entrevista-noirtier-villefort@212167,226074": {
+    "ranges": [
+     [
+      212296,
+      213082
+     ],
+     [
+      215955,
+      216304
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r297@212167,226074": {
+    "ranges": [
+     [
+      212296,
+      213082
+     ],
+     [
+      223595,
+      223911
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r298@212167,226074": {
+    "ranges": [
+     [
+      215955,
+      216304
+     ],
+     [
+      223739,
+      224068
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@270442,308237": {
+    "ranges": [
+     [
+      270579,
+      270693
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@308237,329827": {
+    "ranges": [
+     [
+      308365,
+      308531
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "abate-anonimo@308237,329827": {
+    "ranges": [
+     [
+      314453,
+      314623
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@329827,368452": {
+    "ranges": [
+     [
+      329960,
+      330122
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "abate-anonimo@329827,368452": {
+    "ranges": [
+     [
+      330689,
+      330808
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@368452,395230": {
+    "ranges": [
+     [
+      368574,
+      368680
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "abate-anonimo@368452,395230": {
+    "ranges": [
+     [
+      369359,
+      369530
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tesoro-faria@368452,395230": {
+    "ranges": [
+     [
+      393310,
+      393913
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-secreto-interes@368452,395230": {
+    "ranges": [
+     [
+      394450,
+      394753
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@395230,417281": {
+    "ranges": [
+     [
+      395530,
+      395699
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "abate-anonimo@395230,417281": {
+    "ranges": [
+     [
+      396431,
+      396570
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "castillo-if@417281,428173": {
+    "ranges": [
+     [
+      417423,
+      417773
+     ],
+     [
+      428044,
+      428171
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@417281,428173": {
+    "ranges": [
+     [
+      417774,
+      417941
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "sudario-faria@417281,428173": {
+    "ranges": [
+     [
+      417423,
+      417773
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@428173,454999": {
+    "ranges": [
+     [
+      428303,
+      428473
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@454999,472262": {
+    "ranges": [
+     [
+      455127,
+      455248
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "patron-jeune-amelie@454999,472262": {
+    "ranges": [
+     [
+      455249,
+      455420
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jeune-amelie@454999,472262": {
+    "ranges": [
+     [
+      455249,
+      455420
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tripulacion-jeune-amelie@454999,472262": {
+    "ranges": [
+     [
+      460544,
+      460727
+     ],
+     [
+      465391,
+      465685
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@472262,490150": {
+    "ranges": [
+     [
+      472395,
+      472561
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "monte-cristo@472262,490150": {
+    "ranges": [
+     [
+      477676,
+      477847
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tesoro-faria@472262,490150": {
+    "ranges": [
+     [
+      473559,
+      473855
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jeune-amelie@472262,490150": {
+    "ranges": [
+     [
+      477676,
+      477847
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "llegada-dantes-montecristo@472262,490150": {
+    "ranges": [
+     [
+      479004,
+      479773
+     ],
+     [
+      489460,
+      490032
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r559@472262,490150": {
+    "ranges": [
+     [
+      479004,
+      479773
+     ],
+     [
+      489460,
+      490032
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r560@472262,490150": {
+    "ranges": [
+     [
+      477676,
+      477898
+     ],
+     [
+      479004,
+      479773
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r561@472262,490150": {
+    "ranges": [
+     [
+      472395,
+      472687
+     ],
+     [
+      477676,
+      477847
+     ],
+     [
+      479004,
+      479773
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@490150,511185": {
+    "ranges": [
+     [
+      490761,
+      490912
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "monte-cristo@490150,511185": {
+    "ranges": [
+     [
+      490588,
+      490760
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "busqueda-tesoro-montecristo@490150,511185": {
+    "ranges": [
+     [
+      495338,
+      495887
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@511185,525183": {
+    "ranges": [
+     [
+      511309,
+      511394
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "caderousse@525183,552938": {
+    "ranges": [
+     [
+      528964,
+      529100
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "caderousse@552938,584493": {
+    "ranges": [
+     [
+      553070,
+      553151
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "identidad-abate-visitante@552938,584493": {
+    "ranges": [
+     [
+      553154,
+      553181
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "testimonio-caderousse@552938,584493": {
+    "ranges": [
+     [
+      553070,
+      553825
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r657@552938,584493": {
+    "ranges": [
+     [
+      553070,
+      553825
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r658@552938,584493": {
+    "ranges": [
+     [
+      553070,
+      553825
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-testimonio-incentivo-patrimonial@552938,584493": {
+    "ranges": [
+     [
+      553070,
+      553825
+     ],
+     [
+      580445,
+      580745
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@584493,597791": {
+    "ranges": [
+     [
+      595721,
+      595877
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "thomson-french@584493,597791": {
+    "ranges": [
+     [
+      584957,
+      585049
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "identidad-comisionista-thomson@584493,597791": {
+    "ranges": [
+     [
+      584666,
+      585202
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r707@584493,597791": {
+    "ranges": [
+     [
+      584957,
+      585202
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r708@584493,597791": {
+    "ranges": [
+     [
+      590775,
+      591213
+     ],
+     [
+      594477,
+      595621
+     ],
+     [
+      596006,
+      596396
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "reunion-paris-conde@985128,1030468": {
+    "ranges": [
+     [
+      994050,
+      994334
+     ],
+     [
+      1024984,
+      1025498
+     ],
+     [
+      1026670,
+      1027291
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "chateau-renaud@985128,1030468": {
+    "ranges": [
+     [
+      1009488,
+      1009800
+     ],
+     [
+      1013923,
+      1014281
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "beauchamp@985128,1030468": {
+    "ranges": [
+     [
+      1009672,
+      1009843
+     ],
+     [
+      1027014,
+      1027291
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "debray@985128,1030468": {
+    "ranges": [
+     [
+      1024900,
+      1025081
+     ],
+     [
+      1027014,
+      1027144
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "eugenie-danglars@1030468,1057649": {
+    "ranges": [
+     [
+      1045874,
+      1046302
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-declaracion-autointeresada@1030468,1057649": {
+    "ranges": [
+     [
+      1043130,
+      1043885
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-afirmaciones-sustancias-attribuidas@1030468,1057649": {
+    "ranges": [
+     [
+      1032886,
+      1033540
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "retrato-mercedes@1057649,1088485": {
+    "ranges": [
+     [
+      1060726,
+      1062029
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "visita-morcerf-conde@1057649,1088485": {
+    "ranges": [
+     [
+      1069598,
+      1070003
+     ],
+     [
+      1075438,
+      1076049
+     ],
+     [
+      1086048,
+      1086398
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "casa-auteuil@1088485,1098083": {
+    "ranges": [
+     [
+      1092062,
+      1092419
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1442@1098000,1112885": {
+    "ranges": [
+     [
+      1096462,
+      1096851
+     ],
+     [
+      1103373,
+      1103778
+     ],
+     [
+      1107969,
+      1108572
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "confesion-bertuccio-auteuil@1098083,1112885": {
+    "ranges": [
+     [
+      1103373,
+      1103778
+     ],
+     [
+      1107969,
+      1108572
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "assunta@1112885,1160843": {
+    "ranges": [
+     [
+      1115203,
+      1115330
+     ],
+     [
+      1135868,
+      1136403
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "benedetto@1112885,1160843": {
+    "ranges": [
+     [
+      1130924,
+      1131245
+     ],
+     [
+      1135868,
+      1136403
+     ],
+     [
+      1137505,
+      1137846
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "relato-bertuccio@1112885,1160843": {
+    "ranges": [
+     [
+      1127354,
+      1127742
+     ],
+     [
+      1135868,
+      1136403
+     ],
+     [
+      1153757,
+      1154050
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "joannes-platero@1140000,1174843": {
+    "ranges": [
+     [
+      1153757,
+      1154050
+     ],
+     [
+      1156015,
+      1156285
+     ],
+     [
+      1162792,
+      1162819
+     ],
+     [
+      1169696,
+      1169957
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "muerte-joannes-posada@1160843,1185670": {
+    "ranges": [
+     [
+      1168326,
+      1168647
+     ],
+     [
+      1169696,
+      1170146
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "credito-danglars-conde@1185670,1211750": {
+    "ranges": [
+     [
+      1204325,
+      1204829
+     ],
+     [
+      1207555,
+      1208156
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "caballos-tordos-danglars@1185670,1236738": {
+    "ranges": [
+     [
+      1190121,
+      1190534
+     ],
+     [
+      1194787,
+      1195081
+     ],
+     [
+      1222179,
+      1222453
+     ],
+     [
+      1223180,
+      1223614
+     ],
+     [
+      1224877,
+      1225181
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "heloise-villefort@1211750,1236738": {
+    "ranges": [
+     [
+      1225705,
+      1226512
+     ],
+     [
+      1228592,
+      1229039
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edouard-villefort@1211750,1236738": {
+    "ranges": [
+     [
+      1226031,
+      1226934
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "rescate-carruaje-villefort@1211750,1236738": {
+    "ranges": [
+     [
+      1223255,
+      1223614
+     ],
+     [
+      1224877,
+      1225181
+     ],
+     [
+      1225271,
+      1225979
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "debate-justicia-providencia@1236738,1262460": {
+    "ranges": [
+     [
+      1245855,
+      1246259
+     ],
+     [
+      1255934,
+      1256644
+     ],
+     [
+      1260798,
+      1261040
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r6@53500,54400": {
+    "ranges": [
+     [
+      53979,
+      54292
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r8@40750,53300": {
+    "ranges": [
+     [
+      40798,
+      40932
+     ],
+     [
+      41211,
+      41630
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r18@53800,54400": {
+    "ranges": [
+     [
+      53806,
+      54292
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r20@36300,37580": {
+    "ranges": [
+     [
+      36427,
+      36763
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r31@53500,54060": {
+    "ranges": [
+     [
+      53619,
+      53976
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r45@44400,51600": {
+    "ranges": [
+     [
+      44302,
+      45028
+     ],
+     [
+      48377,
+      48525
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r48@35650,44100": {
+    "ranges": [
+     [
+      37151,
+      37322
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r49@44400,51600": {
+    "ranges": [
+     [
+      48377,
+      48975
+     ],
+     [
+      50667,
+      51528
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r45@64810,65977": {
+    "ranges": [
+     [
+      61986,
+      62502
+     ],
+     [
+      64825,
+      65401
+     ],
+     [
+      66977,
+      67748
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r49@66930,67750": {
+    "ranges": [
+     [
+      63386,
+      64040
+     ],
+     [
+      66808,
+      67415
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r70@60117,61280": {
+    "ranges": [
+     [
+      59764,
+      60539
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r4@90961,92132": {
+    "ranges": [
+     [
+      90896,
+      91372
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r45@87804,88981": {
+    "ranges": [
+     [
+      87571,
+      88397
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r48@88434,89609": {
+    "ranges": [
+     [
+      88573,
+      88710
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cuarentena-livorno@662170,678170": {
+    "ranges": [
+     [
+      662802,
+      662825
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "toma-argel-1830@662170,678170": {
+    "ranges": [
+     [
+      663741,
+      663938
+     ],
+     [
+      665740,
+      666162
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "james-fenimore-cooper@662170,678170": {
+    "ranges": [
+     [
+      666214,
+      666235
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "frederick-marryat@662170,678170": {
+    "ranges": [
+     [
+      666250,
+      666267
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "leon-xii@662170,678170": {
+    "ranges": [
+     [
+      664062,
+      664070
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "diplomatico-viajeros@662170,678170": {
+    "ranges": [
+     [
+      663941,
+      664322
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "velletri@662170,678170": {
+    "ranges": [
+     [
+      664230,
+      664238
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "bastia@662170,678170": {
+    "ranges": [
+     [
+      664510,
+      664516
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "sicilia@662170,678170": {
+    "ranges": [
+     [
+      667713,
+      667720
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "adamastor@662170,678170": {
+    "ranges": [
+     [
+      669230,
+      669239
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "luis-de-camoes@662170,678170": {
+    "ranges": [
+     [
+      671461,
+      671742
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "vasco-da-gama@662170,678170": {
+    "ranges": [
+     [
+      671524,
+      671537
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "masoneria@662170,678170": {
+    "ranges": [
+     [
+      675047,
+      675155
+     ],
+     [
+      676009,
+      676286
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "contrabandistas-espanoles@662170,678170": {
+    "ranges": [
+     [
+      673735,
+      673899
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "bandidos-corsos@662170,678170": {
+    "ranges": [
+     [
+      673735,
+      673899
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "honore-balzac@662170,678170": {
+    "ranges": [
+     [
+      676445,
+      676619
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "vendetta-balzac@662170,678170": {
+    "ranges": [
+     [
+      676592,
+      676603
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "prosper-merimee@662170,678170": {
+    "ranges": [
+     [
+      676445,
+      676709
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mateo-falcone@662170,678170": {
+    "ranges": [
+     [
+      676621,
+      676634
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "colomba@662170,678170": {
+    "ranges": [
+     [
+      676643,
+      676650
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "guy-maupassant@662170,678170": {
+    "ranges": [
+     [
+      676445,
+      676709
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "une-vendetta@662170,678170": {
+    "ranges": [
+     [
+      676678,
+      676690
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "nestor@662170,678170": {
+    "ranges": [
+     [
+      677098,
+      677104
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ulises@662170,678170": {
+    "ranges": [
+     [
+      677120,
+      677126
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "centinela-montecristo@678170,695500": {
+    "ranges": [
+     [
+      679332,
+      679581
+     ],
+     [
+      679993,
+      680582
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cama-piloto@678170,695500": {
+    "ranges": [
+     [
+      686065,
+      686251
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "saint-ferdinand@678170,695500": {
+    "ranges": [
+     [
+      686135,
+      686150
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "palacio-pitti@678170,695500": {
+    "ranges": [
+     [
+      685924,
+      686013
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "moliere@678170,695500": {
+    "ranges": [
+     [
+      680832,
+      680839
+     ],
+     [
+      681228,
+      681545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "bourgeois-gentilhomme@678170,695500": {
+    "ranges": [
+     [
+      681392,
+      681545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cleonte@678170,695500": {
+    "ranges": [
+     [
+      681554,
+      681561
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "covielle@678170,695500": {
+    "ranges": [
+     [
+      681392,
+      681719
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jourdain@678170,695500": {
+    "ranges": [
+     [
+      681548,
+      681889
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "chambord@678170,695500": {
+    "ranges": [
+     [
+      681536,
+      681544
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "gruta-simbad@678170,695500": {
+    "ranges": [
+     [
+      690455,
+      691427
+     ],
+     [
+      692878,
+      693349
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "entrevista-franz-simbad@678170,695500": {
+    "ranges": [
+     [
+      693352,
+      693800
+     ],
+     [
+      694473,
+      695018
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "identidad-aladino-franz@678170,695500": {
+    "ranges": [
+     [
+      694663,
+      695018
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "aladino-cuento@678170,695500": {
+    "ranges": [
+     [
+      694750,
+      694757
+     ],
+     [
+      695523,
+      695563
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "les-huguenots@678170,695500": {
+    "ranges": [
+     [
+      693530,
+      693691
+     ],
+     [
+      695021,
+      695197
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "raoul-huguenots@678170,695500": {
+    "ranges": [
+     [
+      693530,
+      693691
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "giacomo-meyerbeer@678170,695500": {
+    "ranges": [
+     [
+      695061,
+      695078
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "eugene-scribe@678170,695500": {
+    "ranges": [
+     [
+      695103,
+      695116
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "emile-deschamps@678170,695500": {
+    "ranges": [
+     [
+      695021,
+      695197
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "luculo@678170,695500": {
+    "ranges": [
+     [
+      693694,
+      693800
+     ],
+     [
+      695206,
+      695226
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ali-criado@678170,695500": {
+    "ranges": [
+     [
+      697239,
+      697242
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "nubia@678170,695500": {
+    "ranges": [
+     [
+      693918,
+      694090
+     ],
+     [
+      695314,
+      695319
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "rey-tunez-narrado@695500,716830": {
+    "ranges": [
+     [
+      697400,
+      698321
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tunez@695500,716830": {
+    "ranges": [
+     [
+      697400,
+      698321
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "relato-origen-ali@695500,716830": {
+    "ranges": [
+     [
+      697127,
+      698321
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "justicia-privada-simbad@695500,716830": {
+    "ranges": [
+     [
+      699754,
+      700179
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "appert@695500,716830": {
+    "ranges": [
+     [
+      701047,
+      701053
+     ],
+     [
+      702580,
+      702586
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edme-champion@695500,716830": {
+    "ranges": [
+     [
+      700946,
+      701088
+     ],
+     [
+      702780,
+      702793
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "hassan-sabbah@695500,716830": {
+    "ranges": [
+     [
+      704872,
+      705579
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "felipe-augusto@695500,716830": {
+    "ranges": [
+     [
+      704872,
+      705298
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "marco-polo@695500,716830": {
+    "ranges": [
+     [
+      705293,
+      705303
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "abougor@695500,716830": {
+    "ranges": [
+     [
+      706462,
+      706469
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "hebe@695500,716830": {
+    "ranges": [
+     [
+      702541,
+      702545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "peru@695500,716830": {
+    "ranges": [
+     [
+      703557,
+      703561
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "george-crabbe@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "samuel-taylor-coleridge@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "thomas-de-quincey@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "john-keats@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ernest-meissonier@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "theophile-gautier@695500,716830": {
+    "ranges": [
+     [
+      708783,
+      708800
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "club-haschischins@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "charles-baudelaire@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708925
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "paradis-artificiels@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708925
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "villiers-isle-adam@695500,716830": {
+    "ranges": [
+     [
+      708891,
+      708914
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "arthur-rimbaud@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708925
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cairo@695500,716830": {
+    "ranges": [
+     [
+      711484,
+      711610
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "bagdad@695500,716830": {
+    "ranges": [
+     [
+      711591,
+      711597
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "isfahan@695500,716830": {
+    "ranges": [
+     [
+      711484,
+      711610
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "icaro@695500,716830": {
+    "ranges": [
+     [
+      711966,
+      711971
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "lorelei@695500,716830": {
+    "ranges": [
+     [
+      713258,
+      713452
+     ],
+     [
+      714781,
+      714788
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "heinrich-heine@695500,716830": {
+    "ranges": [
+     [
+      714737,
+      714751
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "gerard-de-nerval@695500,716830": {
+    "ranges": [
+     [
+      714715,
+      714891
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "anfion@695500,716830": {
+    "ranges": [
+     [
+      713375,
+      713381
+     ],
+     [
+      714967,
+      715092
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "circe@695500,716830": {
+    "ranges": [
+     [
+      713794,
+      713799
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "frine@695500,716830": {
+    "ranges": [
+     [
+      714445,
+      714450
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cleopatra@695500,716830": {
+    "ranges": [
+     [
+      714452,
+      714461
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mesalina@695500,716830": {
+    "ranges": [
+     [
+      714464,
+      714472
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "olimpo@695500,716830": {
+    "ranges": [
+     [
+      714591,
+      714597
+     ],
+     [
+      715107,
+      715113
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "sueno-franz@695500,716830": {
+    "ranges": [
+     [
+      712554,
+      713805
+     ],
+     [
+      716098,
+      716828
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r856@662170,678170": {
+    "ranges": [
+     [
+      662520,
+      662964
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r857@662170,678170": {
+    "ranges": [
+     [
+      662520,
+      662964
+     ]
+    ],
+    "reason": "discrepancia",
+    "title": "Cuarentena de seis días (afirmación narrativa) → Livorno (Livourne en la edición)",
+    "note": "Gaetano nombra Lisboa en esta edición. Su advertencia de una posible cuarentena de seis días no respalda el vínculo con Livorno registrado en el grafo."
+   },
+   "r858@662170,678170": {
+    "ranges": [
+     [
+      663741,
+      663938
+     ],
+     [
+      665740,
+      666162
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r859@662170,678170": {
+    "ranges": [
+     [
+      666165,
+      666311
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r860@662170,678170": {
+    "ranges": [
+     [
+      666165,
+      666311
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r861@662170,678170": {
+    "ranges": [
+     [
+      663941,
+      664113
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r862@662170,678170": {
+    "ranges": [
+     [
+      663941,
+      664322
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r863@662170,678170": {
+    "ranges": [
+     [
+      663941,
+      664322
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r864@662170,678170": {
+    "ranges": [
+     [
+      664325,
+      664634
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r865@662170,678170": {
+    "ranges": [
+     [
+      667590,
+      667832
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r866@662170,678170": {
+    "ranges": [
+     [
+      669171,
+      669510
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r867@662170,678170": {
+    "ranges": [
+     [
+      671461,
+      671742
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r868@662170,678170": {
+    "ranges": [
+     [
+      671461,
+      671742
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r869@662170,678170": {
+    "ranges": [
+     [
+      675047,
+      675155
+     ],
+     [
+      676009,
+      676286
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r870@662170,678170": {
+    "ranges": [
+     [
+      673735,
+      673899
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r871@662170,678170": {
+    "ranges": [
+     [
+      673735,
+      673899
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r872@662170,678170": {
+    "ranges": [
+     [
+      673735,
+      673899
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r873@662170,678170": {
+    "ranges": [
+     [
+      673735,
+      673899
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r874@662170,678170": {
+    "ranges": [
+     [
+      676287,
+      676709
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r875@662170,678170": {
+    "ranges": [
+     [
+      676287,
+      676709
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r876@662170,678170": {
+    "ranges": [
+     [
+      676287,
+      676709
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r877@662170,678170": {
+    "ranges": [
+     [
+      676287,
+      676709
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r878@662170,678170": {
+    "ranges": [
+     [
+      676287,
+      676709
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r879@662170,678170": {
+    "ranges": [
+     [
+      676287,
+      676709
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r880@662170,678170": {
+    "ranges": [
+     [
+      676287,
+      676709
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r881@662170,678170": {
+    "ranges": [
+     [
+      676287,
+      676709
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r882@662170,678170": {
+    "ranges": [
+     [
+      677058,
+      677170
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r883@662170,678170": {
+    "ranges": [
+     [
+      677058,
+      677170
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r884@678170,695500": {
+    "ranges": [
+     [
+      679332,
+      679581
+     ],
+     [
+      679993,
+      680582
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r885@678170,695500": {
+    "ranges": [
+     [
+      679332,
+      679581
+     ],
+     [
+      679993,
+      680582
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r886@678170,695500": {
+    "ranges": [
+     [
+      686065,
+      686251
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r887@678170,695500": {
+    "ranges": [
+     [
+      686065,
+      686251
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r888@678170,695500": {
+    "ranges": [
+     [
+      685924,
+      686013
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r889@678170,695500": {
+    "ranges": [
+     [
+      680797,
+      681057
+     ],
+     [
+      681228,
+      681545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r890@678170,695500": {
+    "ranges": [
+     [
+      681392,
+      681545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r891@678170,695500": {
+    "ranges": [
+     [
+      681392,
+      681719
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r892@678170,695500": {
+    "ranges": [
+     [
+      681392,
+      681719
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r893@678170,695500": {
+    "ranges": [
+     [
+      681548,
+      681889
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r894@678170,695500": {
+    "ranges": [
+     [
+      681392,
+      681545
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r895@678170,695500": {
+    "ranges": [
+     [
+      690455,
+      691427
+     ],
+     [
+      692878,
+      693349
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r896@678170,695500": {
+    "ranges": [
+     [
+      690455,
+      691427
+     ],
+     [
+      692878,
+      693349
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r897@678170,695500": {
+    "ranges": [
+     [
+      693352,
+      693800
+     ],
+     [
+      694473,
+      695018
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r898@678170,695500": {
+    "ranges": [
+     [
+      693352,
+      693800
+     ],
+     [
+      694473,
+      695018
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r899@678170,695500": {
+    "ranges": [
+     [
+      693352,
+      693800
+     ],
+     [
+      694473,
+      695018
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r900@678170,695500": {
+    "ranges": [
+     [
+      694663,
+      695018
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r901@678170,695500": {
+    "ranges": [
+     [
+      694663,
+      694837
+     ],
+     [
+      695523,
+      695563
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r902@678170,695500": {
+    "ranges": [
+     [
+      694663,
+      694837
+     ],
+     [
+      695523,
+      695563
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r903@678170,695500": {
+    "ranges": [
+     [
+      693530,
+      693691
+     ],
+     [
+      695021,
+      695197
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r904@678170,695500": {
+    "ranges": [
+     [
+      693530,
+      693691
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r905@678170,695500": {
+    "ranges": [
+     [
+      693530,
+      693691
+     ],
+     [
+      695021,
+      695197
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r906@678170,695500": {
+    "ranges": [
+     [
+      693530,
+      693691
+     ],
+     [
+      695021,
+      695197
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r907@678170,695500": {
+    "ranges": [
+     [
+      693530,
+      693691
+     ],
+     [
+      695021,
+      695197
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r908@678170,695500": {
+    "ranges": [
+     [
+      693694,
+      693800
+     ],
+     [
+      695200,
+      695305
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r909@678170,695500": {
+    "ranges": [
+     [
+      697127,
+      697397
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r910@678170,695500": {
+    "ranges": [
+     [
+      693918,
+      694090
+     ],
+     [
+      695308,
+      695475
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r911@695500,716830": {
+    "ranges": [
+     [
+      697400,
+      698321
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r912@695500,716830": {
+    "ranges": [
+     [
+      697400,
+      698321
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r913@695500,716830": {
+    "ranges": [
+     [
+      697127,
+      698321
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r914@695500,716830": {
+    "ranges": [
+     [
+      697127,
+      698321
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r915@695500,716830": {
+    "ranges": [
+     [
+      699754,
+      700179
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r916@695500,716830": {
+    "ranges": [
+     [
+      700946,
+      701088
+     ],
+     [
+      702566,
+      702739
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r917@695500,716830": {
+    "ranges": [
+     [
+      700946,
+      701088
+     ],
+     [
+      702742,
+      702910
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r918@695500,716830": {
+    "ranges": [
+     [
+      704872,
+      705579
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r919@695500,716830": {
+    "ranges": [
+     [
+      704872,
+      705298
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r920@695500,716830": {
+    "ranges": [
+     [
+      705126,
+      705433
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r921@695500,716830": {
+    "ranges": [
+     [
+      706326,
+      706616
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r922@695500,716830": {
+    "ranges": [
+     [
+      702460,
+      702563
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r923@695500,716830": {
+    "ranges": [
+     [
+      703417,
+      703589
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r924@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r925@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r926@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r927@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r928@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r929@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r930@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r931@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708925
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r932@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708925
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r933@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708925
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r934@695500,716830": {
+    "ranges": [
+     [
+      708501,
+      708925
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r935@695500,716830": {
+    "ranges": [
+     [
+      711484,
+      711610
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r936@695500,716830": {
+    "ranges": [
+     [
+      711484,
+      711610
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r937@695500,716830": {
+    "ranges": [
+     [
+      711484,
+      711610
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r938@695500,716830": {
+    "ranges": [
+     [
+      711763,
+      712002
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r939@695500,716830": {
+    "ranges": [
+     [
+      713258,
+      713452
+     ],
+     [
+      714715,
+      714891
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r940@695500,716830": {
+    "ranges": [
+     [
+      714715,
+      714891
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r941@695500,716830": {
+    "ranges": [
+     [
+      714715,
+      714891
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r942@695500,716830": {
+    "ranges": [
+     [
+      713258,
+      713452
+     ],
+     [
+      714967,
+      715092
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r943@695500,716830": {
+    "ranges": [
+     [
+      713258,
+      713805
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r944@695500,716830": {
+    "ranges": [
+     [
+      714143,
+      714677
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r945@695500,716830": {
+    "ranges": [
+     [
+      714143,
+      714677
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r946@695500,716830": {
+    "ranges": [
+     [
+      714143,
+      714677
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r947@695500,716830": {
+    "ranges": [
+     [
+      714504,
+      714677
+     ],
+     [
+      715095,
+      715154
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r948@695500,716830": {
+    "ranges": [
+     [
+      712554,
+      713805
+     ],
+     [
+      716098,
+      716828
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r949@695500,716830": {
+    "ranges": [
+     [
+      712554,
+      713805
+     ],
+     [
+      716098,
+      716828
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "luigi-vampa@737603,746500": {
+    "ranges": [
+     [
+      738251,
+      738601
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "advertencia-vampa@737603,746500": {
+    "ranges": [
+     [
+      738149,
+      738601
+     ],
+     [
+      740677,
+      741189
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "decesaris@737603,746500": {
+    "ranges": [
+     [
+      738489,
+      738601
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "gasparone@737603,746500": {
+    "ranges": [
+     [
+      738591,
+      738600
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mastrilla@737603,746500": {
+    "ranges": [
+     [
+      739730,
+      739739
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "casandra@737603,746500": {
+    "ranges": [
+     [
+      739444,
+      739452
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "marco-curcio@737603,746500": {
+    "ranges": [
+     [
+      740983,
+      741189
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "horacio-cocles@737603,746500": {
+    "ranges": [
+     [
+      741146,
+      741160
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "terracina@737603,746500": {
+    "ranges": [
+     [
+      741529,
+      741538
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "acquapendente@737603,746500": {
+    "ranges": [
+     [
+      741583,
+      741625
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pierre-corneille@737603,746500": {
+    "ranges": [
+     [
+      742786,
+      742956
+     ],
+     [
+      744272,
+      744288
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "horace-corneille@737603,746500": {
+    "ranges": [
+     [
+      742786,
+      742956
+     ],
+     [
+      744210,
+      744400
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "lacryma-christi@737603,746500": {
+    "ranges": [
+     [
+      743285,
+      743300
+     ],
+     [
+      744403,
+      744501
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "vesubio@737603,746500": {
+    "ranges": [
+     [
+      744483,
+      744490
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "charles-nodier@737603,746500": {
+    "ranges": [
+     [
+      744535,
+      744549
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jean-sbogar@737603,746500": {
+    "ranges": [
+     [
+      744513,
+      744524
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "lord-byron@737603,746500": {
+    "ranges": [
+     [
+      744665,
+      744849
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "lara-byron@737603,746500": {
+    "ranges": [
+     [
+      744693,
+      744697
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ferentino@737603,746500": {
+    "ranges": [
+     [
+      743941,
+      743950
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "alatri@737603,746500": {
+    "ranges": [
+     [
+      743953,
+      743959
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "reloj-breguet-pastrini@737603,746500": {
+    "ranges": [
+     [
+      744938,
+      745713
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "abraham-louis-breguet@737603,746500": {
+    "ranges": [
+     [
+      746656,
+      746677
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "louis-antoine-breguet@737603,746500": {
+    "ranges": [
+     [
+      746605,
+      746843
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "alejandro-magno@737603,746500": {
+    "ranges": [
+     [
+      746014,
+      746248
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "julio-cesar@737603,746500": {
+    "ranges": [
+     [
+      746014,
+      746248
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "biografia-vampa-pastrini@737603,746500": {
+    "ranges": [
+     [
+      745716,
+      746248
+     ],
+     [
+      746932,
+      747396
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "conde-san-felice@746500,757603": {
+    "ranges": [
+     [
+      749456,
+      749475
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "quinta-san-felice@746500,757603": {
+    "ranges": [
+     [
+      747102,
+      747122
+     ],
+     [
+      749425,
+      749594
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "padre-vampa@746500,757603": {
+    "ranges": [
+     [
+      747075,
+      747396
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "palestrina@746500,757603": {
+    "ranges": [
+     [
+      747138,
+      747148
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "sacerdote-palestrina@746500,757603": {
+    "ranges": [
+     [
+      747397,
+      748419
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "maestro-vampa@746500,757603": {
+    "ranges": [
+     [
+      748420,
+      748738
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "alfabetizacion-vampa@746500,757603": {
+    "ranges": [
+     [
+      747397,
+      749087
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "giotto@746500,757603": {
+    "ranges": [
+     [
+      749684,
+      749857
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "bartolomeo-pinelli@746500,757603": {
+    "ranges": [
+     [
+      749684,
+      749987
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "teresa-vampa@746500,757603": {
+    "ranges": [
+     [
+      750180,
+      750186
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "valmontone@746500,757603": {
+    "ranges": [
+     [
+      750156,
+      750166
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "baron-cervetri@746500,757603": {
+    "ranges": [
+     [
+      750507,
+      750524
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cucumetto@746500,757603": {
+    "ranges": [
+     [
+      756393,
+      756402
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "banda-cucumetto@746500,757603": {
+    "ranges": [
+     [
+      756078,
+      756729
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "montes-lepinos@746500,757603": {
+    "ranges": [
+     [
+      756078,
+      756729
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "abruzos@746500,757603": {
+    "ranges": [
+     [
+      756383,
+      756555
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "garigliano@746500,757603": {
+    "ranges": [
+     [
+      756383,
+      756555
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "sonnino@746500,757603": {
+    "ranges": [
+     [
+      756573,
+      756580
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "juperno@746500,757603": {
+    "ranges": [
+     [
+      756583,
+      756590
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "amasine@746500,757603": {
+    "ranges": [
+     [
+      756606,
+      756613
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "manfred-byron@746500,757603": {
+    "ranges": [
+     [
+      756536,
+      756543
+     ],
+     [
+      756846,
+      756853
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "frascati@746500,757603": {
+    "ranges": [
+     [
+      757069,
+      757077
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "rita@757603,773603": {
+    "ranges": [
+     [
+      757448,
+      757617
+     ],
+     [
+      759242,
+      759551
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "carlini@757603,773603": {
+    "ranges": [
+     [
+      758006,
+      758576
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "padre-rita@757603,773603": {
+    "ranges": [
+     [
+      757448,
+      757617
+     ],
+     [
+      759524,
+      759537
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "frosinone@757603,773603": {
+    "ranges": [
+     [
+      757505,
+      757514
+     ],
+     [
+      759541,
+      759550
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "diavolaccio@757603,773603": {
+    "ranges": [
+     [
+      764087,
+      764463
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "agresion-rita@757603,773603": {
+    "ranges": [
+     [
+      768841,
+      769307
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "muerte-rita@757603,773603": {
+    "ranges": [
+     [
+      768841,
+      769307
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "muerte-padre-rita@757603,773603": {
+    "ranges": [
+     [
+      770924,
+      771364
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "muerte-carlini@757603,773603": {
+    "ranges": [
+     [
+      771365,
+      771863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "normas-banda-cucumetto@757603,773603": {
+    "ranges": [
+     [
+      757448,
+      758003
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "fondi@757603,773603": {
+    "ranges": [
+     [
+      772086,
+      772091
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "perugia@757603,773603": {
+    "ranges": [
+     [
+      771961,
+      772153
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "carabinieri-roma@757603,773603": {
+    "ranges": [
+     [
+      771365,
+      771863
+     ],
+     [
+      773699,
+      774156
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "auxilio-cucumetto@773603,789603": {
+    "ranges": [
+     [
+      773119,
+      773890
+     ],
+     [
+      774662,
+      775282
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "recompensa-cucumetto@773603,789603": {
+    "ranges": [
+     [
+      774245,
+      774659
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "carmela-san-felice@773603,789603": {
+    "ranges": [
+     [
+      775828,
+      776204
+     ],
+     [
+      777015,
+      777022
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "baile-san-felice@773603,789603": {
+    "ranges": [
+     [
+      775828,
+      776204
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "vestido-carmela@773603,789603": {
+    "ranges": [
+     [
+      777015,
+      777172
+     ],
+     [
+      777262,
+      777434
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "incendio-san-felice@773603,789603": {
+    "ranges": [
+     [
+      783812,
+      784902
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "rescate-carmela@773603,789603": {
+    "ranges": [
+     [
+      784072,
+      784758
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "vestido-teresa@773603,789603": {
+    "ranges": [
+     [
+      786547,
+      787134
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "nettuno@773603,789603": {
+    "ranges": [
+     [
+      777497,
+      777504
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ariccia@773603,789603": {
+    "ranges": [
+     [
+      777435,
+      777536
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "albano@773603,789603": {
+    "ranges": [
+     [
+      777725,
+      777731
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "civita-castellana@773603,789603": {
+    "ranges": [
+     [
+      777696,
+      777863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "sora@773603,789603": {
+    "ranges": [
+     [
+      777772,
+      777776
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tivoli@773603,789603": {
+    "ranges": [
+     [
+      787494,
+      787500
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "encuentro-vampa-simbad@773603,789603": {
+    "ranges": [
+     [
+      787135,
+      787531
+     ],
+     [
+      789269,
+      789442
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "regalo-cequies-vampa@773603,789603": {
+    "ranges": [
+     [
+      788280,
+      788784
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "artesania-vampa@773603,789603": {
+    "ranges": [
+     [
+      788695,
+      789049
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "intento-rapto-teresa@789603,801615": {
+    "ranges": [
+     [
+      790245,
+      791220
+     ],
+     [
+      791660,
+      792244
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "muerte-cucumetto@789603,801615": {
+    "ranges": [
+     [
+      791449,
+      792244
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "eleccion-vampa@789603,801615": {
+    "ranges": [
+     [
+      799264,
+      799510
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "banda-vampa@789603,801615": {
+    "ranges": [
+     [
+      798934,
+      799510
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "neso@789603,801615": {
+    "ranges": [
+     [
+      790671,
+      790675
+     ],
+     [
+      791252,
+      791256
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "deyanira@789603,801615": {
+    "ranges": [
+     [
+      790678,
+      790686
+     ],
+     [
+      791327,
+      791335
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jean-pierre-florian@789603,801615": {
+    "ranges": [
+     [
+      793625,
+      793759
+     ],
+     [
+      794389,
+      794418
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "leopold-robert@789603,801615": {
+    "ranges": [
+     [
+      794744,
+      794758
+     ],
+     [
+      796536,
+      796667
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jean-victor-schnetz@789603,801615": {
+    "ranges": [
+     [
+      794655,
+      794827
+     ],
+     [
+      796676,
+      796695
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "averno@789603,801615": {
+    "ranges": [
+     [
+      795982,
+      795988
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "rocca-bianca@789603,801615": {
+    "ranges": [
+     [
+      797147,
+      797159
+     ],
+     [
+      797997,
+      798009
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "romulo@789603,801615": {
+    "ranges": [
+     [
+      798125,
+      798131
+     ],
+     [
+      798763,
+      798769
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "remo@789603,801615": {
+    "ranges": [
+     [
+      798134,
+      798138
+     ],
+     [
+      798787,
+      798791
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tiber@789603,801615": {
+    "ranges": [
+     [
+      800026,
+      800429
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "red-social-vampa@789603,801615": {
+    "ranges": [
+     [
+      799743,
+      800429
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ruta-urbana-franz@789603,801615": {
+    "ranges": [
+     [
+      801244,
+      801542
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r989@737603,746500": {
+    "ranges": [
+     [
+      738251,
+      738601
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r990@737603,746500": {
+    "ranges": [
+     [
+      738149,
+      738601
+     ],
+     [
+      740677,
+      741189
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r991@737603,746500": {
+    "ranges": [
+     [
+      738149,
+      738601
+     ],
+     [
+      740677,
+      741189
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r992@737603,746500": {
+    "ranges": [
+     [
+      738149,
+      738601
+     ],
+     [
+      740677,
+      741189
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r993@737603,746500": {
+    "ranges": [
+     [
+      738489,
+      738601
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r994@737603,746500": {
+    "ranges": [
+     [
+      738489,
+      738601
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r995@737603,746500": {
+    "ranges": [
+     [
+      739557,
+      739740
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r996@737603,746500": {
+    "ranges": [
+     [
+      739299,
+      739556
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r997@737603,746500": {
+    "ranges": [
+     [
+      740983,
+      741189
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r998@737603,746500": {
+    "ranges": [
+     [
+      740983,
+      741189
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r999@737603,746500": {
+    "ranges": [
+     [
+      741466,
+      741580
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1000@737603,746500": {
+    "ranges": [
+     [
+      741583,
+      741625
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1001@737603,746500": {
+    "ranges": [
+     [
+      742786,
+      742956
+     ],
+     [
+      744210,
+      744400
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1002@737603,746500": {
+    "ranges": [
+     [
+      742786,
+      742956
+     ],
+     [
+      744210,
+      744400
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1003@737603,746500": {
+    "ranges": [
+     [
+      743258,
+      743372
+     ],
+     [
+      744403,
+      744501
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1004@737603,746500": {
+    "ranges": [
+     [
+      743258,
+      743372
+     ],
+     [
+      744403,
+      744501
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1005@737603,746500": {
+    "ranges": [
+     [
+      744504,
+      744662
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1006@737603,746500": {
+    "ranges": [
+     [
+      744504,
+      744662
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1007@737603,746500": {
+    "ranges": [
+     [
+      744665,
+      744849
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1008@737603,746500": {
+    "ranges": [
+     [
+      744665,
+      744849
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1009@737603,746500": {
+    "ranges": [
+     [
+      743764,
+      744024
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1010@737603,746500": {
+    "ranges": [
+     [
+      743764,
+      744024
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1011@737603,746500": {
+    "ranges": [
+     [
+      744938,
+      745713
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1012@737603,746500": {
+    "ranges": [
+     [
+      744938,
+      745713
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1013@737603,746500": {
+    "ranges": [
+     [
+      746605,
+      746843
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1014@737603,746500": {
+    "ranges": [
+     [
+      746605,
+      746843
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1015@737603,746500": {
+    "ranges": [
+     [
+      746014,
+      746248
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1016@737603,746500": {
+    "ranges": [
+     [
+      746014,
+      746248
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1017@737603,746500": {
+    "ranges": [
+     [
+      745716,
+      746248
+     ],
+     [
+      746932,
+      747396
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1018@737603,746500": {
+    "ranges": [
+     [
+      745716,
+      746248
+     ],
+     [
+      746932,
+      747396
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1019@746500,757603": {
+    "ranges": [
+     [
+      749425,
+      749681
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1020@746500,757603": {
+    "ranges": [
+     [
+      747075,
+      747396
+     ],
+     [
+      749425,
+      749594
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1021@746500,757603": {
+    "ranges": [
+     [
+      747075,
+      747396
+     ],
+     [
+      749425,
+      749594
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1022@746500,757603": {
+    "ranges": [
+     [
+      747075,
+      747396
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1023@746500,757603": {
+    "ranges": [
+     [
+      747075,
+      747396
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1024@746500,757603": {
+    "ranges": [
+     [
+      747075,
+      747252
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1025@746500,757603": {
+    "ranges": [
+     [
+      747397,
+      748419
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1026@746500,757603": {
+    "ranges": [
+     [
+      748420,
+      748738
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1027@746500,757603": {
+    "ranges": [
+     [
+      747397,
+      749087
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1028@746500,757603": {
+    "ranges": [
+     [
+      747397,
+      749087
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1029@746500,757603": {
+    "ranges": [
+     [
+      747397,
+      749087
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1030@746500,757603": {
+    "ranges": [
+     [
+      749684,
+      749857
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1031@746500,757603": {
+    "ranges": [
+     [
+      749684,
+      749987
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1032@746500,757603": {
+    "ranges": [
+     [
+      749988,
+      750325
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1033@746500,757603": {
+    "ranges": [
+     [
+      749988,
+      750325
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1034@746500,757603": {
+    "ranges": [
+     [
+      749988,
+      750325
+     ],
+     [
+      750439,
+      750618
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1035@746500,757603": {
+    "ranges": [
+     [
+      756383,
+      756729
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1036@746500,757603": {
+    "ranges": [
+     [
+      756078,
+      756729
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1037@746500,757603": {
+    "ranges": [
+     [
+      756078,
+      756729
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1038@746500,757603": {
+    "ranges": [
+     [
+      756383,
+      756555
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1039@746500,757603": {
+    "ranges": [
+     [
+      756383,
+      756555
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1040@746500,757603": {
+    "ranges": [
+     [
+      756383,
+      756729
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1041@746500,757603": {
+    "ranges": [
+     [
+      756383,
+      756729
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1042@746500,757603": {
+    "ranges": [
+     [
+      756383,
+      756729
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1043@746500,757603": {
+    "ranges": [
+     [
+      756383,
+      756555
+     ],
+     [
+      756804,
+      756861
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1044@746500,757603": {
+    "ranges": [
+     [
+      756383,
+      756555
+     ],
+     [
+      756804,
+      756861
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1045@746500,757603": {
+    "ranges": [
+     [
+      757043,
+      757212
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1046@757603,773603": {
+    "ranges": [
+     [
+      757448,
+      757617
+     ],
+     [
+      759242,
+      759551
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1047@757603,773603": {
+    "ranges": [
+     [
+      758006,
+      758576
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1048@757603,773603": {
+    "ranges": [
+     [
+      758006,
+      758576
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1049@757603,773603": {
+    "ranges": [
+     [
+      757448,
+      757617
+     ],
+     [
+      759242,
+      759719
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1050@757603,773603": {
+    "ranges": [
+     [
+      757448,
+      757617
+     ],
+     [
+      759401,
+      759551
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1051@757603,773603": {
+    "ranges": [
+     [
+      764087,
+      764463
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1052@757603,773603": {
+    "ranges": [
+     [
+      768841,
+      769307
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1053@757603,773603": {
+    "ranges": [
+     [
+      768841,
+      769307
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1054@757603,773603": {
+    "ranges": [
+     [
+      768841,
+      769307
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1055@757603,773603": {
+    "ranges": [
+     [
+      768841,
+      769307
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1056@757603,773603": {
+    "ranges": [
+     [
+      770924,
+      771364
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1057@757603,773603": {
+    "ranges": [
+     [
+      770924,
+      771364
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1058@757603,773603": {
+    "ranges": [
+     [
+      771365,
+      771863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1059@757603,773603": {
+    "ranges": [
+     [
+      771365,
+      771863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1060@757603,773603": {
+    "ranges": [
+     [
+      757448,
+      758003
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1061@757603,773603": {
+    "ranges": [
+     [
+      771961,
+      772153
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1062@757603,773603": {
+    "ranges": [
+     [
+      771961,
+      772153
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1063@757603,773603": {
+    "ranges": [
+     [
+      771365,
+      771863
+     ],
+     [
+      773699,
+      774156
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1064@773603,789603": {
+    "ranges": [
+     [
+      773119,
+      773890
+     ],
+     [
+      774662,
+      775282
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1065@773603,789603": {
+    "ranges": [
+     [
+      773119,
+      773890
+     ],
+     [
+      774662,
+      775282
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1066@773603,789603": {
+    "ranges": [
+     [
+      773119,
+      773890
+     ],
+     [
+      774662,
+      775282
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1067@773603,789603": {
+    "ranges": [
+     [
+      774245,
+      774659
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1068@773603,789603": {
+    "ranges": [
+     [
+      774245,
+      774659
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1069@773603,789603": {
+    "ranges": [
+     [
+      775828,
+      776204
+     ],
+     [
+      777015,
+      777172
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1070@773603,789603": {
+    "ranges": [
+     [
+      775828,
+      776204
+     ],
+     [
+      777015,
+      777172
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1071@773603,789603": {
+    "ranges": [
+     [
+      775828,
+      776296
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1072@773603,789603": {
+    "ranges": [
+     [
+      775828,
+      776296
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1073@773603,789603": {
+    "ranges": [
+     [
+      775828,
+      776296
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1074@773603,789603": {
+    "ranges": [
+     [
+      777015,
+      777172
+     ],
+     [
+      777262,
+      777434
+     ],
+     [
+      782881,
+      783147
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1075@773603,789603": {
+    "ranges": [
+     [
+      777015,
+      777172
+     ],
+     [
+      777262,
+      777434
+     ],
+     [
+      782881,
+      783147
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1076@773603,789603": {
+    "ranges": [
+     [
+      783812,
+      784902
+     ],
+     [
+      786547,
+      787134
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1077@773603,789603": {
+    "ranges": [
+     [
+      783812,
+      784902
+     ],
+     [
+      786547,
+      787134
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1078@773603,789603": {
+    "ranges": [
+     [
+      783812,
+      784902
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1079@773603,789603": {
+    "ranges": [
+     [
+      783812,
+      784902
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1080@773603,789603": {
+    "ranges": [
+     [
+      786547,
+      787134
+     ],
+     [
+      792833,
+      793163
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1081@773603,789603": {
+    "ranges": [
+     [
+      786547,
+      787134
+     ],
+     [
+      792833,
+      793163
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1082@773603,789603": {
+    "ranges": [
+     [
+      777435,
+      777536
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1083@773603,789603": {
+    "ranges": [
+     [
+      777435,
+      777536
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1084@773603,789603": {
+    "ranges": [
+     [
+      777696,
+      777863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1085@773603,789603": {
+    "ranges": [
+     [
+      777696,
+      777863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1086@773603,789603": {
+    "ranges": [
+     [
+      777696,
+      777863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1087@773603,789603": {
+    "ranges": [
+     [
+      787135,
+      787531
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1088@773603,789603": {
+    "ranges": [
+     [
+      787135,
+      787531
+     ],
+     [
+      789269,
+      789442
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1089@773603,789603": {
+    "ranges": [
+     [
+      787135,
+      787531
+     ],
+     [
+      789269,
+      789442
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1090@773603,789603": {
+    "ranges": [
+     [
+      788280,
+      788784
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1091@773603,789603": {
+    "ranges": [
+     [
+      788280,
+      788784
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1092@773603,789603": {
+    "ranges": [
+     [
+      788695,
+      789049
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1093@773603,789603": {
+    "ranges": [
+     [
+      788695,
+      789049
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1094@789603,801615": {
+    "ranges": [
+     [
+      790245,
+      791220
+     ],
+     [
+      791660,
+      792244
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1095@789603,801615": {
+    "ranges": [
+     [
+      790245,
+      791220
+     ],
+     [
+      791660,
+      792244
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1096@789603,801615": {
+    "ranges": [
+     [
+      790245,
+      791220
+     ],
+     [
+      791660,
+      792244
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1097@789603,801615": {
+    "ranges": [
+     [
+      791449,
+      792244
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1098@789603,801615": {
+    "ranges": [
+     [
+      791449,
+      792244
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1099@789603,801615": {
+    "ranges": [
+     [
+      799264,
+      799510
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1100@789603,801615": {
+    "ranges": [
+     [
+      799264,
+      799510
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1101@789603,801615": {
+    "ranges": [
+     [
+      799264,
+      799510
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1102@789603,801615": {
+    "ranges": [
+     [
+      798934,
+      799510
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1103@789603,801615": {
+    "ranges": [
+     [
+      798934,
+      799510
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1104@789603,801615": {
+    "ranges": [
+     [
+      790345,
+      790690
+     ],
+     [
+      791223,
+      791360
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1105@789603,801615": {
+    "ranges": [
+     [
+      790517,
+      790690
+     ],
+     [
+      791223,
+      791360
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1106@789603,801615": {
+    "ranges": [
+     [
+      793625,
+      793759
+     ],
+     [
+      794383,
+      794566
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1107@789603,801615": {
+    "ranges": [
+     [
+      794655,
+      794827
+     ],
+     [
+      796536,
+      796667
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1108@789603,801615": {
+    "ranges": [
+     [
+      794655,
+      794827
+     ],
+     [
+      796670,
+      796732
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1109@789603,801615": {
+    "ranges": [
+     [
+      795919,
+      796018
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1110@789603,801615": {
+    "ranges": [
+     [
+      797006,
+      797160
+     ],
+     [
+      797983,
+      798189
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1111@789603,801615": {
+    "ranges": [
+     [
+      797983,
+      798189
+     ],
+     [
+      798709,
+      798845
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1112@789603,801615": {
+    "ranges": [
+     [
+      797983,
+      798189
+     ],
+     [
+      798709,
+      798845
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1113@789603,801615": {
+    "ranges": [
+     [
+      800026,
+      800429
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1114@789603,801615": {
+    "ranges": [
+     [
+      799743,
+      800429
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1115@789603,801615": {
+    "ranges": [
+     [
+      799743,
+      800429
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1116@789603,801615": {
+    "ranges": [
+     [
+      801244,
+      801542
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1117@789603,801615": {
+    "ranges": [
+     [
+      801244,
+      801542
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1118@789603,801615": {
+    "ranges": [
+     [
+      801244,
+      801542
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "reunion-coliseo-simbad-vampa@810615,819615": {
+    "ranges": [
+     [
+      809840,
+      811107
+     ],
+     [
+      817546,
+      818074
+     ],
+     [
+      851763,
+      852228
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "peppino@810615,819615": {
+    "ranges": [
+     [
+      811432,
+      811967
+     ],
+     [
+      851484,
+      851491
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "beppo-informante@810615,819615": {
+    "ranges": [
+     [
+      810806,
+      811107
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "castillo-san-angelo@810615,819615": {
+    "ranges": [
+     [
+      810806,
+      811107
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "gobierno-pontificio@810615,819615": {
+    "ranges": [
+     [
+      811690,
+      811967
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "condena-peppino@810615,819615": {
+    "ranges": [
+     [
+      811432,
+      811967
+     ],
+     [
+      851006,
+      851386
+     ],
+     [
+      851476,
+      851643
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "compromiso-salvar-peppino@810615,819615": {
+    "ranges": [
+     [
+      813234,
+      813547
+     ],
+     [
+      814373,
+      814833
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "promesa-vampa-simbad@810615,819615": {
+    "ranges": [
+     [
+      815171,
+      815537
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "palacio-rospoli@810615,819615": {
+    "ranges": [
+     [
+      814373,
+      814605
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "acuerdo-confirmacion-peppino@810615,819615": {
+    "ranges": [
+     [
+      814373,
+      814833
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "plinio@810615,819615": {
+    "ranges": [
+     [
+      817103,
+      817109
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "calpurnio@810615,819615": {
+    "ranges": [
+     [
+      817112,
+      817121
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "teatro-argentina@810615,819615": {
+    "ranges": [
+     [
+      819024,
+      819040
+     ],
+     [
+      819527,
+      819628
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "parisina-donizetti@810615,819615": {
+    "ranges": [
+     [
+      819554,
+      819562
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "domenico-cosselli@810615,819615": {
+    "ranges": [
+     [
+      819527,
+      819628
+     ],
+     [
+      821520,
+      821537
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "napoleone-moriani@810615,819615": {
+    "ranges": [
+     [
+      819527,
+      819628
+     ],
+     [
+      821589,
+      821606
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "spech-cantante@810615,819615": {
+    "ranges": [
+     [
+      819619,
+      819627
+     ],
+     [
+      827497,
+      827505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "gaetano-donizetti@819615,837615": {
+    "ranges": [
+     [
+      821348,
+      821511
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "lucia-lammermoor@819615,837615": {
+    "ranges": [
+     [
+      821434,
+      821453
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "walter-scott@819615,837615": {
+    "ranges": [
+     [
+      821479,
+      821491
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "opera-comique@819615,837615": {
+    "ranges": [
+     [
+      819981,
+      820122
+     ],
+     [
+      821644,
+      821756
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "opera-paris@819615,837615": {
+    "ranges": [
+     [
+      819981,
+      820122
+     ],
+     [
+      821644,
+      821756
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "theatre-bouffes-parisiens@819615,837615": {
+    "ranges": [
+     [
+      819981,
+      820122
+     ],
+     [
+      821644,
+      821986
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jacques-offenbach@819615,837615": {
+    "ranges": [
+     [
+      821758,
+      821986
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "condesa-g@819615,837615": {
+    "ranges": [
+     [
+      825208,
+      825527
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "teresa-guiccioli@819615,837615": {
+    "ranges": [
+     [
+      825208,
+      825227
+     ],
+     [
+      826637,
+      826811
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "henriette-sontag@819615,837615": {
+    "ranges": [
+     [
+      827534,
+      827627
+     ],
+     [
+      828356,
+      828372
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "maria-malibran@819615,837615": {
+    "ranges": [
+     [
+      827534,
+      827627
+     ],
+     [
+      828498,
+      828512
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mujer-griega-roma@819615,837615": {
+    "ranges": [
+     [
+      832805,
+      833414
+     ],
+     [
+      835071,
+      835242
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "corsair-byron@819615,837615": {
+    "ranges": [
+     [
+      831009,
+      831199
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "medora-corsair@819615,837615": {
+    "ranges": [
+     [
+      831009,
+      831199
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "henri-coreografo@819615,837615": {
+    "ranges": [
+     [
+      831538,
+      831543
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "poliska-ballet@819615,837615": {
+    "ranges": [
+     [
+      831954,
+      831961
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "theatre-nautique@819615,837615": {
+    "ranges": [
+     [
+      831473,
+      831962
+     ],
+     [
+      833807,
+      834166
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "salle-ventadour@819615,837615": {
+    "ranges": [
+     [
+      833845,
+      833860
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "azoo-parisina@819615,837615": {
+    "ranges": [
+     [
+      833517,
+      833521
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "hugo-parisina@819615,837615": {
+    "ranges": [
+     [
+      833548,
+      833552
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "parisina-personaje@819615,837615": {
+    "ranges": [
+     [
+      833473,
+      833481
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "lord-ruthwen@819615,837615": {
+    "ranges": [
+     [
+      836678,
+      836690
+     ],
+     [
+      838551,
+      838563
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "el-vampiro-polidori@819615,837615": {
+    "ranges": [
+     [
+      838601,
+      838611
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "john-william-polidori@819615,837615": {
+    "ranges": [
+     [
+      838624,
+      838645
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "reconocimiento-simbad-teatro@819615,837615": {
+    "ranges": [
+     [
+      834557,
+      835068
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "temor-condesa-g@837615,855409": {
+    "ranges": [
+     [
+      836662,
+      837218
+     ],
+     [
+      839641,
+      840083
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "blin-textil@837615,855409": {
+    "ranges": [
+     [
+      841470,
+      841474
+     ],
+     [
+      842678,
+      842682
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "humann-sastre@837615,855409": {
+    "ranges": [
+     [
+      841483,
+      841489
+     ],
+     [
+      842779,
+      842785
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "plan-carreta-albert@837615,855409": {
+    "ranges": [
+     [
+      843057,
+      843484
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pozzuoli@837615,855409": {
+    "ranges": [
+     [
+      843312,
+      843484
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "sorrento@837615,855409": {
+    "ranges": [
+     [
+      843312,
+      843484
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "familia-borghese@837615,855409": {
+    "ranges": [
+     [
+      845647,
+      845768
+     ],
+     [
+      846047,
+      846211
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "oferta-carruaje-conde@837615,855409": {
+    "ranges": [
+     [
+      845038,
+      845420
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tarjetas-presentacion-conde@837615,855409": {
+    "ranges": [
+     [
+      846371,
+      846789
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "giges@837615,855409": {
+    "ranges": [
+     [
+      848197,
+      848366
+     ],
+     [
+      848647,
+      848783
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "anillo-giges@837615,855409": {
+    "ranges": [
+     [
+      848197,
+      848366
+     ],
+     [
+      848647,
+      848783
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "platon@837615,855409": {
+    "ranges": [
+     [
+      848653,
+      848659
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "monte-pincio@837615,855409": {
+    "ranges": [
+     [
+      849144,
+      849156
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tavoletta-peppino-rondolo@837615,855409": {
+    "ranges": [
+     [
+      850897,
+      851386
+     ],
+     [
+      851476,
+      851643
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tribunal-rota@837615,855409": {
+    "ranges": [
+     [
+      851162,
+      851181
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "andrea-rondolo@837615,855409": {
+    "ranges": [
+     [
+      851236,
+      851250
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cesar-torlini@837615,855409": {
+    "ranges": [
+     [
+      851321,
+      851334
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "condena-rondolo@837615,855409": {
+    "ranges": [
+     [
+      851006,
+      851386
+     ],
+     [
+      851476,
+      851643
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1146@810615,819615": {
+    "ranges": [
+     [
+      809840,
+      811107
+     ],
+     [
+      817546,
+      818074
+     ],
+     [
+      851763,
+      852228
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1147@810615,819615": {
+    "ranges": [
+     [
+      809840,
+      811107
+     ],
+     [
+      817546,
+      818074
+     ],
+     [
+      851763,
+      852228
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1148@810615,819615": {
+    "ranges": [
+     [
+      809840,
+      811107
+     ],
+     [
+      817546,
+      818074
+     ],
+     [
+      851763,
+      852228
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1149@810615,819615": {
+    "ranges": [
+     [
+      809840,
+      811107
+     ],
+     [
+      817546,
+      818074
+     ],
+     [
+      851763,
+      852228
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1150@810615,819615": {
+    "ranges": [
+     [
+      811432,
+      811967
+     ],
+     [
+      851476,
+      851643
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1151@810615,819615": {
+    "ranges": [
+     [
+      811432,
+      811967
+     ],
+     [
+      851476,
+      851643
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1152@810615,819615": {
+    "ranges": [
+     [
+      810806,
+      811107
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1153@810615,819615": {
+    "ranges": [
+     [
+      810806,
+      811107
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1154@810615,819615": {
+    "ranges": [
+     [
+      810806,
+      811107
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1155@810615,819615": {
+    "ranges": [
+     [
+      811690,
+      811967
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1156@810615,819615": {
+    "ranges": [
+     [
+      811432,
+      811967
+     ],
+     [
+      851006,
+      851386
+     ],
+     [
+      851476,
+      851643
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1157@810615,819615": {
+    "ranges": [
+     [
+      811432,
+      811967
+     ],
+     [
+      851006,
+      851386
+     ],
+     [
+      851476,
+      851643
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1158@810615,819615": {
+    "ranges": [
+     [
+      813234,
+      813547
+     ],
+     [
+      814373,
+      814833
+     ],
+     [
+      851763,
+      852228
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1159@810615,819615": {
+    "ranges": [
+     [
+      813234,
+      813547
+     ],
+     [
+      814373,
+      814833
+     ],
+     [
+      851763,
+      852228
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1160@810615,819615": {
+    "ranges": [
+     [
+      813234,
+      813547
+     ],
+     [
+      814373,
+      814833
+     ],
+     [
+      851763,
+      852228
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1161@810615,819615": {
+    "ranges": [
+     [
+      815171,
+      815537
+     ],
+     [
+      851763,
+      852228
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1162@810615,819615": {
+    "ranges": [
+     [
+      815171,
+      815537
+     ],
+     [
+      851763,
+      852228
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1163@810615,819615": {
+    "ranges": [
+     [
+      815171,
+      815537
+     ],
+     [
+      851763,
+      852228
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1164@810615,819615": {
+    "ranges": [
+     [
+      814373,
+      814605
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1165@810615,819615": {
+    "ranges": [
+     [
+      814373,
+      814833
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1166@810615,819615": {
+    "ranges": [
+     [
+      814373,
+      814833
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1167@810615,819615": {
+    "ranges": [
+     [
+      816844,
+      817189
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1168@810615,819615": {
+    "ranges": [
+     [
+      816844,
+      817189
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1169@810615,819615": {
+    "ranges": [
+     [
+      818915,
+      819086
+     ],
+     [
+      819527,
+      819628
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1170@810615,819615": {
+    "ranges": [
+     [
+      819527,
+      819805
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1171@810615,819615": {
+    "ranges": [
+     [
+      819527,
+      819628
+     ],
+     [
+      821514,
+      821580
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1172@810615,819615": {
+    "ranges": [
+     [
+      819527,
+      819628
+     ],
+     [
+      821583,
+      821641
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1173@810615,819615": {
+    "ranges": [
+     [
+      819527,
+      819628
+     ],
+     [
+      827496,
+      827531
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1174@819615,837615": {
+    "ranges": [
+     [
+      819527,
+      819628
+     ],
+     [
+      821348,
+      821511
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1175@819615,837615": {
+    "ranges": [
+     [
+      821348,
+      821511
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1176@819615,837615": {
+    "ranges": [
+     [
+      821348,
+      821511
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1177@819615,837615": {
+    "ranges": [
+     [
+      819981,
+      820122
+     ],
+     [
+      821644,
+      821756
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1178@819615,837615": {
+    "ranges": [
+     [
+      819981,
+      820122
+     ],
+     [
+      821644,
+      821756
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1179@819615,837615": {
+    "ranges": [
+     [
+      819981,
+      820122
+     ],
+     [
+      821644,
+      821986
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1180@819615,837615": {
+    "ranges": [
+     [
+      821758,
+      821986
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1181@819615,837615": {
+    "ranges": [
+     [
+      825208,
+      825527
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1182@819615,837615": {
+    "ranges": [
+     [
+      825208,
+      825527
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1183@819615,837615": {
+    "ranges": [
+     [
+      825208,
+      825227
+     ],
+     [
+      826637,
+      826811
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1184@819615,837615": {
+    "ranges": [
+     [
+      825208,
+      825227
+     ],
+     [
+      826637,
+      826811
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1185@819615,837615": {
+    "ranges": [
+     [
+      827534,
+      827627
+     ],
+     [
+      828350,
+      828430
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1186@819615,837615": {
+    "ranges": [
+     [
+      827534,
+      827627
+     ],
+     [
+      828433,
+      828580
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1187@819615,837615": {
+    "ranges": [
+     [
+      832805,
+      833414
+     ],
+     [
+      834557,
+      835242
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1188@819615,837615": {
+    "ranges": [
+     [
+      832805,
+      833414
+     ],
+     [
+      834557,
+      835242
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1189@819615,837615": {
+    "ranges": [
+     [
+      831009,
+      831199
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1190@819615,837615": {
+    "ranges": [
+     [
+      831009,
+      831199
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1191@819615,837615": {
+    "ranges": [
+     [
+      831009,
+      831199
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1192@819615,837615": {
+    "ranges": [
+     [
+      831473,
+      831962
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1193@819615,837615": {
+    "ranges": [
+     [
+      831473,
+      831962
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1194@819615,837615": {
+    "ranges": [
+     [
+      831473,
+      831962
+     ],
+     [
+      833807,
+      834166
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1195@819615,837615": {
+    "ranges": [
+     [
+      833807,
+      834166
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1196@819615,837615": {
+    "ranges": [
+     [
+      833417,
+      833718
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1197@819615,837615": {
+    "ranges": [
+     [
+      833417,
+      833718
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1198@819615,837615": {
+    "ranges": [
+     [
+      833417,
+      833718
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1199@819615,837615": {
+    "ranges": [
+     [
+      833417,
+      833718
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1200@819615,837615": {
+    "ranges": [
+     [
+      833417,
+      833718
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1201@819615,837615": {
+    "ranges": [
+     [
+      836662,
+      836878
+     ],
+     [
+      838545,
+      838685
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1202@819615,837615": {
+    "ranges": [
+     [
+      836662,
+      836878
+     ],
+     [
+      838545,
+      838685
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1203@819615,837615": {
+    "ranges": [
+     [
+      838545,
+      838685
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1204@819615,837615": {
+    "ranges": [
+     [
+      838545,
+      838685
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1205@819615,837615": {
+    "ranges": [
+     [
+      834557,
+      835068
+     ],
+     [
+      855031,
+      855278
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1206@819615,837615": {
+    "ranges": [
+     [
+      834557,
+      835068
+     ],
+     [
+      855031,
+      855278
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1207@819615,837615": {
+    "ranges": [
+     [
+      834557,
+      835068
+     ],
+     [
+      855031,
+      855278
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1208@837615,855409": {
+    "ranges": [
+     [
+      836662,
+      837218
+     ],
+     [
+      839641,
+      840083
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1209@837615,855409": {
+    "ranges": [
+     [
+      836662,
+      837218
+     ],
+     [
+      839641,
+      840083
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1210@837615,855409": {
+    "ranges": [
+     [
+      836662,
+      837218
+     ],
+     [
+      839641,
+      840083
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1211@837615,855409": {
+    "ranges": [
+     [
+      841381,
+      841579
+     ],
+     [
+      842661,
+      842770
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1212@837615,855409": {
+    "ranges": [
+     [
+      841381,
+      841579
+     ],
+     [
+      842773,
+      842874
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1213@837615,855409": {
+    "ranges": [
+     [
+      843057,
+      843484
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1214@837615,855409": {
+    "ranges": [
+     [
+      843057,
+      843484
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1215@837615,855409": {
+    "ranges": [
+     [
+      843057,
+      843484
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1216@837615,855409": {
+    "ranges": [
+     [
+      843312,
+      843484
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1217@837615,855409": {
+    "ranges": [
+     [
+      843312,
+      843484
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1218@837615,855409": {
+    "ranges": [
+     [
+      845647,
+      845768
+     ],
+     [
+      846047,
+      846211
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1219@837615,855409": {
+    "ranges": [
+     [
+      845038,
+      845420
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1220@837615,855409": {
+    "ranges": [
+     [
+      845038,
+      845420
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1221@837615,855409": {
+    "ranges": [
+     [
+      845038,
+      845420
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1222@837615,855409": {
+    "ranges": [
+     [
+      845038,
+      845420
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1223@837615,855409": {
+    "ranges": [
+     [
+      846371,
+      846789
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1224@837615,855409": {
+    "ranges": [
+     [
+      848197,
+      848366
+     ],
+     [
+      848647,
+      848783
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1225@837615,855409": {
+    "ranges": [
+     [
+      848197,
+      848366
+     ],
+     [
+      848647,
+      848783
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1226@837615,855409": {
+    "ranges": [
+     [
+      848647,
+      848783
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1227@837615,855409": {
+    "ranges": [
+     [
+      848935,
+      849157
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1228@837615,855409": {
+    "ranges": [
+     [
+      850897,
+      851386
+     ],
+     [
+      851476,
+      851643
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1229@837615,855409": {
+    "ranges": [
+     [
+      850897,
+      851386
+     ],
+     [
+      851476,
+      851643
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1230@837615,855409": {
+    "ranges": [
+     [
+      850897,
+      851386
+     ],
+     [
+      851476,
+      851643
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1231@837615,855409": {
+    "ranges": [
+     [
+      851006,
+      851386
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1232@837615,855409": {
+    "ranges": [
+     [
+      851006,
+      851386
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1233@837615,855409": {
+    "ranges": [
+     [
+      851006,
+      851386
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1234@837615,855409": {
+    "ranges": [
+     [
+      851006,
+      851386
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1235@837615,855409": {
+    "ranges": [
+     [
+      851006,
+      851386
+     ],
+     [
+      851476,
+      851643
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1236@837615,855409": {
+    "ranges": [
+     [
+      851006,
+      851386
+     ],
+     [
+      851476,
+      851643
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1237@837615,855409": {
+    "ranges": [
+     [
+      851763,
+      852228
+     ],
+     [
+      855031,
+      855278
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1238@837615,855409": {
+    "ranges": [
+     [
+      851763,
+      852228
+     ],
+     [
+      855031,
+      855278
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1239@837615,855409": {
+    "ranges": [
+     [
+      851763,
+      852228
+     ],
+     [
+      855031,
+      855278
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "franz-epinay@658170,662170": {
+    "ranges": [
+     [
+      658303,
+      658474
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pastrini@658170,662170": {
+    "ranges": [
+     [
+      658638,
+      659080
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "hotel-londres-roma@658170,662170": {
+    "ranges": [
+     [
+      658638,
+      658915
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "plaza-espana-roma@658170,662170": {
+    "ranges": [
+     [
+      658812,
+      658915
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "carnaval-roma-1838@658170,662170": {
+    "ranges": [
+     [
+      658303,
+      658635
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "medici@658170,662170": {
+    "ranges": [
+     [
+      659532,
+      659703
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "casines-florencia@658170,662170": {
+    "ranges": [
+     [
+      659532,
+      659890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "gaetano@658170,662170": {
+    "ranges": [
+     [
+      663457,
+      663626
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "barca-gaetano@658170,662170": {
+    "ranges": [
+     [
+      659893,
+      660231
+     ],
+     [
+      663457,
+      663626
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "viaje-franz-montecristo@658170,662170": {
+    "ranges": [
+     [
+      660763,
+      661008
+     ],
+     [
+      662040,
+      662241
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r839@658170,662170": {
+    "ranges": [
+     [
+      658303,
+      658635
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r840@658170,662170": {
+    "ranges": [
+     [
+      658303,
+      658474
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r841@658170,662170": {
+    "ranges": [
+     [
+      658303,
+      658474
+     ],
+     [
+      658638,
+      659209
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r842@658170,662170": {
+    "ranges": [
+     [
+      658303,
+      658474
+     ],
+     [
+      658638,
+      659209
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r843@658170,662170": {
+    "ranges": [
+     [
+      658638,
+      658915
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r844@658170,662170": {
+    "ranges": [
+     [
+      658475,
+      658915
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r845@658170,662170": {
+    "ranges": [
+     [
+      658638,
+      658915
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r846@658170,662170": {
+    "ranges": [
+     [
+      658303,
+      658635
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r847@658170,662170": {
+    "ranges": [
+     [
+      658303,
+      658635
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r848@658170,662170": {
+    "ranges": [
+     [
+      659532,
+      659890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r849@658170,662170": {
+    "ranges": [
+     [
+      659532,
+      659890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r850@658170,662170": {
+    "ranges": [
+     [
+      660659,
+      661008
+     ],
+     [
+      663457,
+      663626
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r851@658170,662170": {
+    "ranges": [
+     [
+      659893,
+      660231
+     ],
+     [
+      663457,
+      663626
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r852@658170,662170": {
+    "ranges": [
+     [
+      659893,
+      660231
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r853@658170,662170": {
+    "ranges": [
+     [
+      660763,
+      661008
+     ],
+     [
+      662040,
+      662241
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r854@658170,662170": {
+    "ranges": [
+     [
+      660763,
+      661008
+     ],
+     [
+      662040,
+      662241
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r855@658170,662170": {
+    "ranges": [
+     [
+      659893,
+      660231
+     ],
+     [
+      662040,
+      662338
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-amistad-viaje-informacion@658170,662170": {
+    "ranges": [
+     [
+      658303,
+      659209
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-intermediacion-servicios-escasos@658170,662170": {
+    "ranges": [
+     [
+      658638,
+      659209
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-contexto-temporal-literario@658170,662170": {
+    "ranges": [
+     [
+      658303,
+      658635
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "palacio-doria-roma@729603,737603": {
+    "ranges": [
+     [
+      731210,
+      731408
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "principe-ruso-ventana@729603,737603": {
+    "ranges": [
+     [
+      731210,
+      731408
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ventana-corso@729603,737603": {
+    "ranges": [
+     [
+      731112,
+      731408
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "via-del-corso@729603,737603": {
+    "ranges": [
+     [
+      731184,
+      731207
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "moccoletti@729603,737603": {
+    "ranges": [
+     [
+      731732,
+      731925
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "negociacion-carruaje-franz@729603,737603": {
+    "ranges": [
+     [
+      732103,
+      732589
+     ],
+     [
+      732906,
+      733479
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cicerone-roma@729603,737603": {
+    "ranges": [
+     [
+      733969,
+      734410
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "basilica-san-pedro@729603,737603": {
+    "ranges": [
+     [
+      734585,
+      734787
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "capitolio-roma@729603,737603": {
+    "ranges": [
+     [
+      735550,
+      735716
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "foro-romano@729603,737603": {
+    "ranges": [
+     [
+      735550,
+      735716
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "arco-septimio-severo@729603,737603": {
+    "ranges": [
+     [
+      735550,
+      735716
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "templo-antonino-faustina@729603,737603": {
+    "ranges": [
+     [
+      735550,
+      735716
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "via-sacra@729603,737603": {
+    "ranges": [
+     [
+      735550,
+      735716
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "porta-popolo@729603,737603": {
+    "ranges": [
+     [
+      735340,
+      735460
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "porta-san-giovanni@729603,737603": {
+    "ranges": [
+     [
+      735340,
+      735460
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "paseo-gand@729603,737603": {
+    "ranges": [
+     [
+      736795,
+      737104
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cafe-paris@729603,737603": {
+    "ranges": [
+     [
+      736795,
+      737278
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r969@729603,737603": {
+    "ranges": [
+     [
+      731112,
+      731408
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r970@729603,737603": {
+    "ranges": [
+     [
+      731210,
+      731408
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r971@729603,737603": {
+    "ranges": [
+     [
+      731112,
+      731408
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r972@729603,737603": {
+    "ranges": [
+     [
+      731112,
+      731729
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r973@729603,737603": {
+    "ranges": [
+     [
+      731112,
+      731408
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r974@729603,737603": {
+    "ranges": [
+     [
+      731630,
+      731925
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r975@729603,737603": {
+    "ranges": [
+     [
+      732103,
+      732589
+     ],
+     [
+      732906,
+      733479
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r976@729603,737603": {
+    "ranges": [
+     [
+      732103,
+      732589
+     ],
+     [
+      732906,
+      733479
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r977@729603,737603": {
+    "ranges": [
+     [
+      733969,
+      734410
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r978@729603,737603": {
+    "ranges": [
+     [
+      733969,
+      734529
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r979@729603,737603": {
+    "ranges": [
+     [
+      734585,
+      734787
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r980@729603,737603": {
+    "ranges": [
+     [
+      735550,
+      735791
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r981@729603,737603": {
+    "ranges": [
+     [
+      735550,
+      735791
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r982@729603,737603": {
+    "ranges": [
+     [
+      735550,
+      735791
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r983@729603,737603": {
+    "ranges": [
+     [
+      735550,
+      735791
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r984@729603,737603": {
+    "ranges": [
+     [
+      735550,
+      735791
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r985@729603,737603": {
+    "ranges": [
+     [
+      735166,
+      735460
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r986@729603,737603": {
+    "ranges": [
+     [
+      735166,
+      735460
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r987@729603,737603": {
+    "ranges": [
+     [
+      736795,
+      737278
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r988@729603,737603": {
+    "ranges": [
+     [
+      736795,
+      737278
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-renta-escasez-temporal@729603,737603": {
+    "ranges": [
+     [
+      731112,
+      731447
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-alternativa-negociacion-precio@729603,737603": {
+    "ranges": [
+     [
+      732906,
+      733479
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-precio-paquete-comparacion@729603,737603": {
+    "ranges": [
+     [
+      732103,
+      732589
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-adulacion-servicio-incentivo@729603,737603": {
+    "ranges": [
+     [
+      733969,
+      734529
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-visita-estudio-distincion@729603,737603": {
+    "ranges": [
+     [
+      734585,
+      734787
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "franz-epinay@801615,810615": {
+    "ranges": [
+     [
+      802166,
+      803426
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "via-sixtina@801615,810615": {
+    "ranges": [
+     [
+      801907,
+      802079
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "santa-maria-mayor@801615,810615": {
+    "ranges": [
+     [
+      801907,
+      802163
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "via-urbana@801615,810615": {
+    "ranges": [
+     [
+      802080,
+      802163
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "via-coliseo@801615,810615": {
+    "ranges": [
+     [
+      802080,
+      802163
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ostia@801615,810615": {
+    "ranges": [
+     [
+      803209,
+      803383
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "gaeta@801615,810615": {
+    "ranges": [
+     [
+      803209,
+      803383
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "palermo@801615,810615": {
+    "ranges": [
+     [
+      803209,
+      803383
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "meta-sudans@801615,810615": {
+    "ranges": [
+     [
+      803888,
+      804059
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "marcial-poeta@801615,810615": {
+    "ranges": [
+     [
+      804493,
+      804663
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "menfis@801615,810615": {
+    "ranges": [
+     [
+      804493,
+      804663
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "babilonia@801615,810615": {
+    "ranges": [
+     [
+      804664,
+      804836
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "flavio-vespasiano@801615,810615": {
+    "ranges": [
+     [
+      805178,
+      805352
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "vestales@801615,810615": {
+    "ranges": [
+     [
+      806700,
+      806874
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "vesta@801615,810615": {
+    "ranges": [
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "saturno-mitologia@801615,810615": {
+    "ranges": [
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ops@801615,810615": {
+    "ranges": [
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "neptuno@801615,810615": {
+    "ranges": [
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pluton-mitologia@801615,810615": {
+    "ranges": [
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "juno@801615,810615": {
+    "ranges": [
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ceres@801615,810615": {
+    "ranges": [
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cicerone-coliseo@801615,810615": {
+    "ranges": [
+     [
+      803888,
+      804663
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "visita-coliseo-franz-albert@801615,810615": {
+    "ranges": [
+     [
+      804837,
+      805352
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "san-juan-laterano@801615,810615": {
+    "ranges": [
+     [
+      810386,
+      810571
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1119@801615,810615": {
+    "ranges": [
+     [
+      802563,
+      803426
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1120@801615,810615": {
+    "ranges": [
+     [
+      801737,
+      802163
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1121@801615,810615": {
+    "ranges": [
+     [
+      801737,
+      802163
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1122@801615,810615": {
+    "ranges": [
+     [
+      801737,
+      802163
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1123@801615,810615": {
+    "ranges": [
+     [
+      801737,
+      802163
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1124@801615,810615": {
+    "ranges": [
+     [
+      803035,
+      803426
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1125@801615,810615": {
+    "ranges": [
+     [
+      803035,
+      803426
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1126@801615,810615": {
+    "ranges": [
+     [
+      803035,
+      803426
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1127@801615,810615": {
+    "ranges": [
+     [
+      803687,
+      804059
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1128@801615,810615": {
+    "ranges": [
+     [
+      804493,
+      805009
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1129@801615,810615": {
+    "ranges": [
+     [
+      804493,
+      805009
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1130@801615,810615": {
+    "ranges": [
+     [
+      804493,
+      805009
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1131@801615,810615": {
+    "ranges": [
+     [
+      805010,
+      805352
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1132@801615,810615": {
+    "ranges": [
+     [
+      806700,
+      806874
+     ],
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1133@801615,810615": {
+    "ranges": [
+     [
+      806700,
+      806874
+     ],
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1134@801615,810615": {
+    "ranges": [
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1135@801615,810615": {
+    "ranges": [
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1136@801615,810615": {
+    "ranges": [
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1137@801615,810615": {
+    "ranges": [
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1138@801615,810615": {
+    "ranges": [
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1139@801615,810615": {
+    "ranges": [
+     [
+      809371,
+      809505
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1140@801615,810615": {
+    "ranges": [
+     [
+      803888,
+      804663
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1141@801615,810615": {
+    "ranges": [
+     [
+      804172,
+      805175
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1142@801615,810615": {
+    "ranges": [
+     [
+      804837,
+      805352
+     ],
+     [
+      805702,
+      806241
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1143@801615,810615": {
+    "ranges": [
+     [
+      804837,
+      805352
+     ],
+     [
+      805702,
+      806241
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1144@801615,810615": {
+    "ranges": [
+     [
+      804837,
+      805352
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1145@801615,810615": {
+    "ranges": [
+     [
+      810314,
+      810571
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-inferencia-red-alcance@801615,810615": {
+    "ranges": [
+     [
+      802563,
+      803426
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-percepcion-contraste-entorno@801615,810615": {
+    "ranges": [
+     [
+      803687,
+      804059
+     ],
+     [
+      805178,
+      805699
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-intermediacion-monopolio-local@801615,810615": {
+    "ranges": [
+     [
+      804172,
+      805175
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-senal-ambigua-intencion@801615,810615": {
+    "ranges": [
+     [
+      806352,
+      807414
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-vestimenta-estatus-inferencia@801615,810615": {
+    "ranges": [
+     [
+      808538,
+      809014
+     ],
+     [
+      809594,
+      809837
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "huesped-rico-hotel@837615,855409": {
+    "ranges": [
+     [
+      846371,
+      846713
+     ],
+     [
+      855031,
+      855278
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-testimonio-interesado@695500,716830": {
+    "ranges": [
+     [
+      697127,
+      698321
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-identidad-declarada-verificada@678170,695500": {
+    "ranges": [
+     [
+      694473,
+      695018
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-riesgo-peligro-percibido@662170,678170": {
+    "ranges": [
+     [
+      663457,
+      664322
+     ],
+     [
+      667590,
+      667832
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-cambio-contexto-no-riesgo-cero@662170,678170": {
+    "ranges": [
+     [
+      663741,
+      664322
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-conocimiento-local-vs-general@662170,678170": {
+    "ranges": [
+     [
+      663941,
+      664634
+     ],
+     [
+      667590,
+      667832
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-analogia-no-afiliacion@662170,678170": {
+    "ranges": [
+     [
+      674734,
+      675155
+     ],
+     [
+      676009,
+      676286
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-relato-indirecto-capacidad@662170,678170": {
+    "ranges": [
+     [
+      663941,
+      664634
+     ],
+     [
+      686016,
+      686251
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-regulacion-movilidad-incertidumbre@662170,678170": {
+    "ranges": [
+     [
+      662520,
+      662964
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-hospitalidad-condicionada@678170,695500": {
+    "ranges": [
+     [
+      685240,
+      685473
+     ],
+     [
+      689484,
+      689787
+     ],
+     [
+      690455,
+      690813
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-riqueza-senal-actividad@678170,695500": {
+    "ranges": [
+     [
+      687689,
+      688216
+     ],
+     [
+      692533,
+      693349
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-identidad-alias-recursiva@678170,695500": {
+    "ranges": [
+     [
+      694473,
+      695018
+     ],
+     [
+      695652,
+      695848
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-referencia-cultura-comprension@678170,695500": {
+    "ranges": [
+     [
+      680641,
+      681057
+     ],
+     [
+      693352,
+      693800
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-inferencia-contradiccion-versiones@678170,695500": {
+    "ranges": [
+     [
+      687689,
+      688216
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-gratitud-dependencia-poder@695500,716830": {
+    "ranges": [
+     [
+      697127,
+      698321
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-benefactor-relato-interes@695500,716830": {
+    "ranges": [
+     [
+      697400,
+      698321
+     ],
+     [
+      699652,
+      700179
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-justicia-privada-sin-recurso@695500,716830": {
+    "ranges": [
+     [
+      699652,
+      700026
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-libertad-movilidad-riqueza@695500,716830": {
+    "ranges": [
+     [
+      699652,
+      699879
+     ],
+     [
+      711314,
+      711610
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-leyenda-no-evidencia-historica@695500,716830": {
+    "ranges": [
+     [
+      704872,
+      705579
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-percepcion-alterada-evidencia@695500,716830": {
+    "ranges": [
+     [
+      706326,
+      707267
+     ],
+     [
+      712554,
+      713805
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-sugestion-imagineria@695500,716830": {
+    "ranges": [
+     [
+      713258,
+      714677
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-consentimiento-asimetria-informacion@695500,716830": {
+    "ranges": [
+     [
+      705126,
+      705433
+     ],
+     [
+      706326,
+      707267
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-autodescripcion-no-autoridad@695500,716830": {
+    "ranges": [
+     [
+      699652,
+      700179
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-narracion-anidada@737603,746500": {
+    "ranges": [
+     [
+      743764,
+      744024
+     ],
+     [
+      745716,
+      746248
+     ],
+     [
+      746932,
+      747396
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-contraprestacion-no-monetaria@773603,789603": {
+    "ranges": [
+     [
+      788280,
+      789049
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-advertencia-motivo-no-refutacion@737603,746500": {
+    "ranges": [
+     [
+      738149,
+      738601
+     ],
+     [
+      738975,
+      739556
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-objeto-corrobora-alcance@737603,746500": {
+    "ranges": [
+     [
+      743764,
+      744024
+     ],
+     [
+      744938,
+      745713
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-fama-historica-comparacion@737603,746500": {
+    "ranges": [
+     [
+      740677,
+      741189
+     ],
+     [
+      746014,
+      746248
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-narrador-enmarcado-atribucion@737603,746500": {
+    "ranges": [
+     [
+      745716,
+      746248
+     ],
+     [
+      746932,
+      747396
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-escepticismo-prudencia-diferencia@737603,746500": {
+    "ranges": [
+     [
+      738975,
+      739384
+     ],
+     [
+      801244,
+      801542
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-educacion-capital-humano@746500,757603": {
+    "ranges": [
+     [
+      747397,
+      749087
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-mentoria-reconocimiento-talento@746500,757603": {
+    "ranges": [
+     [
+      747397,
+      749087
+     ],
+     [
+      749425,
+      749681
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-talento-virtud-diferencia@746500,757603": {
+    "ranges": [
+     [
+      749425,
+      749987
+     ],
+     [
+      799264,
+      799510
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-ambicion-poder-riqueza@746500,757603": {
+    "ranges": [
+     [
+      751912,
+      752575
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-comparacion-estatus-deseo@746500,757603": {
+    "ranges": [
+     [
+      752084,
+      752575
+     ],
+     [
+      780622,
+      781285
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-reputacion-coercion@746500,757603": {
+    "ranges": [
+     [
+      756078,
+      756729
+     ],
+     [
+      771961,
+      772259
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-coercion-colectiva-no-legitimidad@757603,773603": {
+    "ranges": [
+     [
+      757448,
+      758003
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-lealtad-criminal-limites@757603,773603": {
+    "ranges": [
+     [
+      758006,
+      759719
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-honor-violencia-injustificada@757603,773603": {
+    "ranges": [
+     [
+      768841,
+      769307
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-responsabilidad-agresor-grupo@757603,773603": {
+    "ranges": [
+     [
+      757448,
+      758003
+     ],
+     [
+      768841,
+      769307
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-traicion-cohesion-fragil@757603,773603": {
+    "ranges": [
+     [
+      771365,
+      771863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-dano-en-cascada@757603,773603": {
+    "ranges": [
+     [
+      768841,
+      769307
+     ],
+     [
+      770924,
+      771863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-ayuda-no-complicidad-estable@773603,789603": {
+    "ranges": [
+     [
+      773119,
+      773890
+     ],
+     [
+      774662,
+      775282
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-incentivo-economico-heterogeneo@773603,789603": {
+    "ranges": [
+     [
+      774304,
+      775438
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-lujo-comparacion-celos@773603,789603": {
+    "ranges": [
+     [
+      777015,
+      777172
+     ],
+     [
+      777262,
+      777434
+     ],
+     [
+      780622,
+      781285
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-aspiracion-no-justifica-medios@773603,789603": {
+    "ranges": [
+     [
+      786547,
+      787134
+     ],
+     [
+      799264,
+      799431
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-hipotesis-incendio-revision@773603,789603": {
+    "ranges": [
+     [
+      783812,
+      784902
+     ],
+     [
+      799264,
+      799431
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-regalo-vs-remuneracion@773603,789603": {
+    "ranges": [
+     [
+      788280,
+      789049
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-valor-artesania-disposicion-pago@773603,789603": {
+    "ranges": [
+     [
+      788695,
+      789049
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-proteccion-no-dominio@789603,801615": {
+    "ranges": [
+     [
+      790245,
+      791220
+     ],
+     [
+      791449,
+      792244
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-ascenso-violencia-no-legitimidad@789603,801615": {
+    "ranges": [
+     [
+      798934,
+      799510
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-sucesion-institucional-grupo@789603,801615": {
+    "ranges": [
+     [
+      799131,
+      799510
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-red-apoyo-atribucion@789603,801615": {
+    "ranges": [
+     [
+      799743,
+      800429
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-cautela-no-cobardia@789603,801615": {
+    "ranges": [
+     [
+      801244,
+      801613
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-riesgo-consecuencia-decision@789603,801615": {
+    "ranges": [
+     [
+      738149,
+      738459
+     ],
+     [
+      801244,
+      801613
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-responsabilidad-colaborador-indirecto@810615,819615": {
+    "ranges": [
+     [
+      811690,
+      811967
+     ],
+     [
+      812164,
+      812483
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-castigo-ejemplar-proporcionalidad@810615,819615": {
+    "ranges": [
+     [
+      811432,
+      811967
+     ],
+     [
+      812164,
+      812483
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-corrupcion-acceso-institucional@810615,819615": {
+    "ranges": [
+     [
+      810806,
+      811107
+     ],
+     [
+      813234,
+      813547
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-riqueza-influencia-no-legitimidad@810615,819615": {
+    "ranges": [
+     [
+      813234,
+      813805
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-favor-compromiso-futuro@810615,819615": {
+    "ranges": [
+     [
+      815171,
+      815537
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-reputacion-asociacion@810615,819615": {
+    "ranges": [
+     [
+      815673,
+      815928
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-identidad-voz-reconocimiento@810615,819615": {
+    "ranges": [
+     [
+      817546,
+      818074
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-estatus-espectaculo-social@819615,837615": {
+    "ranges": [
+     [
+      822865,
+      823773
+     ],
+     [
+      824053,
+      824931
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-introductores-capital-social@819615,837615": {
+    "ranges": [
+     [
+      825530,
+      825942
+     ],
+     [
+      827216,
+      827466
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-normas-cortesia-contexto@819615,837615": {
+    "ranges": [
+     [
+      825792,
+      826407
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-corroboracion-multimodal-identidad@819615,837615": {
+    "ranges": [
+     [
+      834557,
+      835068
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-emocion-opera-interpretacion@819615,837615": {
+    "ranges": [
+     [
+      833417,
+      833718
+     ],
+     [
+      834255,
+      835068
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-supersticion-apariencia@819615,837615": {
+    "ranges": [
+     [
+      836662,
+      837218
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-consenso-no-confirmacion-independiente@819615,837615": {
+    "ranges": [
+     [
+      839641,
+      840083
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-alteridad-estigma-supersticion@819615,837615": {
+    "ranges": [
+     [
+      837117,
+      837572
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-percepcion-perspectivas-divergentes@837615,855409": {
+    "ranges": [
+     [
+      836662,
+      836878
+     ],
+     [
+      841151,
+      841579
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-creatividad-restriccion-oferta@837615,855409": {
+    "ranges": [
+     [
+      843057,
+      843484
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-formalidad-senal-cortesia@837615,855409": {
+    "ranges": [
+     [
+      846371,
+      846850
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-documento-oficial-vs-resultado@837615,855409": {
+    "ranges": [
+     [
+      851006,
+      851386
+     ],
+     [
+      851476,
+      852228
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-corroboracion-independiente@837615,855409": {
+    "ranges": [
+     [
+      851006,
+      851386
+     ],
+     [
+      851476,
+      852228
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-lujo-origen-indeterminado@837615,855409": {
+    "ranges": [
+     [
+      853282,
+      853592
+     ],
+     [
+      854560,
+      854822
+     ]
+    ],
+    "reason": "pasaje"
+   }
+  },
+  "relationships": {
+   "count": 1450,
+   "digest": "d10c3b19d973aac169fae4e3513d12a8ad96fc477bf4a0e42553cbf533db4615"
+  }
+ },
+ "84": {
+  "digest": "ee3e719a98ee19317f9978a5a1cfd083e4284ed3d35e61ebae1d115c6c713bed",
+  "locators": {
+   "genero-homo@10601,10684": {
+    "ranges": [
+     [
+      10498,
+      10579
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "australopithecus@6833,7624": {
+    "ranges": [
+     [
+      6715,
+      7504
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "neandertales@7601,7719": {
+    "ranges": [
+     [
+      7481,
+      7597
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "erectus@7849,8369": {
+    "ranges": [
+     [
+      7816,
+      8323
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "floresiensis@9136,9582": {
+    "ranges": [
+     [
+      9074,
+      9506
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "flores@8438,9582": {
+    "ranges": [
+     [
+      8391,
+      9506
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "denisovanos@31751,32052": {
+    "ranges": [
+     [
+      31160,
+      31460
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "denisova@9584,10029": {
+    "ranges": [
+     [
+      9507,
+      9941
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "uso-del-fuego@21978,22956": {
+    "ranges": [
+     [
+      21686,
+      22623
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "hombre-leon@41869,42241": {
+    "ranges": [
+     [
+      41242,
+      41615
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "stadel@41957,42241": {
+    "ranges": [
+     [
+      41332,
+      41615
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "armand-peugeot@67460,67917": {
+    "ranges": [
+     [
+      66567,
+      67003
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "peugeot@60515,60606": {
+    "ranges": [
+     [
+      59813,
+      59903
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "nueva-irlanda@77730,78308": {
+    "ranges": [
+     [
+      76686,
+      77241
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "nueva-bretana@78085,78308": {
+    "ranges": [
+     [
+      77018,
+      77241
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "obsidiana@77800,78308": {
+    "ranges": [
+     [
+      76756,
+      77241
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "bari@92115,92130": {
+    "ranges": [
+     [
+      90830,
+      90845
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "ache@120855,120887": {
+    "ranges": [
+     [
+      119161,
+      119193
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "kalahari@99424,99447": {
+    "ranges": [
+     [
+      98143,
+      98166
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "perro@103701,103730": {
+    "ranges": [
+     [
+      102303,
+      102332
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "lascaux@129436,129470": {
+    "ranges": [
+     [
+      127739,
+      127773
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "cueva-manos@130254,130292": {
+    "ranges": [
+     [
+      128553,
+      128591
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "sungir@131753,131787": {
+    "ranges": [
+     [
+      129982,
+      130015
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "mamut@131991,132017": {
+    "ranges": [
+     [
+      130217,
+      130243
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "jebel-sahaba@139419,139448": {
+    "ranges": [
+     [
+      137525,
+      137552
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "ofnet@139716,139749": {
+    "ranges": [
+     [
+      137818,
+      137850
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2751@1005,1493": {
+    "ranges": [
+     [
+      979,
+      1447
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2759@10931,11954": {
+    "ranges": [
+     [
+      10832,
+      11832
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2760@13088,14857": {
+    "ranges": [
+     [
+      12913,
+      14605
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2761@16341,18325": {
+    "ranges": [
+     [
+      16147,
+      18065
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2762@15454,15658": {
+    "ranges": [
+     [
+      15275,
+      15478
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2763@22864,24183": {
+    "ranges": [
+     [
+      22532,
+      23885
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2764@31065,34404": {
+    "ranges": [
+     [
+      30514,
+      33851
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2765@34404,35951": {
+    "ranges": [
+     [
+      33852,
+      35415
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2766@42844,43695": {
+    "ranges": [
+     [
+      42281,
+      43118
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2767@46184,48950": {
+    "ranges": [
+     [
+      45597,
+      48204
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2768@55741,57267": {
+    "ranges": [
+     [
+      55098,
+      56575
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2769@50597,51651": {
+    "ranges": [
+     [
+      49929,
+      50961
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2770@60515,62518": {
+    "ranges": [
+     [
+      59813,
+      61708
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2771@68805,70321": {
+    "ranges": [
+     [
+      67951,
+      69394
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2772@73969,76357": {
+    "ranges": [
+     [
+      73073,
+      75319
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2773@77657,78310": {
+    "ranges": [
+     [
+      76613,
+      77241
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2774@90973,91035": {
+    "ranges": [
+     [
+      89706,
+      89768
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2775@92059,92131": {
+    "ranges": [
+     [
+      90774,
+      90846
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2776@94881,95006": {
+    "ranges": [
+     [
+      93562,
+      93687
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2777@98500,98589": {
+    "ranges": [
+     [
+      97143,
+      97232
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2778@103701,103768": {
+    "ranges": [
+     [
+      102303,
+      102370
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2779@111852,111914": {
+    "ranges": [
+     [
+      110274,
+      110336
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2780@119615,119691": {
+    "ranges": [
+     [
+      117975,
+      118051
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2781@116425,116497": {
+    "ranges": [
+     [
+      114835,
+      114906
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2782@128901,128982": {
+    "ranges": [
+     [
+      127233,
+      127314
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2783@133827,133874": {
+    "ranges": [
+     [
+      132012,
+      132059
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "idea-2784@140246,140323": {
+    "ranges": [
+     [
+      138353,
+      138430
+     ]
+    ],
+    "reason": "cotejo"
+   },
+   "homo-sapiens@": {
+    "ranges": [
+     [
+      4338,
+      4350
+     ]
+    ],
+    "reason": "pasaje"
+   }
+  }
+ },
+ "85": {
+  "digest": "26415d2eb98bf84881b0afaddfceaf21af8d4da7f6007f52133e3682edcb1deb",
+  "locators": {
+   "naomi-klein@": {
+    "ranges": [
+     [
+      612,
+      623
+     ]
+    ],
+    "reason": "pasaje"
+   }
+  }
+ },
+ "86": {
+  "digest": "9ccb4e0b1072e762a02b741e7b5aa632987b0dbf07efc36db946c7db6326b90d",
+  "locators": {
+   "friedrich-hayek@": {
+    "ranges": [
+     [
+      353,
+      371
+     ]
+    ],
+    "reason": "pasaje"
+   }
+  }
+ },
+ "87": {
+  "digest": "ac29be3d959da18092eb44b3fd3f3fbd38842f7a6e094c367d48d890a3017802",
+  "locators": {
+   "rafael-hitlodeo@": {
+    "ranges": [
+     [
+      57,
+      72
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pedro-gilles@": {
+    "ranges": [
+     [
+      1952,
+      1964
+     ]
+    ],
+    "reason": "pasaje"
+   }
+  }
+ },
+ "88": {
+  "digest": "ad5ae1cc2febbe6c8172e5d79f0fd7798705690c0c5dc4ec041153aae2d6d8a0",
+  "locators": {
+   "atlantida@": {
+    "ranges": [
+     [
+      567,
+      576
+     ]
+    ],
+    "reason": "pasaje"
+   }
+  }
+ },
+ "89": {
+  "digest": "536343c42199a53b24f8d244f12275d2c51a44e979424dc1bccb70f5e8ec2663",
+  "locators": {
+   "idea-f89-coche@124691,128237": {
+    "ranges": [
+     [
+      124827,
+      125244
+     ],
+     [
+      125391,
+      125805
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f89-consejo@297622,308512": {
+    "ranges": [
+     [
+      299228,
+      299490
+     ],
+     [
+      300438,
+      300782
+     ],
+     [
+      301669,
+      301895
+     ]
+    ],
+    "reason": "pasaje"
+   }
+  }
+ },
+ "90": {
+  "digest": "ec796b333eae6aa2e3559f0b2f8b5f43d5a4981932b598cec400c67110c2f2a7",
+  "locators": {
+   "winston-smith@": {
+    "ranges": [
+     [
+      54587,
+      54594
+     ],
+     [
+      54946,
+      54953
+     ],
+     [
+      55285,
+      55292
+     ],
+     [
+      55970,
+      55977
+     ],
+     [
+      59372,
+      59379
+     ],
+     [
+      60174,
+      60181
+     ],
+     [
+      61677,
+      61684
+     ],
+     [
+      64570,
+      64577
+     ],
+     [
+      65704,
+      65717
+     ]
+    ],
+    "reason": "mencion"
+   },
+   "hermano-mayor@": {
+    "ranges": [
+     [
+      58900,
+      58914
+     ],
+     [
+      68397,
+      68410
+     ],
+     [
+      68539,
+      68552
+     ]
+    ],
+    "reason": "mencion"
+   },
+   "policia-pensamiento@": {
+    "ranges": [
+     [
+      58937,
+      58961
+     ]
+    ],
+    "reason": "mencion"
+   },
+   "oceania-orwell@": {
+    "ranges": [
+     [
+      64369,
+      64376
+     ],
+     [
+      64626,
+      64633
+     ],
+     [
+      64862,
+      64869
+     ],
+     [
+      65656,
+      65663
+     ]
+    ],
+    "reason": "mencion"
+   },
+   "nuevalengua@": {
+    "ranges": [
+     [
+      66572,
+      66583
+     ]
+    ],
+    "reason": "mencion"
+   },
+   "idea-f90-familia@37206,54583": {
+    "ranges": [
+     [
+      42982,
+      43622
+     ],
+     [
+      45950,
+      46916
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r1@71407,93353": {
+    "ranges": [
+     [
+      76015,
+      76626
+     ],
+     [
+      89954,
+      90347
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f90-archivo@71407,93353": {
+    "ranges": [
+     [
+      76015,
+      76626
+     ],
+     [
+      89954,
+      90347
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r2@93353,124023": {
+    "ranges": [
+     [
+      94116,
+      94480
+     ],
+     [
+      95727,
+      96246
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f90-lengua@93353,124023": {
+    "ranges": [
+     [
+      101223,
+      101785
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r5@124023,135034": {
+    "ranges": [
+     [
+      126190,
+      126624
+     ],
+     [
+      131299,
+      131898
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f90-intimidad@124023,135034": {
+    "ranges": [
+     [
+      131299,
+      131898
+     ],
+     [
+      133061,
+      133574
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r15@307198,312743": {
+    "ranges": [
+     [
+      309546,
+      310825
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f90-invitacion-obrien@307198,312743": {
+    "ranges": [
+     [
+      309546,
+      310825
+     ],
+     [
+      311399,
+      311875
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r16@327480,349605": {
+    "ranges": [
+     [
+      335648,
+      336140
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r23@475701,515152": {
+    "ranges": [
+     [
+      487034,
+      488322
+     ],
+     [
+      491844,
+      492615
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r24@475701,515152": {
+    "ranges": [
+     [
+      477948,
+      479221
+     ],
+     [
+      479439,
+      480069
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r28@566015,587650": {
+    "ranges": [
+     [
+      566019,
+      566581
+     ],
+     [
+      568804,
+      569116
+     ],
+     [
+      584446,
+      584936
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f90-anexo-duplicado@587650,718909": {
+    "ranges": [
+     [
+      587650,
+      587824
+     ],
+     [
+      622004,
+      622184
+     ],
+     [
+      653266,
+      653469
+     ],
+     [
+      687649,
+      687829
+     ]
+    ],
+    "reason": "pasaje"
+   }
+  },
+  "relationships": {
+   "count": 30,
+   "digest": "9360af0844151aabc1bab8a650e8705763cff348bab4e4eca362010db9731ece"
+  }
+ }
+}

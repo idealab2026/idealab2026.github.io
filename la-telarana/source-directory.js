@@ -124,7 +124,7 @@ function mount(opts){
    permalink.href="?fuente="+code;permalink.setAttribute("aria-label","Ver solo "+code);
    number.appendChild(permalink);tr.appendChild(number);
    var name=el("td","sources-title-cell");
-   if(s.book&&s.progress?.sections&&window.IdeaLabBookChapters)name.appendChild(window.IdeaLabBookChapters.render(s.title,s.progress,s.sourceUrl,s.graphics));
+   if(s.book&&s.progress?.sections&&window.IdeaLabBookChapters)name.appendChild(window.IdeaLabBookChapters.render(s.title,s.progress,s.sourceUrl,s.graphics,s.readings));
    else name.appendChild(el("strong",null,s.title));
    if(s.duplicateOf)name.appendChild(el("small","sources-duplicate","Duplicada de F"+String(s.duplicateOf).padStart(2,"0")));
    name.appendChild(el("span","sources-type",[s.type,s.creator].filter(Boolean).join(" · ")));

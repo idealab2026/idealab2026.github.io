@@ -292,7 +292,7 @@
   };
  }
 
- function render(title, progress, sourceUrl, graphics) {
+ function render(title, progress, sourceUrl, graphics, readings) {
   const details = document.createElement("details");
   details.className = "book-chapters";
   const summary = document.createElement("summary");
@@ -318,9 +318,20 @@
    const value = document.createElement("strong");
    value.textContent = progress.editorialAudit ? (chapter.editorialComplete ? "Auditado" : "Pendiente") : (chapter.percent === 0 && chapter.reviewed > 0 ? "< 0,01" : format.format(chapter.percent)) + " %";
    value.title = (progress.editorialAudit ? "Auditoría editorial: " + (chapter.editorialComplete ? "cerrada" : "pendiente") + ". Lectura histórica: " : "") + format.format(chapter.reviewed) + " / " + format.format(chapter.total) + " caracteres revisados";
-   if (entries.length) {
+   const reading = readings?.find(r => r.section === section);
+   if (entries.length || reading) {
     const group = document.createElement("div");
     group.appendChild(name);
+    if (reading) {
+     const a = document.createElement("a");
+     a.href = reading.url;
+     a.className = "sources-open-link";
+     a.textContent = "Ver análisis ↗";
+     a.target = "_blank";
+     a.rel = "noopener noreferrer";
+     a.setAttribute("aria-label", "Análisis de " + chapter.title);
+     group.appendChild(a);
+    }
     for (const graphic of entries) {
      const a = document.createElement("a");
      a.href = sourceUrl + "&video=" + graphic.id + "#infografia-capitulo";
@@ -348,5 +359,5 @@
   return details;
  }
 
- global.IdeaLabBookChapters = {measure, render};
+ global.IdeaLabBookChapters = {measure, render, bounds: slug => index[slug].sections.map(row => row.slice())};
 })(window);

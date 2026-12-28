@@ -16,7 +16,7 @@ function captionUrl(url, time){
  video.searchParams.set("t",seconds+"s");
  return video.href;
 }
-document.title="F"+code+" · Análisis de la fuente · La Telaraña";
+if(!source.book)document.title="F"+code+" · Análisis de la fuente · La Telaraña";
 document.body.classList.add("native-source","source-f"+code);
 if(source.evidence||code==="01")document.body.classList.add("evidence-source");
 document.getElementById("source-title").textContent=source.title;
@@ -123,7 +123,8 @@ async function renderPublishedEvidence(transcript){
   related.get(ref.item.linkId||ref.item.id).push(ref);
  }
  const lanes=references.reduce((max,reference)=>Math.max(max,reference.lane+1),1);
- document.body.style.setProperty("--f01-gutter",`${Math.max(78,48+lanes*9)}px`);
+ const preferredGutter=Math.max(78,48+lanes*9)+"px";
+ document.body.style.setProperty("--f01-gutter",source.book?"min(23vw,"+preferredGutter+")":preferredGutter);
  const total=Object.values(expected).reduce((a,b)=>a+b,0);
  const hasText=transcript.captions.length>0;
  rows.classList.toggle("aligned-passages",!!map.passageAudit&&hasText);
@@ -132,7 +133,7 @@ async function renderPublishedEvidence(transcript){
  // but never reads the text or the marked words from the private copy.
  if(!hasText&&map.passageAudit){
   for(const item of map.entries){
-   if(!item.lineCount||!item.locatorTime)continue;
+   if((!source.book&&!item.lineCount)||!item.locatorTime)continue;
    if(!related.has(item.linkId||item.id))related.set(item.linkId||item.id,[]);
    related.get(item.linkId||item.id).push({item,time:item.locatorTime});
   }
@@ -172,7 +173,7 @@ async function renderPublishedEvidence(transcript){
   }else if(source.untimed){
    time.textContent=caption.time;
    time.href="#"+line.id;
-   time.setAttribute("aria-label","Línea "+(caption.index+1)+" de la transcripción sin minutaje");
+   time.setAttribute("aria-label","Línea "+(caption.index+1)+(source.book?" del capítulo":" de la transcripción sin minutaje"));
   }else if(source.publicDocument){time.textContent=caption.time;time.href=originalUrl+"#page="+caption.page;time.target="_blank";time.rel="noopener noreferrer";}
   else if(!source.documentary){time.href=captionUrl(originalUrl,caption.time);time.target="_blank";time.rel="noopener noreferrer";}
   const words=node("div","native-words");
@@ -223,13 +224,25 @@ async function renderPublishedEvidence(transcript){
   const entries=map.entries.filter(entry=>entry.mode===mode&&!entry.range);
   if(!entries.length)continue;
   const context=node("section","external-context");context.id=id;
-  context.append(node("h3","",title),node("p","",description));
+  if(source.book&&mode==="archivo"){
+   context.append(node("h3","","Pasajes del capítulo"),node("p","","La barra sitúa cada pasaje dentro del capítulo. La numeración de caracteres empieza en 1 en el archivo de la edición correspondiente. El texto íntegro es privado."));
+  }else context.append(node("h3","",title),node("p","",description));
   const cards=node("div","external-cards");
   for(const item of entries){
    const card=makeCard(item);
    const line=node("div","external-evidence-row");
    const locator=node("div","external-evidence-locator");
    if(item.locatorTime)locator.append(node("span","",item.locatorTime));
+   if(source.book&&item.position){
+    const meter=node("span","book-meter"),band=node("i","");
+    const [start,width]=item.position;
+    const pos=Math.floor(start*100);
+    locator.prepend(node("b","",pos===0?"Inicio del capítulo":pos+" % del capítulo"));
+    band.style.setProperty("--start",(start*100)+"%");
+    band.style.setProperty("--width","max(3px,"+(width*100)+"%)");
+    band.style.setProperty("--tone","var(--analysis-color-"+item.type+")");
+    meter.setAttribute("aria-hidden","true");meter.append(band);locator.append(meter);
+   }
    if(item.url&&/^https:\/\//.test(item.url)&&item.mode!=="pendiente"){
     const url=new URL(item.url);
     const label=item.sourceLabel||(item.mode==="temporal"||item.mode==="pasaje-privado"?"Ver minutaje":url.hostname.replace(/^www\./,""));
@@ -244,7 +257,7 @@ async function renderPublishedEvidence(transcript){
   }
   context.append(cards);
   document.getElementById("trace").append(context);
-  if(!destinations.isConnected)filter.after(destinations);
+  if(!source.book&&!destinations.isConnected)filter.after(destinations);
   const link=node("a","","Ir a "+title.toLocaleLowerCase("es"));link.href="#"+id;destinations.append(link);
   sections.push({context,link,cards});
  }
@@ -430,7 +443,7 @@ function drawF01Connector({reference,first,last,gutter,card},origin,wide,laneCou
  const svg=reference.connector;
  const multiline=reference.end-reference.start>1;
  const edge=wide?card.left-gutter.left-3:gutter.width-2;
- const laneStep=Math.min(11,Math.max(1.6,(edge-(wide?35:42))/laneCount));
+ const laneStep=Math.min(11,Math.max(source.book?0.1:1.6,(edge-(wide?35:42))/laneCount));
  const lane=3+laneStep*reference.lane;
  const stem=lane+6,tip=lane+12;
  const firstY=multiline?first.top+2:(first.top+first.bottom)/2;
@@ -503,13 +516,14 @@ function inventoryCard(item,reference){
  if(provenance){
   const lineCount=item.range?item.range[1]-item.range[0]:item.lineCount||0;
   const support={contexto:"Mención contextual",literal:"Mención literal",testimonio:"Testimonio",mixta:"Texto y documentación",episodio:"Intervención en el episodio"};
-  const parts=[support[item.support]||provenance];
+  const parts=[(source.book&&item.origin)||support[item.support]||provenance];
   if(reference)parts.push(reference.time);
   if(lineCount)parts.push(lineCount===1?"1 línea":`${lineCount} líneas`);
   if(item.episodeEvidence)parts.push("Ficha del episodio");
   if(item.documentEvidence&&item.support!=="mixta")parts.push("Contraste externo");
   summary.append(node("small","inventory-provenance",parts.join(" · ")));
  }
+ if(source.book&&item.type==="relacion"&&item.subtitle)summary.append(node("small","inventory-provenance",item.subtitle));
  if((reference||item.support)&&item.observation)summary.append(node("span","inventory-observation",item.observation));
  if(item.documentNote)summary.append(node("span","inventory-observation",item.documentNote));
  for(const edge of item.conceptLinks||[]){
