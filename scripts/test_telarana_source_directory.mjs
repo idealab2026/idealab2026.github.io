@@ -1,3 +1,4 @@
+import {createHash} from "node:crypto";
 import {bookReadings,chapterMap,packageBook,publicChapter} from "./telarana-book-readings.mjs";
 import {libraryChapters} from "./build-telarana-sources.mjs";
 /* Regresión del catálogo público y tabla de fuentes: porcentajes, enlaces, roles y diseño sin salto. */
@@ -243,6 +244,13 @@ console.log("Biblioteca de Montecristo · "+linked.size+" infografías enlazadas
  assert.equal(chapterMap(view,other).entries[0].mode,"externo");
  assert.deepEqual(chapterMap(view,first).entries[0].offset,[2,8]);
  const html=publicChapter(view,first);
+ for(const c of view.chapters){
+  const page=publicChapter(view,c);
+  const inline=page.match(/<script>(.*?)<\/script>/)[1];
+  const hash=createHash("sha256").update(inline).digest("base64");
+  assert(page.includes("script-src 'self' 'sha256-"+hash+"'"));
+  assert(page.includes("connect-src 'none'")&&!/<script[^>]+src="[^"]*audiencia-v/i.test(page));
+ }
  assert(!/private-published-transcript|FRAGMENTO_RESERVADO|data:image/.test(html));
  assert(html.includes("&amp;video=video#infografia-capitulo"));
  assert(!publicChapter(view,third).includes("#infografia-capitulo"));
