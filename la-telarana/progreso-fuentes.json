@@ -39803,6 +39803,23 @@
               "findings": "Atención, Lippmann y Murdoch, libertad de expresión, regulación mediática, lectura, empatía, literatura y populismo."
             }
           ]
+        },
+        "passageReview": {
+          "readAt": "2026-12-28",
+          "priorCounts": {
+            "entidad": 98,
+            "relacion": 143,
+            "idea": 69,
+            "acontecimiento": 11
+          },
+          "nameCases": 17,
+          "audioVerified": false,
+          "inventory": {
+            "entidad": 115,
+            "relacion": 160,
+            "idea": 69,
+            "acontecimiento": 11
+          }
         }
       },
       {

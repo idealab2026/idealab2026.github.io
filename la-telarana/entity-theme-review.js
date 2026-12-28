@@ -1,6 +1,15 @@
 // Revisión temática por ID canónico. Cada entrada contiene [tema, criterio].
 // Se edita junto con las fuentes; scripts/test_telarana_themes.mjs valida el inventario real.
 window.IDEA_TELARANA_THEME_REVIEW = {
+  "f94-south-carolina": ["sociedad","contexto_regional"],
+  "f94-mississippi": ["sociedad","contexto_regional"],
+  "f94-georgia": ["sociedad","contexto_regional"],
+  "f94-iowa": ["sociedad","contexto_regional"],
+  "f94-agi": ["ciencia","disciplina"],
+  "f94-davos": ["sociedad","contexto_regional"],
+  "f94-great-books": ["cultura","disciplina"],
+  "f94-jake-cita": ["sociedad","identidad_pendiente"],
+  "f94-african-american-community": ["sociedad","identidad"],
   "f93-meinrad-spenger": ["finanzas","disciplina"],
   "f93-rosalia": ["cultura","disciplina"],
   "f93-bad-bunny": ["cultura","disciplina"],

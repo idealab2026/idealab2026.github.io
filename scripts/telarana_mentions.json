@@ -3546,6 +3546,238 @@
           "reason": "El subtítulo refleja la locución vis a vis al hablar de la posición española frente a Marruecos, ya identificado."
         }
       ]
+    },
+    "F94": {
+      "decisions": [
+        {
+          "key": "F94/5/35/5/68/ee4a2415c76337f6",
+          "text": "South Carolina Kansas Mississippi",
+          "discard": true,
+          "reason": "Tres estados seguidos sin comas en los subtítulos. Cada uno tiene una ficha propia."
+        },
+        {
+          "key": "F94/14/159/14/167/791307bb434a9acb",
+          "text": "In Texas",
+          "discard": true,
+          "reason": "«In» es la preposición anterior al estado de Texas, ya señalado."
+        },
+        {
+          "key": "F94/14/268/14/275/791307bb434a9acb",
+          "text": "And And",
+          "discard": true,
+          "reason": "«And And» en 00:03:46 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/24/117/24/126/24c53431c04fcbc1",
+          "text": "The Trump",
+          "discard": true,
+          "reason": "El artículo introduce las rebajas fiscales atribuidas a Trump. El apellido está señalado."
+        },
+        {
+          "key": "F94/54/51/54/65/26eda1cf20ff8897",
+          "text": "When Democrats",
+          "discard": true,
+          "reason": "Conjunción temporal seguida del plural que identifica al Partido Demócrata."
+        },
+        {
+          "key": "F94/66/143/66/150/9da3b01556e18424",
+          "text": "And And",
+          "discard": true,
+          "reason": "«And And» en 00:17:45 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/72/148/72/159/590140b3835f8965",
+          "text": "Yeah And",
+          "discard": true,
+          "reason": "«Yeah And» en 00:19:20 es una expresión de enlace o asentimiento del diálogo. La mayúscula marca el comienzo de la intervención."
+        },
+        {
+          "key": "F94/75/227/75/238/54bc66a6582b88e5",
+          "text": "Yeah How",
+          "discard": true,
+          "reason": "«Yeah How» en 00:20:10 es una expresión de enlace o asentimiento del diálogo. La mayúscula marca el comienzo de la intervención."
+        },
+        {
+          "key": "F94/90/238/90/245/ed7587143f1854bc",
+          "text": "And And",
+          "discard": true,
+          "reason": "«And And» en 00:24:16 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/92/57/92/61/b3fd911ed081ef53",
+          "text": "Yeah",
+          "discard": true,
+          "reason": "«Yeah» en 00:24:47 es una expresión de enlace o asentimiento del diálogo. La mayúscula marca el comienzo de la intervención."
+        },
+        {
+          "key": "F94/96/190/96/199/e662ec76287a3c5f",
+          "text": "When When",
+          "discard": true,
+          "reason": "«When When» en 00:25:53 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/103/34/103/39/a4eb7abb14312290",
+          "text": "We We",
+          "discard": true,
+          "reason": "«We We» en 00:27:45 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/105/69/105/74/58f3211815d33e57",
+          "text": "So So",
+          "discard": true,
+          "reason": "«So So» en 00:28:18 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/108/149/108/157/c1e5efff28bf2018",
+          "text": "Uh It",
+          "discard": true,
+          "reason": "«Uh It» en 00:29:07 es una expresión de enlace o asentimiento del diálogo. La mayúscula marca el comienzo de la intervención."
+        },
+        {
+          "key": "F94/109/65/109/74/0687220ac69af0e3",
+          "text": "Doge Elon",
+          "discard": true,
+          "reason": "El salto entre la referencia a DOGE y el nombre de Musk no forma un nombre compuesto."
+        },
+        {
+          "key": "F94/109/108/109/125/0687220ac69af0e3",
+          "text": "Clean Energy Elon",
+          "discard": true,
+          "reason": "La referencia a la energía limpia caracteriza la etapa anterior de Elon Musk, ya identificado."
+        },
+        {
+          "key": "F94/118/56/118/72/86da690bcfd02721",
+          "text": "So Everything",
+          "discard": true,
+          "reason": "«So Everything» en 00:31:54 es una expresión de enlace o asentimiento del diálogo. La mayúscula marca el comienzo de la intervención."
+        },
+        {
+          "key": "F94/127/117/127/126/0ed937b9b550e3a7",
+          "text": "Um But",
+          "discard": true,
+          "reason": "«Um But» en 00:34:19 es una expresión de enlace o asentimiento del diálogo. La mayúscula marca el comienzo de la intervención."
+        },
+        {
+          "key": "F94/127/175/127/182/0ed937b9b550e3a7",
+          "text": "You You",
+          "discard": true,
+          "reason": "«You You» en 00:34:19 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/130/0/130/7/47b68691c495f08c",
+          "text": "And And",
+          "discard": true,
+          "reason": "«And And» en 00:35:07 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/131/188/131/207/c2e54c0ecba7f1c6",
+          "text": "Democratic Congress",
+          "discard": true,
+          "reason": "El adjetivo identifica la mayoría política y Congress la institución. Ambos tienen referencia propia."
+        },
+        {
+          "key": "F94/145/130/145/139/a6d75dcfc0a2b1bf",
+          "text": "So The",
+          "discard": true,
+          "reason": "«So The» en 00:39:08 es una expresión de enlace o asentimiento del diálogo. La mayúscula marca el comienzo de la intervención."
+        },
+        {
+          "key": "F94/154/129/154/134/9aa6497b47949de6",
+          "text": "Or Or",
+          "discard": true,
+          "reason": "«Or Or» en 00:41:30 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/176/45/176/53/afb992a444703076",
+          "text": "So Trump",
+          "discard": true,
+          "reason": "El marcador discursivo precede a la mención de la Administración Trump."
+        },
+        {
+          "key": "F94/185/48/185/59/344aea713e357b58",
+          "text": "And They",
+          "discard": true,
+          "reason": "«And They» en 00:49:49 es una expresión de enlace o asentimiento del diálogo. La mayúscula marca el comienzo de la intervención."
+        },
+        {
+          "key": "F94/194/187/194/194/da2ef06bf43334ac",
+          "text": "And And",
+          "discard": true,
+          "reason": "«And And» en 00:52:13 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/222/173/222/180/9dd9235cbbce20ba",
+          "text": "And And",
+          "discard": true,
+          "reason": "«And And» en 00:59:46 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/225/148/225/155/5053976d65578501",
+          "text": "And And",
+          "discard": true,
+          "reason": "«And And» en 01:00:36 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/233/279/234/16/2d6d542876589b1b",
+          "text": "Sayed Rob Sand Yeah",
+          "discard": true,
+          "reason": "La enumeración termina un apellido e introduce a Rob Sand antes de una interjección. Los dos nombres tienen su propio pasaje."
+        },
+        {
+          "key": "F94/244/90/244/111/6ade843442fe1123",
+          "text": "Uh Raphael Warnock",
+          "discard": true,
+          "reason": "La interjección inicial no forma parte del nombre de Warnock, ya señalado."
+        },
+        {
+          "key": "F94/254/0/254/7/d26426256f5a144b",
+          "text": "And And",
+          "discard": true,
+          "reason": "«And And» en 01:08:37 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/256/180/256/185/e8c2fdded3288dd3",
+          "text": "So So",
+          "discard": true,
+          "reason": "«So So» en 01:09:10 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/272/13/272/30/1850327cb6ef0e81",
+          "text": "Tal Rico Hamilton",
+          "discard": true,
+          "reason": "Dos apellidos consecutivos, Talarico y Hamilton, identificados por separado y por sus menciones anteriores."
+        },
+        {
+          "key": "F94/312/88/312/93/78a4c26bb8e45607",
+          "text": "We We",
+          "discard": true,
+          "reason": "«We We» en 01:24:28 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/312/162/312/169/78a4c26bb8e45607",
+          "text": "And And",
+          "discard": true,
+          "reason": "«And And» en 01:24:28 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/312/195/312/203/78a4c26bb8e45607",
+          "text": "It It It",
+          "discard": true,
+          "reason": "«It It It» en 01:24:28 es una repetición oral de la misma palabra inglesa."
+        },
+        {
+          "key": "F94/333/31/333/46/9c22c94f9e88c6bb",
+          "text": "Suddenly Canada",
+          "discard": true,
+          "reason": "Adverbio al comienzo de oración seguido del país, señalado en la ficha de Canadá."
+        },
+        {
+          "key": "F94/359/58/359/68/2ff38e0c095a7d62",
+          "text": "Um Yeah",
+          "discard": true,
+          "reason": "«Um Yeah» en 01:37:07 es una expresión de enlace o asentimiento del diálogo. La mayúscula marca el comienzo de la intervención."
+        }
+      ]
     }
   }
 }
