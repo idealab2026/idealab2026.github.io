@@ -12561,6 +12561,5603 @@
      ]
     ],
     "reason": "pasaje"
+   },
+   "idea-f83-persistencia-alerta@178000,187900": {
+    "ranges": [
+     [
+      180098,
+      180610
+     ],
+     [
+      185708,
+      186388
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-informacion-selectiva@179500,184700": {
+    "ranges": [
+     [
+      184014,
+      184241
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r262@179500,190800": {
+    "ranges": [
+     [
+      184014,
+      184241
+     ],
+     [
+      189917,
+      190866
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "villefort@179500,195433": {
+    "ranges": [
+     [
+      184014,
+      184241
+     ],
+     [
+      192500,
+      193597
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "informe-dandre@180500,187200": {
+    "ranges": [
+     [
+      180834,
+      181101
+     ],
+     [
+      182270,
+      182741
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r252@180500,187200": {
+    "ranges": [
+     [
+      180834,
+      181101
+     ],
+     [
+      182270,
+      182741
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r253@181500,187200": {
+    "ranges": [
+     [
+      182270,
+      182741
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "elba@181600,194000": {
+    "ranges": [
+     [
+      181963,
+      182167
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "napoleon@181600,194900": {
+    "ranges": [
+     [
+      184601,
+      185038
+     ],
+     [
+      185345,
+      185705
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "audiencia-villefort@188100,195433": {
+    "ranges": [
+     [
+      190414,
+      190961
+     ],
+     [
+      192500,
+      193352
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "duque-blacas@195433,204600": {
+    "ranges": [
+     [
+      195674,
+      196161
+     ],
+     [
+      202202,
+      202589
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "luis-xviii@196300,209800": {
+    "ranges": [
+     [
+      197022,
+      197544
+     ],
+     [
+      199893,
+      200726
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "baron-dandre@196300,210300": {
+    "ranges": [
+     [
+      204784,
+      205589
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-ceguera-colectiva@196800,202500": {
+    "ranges": [
+     [
+      199797,
+      200726
+     ],
+     [
+      202089,
+      202589
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "villefort@200000,212167": {
+    "ranges": [
+     [
+      202202,
+      203640
+     ],
+     [
+      204784,
+      205249
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "club-saint-jacques@213000,218500": {
+    "ranges": [
+     [
+      213966,
+      214434
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "general-quesnel@213700,218500": {
+    "ranges": [
+     [
+      214136,
+      214458
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "muerte-quesnel@213700,218500": {
+    "ranges": [
+     [
+      216305,
+      217257
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-hipotesis-muerte@213700,218500": {
+    "ranges": [
+     [
+      216371,
+      217430
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r144@214400,226074": {
+    "ranges": [
+     [
+      224069,
+      224894
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "napoleon@218000,225967": {
+    "ranges": [
+     [
+      223230,
+      223594
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "grenoble@218000,225967": {
+    "ranges": [
+     [
+      218586,
+      218864
+     ],
+     [
+      219285,
+      219683
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "lyon@218000,226074": {
+    "ranges": [
+     [
+      218566,
+      218823
+     ],
+     [
+      223230,
+      223507
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "napoleon@226074,242174": {
+    "ranges": [
+     [
+      227906,
+      228390
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "villefort@226074,242174": {
+    "ranges": [
+     [
+      229406,
+      230031
+     ],
+     [
+      239752,
+      241220
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "luis-xviii@226074,242174": {
+    "ranges": [
+     [
+      229272,
+      229870
+     ],
+     [
+      240858,
+      241058
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "morrel@228374,246334": {
+    "ranges": [
+     [
+      245766,
+      246332
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "renee@229000,242174": {
+    "ranges": [
+     [
+      229546,
+      230031
+     ],
+     [
+      240858,
+      241220
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "entrevista-morrel-cien-dias@229500,240200": {
+    "ranges": [
+     [
+      231810,
+      232519
+     ],
+     [
+      236032,
+      236590
+     ],
+     [
+      239752,
+      240290
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r314@229500,240200": {
+    "ranges": [
+     [
+      231810,
+      232519
+     ],
+     [
+      239639,
+      240290
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r315@229500,240200": {
+    "ranges": [
+     [
+      236032,
+      236590
+     ],
+     [
+      240356,
+      240855
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@231000,242174": {
+    "ranges": [
+     [
+      232620,
+      232836
+     ],
+     [
+      239752,
+      240290
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-miedo-asociacion@240000,246334": {
+    "ranges": [
+     [
+      245766,
+      246332
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "inspeccion-if-1816@246500,254400": {
+    "ranges": [
+     [
+      246477,
+      247785
+     ],
+     [
+      253543,
+      253833
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r341@246500,254400": {
+    "ranges": [
+     [
+      246477,
+      247785
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r342@246500,254400": {
+    "ranges": [
+     [
+      246477,
+      247785
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "gobernador-if@248000,270442": {
+    "ranges": [
+     [
+      247553,
+      248050
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "carcelero-if@248900,270442": {
+    "ranges": [
+     [
+      249005,
+      249357
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-etiquetado-desacuerdo@249000,265800": {
+    "ranges": [
+     [
+      258880,
+      259698
+     ],
+     [
+      265613,
+      266089
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "abate-anonimo@249600,265800": {
+    "ranges": [
+     [
+      260058,
+      260681
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@251400,270442": {
+    "ranges": [
+     [
+      255465,
+      255947
+     ],
+     [
+      270178,
+      270440
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "peticion-juicio-dantes@251500,256700": {
+    "ranges": [
+     [
+      254942,
+      255317
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r344@251500,256700": {
+    "ranges": [
+     [
+      254942,
+      255376
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r345@251500,256700": {
+    "ranges": [
+     [
+      254942,
+      255731
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "villefort@255000,268600": {
+    "ranges": [
+     [
+      255734,
+      256024
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "oferta-tesoro-faria@256700,265800": {
+    "ranges": [
+     [
+      262507,
+      263727
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tesoro-faria@256700,265800": {
+    "ranges": [
+     [
+      263132,
+      264081
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r352@256700,265800": {
+    "ranges": [
+     [
+      263054,
+      264081
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r353@256700,265800": {
+    "ranges": [
+     [
+      263054,
+      264081
+     ],
+     [
+      264778,
+      265053
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r354@256700,265800": {
+    "ranges": [
+     [
+      262753,
+      264081
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r355@256700,265800": {
+    "ranges": [
+     [
+      263054,
+      264081
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-credibilidad-circular@256700,266000": {
+    "ranges": [
+     [
+      258880,
+      259698
+     ],
+     [
+      262393,
+      263051
+     ],
+     [
+      265613,
+      266089
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "napoleon@259900,268700": {
+    "ranges": [
+     [
+      267772,
+      268272
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-tiempo-subjetivo@280000,308237": {
+    "ranges": [
+     [
+      284700,
+      286138
+     ],
+     [
+      290704,
+      291461
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "primer-contacto-faria@284400,308237": {
+    "ranges": [
+     [
+      284700,
+      285438
+     ],
+     [
+      300481,
+      301273
+     ],
+     [
+      303203,
+      303322
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r377@284400,308237": {
+    "ranges": [
+     [
+      300481,
+      301338
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "abate-anonimo@300400,308237": {
+    "ranges": [
+     [
+      303203,
+      303658
+     ],
+     [
+      304547,
+      305216
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "comunicacion-calabozos@300400,308237": {
+    "ranges": [
+     [
+      301010,
+      301372
+     ],
+     [
+      303203,
+      303322
+     ],
+     [
+      304547,
+      305216
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r378@300400,308237": {
+    "ranges": [
+     [
+      300481,
+      301273
+     ],
+     [
+      303203,
+      303322
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r379@300400,308237": {
+    "ranges": [
+     [
+      302169,
+      302651
+     ],
+     [
+      304547,
+      305216
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r380@300400,308237": {
+    "ranges": [
+     [
+      302106,
+      302651
+     ],
+     [
+      303203,
+      303322
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r381@300400,308237": {
+    "ranges": [
+     [
+      301010,
+      301338
+     ],
+     [
+      302106,
+      302274
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-solidaridad-afinidad@308237,315000": {
+    "ranges": [
+     [
+      314217,
+      314623
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-fracaso-parcial-aprendizaje@310800,322000": {
+    "ranges": [
+     [
+      318254,
+      319481
+     ],
+     [
+      320418,
+      321831
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-convicciones-resiliencia@313400,319000": {
+    "ranges": [
+     [
+      313787,
+      314214
+     ],
+     [
+      318126,
+      318412
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-resignacion-providencia@313400,319000": {
+    "ranges": [
+     [
+      313787,
+      314214
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r398@315800,326800": {
+    "ranges": [
+     [
+      325769,
+      326414
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "instrumentos-estudio-faria@324400,329827": {
+    "ranges": [
+     [
+      326161,
+      326440
+     ],
+     [
+      328429,
+      329281
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r400@324400,329827": {
+    "ranges": [
+     [
+      325769,
+      326440
+     ],
+     [
+      328429,
+      329281
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-actividad-percepcion-tiempo@324400,329827": {
+    "ranges": [
+     [
+      328429,
+      329048
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-libertad-intelectual@324400,329827": {
+    "ranges": [
+     [
+      325769,
+      326414
+     ],
+     [
+      327219,
+      328263
+     ],
+     [
+      328692,
+      329048
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "calabozo-faria@329827,337000": {
+    "ranges": [
+     [
+      329936,
+      330808
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "instrumentos-estudio-faria@331500,337000": {
+    "ranges": [
+     [
+      331749,
+      333564
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "investigacion-faria-dantes@337300,350800": {
+    "ranges": [
+     [
+      342637,
+      343537
+     ],
+     [
+      348052,
+      348757
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r429@337300,350800": {
+    "ranges": [
+     [
+      342936,
+      344451
+     ],
+     [
+      348052,
+      348757
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r430@337300,350800": {
+    "ranges": [
+     [
+      342637,
+      343503
+     ],
+     [
+      345483,
+      346112
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-perspectiva-externa@337300,350800": {
+    "ranges": [
+     [
+      345483,
+      346776
+     ],
+     [
+      349112,
+      350194
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r431@339000,350800": {
+    "ranges": [
+     [
+      341602,
+      342061
+     ],
+     [
+      343688,
+      344451
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r432@339000,350800": {
+    "ranges": [
+     [
+      344799,
+      345215
+     ],
+     [
+      345389,
+      346169
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r433@339000,350800": {
+    "ranges": [
+     [
+      345389,
+      346169
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r434@339000,350800": {
+    "ranges": [
+     [
+      348052,
+      348757
+     ],
+     [
+      349112,
+      350194
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r435@339000,350800": {
+    "ranges": [
+     [
+      348052,
+      348757
+     ],
+     [
+      349112,
+      349754
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r436@339000,350800": {
+    "ranges": [
+     [
+      342936,
+      344461
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r437@339000,350800": {
+    "ranges": [
+     [
+      348052,
+      348757
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "danglars@339500,346300": {
+    "ranges": [
+     [
+      341602,
+      342061
+     ],
+     [
+      343688,
+      343943
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "denuncia-dantes@339500,346300": {
+    "ranges": [
+     [
+      342936,
+      343503
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-observacion-inferencia@341000,346300": {
+    "ranges": [
+     [
+      341602,
+      342061
+     ],
+     [
+      344966,
+      345386
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-acceso-informacion-autor@341000,346300": {
+    "ranges": [
+     [
+      344966,
+      346112
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "villefort@346200,350800": {
+    "ranges": [
+     [
+      348256,
+      348757
+     ],
+     [
+      349112,
+      350194
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "carta-elba-noirtier@346500,350800": {
+    "ranges": [
+     [
+      347746,
+      348687
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-conflicto-imparcialidad@346500,350800": {
+    "ranges": [
+     [
+      348052,
+      348757
+     ],
+     [
+      349112,
+      350194
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-destruccion-prueba@346500,350800": {
+    "ranges": [
+     [
+      347569,
+      348162
+     ],
+     [
+      349620,
+      350194
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "sistema-educacion-dantes@351800,356900": {
+    "ranges": [
+     [
+      352535,
+      353822
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r443@351800,356900": {
+    "ranges": [
+     [
+      352535,
+      353822
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r444@351800,356900": {
+    "ranges": [
+     [
+      352535,
+      353822
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-mentoria-transformacion@351800,359800": {
+    "ranges": [
+     [
+      352710,
+      353822
+     ],
+     [
+      354444,
+      355097
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r382@351800,368452": {
+    "ranges": [
+     [
+      354444,
+      355097
+     ],
+     [
+      367088,
+      367930
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "crisis-salud-faria@359800,368452": {
+    "ranges": [
+     [
+      362479,
+      363374
+     ],
+     [
+      366002,
+      366758
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r445@359800,368452": {
+    "ranges": [
+     [
+      362479,
+      363374
+     ],
+     [
+      366002,
+      366758
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r446@359800,368452": {
+    "ranges": [
+     [
+      362479,
+      363374
+     ],
+     [
+      366002,
+      366758
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-custodia-conocimiento@368452,373000": {
+    "ranges": [
+     [
+      370697,
+      371703
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-falsacion-rechazada@368452,375400": {
+    "ranges": [
+     [
+      371494,
+      372239
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-credibilidad-circular@368452,375400": {
+    "ranges": [
+     [
+      373513,
+      374634
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-confianza-delicadeza@368452,375400": {
+    "ranges": [
+     [
+      369531,
+      370506
+     ],
+     [
+      371494,
+      372071
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "testamento-fragmento-spada@368452,392800": {
+    "ranges": [
+     [
+      371931,
+      372239
+     ],
+     [
+      392069,
+      392572
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-narracion-anidada@375400,384500": {
+    "ranges": [
+     [
+      384371,
+      384941
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "rospigliosi-secretario@375400,387800": {
+    "ranges": [
+     [
+      377592,
+      378313
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ultimo-spada@375400,387800": {
+    "ranges": [
+     [
+      375365,
+      376445
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r451@375400,387800": {
+    "ranges": [
+     [
+      375365,
+      376445
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r452@375400,387800": {
+    "ranges": [
+     [
+      375365,
+      376445
+     ],
+     [
+      384602,
+      385124
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "archivo-spada@375400,388800": {
+    "ranges": [
+     [
+      375954,
+      376572
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r468@375400,388800": {
+    "ranges": [
+     [
+      375365,
+      376572
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "roma@375400,389000": {
+    "ranges": [
+     [
+      376279,
+      376687
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-testimonio-interesado@375400,392800": {
+    "ranges": [
+     [
+      384371,
+      384941
+     ],
+     [
+      392122,
+      392572
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "familia-spada@375400,395230": {
+    "ranges": [
+     [
+      384602,
+      386603
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "alejandro-vi@376600,384500": {
+    "ranges": [
+     [
+      376573,
+      377512
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r453@376600,384500": {
+    "ranges": [
+     [
+      383836,
+      384941
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-conflicto-imparcialidad@376600,384500": {
+    "ranges": [
+     [
+      376573,
+      377590
+     ],
+     [
+      377679,
+      378723
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cesar-borgia@376600,386500": {
+    "ranges": [
+     [
+      377679,
+      378723
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "familia-borgia-relato@376600,386500": {
+    "ranges": [
+     [
+      381024,
+      382017
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cesar-spada@376600,392800": {
+    "ranges": [
+     [
+      377679,
+      378651
+     ],
+     [
+      381061,
+      382017
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jean-rospigliosi-1498@377000,384400": {
+    "ranges": [
+     [
+      377679,
+      378313
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "banquete-spada-borgia@377000,384500": {
+    "ranges": [
+     [
+      378487,
+      378895
+     ],
+     [
+      379429,
+      380335
+     ],
+     [
+      381061,
+      382017
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r476@377000,384500": {
+    "ranges": [
+     [
+      379429,
+      380335
+     ],
+     [
+      381061,
+      382017
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r477@377000,384500": {
+    "ranges": [
+     [
+      380014,
+      380682
+     ],
+     [
+      381061,
+      382017
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r478@377000,384500": {
+    "ranges": [
+     [
+      379429,
+      380335
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r479@377000,384500": {
+    "ranges": [
+     [
+      379429,
+      380335
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r480@377000,384500": {
+    "ranges": [
+     [
+      379429,
+      380335
+     ],
+     [
+      381061,
+      381525
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r481@377000,384500": {
+    "ranges": [
+     [
+      379920,
+      380335
+     ],
+     [
+      381061,
+      381430
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "guido-spada@380000,392800": {
+    "ranges": [
+     [
+      380014,
+      380682
+     ],
+     [
+      391034,
+      391704
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r454@380000,392800": {
+    "ranges": [
+     [
+      391034,
+      392066
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-herencia-incertidumbre@380000,392800": {
+    "ranges": [
+     [
+      384944,
+      385895
+     ],
+     [
+      392069,
+      392572
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "breviario-spada@382000,389000": {
+    "ranges": [
+     [
+      384944,
+      385720
+     ],
+     [
+      386692,
+      387017
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-patrimonio-liquidez@384000,395000": {
+    "ranges": [
+     [
+      384790,
+      386603
+     ],
+     [
+      393984,
+      394551
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-convergencia-evidencia@385000,392800": {
+    "ranges": [
+     [
+      385546,
+      386603
+     ],
+     [
+      388699,
+      389114
+     ],
+     [
+      392069,
+      392572
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "descubrimiento-documento-spada@386000,392800": {
+    "ranges": [
+     [
+      388098,
+      389114
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r459@386000,392800": {
+    "ranges": [
+     [
+      387991,
+      389114
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r473@386000,392800": {
+    "ranges": [
+     [
+      387074,
+      389114
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r474@386000,392800": {
+    "ranges": [
+     [
+      388699,
+      390079
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r475@386000,392800": {
+    "ranges": [
+     [
+      387991,
+      389114
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "monte-cristo@389000,395230": {
+    "ranges": [
+     [
+      390224,
+      390815
+     ],
+     [
+      391034,
+      392080
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r463@389000,395230": {
+    "ranges": [
+     [
+      391034,
+      392080
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-altruismo-final-vida@399500,407300": {
+    "ranges": [
+     [
+      405551,
+      406891
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "crisis-salud-faria@401200,410500": {
+    "ranges": [
+     [
+      404746,
+      405608
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tercer-acceso-faria@401200,410500": {
+    "ranges": [
+     [
+      401241,
+      402232
+     ],
+     [
+      407681,
+      408825
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r492@401200,410500": {
+    "ranges": [
+     [
+      401415,
+      402189
+     ],
+     [
+      407681,
+      408825
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r493@401200,410500": {
+    "ranges": [
+     [
+      401807,
+      402813
+     ],
+     [
+      408530,
+      409656
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-incertidumbre-pronostico@401200,410500": {
+    "ranges": [
+     [
+      404746,
+      405489
+     ],
+     [
+      409031,
+      410256
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "muerte-faria@405500,417281": {
+    "ranges": [
+     [
+      409199,
+      410256
+     ],
+     [
+      414325,
+      414617
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r495@405500,417281": {
+    "ranges": [
+     [
+      409199,
+      410256
+     ],
+     [
+      414325,
+      414617
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r496@405500,417281": {
+    "ranges": [
+     [
+      409031,
+      410610
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "carcelero-faria@410000,416500": {
+    "ranges": [
+     [
+      410447,
+      411099
+     ],
+     [
+      414834,
+      415224
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r499@410000,416500": {
+    "ranges": [
+     [
+      410447,
+      411099
+     ],
+     [
+      414834,
+      415224
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "medico-castillo-if@410000,416800": {
+    "ranges": [
+     [
+      412326,
+      413685
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r497@410000,416800": {
+    "ranges": [
+     [
+      412193,
+      413637
+     ],
+     [
+      414325,
+      414617
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "gobernador-if-sucesor@410000,417281": {
+    "ranges": [
+     [
+      415227,
+      415648
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "sudario-faria@410000,417281": {
+    "ranges": [
+     [
+      415227,
+      415648
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r498@410000,417281": {
+    "ranges": [
+     [
+      415227,
+      416290
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r501@410000,417281": {
+    "ranges": [
+     [
+      415227,
+      415934
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-empatia-proximidad@410000,417281": {
+    "ranges": [
+     [
+      411608,
+      412798
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "evasion-dantes-if@419200,428173": {
+    "ranges": [
+     [
+      419848,
+      421520
+     ],
+     [
+      427516,
+      428171
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r507@419200,428173": {
+    "ranges": [
+     [
+      419848,
+      421520
+     ],
+     [
+      427516,
+      428171
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r508@419200,428173": {
+    "ranges": [
+     [
+      427516,
+      428171
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-prediccion-condicional@420281,428173": {
+    "ranges": [
+     [
+      421351,
+      422038
+     ],
+     [
+      427516,
+      428171
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-supuesto-operativo-erroneo@420281,428173": {
+    "ranges": [
+     [
+      421351,
+      422038
+     ],
+     [
+      427516,
+      428171
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "enterradores-castillo-if@423000,428173": {
+    "ranges": [
+     [
+      423756,
+      424870
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r509@423000,428173": {
+    "ranges": [
+     [
+      424472,
+      425231
+     ],
+     [
+      427194,
+      428171
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "evasion-dantes-if@428173,434500": {
+    "ranges": [
+     [
+      430033,
+      430996
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "lemaire@430000,437000": {
+    "ranges": [
+     [
+      430476,
+      430996
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pomegue@430000,443000": {
+    "ranges": [
+     [
+      430476,
+      430996
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-recursos-fisicos-decision@438000,446200": {
+    "ranges": [
+     [
+      442698,
+      443841
+     ],
+     [
+      444401,
+      445284
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "rescate-dantes@439000,447600": {
+    "ranges": [
+     [
+      443842,
+      444918
+     ],
+     [
+      445530,
+      446245
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r518@439000,447600": {
+    "ranges": [
+     [
+      443842,
+      444918
+     ],
+     [
+      445530,
+      446245
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r521@439000,447600": {
+    "ranges": [
+     [
+      443842,
+      444400
+     ],
+     [
+      445530,
+      446245
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jeune-amelie@439000,454999": {
+    "ranges": [
+     [
+      443842,
+      444400
+     ],
+     [
+      454810,
+      454997
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jacopo@443000,454999": {
+    "ranges": [
+     [
+      445915,
+      446529
+     ],
+     [
+      451012,
+      451793
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tripulacion-jeune-amelie@443000,454999": {
+    "ranges": [
+     [
+      443842,
+      444400
+     ],
+     [
+      449865,
+      449972
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r524@443000,454999": {
+    "ranges": [
+     [
+      451012,
+      451793
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "patron-jeune-amelie@445000,454999": {
+    "ranges": [
+     [
+      445915,
+      446818
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r522@445000,454999": {
+    "ranges": [
+     [
+      445818,
+      446818
+     ],
+     [
+      454547,
+      454997
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r523@445000,454999": {
+    "ranges": [
+     [
+      449599,
+      450010
+     ],
+     [
+      450450,
+      451332
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-gratitud-deuda@446000,452300": {
+    "ranges": [
+     [
+      451012,
+      452044
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "identidad-maltes-dantes@446000,454999": {
+    "ranges": [
+     [
+      446590,
+      447071
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r525@446000,454999": {
+    "ranges": [
+     [
+      451012,
+      452044
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r527@446000,454999": {
+    "ranges": [
+     [
+      446590,
+      447071
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "rion@448000,452200": {
+    "ranges": [
+     [
+      449395,
+      449828
+     ],
+     [
+      450232,
+      450447
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "prueba-nautica-dantes@448000,452300": {
+    "ranges": [
+     [
+      449516,
+      450010
+     ],
+     [
+      450232,
+      450948
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r530@448000,452300": {
+    "ranges": [
+     [
+      449516,
+      450010
+     ],
+     [
+      450232,
+      450948
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r531@448000,452300": {
+    "ranges": [
+     [
+      449516,
+      450010
+     ],
+     [
+      450232,
+      451223
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-merito-antiguedad@448000,452300": {
+    "ranges": [
+     [
+      450232,
+      451400
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-competencia-demostrada@448000,452300": {
+    "ranges": [
+     [
+      449516,
+      450010
+     ],
+     [
+      450232,
+      451009
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "livorno@448000,454999": {
+    "ranges": [
+     [
+      449317,
+      449513
+     ],
+     [
+      454810,
+      454997
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r526@448000,454999": {
+    "ranges": [
+     [
+      450232,
+      451332
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r532@448000,454999": {
+    "ranges": [
+     [
+      454547,
+      454997
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "expediciones-contrabando@461000,469800": {
+    "ranges": [
+     [
+      461539,
+      462094
+     ],
+     [
+      465158,
+      465780
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r542@461000,469800": {
+    "ranges": [
+     [
+      461539,
+      462094
+     ],
+     [
+      465158,
+      465780
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r543@461000,469800": {
+    "ranges": [
+     [
+      461539,
+      462094
+     ],
+     [
+      465158,
+      465780
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r544@461000,469800": {
+    "ranges": [
+     [
+      465158,
+      465780
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "corcega@462000,469100": {
+    "ranges": [
+     [
+      461683,
+      462094
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "monte-cristo@462000,472262": {
+    "ranges": [
+     [
+      462508,
+      462971
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tesoro-faria@462000,472262": {
+    "ranges": [
+     [
+      463228,
+      463909
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-espera-oportunidad@462000,472262": {
+    "ranges": [
+     [
+      462508,
+      462971
+     ],
+     [
+      463228,
+      463909
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "acuerdo-montecristo@472262,480000": {
+    "ranges": [
+     [
+      478848,
+      479603
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r562@472262,480000": {
+    "ranges": [
+     [
+      478848,
+      479603
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r566@472262,484400": {
+    "ranges": [
+     [
+      482160,
+      484090
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r577@472500,490150": {
+    "ranges": [
+     [
+      472882,
+      473855
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "patron-jeune-amelie@474000,490150": {
+    "ranges": [
+     [
+      474240,
+      474691
+     ],
+     [
+      488448,
+      488801
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tripulacion-jeune-amelie@474000,490150": {
+    "ranges": [
+     [
+      474114,
+      474828
+     ],
+     [
+      478848,
+      479603
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "identidad-maltes-dantes@474000,490150": {
+    "ranges": [
+     [
+      474948,
+      475311
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-convergencia-evidencia@477000,484400": {
+    "ranges": [
+     [
+      482160,
+      484090
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-hipotesis-preferida-infalibilidad@477000,484400": {
+    "ranges": [
+     [
+      481162,
+      481807
+     ],
+     [
+      482880,
+      484090
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jacopo@477000,490150": {
+    "ranges": [
+     [
+      488448,
+      489252
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "busqueda-tesoro-montecristo@477000,490150": {
+    "ranges": [
+     [
+      482160,
+      484090
+     ],
+     [
+      489460,
+      490148
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r563@477000,490150": {
+    "ranges": [
+     [
+      482160,
+      484090
+     ],
+     [
+      489460,
+      490148
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r564@477000,490150": {
+    "ranges": [
+     [
+      481162,
+      481807
+     ],
+     [
+      482880,
+      484090
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "aparente-caida-dantes@484000,490150": {
+    "ranges": [
+     [
+      484961,
+      485414
+     ],
+     [
+      489460,
+      490032
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r567@484000,490150": {
+    "ranges": [
+     [
+      484961,
+      485414
+     ],
+     [
+      489460,
+      490032
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r568@484000,490150": {
+    "ranges": [
+     [
+      484961,
+      486211
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r569@484000,490150": {
+    "ranges": [
+     [
+      486424,
+      487219
+     ],
+     [
+      488448,
+      489252
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-confianza-delicadeza@484000,490150": {
+    "ranges": [
+     [
+      488448,
+      489457
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-cuidado-coste-oportunidad@484000,490150": {
+    "ranges": [
+     [
+      488448,
+      489076
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-confianza-grupo-estigma@484000,490150": {
+    "ranges": [
+     [
+      486424,
+      487219
+     ],
+     [
+      489079,
+      489457
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-conflicto-secreto-afecto@484000,490150": {
+    "ranges": [
+     [
+      488448,
+      489457
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "indicios-rocas-montecristo@490150,505150": {
+    "ranges": [
+     [
+      492541,
+      493976
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-conocimiento-aplicado@493150,505150": {
+    "ranges": [
+     [
+      492541,
+      493976
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-indicios-atribucion@493150,508100": {
+    "ranges": [
+     [
+      506675,
+      507435
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-ansiedad-anticipatoria@497000,505150": {
+    "ranges": [
+     [
+      502934,
+      503608
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-duda-ante-confirmacion@497000,505150": {
+    "ranges": [
+     [
+      502934,
+      503984
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "hallazgo-tesoro-montecristo@497000,511185": {
+    "ranges": [
+     [
+      506675,
+      507802
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "grutas-montecristo@497000,511185": {
+    "ranges": [
+     [
+      501347,
+      503080
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r578@497000,511185": {
+    "ranges": [
+     [
+      506675,
+      507802
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r580@497000,511185": {
+    "ranges": [
+     [
+      506411,
+      507802
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r581@497000,511185": {
+    "ranges": [
+     [
+      501347,
+      503080
+     ],
+     [
+      506675,
+      507802
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r586@497000,511185": {
+    "ranges": [
+     [
+      501347,
+      501881
+     ],
+     [
+      510628,
+      511047
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-hipotesis-compatibles-evidencia@498000,505150": {
+    "ranges": [
+     [
+      499288,
+      499882
+     ],
+     [
+      501347,
+      502445
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "abate-anonimo@498000,511185": {
+    "ranges": [
+     [
+      506979,
+      507435
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-hipotesis-preferida-infalibilidad@498000,511185": {
+    "ranges": [
+     [
+      499288,
+      499882
+     ],
+     [
+      501157,
+      501881
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-riqueza-capacidad-accion@511185,517500": {
+    "ranges": [
+     [
+      512101,
+      512795
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "tesoro-faria@511185,520000": {
+    "ranges": [
+     [
+      516644,
+      517108
+     ],
+     [
+      517695,
+      518196
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "padre-dantes@514000,525183": {
+    "ranges": [
+     [
+      514223,
+      514808
+     ],
+     [
+      518745,
+      519402
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mercedes@514000,525183": {
+    "ranges": [
+     [
+      514223,
+      514808
+     ],
+     [
+      518722,
+      519402
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "posada-pont-du-gard@525183,532500": {
+    "ranges": [
+     [
+      525317,
+      526183
+     ],
+     [
+      528616,
+      529268
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r629@525183,532500": {
+    "ranges": [
+     [
+      528445,
+      529422
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r630@525183,532500": {
+    "ranges": [
+     [
+      528616,
+      530048
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "bellegarde@525183,533000": {
+    "ranges": [
+     [
+      525317,
+      526009
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "madeleine-radelle@528000,552938": {
+    "ranges": [
+     [
+      528780,
+      530048
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-identidad-declarada-verificada@533000,540183": {
+    "ranges": [
+     [
+      536262,
+      537155
+     ],
+     [
+      550788,
+      550928
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "edmond-dantes@533000,552938": {
+    "ranges": [
+     [
+      537873,
+      538529
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "identidad-abate-visitante@533000,552938": {
+    "ranges": [
+     [
+      536262,
+      537155
+     ],
+     [
+      537873,
+      538529
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "entrevista-caderousse-abate@533000,552938": {
+    "ranges": [
+     [
+      537686,
+      538529
+     ],
+     [
+      551408,
+      552421
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r644@533000,552938": {
+    "ranges": [
+     [
+      537873,
+      538529
+     ],
+     [
+      543097,
+      543253
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r645@533000,552938": {
+    "ranges": [
+     [
+      537686,
+      538529
+     ],
+     [
+      551408,
+      552421
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r646@533000,552938": {
+    "ranges": [
+     [
+      537873,
+      538529
+     ],
+     [
+      551201,
+      552112
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r648@533000,552938": {
+    "ranges": [
+     [
+      551902,
+      552600
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-autoridad-moral-confianza@533000,552938": {
+    "ranges": [
+     [
+      550567,
+      551242
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "diamante-caderousse@540000,552938": {
+    "ranges": [
+     [
+      541247,
+      542168
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "supuesto-legado-dantes@540000,552938": {
+    "ranges": [
+     [
+      542171,
+      543219
+     ],
+     [
+      543701,
+      544161
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r649@540000,552938": {
+    "ranges": [
+     [
+      540950,
+      542168
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r650@540000,552938": {
+    "ranges": [
+     [
+      542171,
+      543219
+     ],
+     [
+      543701,
+      544161
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r651@540000,552938": {
+    "ranges": [
+     [
+      542171,
+      543219
+     ],
+     [
+      550351,
+      550723
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-testimonio-interesado@540000,552938": {
+    "ranges": [
+     [
+      548906,
+      550045
+     ],
+     [
+      550567,
+      551242
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-interes-utilidad-confianza@540000,552938": {
+    "ranges": [
+     [
+      550567,
+      551899
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-testimonio-incentivo-patrimonial@540000,552938": {
+    "ranges": [
+     [
+      549590,
+      550928
+     ],
+     [
+      551408,
+      551899
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "danglars@541000,552938": {
+    "ranges": [
+     [
+      542518,
+      542820
+     ],
+     [
+      549721,
+      549729
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r652@541000,552938": {
+    "ranges": [
+     [
+      542171,
+      542820
+     ],
+     [
+      549590,
+      550045
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r653@541000,552938": {
+    "ranges": [
+     [
+      542518,
+      542820
+     ],
+     [
+      549590,
+      549763
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r654@541000,552938": {
+    "ranges": [
+     [
+      542823,
+      543219
+     ],
+     [
+      549590,
+      549763
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r655@542000,552938": {
+    "ranges": [
+     [
+      543097,
+      543219
+     ],
+     [
+      549590,
+      549763
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "padre-dantes@543000,549000": {
+    "ranges": [
+     [
+      543701,
+      544654
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mercedes@543000,549000": {
+    "ranges": [
+     [
+      543097,
+      543219
+     ],
+     [
+      546580,
+      546988
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-causalidad-muerte-testimonio@543000,549000": {
+    "ranges": [
+     [
+      544394,
+      544654
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r656@543000,552938": {
+    "ranges": [
+     [
+      543701,
+      544161
+     ],
+     [
+      549590,
+      549763
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r647@545000,552938": {
+    "ranges": [
+     [
+      545511,
+      546577
+     ],
+     [
+      551164,
+      551405
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-miedo-asociacion@545000,552938": {
+    "ranges": [
+     [
+      548123,
+      548807
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-silencio-riesgo-terceros@545000,552938": {
+    "ranges": [
+     [
+      545511,
+      546577
+     ],
+     [
+      548346,
+      548872
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "primo-mercedes@546000,552938": {
+    "ranges": [
+     [
+      546580,
+      547026
+     ],
+     [
+      549712,
+      549719
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-recompensa-criterio-moral@546000,552938": {
+    "ranges": [
+     [
+      548123,
+      548637
+     ],
+     [
+      549851,
+      550723
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-corroboracion-independencia@552938,564538": {
+    "ranges": [
+     [
+      561389,
+      562129
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-testigo-hechos-juicios@552938,581000": {
+    "ranges": [
+     [
+      561440,
+      562129
+     ],
+     [
+      568425,
+      569155
+     ],
+     [
+      580118,
+      580611
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "padre-dantes@554000,561638": {
+    "ranges": [
+     [
+      554247,
+      554580
+     ],
+     [
+      557512,
+      558499
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "muerte-padre-dantes@554000,561638": {
+    "ranges": [
+     [
+      557512,
+      558499
+     ],
+     [
+      559377,
+      560255
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r659@554000,561638": {
+    "ranges": [
+     [
+      559377,
+      560255
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-causalidad-muerte-testimonio@554000,561638": {
+    "ranges": [
+     [
+      555195,
+      556165
+     ],
+     [
+      557512,
+      558652
+     ],
+     [
+      559915,
+      560370
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-vulnerabilidad-pobreza-autonomia@554000,561638": {
+    "ranges": [
+     [
+      556882,
+      558920
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mercedes@554000,581000": {
+    "ranges": [
+     [
+      555653,
+      556322
+     ],
+     [
+      559377,
+      559912
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "morrel@558000,567438": {
+    "ranges": [
+     [
+      557489,
+      558038
+     ],
+     [
+      559377,
+      560060
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r662@558500,567438": {
+    "ranges": [
+     [
+      559377,
+      560060
+     ],
+     [
+      564948,
+      565426
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r663@558500,567438": {
+    "ranges": [
+     [
+      564948,
+      565426
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-solidaridad-riesgo@558500,567438": {
+    "ranges": [
+     [
+      558750,
+      559912
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "danglars@561000,570338": {
+    "ranges": [
+     [
+      561440,
+      561892
+     ],
+     [
+      567806,
+      568422
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "primo-mercedes@561000,579100": {
+    "ranges": [
+     [
+      569721,
+      570863
+     ],
+     [
+      572445,
+      572924
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "monedero-morrel@564000,582200": {
+    "ranges": [
+     [
+      564948,
+      565426
+     ],
+     [
+      581476,
+      581868
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r664@564000,582200": {
+    "ranges": [
+     [
+      564948,
+      565426
+     ],
+     [
+      581476,
+      581868
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "intervencion-francesa-espana-1823@567438,573000": {
+    "ranges": [
+     [
+      570117,
+      570863
+     ],
+     [
+      571829,
+      572249
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r679@567438,573000": {
+    "ranges": [
+     [
+      567646,
+      568317
+     ],
+     [
+      570289,
+      570863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-oportunidad-politica-enriquecimiento@567438,573238": {
+    "ranges": [
+     [
+      567646,
+      568422
+     ],
+     [
+      570289,
+      570863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-patronazgo-matrimonial@567438,579100": {
+    "ranges": [
+     [
+      567646,
+      568486
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-riqueza-bienestar-no-equivalentes@567438,581000": {
+    "ranges": [
+     [
+      568425,
+      569155
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-anacronismo-interno@570000,576138": {
+    "ranges": [
+     [
+      572445,
+      572924
+     ],
+     [
+      574254,
+      574887
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "matrimonio-fernand-mercedes@573000,579100": {
+    "ranges": [
+     [
+      576600,
+      577447
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r695@573000,579100": {
+    "ranges": [
+     [
+      576600,
+      577447
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r696@573000,579100": {
+    "ranges": [
+     [
+      576600,
+      577447
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-dependencia-afectiva-ausencia@573000,579100": {
+    "ranges": [
+     [
+      573646,
+      574251
+     ],
+     [
+      576460,
+      577447
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "morrel@584493,590293": {
+    "ranges": [
+     [
+      585203,
+      586050
+     ],
+     [
+      587137,
+      587632
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "morrel-e-hijos@584493,590293": {
+    "ranges": [
+     [
+      584838,
+      585842
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "crisis-morrel@584493,590293": {
+    "ranges": [
+     [
+      585203,
+      586457
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "inspector-carceles@585500,597791": {
+    "ranges": [
+     [
+      585683,
+      586204
+     ],
+     [
+      589239,
+      589358
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cesion-credito-boville@587000,597791": {
+    "ranges": [
+     [
+      588454,
+      589086
+     ],
+     [
+      597008,
+      597390
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r717@587000,597791": {
+    "ranges": [
+     [
+      587781,
+      587920
+     ],
+     [
+      597008,
+      597390
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r718@587000,597791": {
+    "ranges": [
+     [
+      588454,
+      589086
+     ],
+     [
+      597008,
+      597390
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r719@587000,597791": {
+    "ranges": [
+     [
+      588454,
+      589086
+     ],
+     [
+      597008,
+      597390
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-cesion-cambio-acreedor@587000,597791": {
+    "ranges": [
+     [
+      588454,
+      589086
+     ],
+     [
+      597008,
+      597390
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "abate-anonimo@588000,594500": {
+    "ranges": [
+     [
+      591076,
+      591853
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "registro-carceles@588000,597791": {
+    "ranges": [
+     [
+      589239,
+      589425
+     ],
+     [
+      594710,
+      596003
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "consulta-registros-penitenciarios@588000,597791": {
+    "ranges": [
+     [
+      594335,
+      596003
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r724@588000,597791": {
+    "ranges": [
+     [
+      594335,
+      596003
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r725@588000,597791": {
+    "ranges": [
+     [
+      594335,
+      595180
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-conflicto-imparcialidad@588000,597791": {
+    "ranges": [
+     [
+      588454,
+      589358
+     ],
+     [
+      596485,
+      597390
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-conflicto-acceso-informacion@588000,597791": {
+    "ranges": [
+     [
+      588454,
+      589358
+     ],
+     [
+      594477,
+      595354
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "evasion-dantes-if@590000,594500": {
+    "ranges": [
+     [
+      591702,
+      592678
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "fin-cautiverio-dantes@590000,594500": {
+    "ranges": [
+     [
+      591702,
+      593108
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-sesgo-confirmacion-institucional@590000,594500": {
+    "ranges": [
+     [
+      591702,
+      593108
+     ],
+     [
+      593345,
+      593828
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "hija-morrel@597791,605791": {
+    "ranges": [
+     [
+      603543,
+      603835
+     ],
+     [
+      611253,
+      611762
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pretendiente-hija-morrel@597791,605791": {
+    "ranges": [
+     [
+      598614,
+      598889
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cocles@597791,605791": {
+    "ranges": [
+     [
+      598890,
+      599522
+     ],
+     [
+      600453,
+      601065
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "joyas-familia-morrel@597791,605791": {
+    "ranges": [
+     [
+      601557,
+      601932
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "venta-activos-morrel@597791,605791": {
+    "ranges": [
+     [
+      601557,
+      602210
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "calcuta@597791,605791": {
+    "ranges": [
+     [
+      602382,
+      602604
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "retirada-credito-morrel@597791,605791": {
+    "ranges": [
+     [
+      601933,
+      602381
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r741@597791,605791": {
+    "ranges": [
+     [
+      598890,
+      599522
+     ],
+     [
+      600453,
+      601065
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r742@597791,605791": {
+    "ranges": [
+     [
+      598614,
+      599522
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r743@597791,605791": {
+    "ranges": [
+     [
+      598614,
+      598889
+     ],
+     [
+      625540,
+      625883
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r744@597791,605791": {
+    "ranges": [
+     [
+      598614,
+      598889
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r745@597791,605791": {
+    "ranges": [
+     [
+      611253,
+      611762
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r746@597791,605791": {
+    "ranges": [
+     [
+      612789,
+      613122
+     ],
+     [
+      623075,
+      623190
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r747@597791,605791": {
+    "ranges": [
+     [
+      601557,
+      601932
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r748@597791,605791": {
+    "ranges": [
+     [
+      601557,
+      601932
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r749@597791,605791": {
+    "ranges": [
+     [
+      601557,
+      602034
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r750@597791,605791": {
+    "ranges": [
+     [
+      601557,
+      602381
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r751@597791,605791": {
+    "ranges": [
+     [
+      602382,
+      602604
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r752@597791,605791": {
+    "ranges": [
+     [
+      601557,
+      602381
+     ],
+     [
+      602734,
+      602962
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r753@597791,605791": {
+    "ranges": [
+     [
+      601557,
+      602381
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-lealtad-coste@597791,605791": {
+    "ranges": [
+     [
+      598614,
+      599522
+     ],
+     [
+      599778,
+      600719
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-lealtad-desinteresada-empleo@597791,605791": {
+    "ranges": [
+     [
+      598614,
+      599522
+     ],
+     [
+      599778,
+      600719
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-reputacion-pagos-solvencia@597791,605791": {
+    "ranges": [
+     [
+      600453,
+      601644
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-liquidacion-activos-senal@597791,605791": {
+    "ranges": [
+     [
+      601557,
+      602381
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-opacidad-fragilidad-credito@597791,605791": {
+    "ranges": [
+     [
+      601557,
+      602381
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "credito-boville-morrel@605791,613791": {
+    "ranges": [
+     [
+      606182,
+      606829
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "exposicion-thomson-morrel@605791,613791": {
+    "ranges": [
+     [
+      605746,
+      606179
+     ],
+     [
+      606832,
+      607807
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pascal-wild@605791,613791": {
+    "ranges": [
+     [
+      607261,
+      607274
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "turner@605791,613791": {
+    "ranges": [
+     [
+      607277,
+      607283
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "efectos-32500-morrel@605791,613791": {
+    "ranges": [
+     [
+      606766,
+      607154
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "efectos-55000-morrel@605791,613791": {
+    "ranges": [
+     [
+      607157,
+      607296
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "gironde-buque@605791,613791": {
+    "ranges": [
+     [
+      609489,
+      609892
+     ],
+     [
+      619626,
+      619924
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "gaumard@605791,613791": {
+    "ranges": [
+     [
+      613734,
+      613907
+     ],
+     [
+      614207,
+      614553
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "penelon@605791,613791": {
+    "ranges": [
+     [
+      613292,
+      613907
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "palma-mallorca@605791,613791": {
+    "ranges": [
+     [
+      613607,
+      613907
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "naufragio-pharaon@605791,613791": {
+    "ranges": [
+     [
+      611253,
+      612116
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r754@605791,613791": {
+    "ranges": [
+     [
+      606832,
+      607368
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r755@605791,613791": {
+    "ranges": [
+     [
+      606832,
+      607368
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r756@605791,613791": {
+    "ranges": [
+     [
+      606766,
+      607154
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r757@605791,613791": {
+    "ranges": [
+     [
+      605746,
+      606091
+     ],
+     [
+      606766,
+      607154
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r758@605791,613791": {
+    "ranges": [
+     [
+      607157,
+      607296
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r759@605791,613791": {
+    "ranges": [
+     [
+      607157,
+      607296
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r760@605791,613791": {
+    "ranges": [
+     [
+      606832,
+      607368
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r761@605791,613791": {
+    "ranges": [
+     [
+      606182,
+      606829
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r762@605791,613791": {
+    "ranges": [
+     [
+      605746,
+      606829
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r763@605791,613791": {
+    "ranges": [
+     [
+      619626,
+      620043
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r764@605791,613791": {
+    "ranges": [
+     [
+      609489,
+      609892
+     ],
+     [
+      618935,
+      619924
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r765@605791,613791": {
+    "ranges": [
+     [
+      613607,
+      614553
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r766@605791,613791": {
+    "ranges": [
+     [
+      613252,
+      614553
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r767@605791,613791": {
+    "ranges": [
+     [
+      614207,
+      614601
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r768@605791,613791": {
+    "ranges": [
+     [
+      613734,
+      613907
+     ],
+     [
+      614207,
+      614553
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r769@605791,613791": {
+    "ranges": [
+     [
+      611433,
+      612116
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r770@605791,613791": {
+    "ranges": [
+     [
+      611253,
+      611984
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r771@605791,613791": {
+    "ranges": [
+     [
+      608491,
+      609087
+     ],
+     [
+      611253,
+      611984
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-riesgo-concentracion-empresa@605791,613791": {
+    "ranges": [
+     [
+      608491,
+      609486
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-exposicion-agregada-credito@605791,613791": {
+    "ranges": [
+     [
+      606182,
+      607702
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-concentracion-vencimientos@605791,613791": {
+    "ranges": [
+     [
+      606625,
+      607807
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-dependencia-activo-recuperacion@605791,613791": {
+    "ranges": [
+     [
+      608491,
+      609087
+     ],
+     [
+      611253,
+      611984
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-riesgo-operativo-liquidez@605791,613791": {
+    "ranges": [
+     [
+      608491,
+      609486
+     ],
+     [
+      611253,
+      611984
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "testimonio-penelon@613791,622500": {
+    "ranges": [
+     [
+      613937,
+      614601
+     ],
+     [
+      618209,
+      619924
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cabo-blanc@613791,622500": {
+    "ranges": [
+     [
+      614207,
+      614374
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cabo-boyador@613791,622500": {
+    "ranges": [
+     [
+      614207,
+      614374
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "montredon@613791,622500": {
+    "ranges": [
+     [
+      615597,
+      615872
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "oferta-salarios-tripulacion@613791,622500": {
+    "ranges": [
+     [
+      622091,
+      622810
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "salarios-marineros-morrel@613791,622500": {
+    "ranges": [
+     [
+      620490,
+      620936
+     ],
+     [
+      621419,
+      621657
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r772@613791,622500": {
+    "ranges": [
+     [
+      613937,
+      614601
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r773@613791,622500": {
+    "ranges": [
+     [
+      618209,
+      619924
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r774@613791,622500": {
+    "ranges": [
+     [
+      619626,
+      620043
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r775@613791,622500": {
+    "ranges": [
+     [
+      614146,
+      614553
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r776@613791,622500": {
+    "ranges": [
+     [
+      614146,
+      614553
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r777@613791,622500": {
+    "ranges": [
+     [
+      615352,
+      615872
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r778@613791,622500": {
+    "ranges": [
+     [
+      622091,
+      622810
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r779@613791,622500": {
+    "ranges": [
+     [
+      622091,
+      622810
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r780@613791,622500": {
+    "ranges": [
+     [
+      622091,
+      622810
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r781@613791,622500": {
+    "ranges": [
+     [
+      620490,
+      620936
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r782@613791,622500": {
+    "ranges": [
+     [
+      620490,
+      620936
+     ],
+     [
+      621419,
+      621657
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-prioridad-vida-activo@613791,622500": {
+    "ranges": [
+     [
+      611765,
+      612385
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-responsabilidad-sin-resultado@613791,622500": {
+    "ranges": [
+     [
+      619626,
+      620487
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-solidaridad-salarial-crisis@613791,622500": {
+    "ranges": [
+     [
+      622091,
+      622810
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-obligacion-moral-salarios@613791,622500": {
+    "ranges": [
+     [
+      620490,
+      620936
+     ],
+     [
+      622368,
+      622810
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-testimonio-superviviente-alcance@613791,622500": {
+    "ranges": [
+     [
+      613937,
+      614601
+     ],
+     [
+      618209,
+      620043
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "hijo-morrel@626249,634249": {
+    "ranges": [
+     [
+      632653,
+      633702
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "negativa-danglars-morrel@626249,634249": {
+    "ranges": [
+     [
+      631633,
+      632566
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "acreedores-morrel@626249,634249": {
+    "ranges": [
+     [
+      626934,
+      627866
+     ],
+     [
+      631381,
+      631767
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ecole-polytechnique@626249,634249": {
+    "ranges": [
+     [
+      633097,
+      633419
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "regimiento-53-linea@626249,634249": {
+    "ranges": [
+     [
+      633097,
+      633419
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "nimes@626249,634249": {
+    "ranges": [
+     [
+      632777,
+      632782
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "ropa-nueva-penelon@626249,634249": {
+    "ranges": [
+     [
+      629631,
+      630516
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pago-gaumard@626249,634249": {
+    "ranges": [
+     [
+      629062,
+      629628
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r793@626249,634249": {
+    "ranges": [
+     [
+      632653,
+      633419
+     ],
+     [
+      633813,
+      634071
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r794@626249,634249": {
+    "ranges": [
+     [
+      632653,
+      633096
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r795@626249,634249": {
+    "ranges": [
+     [
+      631633,
+      632566
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r796@626249,634249": {
+    "ranges": [
+     [
+      631633,
+      632566
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r797@626249,634249": {
+    "ranges": [
+     [
+      631633,
+      632566
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r798@626249,634249": {
+    "ranges": [
+     [
+      626934,
+      627866
+     ],
+     [
+      631381,
+      631767
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r799@626249,634249": {
+    "ranges": [
+     [
+      626934,
+      628577
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r800@626249,634249": {
+    "ranges": [
+     [
+      632934,
+      633419
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r801@626249,634249": {
+    "ranges": [
+     [
+      632934,
+      633419
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r802@626249,634249": {
+    "ranges": [
+     [
+      632653,
+      633096
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r803@626249,634249": {
+    "ranges": [
+     [
+      629631,
+      630516
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r804@626249,634249": {
+    "ranges": [
+     [
+      629062,
+      629628
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r805@626249,634249": {
+    "ranges": [
+     [
+      629062,
+      629628
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-patrimonio-liquidez@626249,634249": {
+    "ranges": [
+     [
+      627955,
+      628923
+     ],
+     [
+      634880,
+      635196
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-credito-profecia-autocumplida@626249,634249": {
+    "ranges": [
+     [
+      626934,
+      628577
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-solvencia-liquidez-distincion@626249,634249": {
+    "ranges": [
+     [
+      627955,
+      628923
+     ],
+     [
+      630638,
+      631767
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-garantia-riesgo-tercero@626249,634249": {
+    "ranges": [
+     [
+      631633,
+      632566
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-gratitud-no-exigible@626249,634249": {
+    "ranges": [
+     [
+      631633,
+      632566
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-riqueza-rumor-verificacion@626249,634249": {
+    "ranges": [
+     [
+      631768,
+      632149
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-indicio-consumo-no-origen@626249,634249": {
+    "ranges": [
+     [
+      629631,
+      630516
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "caja-morrel-septiembre@634249,642249": {
+    "ranges": [
+     [
+      634880,
+      635386
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "semaphore-marsella@634249,642249": {
+    "ranges": [
+     [
+      635389,
+      635742
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "circulo-phoceens@634249,642249": {
+    "ranges": [
+     [
+      635389,
+      635742
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "testamento-morrel@634249,642249": {
+    "ranges": [
+     [
+      636627,
+      637626
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "carta-simbad-julie@634249,642249": {
+    "ranges": [
+     [
+      640866,
+      641283
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "mensajero-italiano-julie@634249,642249": {
+    "ranges": [
+     [
+      640332,
+      640863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "consulta-julie-emmanuel@634249,642249": {
+    "ranges": [
+     [
+      641779,
+      642609
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "crisis-familiar-morrel@634249,642249": {
+    "ranges": [
+     [
+      633813,
+      634071
+     ],
+     [
+      637110,
+      637732
+     ],
+     [
+      638730,
+      639578
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r806@634249,642249": {
+    "ranges": [
+     [
+      634880,
+      635386
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r807@634249,642249": {
+    "ranges": [
+     [
+      634880,
+      635386
+     ],
+     [
+      649866,
+      650305
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r808@634249,642249": {
+    "ranges": [
+     [
+      635389,
+      635742
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r809@634249,642249": {
+    "ranges": [
+     [
+      635389,
+      635742
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r810@634249,642249": {
+    "ranges": [
+     [
+      636627,
+      637626
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r811@634249,642249": {
+    "ranges": [
+     [
+      640866,
+      641283
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r812@634249,642249": {
+    "ranges": [
+     [
+      640332,
+      641283
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r813@634249,642249": {
+    "ranges": [
+     [
+      640866,
+      641283
+     ],
+     [
+      642025,
+      642554
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r814@634249,642249": {
+    "ranges": [
+     [
+      640332,
+      640927
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r815@634249,642249": {
+    "ranges": [
+     [
+      641779,
+      642609
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r816@634249,642249": {
+    "ranges": [
+     [
+      641779,
+      642609
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r817@634249,642249": {
+    "ranges": [
+     [
+      637110,
+      637732
+     ],
+     [
+      638730,
+      639578
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r818@634249,642249": {
+    "ranges": [
+     [
+      637110,
+      637732
+     ],
+     [
+      638730,
+      639578
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r819@634249,642249": {
+    "ranges": [
+     [
+      633813,
+      634071
+     ],
+     [
+      640102,
+      640444
+     ],
+     [
+      643773,
+      644927
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-brecha-tesoreria@634249,642249": {
+    "ranges": [
+     [
+      634880,
+      635386
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-honor-no-solvencia@634249,642249": {
+    "ranges": [
+     [
+      634880,
+      635386
+     ],
+     [
+      637110,
+      637732
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-signales-crisis-no-prueba@634249,642249": {
+    "ranges": [
+     [
+      636627,
+      637626
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-consulta-decision-incertidumbre@634249,642249": {
+    "ranges": [
+     [
+      641779,
+      642609
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-autoridad-confianza-intermediario@634249,642249": {
+    "ranges": [
+     [
+      640332,
+      641283
+     ],
+     [
+      642025,
+      642609
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "meilhan@642249,658170": {
+    "ranges": [
+     [
+      640930,
+      641192
+     ],
+     [
+      654086,
+      654374
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "jacopo@642249,658170": {
+    "ranges": [
+     [
+      657246,
+      657724
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "cancelacion-deuda-morrel@642249,658170": {
+    "ranges": [
+     [
+      653307,
+      653890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pagare-cancelado-morrel@642249,658170": {
+    "ranges": [
+     [
+      653578,
+      653890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "diamante-dote-julie@642249,658170": {
+    "ranges": [
+     [
+      653578,
+      653890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "dote-julie@642249,658170": {
+    "ranges": [
+     [
+      653671,
+      653890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "pharaon-restituido@642249,658170": {
+    "ranges": [
+     [
+      656101,
+      656689
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "restitucion-pharaon@642249,658170": {
+    "ranges": [
+     [
+      654691,
+      655744
+     ],
+     [
+      656101,
+      656863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "carga-pharaon-restituido@642249,658170": {
+    "ranges": [
+     [
+      656159,
+      656555
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "juramento-venganza-edmond@642249,658170": {
+    "ranges": [
+     [
+      657557,
+      658168
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r820@642249,658170": {
+    "ranges": [
+     [
+      640866,
+      641283
+     ],
+     [
+      653307,
+      654374
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r821@642249,658170": {
+    "ranges": [
+     [
+      653307,
+      653890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r822@642249,658170": {
+    "ranges": [
+     [
+      649866,
+      650305
+     ],
+     [
+      653307,
+      653890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r823@642249,658170": {
+    "ranges": [
+     [
+      653307,
+      653890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r824@642249,658170": {
+    "ranges": [
+     [
+      653409,
+      653890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r825@642249,658170": {
+    "ranges": [
+     [
+      653671,
+      653890
+     ],
+     [
+      654169,
+      654374
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r826@642249,658170": {
+    "ranges": [
+     [
+      653409,
+      653890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r827@642249,658170": {
+    "ranges": [
+     [
+      653671,
+      653890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r828@642249,658170": {
+    "ranges": [
+     [
+      654772,
+      655657
+     ],
+     [
+      656159,
+      656689
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r829@642249,658170": {
+    "ranges": [
+     [
+      655215,
+      656863
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r830@642249,658170": {
+    "ranges": [
+     [
+      656159,
+      656689
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r831@642249,658170": {
+    "ranges": [
+     [
+      656159,
+      656689
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r832@642249,658170": {
+    "ranges": [
+     [
+      654772,
+      655744
+     ],
+     [
+      656101,
+      656689
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r833@642249,658170": {
+    "ranges": [
+     [
+      656692,
+      658168
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r834@642249,658170": {
+    "ranges": [
+     [
+      656101,
+      657073
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r835@642249,658170": {
+    "ranges": [
+     [
+      656159,
+      656555
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r836@642249,658170": {
+    "ranges": [
+     [
+      657246,
+      658168
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r837@642249,658170": {
+    "ranges": [
+     [
+      657557,
+      658168
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r838@642249,658170": {
+    "ranges": [
+     [
+      653409,
+      654374
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-generosidad-discreta@642249,658170": {
+    "ranges": [
+     [
+      656692,
+      658168
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-deber-familiar-crisis@642249,658170": {
+    "ranges": [
+     [
+      647624,
+      649240
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-preferencia-moral-acreedor@642249,658170": {
+    "ranges": [
+     [
+      649812,
+      650305
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-cancelacion-prueba-documental@642249,658170": {
+    "ranges": [
+     [
+      653307,
+      653890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-rescate-balance-actividad@642249,658170": {
+    "ranges": [
+     [
+      653307,
+      653890
+     ],
+     [
+      656101,
+      656689
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-donacion-finalidad@642249,658170": {
+    "ranges": [
+     [
+      653578,
+      653890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-gratitud-anonima@642249,658170": {
+    "ranges": [
+     [
+      656692,
+      657890
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-monedero-memoria-moral@642249,658170": {
+    "ranges": [
+     [
+      653409,
+      654374
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-justicia-gratitud-asimetria@642249,658170": {
+    "ranges": [
+     [
+      657557,
+      658168
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "despertar-franz@716830,724830": {
+    "ranges": [
+     [
+      716949,
+      718580
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "busqueda-gruta-simbad@716830,724830": {
+    "ranges": [
+     [
+      720772,
+      722309
+     ],
+     [
+      722784,
+      723401
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "giovanni-marinero@716830,724830": {
+    "ranges": [
+     [
+      720853,
+      721319
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "porto-vecchio@716830,724830": {
+    "ranges": [
+     [
+      723229,
+      723798
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "destino-malaga-simbad@716830,724830": {
+    "ranges": [
+     [
+      719240,
+      719500
+     ],
+     [
+      723229,
+      723798
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "confirmacion-gaetano@716830,724830": {
+    "ranges": [
+     [
+      719240,
+      720111
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r950@716830,724830": {
+    "ranges": [
+     [
+      716949,
+      718580
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r951@716830,724830": {
+    "ranges": [
+     [
+      716949,
+      718691
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r952@716830,724830": {
+    "ranges": [
+     [
+      720772,
+      722309
+     ],
+     [
+      722784,
+      723401
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r953@716830,724830": {
+    "ranges": [
+     [
+      720853,
+      722309
+     ],
+     [
+      722784,
+      723401
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r954@716830,724830": {
+    "ranges": [
+     [
+      720772,
+      721492
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r955@716830,724830": {
+    "ranges": [
+     [
+      723229,
+      723798
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r956@716830,724830": {
+    "ranges": [
+     [
+      719240,
+      719500
+     ],
+     [
+      723229,
+      723798
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r957@716830,724830": {
+    "ranges": [
+     [
+      719240,
+      720006
+     ],
+     [
+      723229,
+      723798
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r958@716830,724830": {
+    "ranges": [
+     [
+      719240,
+      720111
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "r959@716830,724830": {
+    "ranges": [
+     [
+      719240,
+      720602
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-corroboracion-independencia@716830,724830": {
+    "ranges": [
+     [
+      719240,
+      720602
+     ],
+     [
+      723229,
+      723946
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-memoria-contraste-entorno@716830,724830": {
+    "ranges": [
+     [
+      716949,
+      718691
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-busqueda-negativa-no-refutacion@716830,724830": {
+    "ranges": [
+     [
+      720772,
+      722309
+     ],
+     [
+      722784,
+      723401
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-confirmacion-parcial-testimonio@716830,724830": {
+    "ranges": [
+     [
+      719240,
+      720602
+     ]
+    ],
+    "reason": "pasaje"
+   },
+   "idea-f83-destino-intencion-vs-trayectoria@716830,724830": {
+    "ranges": [
+     [
+      719240,
+      720006
+     ],
+     [
+      723229,
+      723946
+     ]
+    ],
+    "reason": "pasaje"
    }
   },
   "relationships": {

@@ -17460,4 +17460,12 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-conde-montecristo-receta-villefort": ["cultura","ficcion: Montecristo cumple al día siguiente la promesa que hizo a la señora de Villefort."]
   ,"libro-conde-montecristo-louise": ["cultura","ficcion: Compañera de estudios musicales de Eugénie con perspectivas de cantar en el teatro."]
   ,"libro-conde-montecristo-vampa-caballo": ["cultura","ficcion: El nombre del vencedor hace que Albert recuerde al bandido que lo secuestró."]
+  ,"libro-conde-montecristo-mayor-cavalcanti": ["cultura","ficcion: El conde anuncia la llegada del visitante italiano. Su rango forma parte de la identidad que va a representar."]
+  ,"libro-conde-montecristo-olivia-corsinari": ["cultura","ficcion: Figura como esposa de Bartolomeo en la historia que el conde le ayuda a repetir."]
+  ,"libro-conde-montecristo-andrea-cavalcanti": ["cultura","ficcion: La partida exhibida le asigna ese nombre al supuesto hijo del mayor."]
+  ,"libro-conde-montecristo-papeles-cavalcanti": ["cultura","ficcion: Los documentos de matrimonio y bautismo llegan por mediación del conde."]
+  ,"libro-conde-montecristo-medeah": ["cultura","ficcion: Maximilien recuerda cómo compró el caballo y salió a cabalgar."]
+  ,"libro-conde-montecristo-barrois": ["cultura","ficcion: Servidor de Noirtier que conoce su forma de comunicarse tras años a su servicio."]
+  ,"libro-conde-montecristo-notario-noirtier": ["cultura","ficcion: Valentine identifica la petición de que acuda un notario."]
+  ,"libro-conde-montecristo-diccionario-noirtier": ["cultura","ficcion: Valentine recorre las columnas hasta que su abuelo le indica que se detenga."]
 };
