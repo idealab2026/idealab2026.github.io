@@ -1,3 +1,4 @@
+import {libraryChapters} from "./build-telarana-sources.mjs";
 /* Regresión del catálogo público y tabla de fuentes: porcentajes, enlaces, roles y diseño sin salto. */
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -178,6 +179,50 @@ table.mount({engine:withBooks,details:new Elem("details"),body:booksBody,search:
  type:booksType,sort:new Elem("select"),count:new Elem("p")});
 assert.deepEqual(booksBody.children.map(row=>row.children[0].children[0].textContent),["F83","F84","F85","F86","F87","F88","F89","F90","F91"]);
 assert(booksBody.children.every(row=>row.children[1].children[1].textContent.startsWith("Libro")));
+// Montar la misma proyección que se utiliza en la página unificada de Fuentes.
+const project = libraryChapters("biblioteca-montecristo");
+const sourceBooks = withBooks.entries().filter(s=>s.book).map(s=>{
+ const book=books.find(b=>s.order===b.order);
+ return {...s,graphics:project(book,s.progress.sections)};
+});
+const rowsWithArt=new Elem("tbody");
+table.mount({engine:{entries:()=>sourceBooks},body:rowsWithArt,search:new Elem("input"),
+ type:booksType,sort:new Elem("select"),count:new Elem("p")});
+const linked = new Set();
+for (const [i,row] of rowsWithArt.children.entries()) {
+ const b=books[i],source=sourceBooks.find(s=>s.order===b.order);
+ const control=row.children[6].children[0];
+ control.emit("click");
+ assert.equal(control.attrs["aria-expanded"],"true");
+ const figures=row.sibling.children[0].children[1].children;
+ const chapters=row.children[1].children[0].children[1].children;
+ assert.equal(figures.length,source.graphics.length);
+ for(const [j,{label,id,sections}] of source.graphics.entries()){
+  const link=figures[j].children[0],href=b.sourceUrl+"&video="+id+"#infografia-capitulo";
+  assert.equal(link.href,href);
+  assert(link.textContent.startsWith(label));
+  assert.equal(link.rel,"noopener noreferrer");
+  assert.equal(link.target,"_blank");
+  assert(!linked.has(href));
+  linked.add(href);
+  for(const section of sections)assert(chapters[section].children[0].children.some(c=>c.href===href));
+ }
+}
+const published = JSON.parse(fs.readFileSync("biblioteca-montecristo/infografias/index.json","utf8")).books;
+assert.equal(linked.size,books.reduce((n,b)=>n+Object.keys(published[b.slug].chapters).length,0));
+const atChapter = (order,n) => sourceBooks.find(b=>b.order===order).graphics.filter(g=>g.sections.includes(n-1));
+assert.equal(atChapter(83,1)[0].id,atChapter(83,5)[0].id);
+assert.match(atChapter(83,31)[0].label,/Capítulo 31/);
+assert.equal(atChapter(83,34).length,2);
+assert.equal(atChapter(84,1)[0].label,"Capítulo 1: Un animal sin importancia");
+assert.match(atChapter(85,3)[0].label,/Parte 2/);
+assert.equal(atChapter(87,1)[0].label,"Libro 1");
+assert.equal(atChapter(89,22).length,0);
+assert.equal(atChapter(90,15).length,2);
+assert.equal(atChapter(90,26).length,0);
+assert.match(atChapter(91,5)[0].label,/Capítulo 5/);
+console.log("Biblioteca de Montecristo · "+linked.size+" infografías enlazadas por capítulo.");
+
 const f91Analysis=booksBody.children.find(row=>row.children[0].children[0].textContent==="F91").children[7];
 assert.equal(f91Analysis.children[0].href,"/la-telarana/lectura/f91-03/");
 assert.equal(f91Analysis.children[0].target,"_blank","El lector se abre en una pestaña independiente");

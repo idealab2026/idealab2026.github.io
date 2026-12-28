@@ -292,7 +292,7 @@
   };
  }
 
- function render(title, progress, sourceUrl) {
+ function render(title, progress, sourceUrl, graphics) {
   const details = document.createElement("details");
   details.className = "book-chapters";
   const summary = document.createElement("summary");
@@ -301,10 +301,11 @@
   details.appendChild(summary);
   const list = document.createElement("ul");
   list.className = "book-chapter-list";
-  for (const chapter of progress.sections) {
+  for (const [section,chapter] of progress.sections.entries()) {
    const row = document.createElement("li");
-   const video = sourceUrl?.endsWith("?libro=espana-solucion") &&
-    ["q5bQrqF08Ro","HCQadmsJltc","V2dHYG3YhDA","rhNsuZzm_Fg","jExmFz65flQ"][progress.sections.indexOf(chapter)];
+   const entries = graphics?.filter(item => item.sections.includes(section)) || [];
+   const video = entries[0]?.id || (!graphics && sourceUrl?.endsWith("?libro=espana-solucion") &&
+    ["q5bQrqF08Ro","HCQadmsJltc","V2dHYG3YhDA","rhNsuZzm_Fg","jExmFz65flQ"][section]);
    const name = document.createElement(video ? "a" : "span");
    if (video) {
     name.href = sourceUrl + "&video=" + video;
@@ -317,7 +318,22 @@
    const value = document.createElement("strong");
    value.textContent = progress.editorialAudit ? (chapter.editorialComplete ? "Auditado" : "Pendiente") : (chapter.percent === 0 && chapter.reviewed > 0 ? "< 0,01" : format.format(chapter.percent)) + " %";
    value.title = (progress.editorialAudit ? "Auditoría editorial: " + (chapter.editorialComplete ? "cerrada" : "pendiente") + ". Lectura histórica: " : "") + format.format(chapter.reviewed) + " / " + format.format(chapter.total) + " caracteres revisados";
-   row.appendChild(name);
+   if (entries.length) {
+    const group = document.createElement("div");
+    group.appendChild(name);
+    for (const graphic of entries) {
+     const a = document.createElement("a");
+     a.href = sourceUrl + "&video=" + graphic.id + "#infografia-capitulo";
+     a.target = "_blank";
+     a.rel = "noopener noreferrer";
+     a.className = "sources-open-link";
+     a.textContent = "Infografía" + (entries.length > 1 ? " · " + graphic.label.split(": ").at(-1) :
+      graphic.sections.length > 1 ? " · " + graphic.label.toLowerCase() : "") + " ↗";
+     a.setAttribute("aria-label", "Ver infografía de " + graphic.label + " en la Biblioteca de Montecristo");
+     group.appendChild(a);
+    }
+    row.appendChild(group);
+   } else row.appendChild(name);
    row.appendChild(value);
    list.appendChild(row);
   }
