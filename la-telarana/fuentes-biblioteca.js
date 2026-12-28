@@ -45450,7 +45450,12 @@
    [90,2180277,2203552,"97356b769d0cb467adc941a8599deb5b58a2396cd0f33094021933920af9c5f5","El conde prevé su muerte y dispone de su fortuna. Ante los testigos, Albert explica su cambio de postura y presenta excusas. Los dos se separan sin disparar."],
    [91,2203552,2216404,"ab50e5f8cc84d7f08a8e07d8ca99f88c2cf07d7f2a739f70f47a889876739082","Albert y Mercédès se disponen a salir de casa sin llevarse nada. Una carta revela el lugar donde Edmond guardó los ciento cincuenta luises que había ahorrado para su prometida."],
    [92,2216404,2233522,"b80cd980159b8ce631ab48b1f64a1d66a5718ce588dd0b0b83eb818c3cc82b81","Fernand exige al conde una explicación. El traje de marinero y la mención de Mercédès le hacen reconocer a Edmond. Al volver, ve partir a su familia y se oye un disparo en su habitación."],
-   [93,2233522,2247857,"2bb6cfc2051db538d24836ddefd104cc0c6e63dc5a4758ad11def3f9be42dc3d","Valentine se queja del sabor del agua azucarada. Noirtier manda buscar la botella y el vaso, que regresan vacíos. Tras la visita de Eugénie, Valentine cae en la escalera y sufre convulsiones."]
+   [93,2233522,2247857,"2bb6cfc2051db538d24836ddefd104cc0c6e63dc5a4758ad11def3f9be42dc3d","Valentine se queja del sabor del agua azucarada. Noirtier manda buscar la botella y el vaso, que regresan vacíos. Tras la visita de Eugénie, Valentine cae en la escalera y sufre convulsiones."],
+   [94,2247857,2271077,"6e7d71cead385a70fe85f3a11692752f081fc61ad13fe5c79fb22f345f5e3349","Maximilien revela que ama a Valentine y obtiene una promesa del conde. Noirtier explica al médico el propósito de sus cuidados. Un sacerdote alquila la casa contigua a la de Villefort."],
+   [95,2271077,2288861,"223d25f197d52d201e4ea7636526dff9ae0d765328fef7b8c0255c889781a5a1","Danglars confiesa su ruina y espera recuperar el crédito gracias a la boda. Eugénie exige que su firma le deje libertad para disponer de su persona."],
+   [96,2288861,2309727,"62e96b4ebdc767251acd319cbe06b22b5c9e07ed4077a367944ee659613ca8fd","Montecristo rehúsa presidir el matrimonio. Cuando llega la firma, explica el destino de una carta dirigida a Danglars. Un comisario busca a Andrea por la muerte de Caderousse y el novio ha desaparecido."],
+   [97,2309727,2322438,"9879cfe2659bb69d18b664ad876c8af02848d47e12e998253ffe95ef9775ceb2","Eugénie y Louise preparan la salida de París. Con el pasaporte de Léon de Armilly, el pelo cortado y una dirección falsa para quien pudiera seguirlas, emprenden el viaje juntas."],
+   [98,2322438,2348560,"25e8d77e99cd6fb0009abbb932c0aa8170ab7424fc81a5828d6c9c2fb9d88ee4","En Compiègne, Andrea intenta eludir a los gendarmes por los tejados. La chimenea lo deja en la habitación de Eugénie y Louise. Ante los agentes termina ofreciendo las manos para las esposas."]
   ];
   for(const [chapter,start,end,sha256,description] of batches){
    if(start!==book.canonicalDriveReview.batches.at(-1).end)throw Error("F83 · Falta un tramo en "+chapter);
@@ -45510,7 +45515,13 @@
    [88,"duelo-albert","Desafío de Albert a Montecristo","Suceso ficticio","Beauchamp fija el arma, la hora y el lugar de la cita.",[2161710,2162477]],
    [90,"testamento-conde","Testamento del conde antes del duelo","Documento ficticio","Maximilien recibe un legado y Haydée figura como heredera del resto.",[2185494,2186349]],
    [91,"ahorros-meilhan","Ahorros del jardín de la alameda de Meilhan","Objeto ficticio","Los ciento cincuenta luises proceden, según la carta, del trabajo del marinero antes de su detención.",[2214323,2215216]],
-   [93,"vaso-valentine","Vaso de agua azucarada de Valentine","Objeto ficticio","Valentine recuerda que dejó la mitad del agua por su sabor amargo.",[2237517,2238025]]
+   [93,"vaso-valentine","Vaso de agua azucarada de Valentine","Objeto ficticio","Valentine recuerda que dejó la mitad del agua por su sabor amargo.",[2237517,2238025]],
+   [94,"casa-busoni","Casa contigua a la residencia de Villefort","Lugar ficticio","Un sacerdote italiano toma la vivienda en alquiler y se instala esa misma noche.",[2270211,2270926]],
+   [95,"pacto-eugenie","Acuerdo de Eugénie con su padre","Acuerdo ficticio","El banquero admite expresamente la condición de libertad que exige su hija a cambio de la firma.",[2286514,2287558]],
+   [96,"contrato-cavalcanti","Contrato matrimonial de Eugénie y Andrea","Documento ficticio","La lectura del contrato reúne a los asistentes antes de la intervención policial.",[2303321,2304150]],
+   [96,"comisario-cavalcanti","Comisario que busca a Andrea Cavalcanti","Personaje ficticio","Ante los reunidos identifica al hombre que busca y comunica la acusación.",[2309019,2309618]],
+   [97,"pasaporte-leon","Pasaporte de Léon de Armilly","Documento ficticio","El documento describe a un artista de veinte años que viaja con su hermana.",[2313371,2313452]],
+   [98,"posada-compiegne","Posada de Compiègne","Lugar ficticio","La disposición de la posada permite a los gendarmes cubrir las dos escaleras.",[2343255,2343894]]
   ]){
    if(byId.has(id))throw Error("F83 · Identidad repetida "+id);
    const item={id,name,kind,subtitle:"Universo narrativo · F83 · capítulo "+chapter,note:"Capítulo "+chapter+" · "+note,characterRange,archiveSha256,ontology:"fiction"};
@@ -45937,7 +45948,39 @@
    [93,"albert-morcerf","",[[2243184,2243201],[2243501,2243507],[2243716,2243722],[2243834,2243840]]],
    [93,"eugenie-danglars","",[[2241427,2241434],[2242284,2242291],[2242534,2242541],[2242821,2242828],[2243824,2243831],[2245066,2245073],[2245354,2245361],[2247716,2247723]]],
    [93,"edouard-villefort","",[[2240474,2240481],[2240970,2240977]]],
-   [93,"barrois","",[[2239668,2239675],[2247388,2247395]]]
+   [93,"barrois","",[[2239668,2239675],[2247388,2247395]]],
+   [94,"villefort","",[[2248020,2248038],[2249394,2249412],[2257785,2257803],[2270156,2270174]]],
+   [94,"hijo-morrel","",[[2251831,2251841],[2252658,2252668],[2252734,2252744],[2255714,2255724],[2256118,2256128],[2256965,2256975],[2258930,2258940],[2262441,2262451]]],
+   [94,"noirtier","",[[2248122,2248130],[2259268,2259276],[2263604,2263612],[2264198,2264206],[2264485,2264493],[2264822,2264830],[2264995,2265003],[2265444,2265452],[2265654,2265662],[2265879,2265887],[2266665,2266673],[2266934,2266942],[2267118,2267126],[2267288,2267296],[2267407,2267415],[2267554,2267562],[2267891,2267899],[2268378,2268386],[2268738,2268746],[2269037,2269045],[2269206,2269214],[2269608,2269616]]],
+   [94,"valentine","",[[2248461,2248470],[2250478,2250487],[2250519,2250528],[2259288,2259297],[2260012,2260034],[2260232,2260241],[2261982,2261991],[2263345,2263354],[2264638,2264647],[2266048,2266057],[2267044,2267053],[2267813,2267822],[2268486,2268495],[2268703,2268712],[2269682,2269691],[2269774,2269783],[2270078,2270087],[2270267,2270276]]],
+   [94,"d-avrigny","",[[2248533,2248542],[2249482,2249491],[2250175,2250184],[2250557,2250566],[2251191,2251200],[2257939,2257948],[2263300,2263309],[2263761,2263770],[2264166,2264175],[2264590,2264599],[2264800,2264809],[2265806,2265813],[2266362,2266369],[2267359,2267368],[2267869,2267878],[2268211,2268220],[2268351,2268360],[2268600,2268609],[2268806,2268813],[2268968,2268977],[2269963,2269970],[2270233,2270242]]],
+   [94,"huesped-rico-hotel","",[[2249006,2249018],[2251268,2251280],[2252468,2252480],[2252619,2252631],[2253059,2253071],[2253306,2253318],[2254120,2254132],[2254235,2254247],[2255098,2255110],[2255388,2255400],[2255520,2255532],[2255984,2255996],[2256323,2256335],[2257474,2257486],[2258688,2258700],[2259368,2259380],[2259552,2259564],[2259819,2259831],[2260139,2260151],[2260569,2260581],[2262343,2262355]]],
+   [94,"heloise-villefort","",[[2265101,2265120],[2265697,2265716]]],
+   [94,"marquesa-saint-meran","",[[2248785,2248806],[2257881,2257902]]],
+   [94,"barrois","",[[2248934,2248941],[2259241,2259248],[2267277,2267284],[2267595,2267602],[2267753,2267760]]],
+   [94,"baptistin","",[[2253680,2253689],[2253932,2253941],[2253999,2254008],[2263211,2263220]]],
+   [94,"identidad-abate-visitante","",[[2270919,2270925]]],
+   [95,"pacto-eugenie","El banquero admite expresamente la condición de libertad que exige su hija a cambio de la firma.",[[2287647,2287781]]],
+   [95,"danglars","",[[2271740,2271754]]],
+   [95,"eugenie-danglars","",[[2271346,2271353],[2272011,2272018],[2273392,2273399],[2273563,2273570],[2273712,2273719],[2275114,2275121],[2275610,2275617],[2276220,2276227],[2276566,2276573],[2277668,2277675],[2279379,2279386],[2279800,2279807],[2280397,2280404],[2280917,2280924],[2282046,2282053],[2282345,2282352],[2282562,2282569],[2284313,2284320],[2284919,2284926],[2285195,2285202],[2285724,2285731],[2288392,2288399],[2288558,2288565]]],
+   [95,"francia","",[[2278277,2278284]]],
+   [96,"huesped-rico-hotel","",[[2289323,2289335],[2289856,2289868],[2289967,2289979],[2290925,2290937],[2291607,2291619],[2293008,2293020],[2293346,2293358],[2294106,2294118],[2294677,2294689],[2295515,2295527],[2298316,2298328],[2300943,2300955],[2302194,2302206],[2302466,2302478],[2305038,2305050],[2305230,2305242],[2305556,2305568],[2306864,2306876],[2307049,2307061],[2307345,2307357],[2307658,2307670],[2309054,2309066],[2309605,2309617]]],
+   [96,"andrea-cavalcanti","",[[2309181,2309198],[2309665,2309671]]],
+   [96,"danglars","",[[2290987,2291001],[2291421,2291435],[2297876,2297890]]],
+   [96,"eugenie-danglars","",[[2289131,2289147],[2299155,2299171],[2301499,2301506],[2301727,2301734],[2303228,2303235],[2304074,2304081]]],
+   [96,"villefort","",[[2305083,2305101],[2306989,2307007]]],
+   [96,"caderousse","",[[2307526,2307536],[2309497,2309507]]],
+   [96,"madame-nargonne","",[[2299502,2299520],[2301414,2301432],[2305347,2305362],[2306932,2306947],[2308810,2308825]]],
+   [96,"louise","",[[2301867,2301884]]],
+   [97,"pasaporte-leon","El documento describe a un artista de veinte años que viaja con su hermana.",[[2313541,2314066]]],
+   [97,"eugenie-danglars","",[[2310796,2310803],[2311481,2311497],[2311625,2311632],[2312065,2312072],[2312207,2312214],[2313387,2313394],[2314084,2314091],[2314168,2314175],[2314706,2314713],[2315402,2315409],[2315598,2315605],[2315854,2315861],[2315938,2315945],[2316156,2316163],[2317124,2317131],[2317567,2317574],[2318191,2318198],[2318671,2318678],[2319156,2319163],[2319395,2319402],[2319647,2319654],[2320013,2320020],[2320303,2320310],[2320608,2320615],[2320684,2320691],[2320923,2320930],[2321479,2321486],[2321587,2321594],[2322121,2322128]]],
+   [97,"louise","",[[2310905,2310922],[2311500,2311517],[2311821,2311827],[2312380,2312386],[2312542,2312548],[2312985,2312991],[2313170,2313176],[2314338,2314344],[2314507,2314513],[2315171,2315177],[2315695,2315701],[2317318,2317324],[2318135,2318141],[2318281,2318287],[2319235,2319241],[2319498,2319504],[2319670,2319676],[2320212,2320218],[2320600,2320606],[2321077,2321083],[2321540,2321546],[2322008,2322014]]],
+   [97,"danglars","",[[2309938,2309952],[2322308,2322322]]],
+   [97,"huesped-rico-hotel","",[[2313739,2313751]]],
+   [97,"roma","",[[2313797,2313801],[2314460,2314464]]],
+   [97,"paris","",[[2311142,2311147],[2322048,2322053]]],
+   [98,"benedetto","",[[2324534,2324543]]],
+   [98,"eugenie-danglars","",[[2344882,2344889],[2345148,2345155],[2345286,2345293],[2345670,2345677],[2346513,2346520],[2346887,2346894],[2347659,2347666],[2347724,2347731],[2348348,2348355]]]
   ]){
    const item=byId.get(id);
    const note=detail||"Mención de "+item.name+" en el capítulo "+chapter+".";
@@ -46081,7 +46124,20 @@
    [92,"primo-mercedes","edmond-dantes","Reconocimiento de Edmond","El general pronuncia el nombre de Dantès tras verlo con la ropa de marinero.",[[2230662,2231783]],0],
    [92,"primo-mercedes","residencia-morcerf","Último regreso","Fernand llega a casa, presencia la marcha del coche y se oye un disparo en el dormitorio.",[[2231959,2233201],[2233290,2233520]],0],
    [93,"noirtier","vaso-valentine","Petición de comprobación","Noirtier pide recuperar el vaso y la botella y pregunta por qué están vacíos.",[[2239415,2239721],[2239810,2240164]],0],
-   [93,"hijo-morrel","valentine","Auxilio en la escalera","Maximilien encuentra a Valentine caída y presencia una segunda crisis mientras conversan.",[[2245711,2247095]],0]
+   [93,"hijo-morrel","valentine","Auxilio en la escalera","Maximilien encuentra a Valentine caída y presencia una segunda crisis mientras conversan.",[[2245711,2247095]],0],
+   [94,"hijo-morrel","huesped-rico-hotel","Petición de ayuda","Al declarar su amor por Valentine, Morrel pide al conde que lo ayude a salvarla.",[[2259155,2260450]],0],
+   [94,"huesped-rico-hotel","hijo-morrel","Promesa sobre Valentine","El conde afirma que si la joven sigue viva se salvará. Pide a Morrel que espere noticias sin intervenir.",[[2261545,2262655]],1],
+   [94,"noirtier","d-avrigny","Explicación por señas","El médico sigue la mirada de Noirtier y comprueba mediante preguntas la intención de proteger a su nieta.",[[2268674,2269459]],0],
+   [94,"identidad-abate-visitante","casa-busoni","Arrendamiento","La narración identifica al nuevo vecino con el nombre de Giacomo Busoni.",[[2270211,2270926]],0],
+   [95,"danglars","eugenie-danglars","Confesión de insolvencia","Danglars reconoce ante Eugénie que está arruinado y expone cuánto espera del crédito asociado al enlace.",[[2282106,2282725],[2286514,2287431]],1],
+   [95,"eugenie-danglars","pacto-eugenie","Condición de la firma","Eugénie distingue ayudar a su padre de arruinar a terceros y reclama seguir siendo dueña de sus decisiones.",[[2286960,2287558],[2287647,2287781]],0],
+   [96,"huesped-rico-hotel","andrea-cavalcanti","Negativa a presidir la boda","El conde está dispuesto a conceder un préstamo, pero rehúsa sustituir al ausente en la ceremonia.",[[2295165,2295968]],0],
+   [96,"huesped-rico-hotel","denuncia-danglars","Destino de la carta","El conde cuenta que el papel dirigido al banquero apareció en un chaleco y se remitió como pieza de convicción.",[[2306418,2307314]],1],
+   [96,"comisario-cavalcanti","andrea-cavalcanti","Acusación comunicada","El comisario atribuye al novio la condición de evadido e informa de que se le acusa del asesinato de Caderousse.",[[2309019,2309691]],1],
+   [97,"eugenie-danglars","pasaporte-leon","Identidad de viaje","Eugénie lee el documento, se corta el pelo y responde al postillón que la trata de joven señor.",[[2313371,2313452],[2313541,2314066],[2317578,2317788],[2321365,2321714]],0],
+   [97,"eugenie-danglars","louise","Salida conjunta","Eugénie explica a Louise la dirección falsa y las dos cruzan la barrera de París.",[[2321365,2322302]],0],
+   [98,"andrea-cavalcanti","eugenie-danglars","Reencuentro inesperado","Andrea llega por la chimenea al cuarto de las viajeras. El reconocimiento es mutuo.",[[2344102,2345252]],0],
+   [98,"andrea-cavalcanti","posada-compiegne","Detención","Los agentes fuerzan la entrada y Andrea acaba tendiendo las manos para que lo esposen.",[[2345859,2347118],[2347207,2347532]],0]
   ]){
    const type="Ficción · "+label,claimStatus=attributed?"declaracion_en_ficcion":"relacion_narrativa";
    let prior=book.relationships.find(x=>x.a===a&&x.b===b);

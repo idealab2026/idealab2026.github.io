@@ -17501,4 +17501,10 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-conde-montecristo-testamento-conde": ["cultura","ficcion: Maximilien recibe un legado y Haydée figura como heredera del resto."]
   ,"libro-conde-montecristo-ahorros-meilhan": ["cultura","ficcion: Los ciento cincuenta luises proceden, según la carta, del trabajo del marinero antes de su detención."]
   ,"libro-conde-montecristo-vaso-valentine": ["cultura","ficcion: Valentine recuerda que dejó la mitad del agua por su sabor amargo."]
+  ,"libro-conde-montecristo-casa-busoni": ["cultura","ficcion: Un sacerdote italiano toma la vivienda en alquiler y se instala esa misma noche."]
+  ,"libro-conde-montecristo-pacto-eugenie": ["cultura","ficcion: El banquero admite expresamente la condición de libertad que exige su hija a cambio de la firma."]
+  ,"libro-conde-montecristo-contrato-cavalcanti": ["cultura","ficcion: La lectura del contrato reúne a los asistentes antes de la intervención policial."]
+  ,"libro-conde-montecristo-comisario-cavalcanti": ["cultura","ficcion: Ante los reunidos identifica al hombre que busca y comunica la acusación."]
+  ,"libro-conde-montecristo-pasaporte-leon": ["cultura","ficcion: El documento describe a un artista de veinte años que viaja con su hermana."]
+  ,"libro-conde-montecristo-posada-compiegne": ["cultura","ficcion: La disposición de la posada permite a los gendarmes cubrir las dos escaleras."]
 };
