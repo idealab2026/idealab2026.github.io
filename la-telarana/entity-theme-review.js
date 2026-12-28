@@ -17486,4 +17486,9 @@ window.IDEA_TELARANA_THEME_REVIEW = {
   ,"libro-conde-montecristo-selim": ["cultura","ficcion: En el relato de Haydée exige la señal convenida antes de creer el anuncio del perdón."]
   ,"libro-conde-montecristo-anillo-visir": ["cultura","ficcion: El mensajero exhibe la señal de reconocimiento que Sélim reclama."]
   ,"libro-conde-montecristo-suelto-janina": ["cultura","ficcion: La breve noticia que Albert enseña al conde identifica a un oficial francés por el nombre de Fernand."]
+  ,"libro-conde-montecristo-limonada-noirtier": ["cultura","ficcion: La botella de la que había bebido Noirtier queda al alcance de Barrois."]
+  ,"libro-conde-montecristo-plano-caderousse": ["cultura","ficcion: Andrea toma la pluma y explica la posición de las ventanas y las dependencias del servicio."]
+  ,"libro-conde-montecristo-aviso-robo": ["cultura","ficcion: La carta anticipa una intrusión e indica que aumentar la vigilancia ahuyentaría al autor."]
+  ,"libro-conde-montecristo-denuncia-danglars": ["cultura","ficcion: Bajo presión, Caderousse firma una advertencia sobre el pasado del pretendiente de la hija de Danglars."]
+  ,"libro-conde-montecristo-declaracion-caderousse": ["cultura","ficcion: El conde redacta la acusación y el herido la firma. Después añade oralmente el nombre de Cavalcanti."]
 };
