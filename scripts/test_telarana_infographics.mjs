@@ -123,8 +123,19 @@ function locators(poster) {
             assert.deepEqual(locators, [...pages, "Fin p. "+pages.length]);
             return {marks: locators.map((_,i) => i), position: value => locators.indexOf(value)};
         }
-        assert(!locators && !locatorLabel, `F${code}: usar el minutaje público de esta fuente`);
-        return {marks: captions.map(c => seconds(c.time)), position: seconds};
+        const marks = captions.map(c => seconds(c.time));
+        if (code === "94") {
+            // La lámina de F94 se publicó antes de la transcripción. Verificar también su índice original.
+            assert.equal(locatorLabel, "Tiempos de la transcripción hasta la última marca registrada");
+            assert.equal(locators.length, 51);
+            const original = locators.map(seconds);
+            assert.deepEqual(original, [...new Set(marks.filter(t => original.includes(t)))]);
+            assert.equal(original[0], marks[0]);
+            assert.equal(original.at(-1), marks.at(-1));
+        } else {
+            assert(!locators && !locatorLabel, `F${code}: usar el minutaje público de esta fuente`);
+        }
+        return {marks, position: seconds};
     }
     const catalog = JSON.parse(read("la-telarana/progreso-fuentes.json")).sourceCatalog;
     const review = catalog.entries.find(e => e.order === Number(code))?.canonicalDriveReview;
