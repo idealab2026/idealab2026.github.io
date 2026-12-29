@@ -9,6 +9,9 @@ on:
       - 'scripts/test_telarana_ideas.mjs'
       - 'scripts/test_telarana_profiles.mjs'
       - 'scripts/test_telarana_person_bios.mjs'
+      - 'scripts/test_telarana_frattini_core.mjs'
+      - 'scripts/test_telarana_frattini_manual_f70_f74.mjs'
+      - 'linea-historia/estudios-telarana.json'
       - 'scripts/telarana-profile-*.json'
       - 'scripts/audit_telarana_all_entities.mjs'
       - 'scripts/test_telarana_infographics.mjs'
@@ -64,6 +67,10 @@ jobs:
           node scripts/test_telarana_themes.mjs "$BASE_SHA"
           node scripts/test_telarana_ideas.mjs
           node scripts/package-telarana.mjs --check
+      - name: Comprobar datos y referencias de F70–F74
+        run: |
+          node scripts/test_telarana_frattini_core.mjs
+          node scripts/test_telarana_frattini_manual_f70_f74.mjs
       - name: Comprobar fichas de personas, imágenes y atribuciones
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}

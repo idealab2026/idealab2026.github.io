@@ -731,7 +731,7 @@ for(const suffix of ["stmt-shinbet-detecta-5oct","stmt-shinbet-estimacion-0100",
  "F73: informes de la propia agencia indebidamente declarados hechos independientes "+suffix);
 }
 assert(f73Primary.nodes.find(x=>x.id==="f73-shinbet-informe-completo-secreto").note.includes("NO acceso integral")&&
- f73Primary.nodes.find(x=>x.id==="f73-tribunal-fallo-reproducido-2026").note.includes("NO oficial")&&
+ /reproducción no oficial/i.test(f73Primary.nodes.find(x=>x.id==="f73-tribunal-fallo-reproducido-2026")?.note)&&
  f73Primary.nodes.find(x=>x.id==="f73-tribunal-groskopf-distinto-fundamento").note.includes("no la invalidez")&&
  f73Primary.nodes.find(x=>x.id==="f73-hcj31082-09-25").note.includes("audiencia PREVIA"),
  "F73: pérdida de cautelas metodológicas, diferencia de votos o garantía procesal");
@@ -753,7 +753,7 @@ for(const suffix of ["comite-turgeman-2025","sami-turgeman","eyal-zamir","inform
 }
 assert(turgeman.nodes.find(n=>n.id==="f73-idf-25-investigaciones").note.includes("25 investigaciones")&&
  turgeman.nodes.find(n=>n.id==="f73-idf-25-investigaciones").note.includes("NO del resumen oficial")&&
- turgeman.nodes.find(n=>n.id==="f73-idf-limites-revision-turgeman").note.includes("NO examinó")&&
+ /no examinó .*políticas y militares.*ejército.*organismos de seguridad/i.test(turgeman.nodes.find(n=>n.id==="f73-idf-limites-revision-turgeman")?.note)&&
  turgeman.nodes.find(n=>n.id==="f73-idf-observadoras-frontera").note.includes("profesionalmente"),
  "F73: tasa de estudios, límites de mando o valoración de observadoras adulterados");
 for(const suffix of ["idf-seis-concepto","idf-seis-inteligencia","idf-seis-jericho","idf-seis-cultura","idf-seis-brecha","idf-seis-decision-noche","idf-comite-aman","idf-comite-operaciones","idf-comite-mando-sur","idf-comite-division-gaza","idf-comite-aviacion","idf-comite-armada"]){
@@ -820,9 +820,31 @@ for(const id of ["f71-doc-morell-hitler","f71-doc-diarios-medicos","f71-doc-perv
  assert(e&&e.source.startsWith("https://")&&!e.source.includes("youtube.com"),
   "Vínculo documental sin respaldo externo: "+id);
 }
+// Cada revisión añadió relaciones al mismo módulo. El metadato refleja solo el
+// total vigente. Reconstruir cada corte por IDs, sin depender del orden del fichero.
+const cirPdf="https://digirepo.nlm.nih.gov/ext/dw/57320060RX2/PDF/57320060RX2.pdf";
+const doyleAppendix="https://journals.sagepub.com/doi/pdf/10.1177/1478271520053501020#page=8";
+const additions=[
+ [11,["doc-gibbels-morell","doc-gibbels-hitler"]],
+ [14,["doc-cir4-morell","stmt-cir4-vitamultin","stmt-vitamultin-hitler"]],
+ [18,["stmt-hartmann-pervitin","stmt-hartmann-morell","doc-acta-brandt","stmt-brandt-morell"]],
+ [21,["doc-barch-catalogo-vitamultin","doc-schenck-autor-1998","doc-schenck-libro-morell"]],
+ [24,["stmt-doyle-vitamultin-calcium","stmt-doyle-morell","stmt-doyle-pervitin"]]
+];
+for(const [tag,mod] of [["f71",f71],["f74",f74]]){
+ const documented=mod.edges.filter(e=>["hecho_verificado_independiente","hecho_documentado_por_portavoz_citado"].includes(e.claimStatus));
+ const ids=new Set(documented.map(e=>e.id));
+ assert(mod.metadata.independentDocumentaryRelations===documented.length&&ids.size===documented.length,
+   tag+": total documental incoherente o relación repetida");
+ for(const [total,group] of [...additions].reverse()){
+  assert(ids.size===total,tag+": recuento documental incorrecto en el corte de "+total);
+  for(const name of group)assert(ids.delete(tag+"-"+name),tag+": falta el contraste documental "+name);
+ }
+ assert(ids.size===9,tag+": faltan las relaciones anteriores a Gibbels");
+}
 // Cuarta revisión: la historiografía farmacológica no certifica adicción ni causalidad política.
 for(const [tag,module] of [["f71",f71],["f74",f74]]){
- assert(module.metadata.independentDocumentaryRelations===11&&module.metadata.verifiedMinuteReferences===0,
+ assert(module.metadata.transcriptAudioMatched===false&&module.metadata.verifiedMinuteReferences===0,
   tag+": dos contrastes bibliográficos nuevos no implican audio verificado");
  const g=module.nodes.find(n=>n.id===tag+"-estudio-gibbels-1994");
  assert(g?.source==="https://www.ifz-muenchen.de/heftarchiv/1994_2.pdf"&&
@@ -844,26 +866,27 @@ for(const [tag,module] of [["f71",f71],["f74",f74]]){
 for(const [tag,mod] of [["f71",f71],["f74",f74]]){
  const cir=mod.nodes.find(n=>n.id===tag+"-cir4-inteligencia-eeuu");
  const vita=mod.nodes.find(n=>n.id===tag+"-vitamultin");
- assert(cir&&cir.source.includes("cia.gov/readingroom/docs/")&&
-  /cautela|cautel/i.test(cir.note)&&mod.metadata.independentDocumentaryRelations===14,
+ assert(cir?.source===cirPdf+"#page=1"&&/cautela.*recuerdos/i.test(cir.note)&&
+  /fuente principal/i.test(cir.note)&&/no garantiza la veracidad/i.test(cir.note),
   tag+": CIR4 sin procedencia o advertencia crítica");
- assert(vita?.note.includes("4–6")&&vita.note.includes("no queda")===false&&
-  vita.note.includes("no ha sido examinado"),
+ assert(vita?.source===cirPdf+"#page=53"&&/4–6 comprimidos/i.test(vita.note)&&
+  /tampoco acredita la ingesta ni la composición/i.test(vita.note)&&
+  /Wade.*atribuye a Schenck.*ensayo original no se ha cotejado/i.test(vita.note),
   tag+": Vitamultin debe distinguir pauta original de análisis indirecto");
  for(const suffix of ["stmt-cir4-vitamultin","stmt-vitamultin-hitler"]){
   const e=mod.edges.find(x=>x.id===tag+"-"+suffix);
   assert(e&&e.claimStatus==="hecho_documentado_por_portavoz_citado"&&
-   e.confidence==="documentado"&&e.source===cir.source&&/no /i.test(e.note),
+   e.confidence==="documentado"&&e.source===vita?.source&&/no /i.test(e.note),
    tag+": el documento no acredita ingesta ni composición: "+suffix);
  }
  const source=mod.edges.find(x=>x.id===tag+"-doc-cir4-morell");
- assert(source?.claimStatus==="hecho_verificado_independiente"&&
+ assert(source?.claimStatus==="hecho_verificado_independiente"&&source.source===cir?.source&&
   mod.metadata.verifiedMinuteReferences===0&&mod.metadata.transcriptAudioMatched===false,
   tag+": la existencia del documento no confirma la entrevista en audio");
 }
 // Sexta revisión: crítica de fuentes Hartmann 2021 / Brandt 1947 y datación CIR4.
 for(const [tag,mod] of [["f71",f71],["f74",f74]]){
- assert(mod.metadata.independentDocumentaryRelations===18&&mod.metadata.transcriptAudioMatched===false,
+ assert(mod.metadata.verifiedMinuteReferences===0&&mod.metadata.transcriptAudioMatched===false,
   tag+": bibliografía adicional no acredita verificación de audio");
  const h=mod.nodes.find(n=>n.id===tag+"-hartmann-2021");
  const k=mod.nodes.find(n=>n.id===tag+"-karl-brandt");
@@ -880,7 +903,8 @@ for(const [tag,mod] of [["f71",f71],["f74",f74]]){
   tag+": falta registro judicial de la declaración");
  const vita=mod.nodes.find(n=>n.id===tag+"-vitamultin");
  const e=mod.edges.find(e=>e.id===tag+"-stmt-cir4-vitamultin");
- assert(vita?.note.includes("fecha no demuestra")&&e?.note.includes("datación propia de la pauta no queda acreditada"),
+ assert(/consulta del 4 de mayo de 1944.*día siguiente/i.test(vita?.note)&&
+  /fecha no demuestra cuándo empezó/i.test(vita?.note)&&/sin indicar cuándo comenzó/i.test(e?.note),
   tag+": el ECG 4/05/1944 no permite fechar exactamente la pauta Vitamultin");
 }
 // Séptima revisión: catálogo archivístico ≠ fórmula química o ingestión; bibliografía ≠ páginas comprobadas.
@@ -894,7 +918,7 @@ for(const [tag,mod] of [["f71",f71],["f74",f74]]){
   tag+": el catálogo no demuestra la composición de Vitamultin");
  assert(book?.source==="https://www.ncbi.nlm.nih.gov/nlmcatalog/100935363"&&
   author?.source===book.source&&book.note.includes("no se adopta")&&
-  mod.metadata.independentDocumentaryRelations===21,
+  /no demuestra las afirmaciones farmacológicas/i.test(book.note),
   tag+": existencia de la monografía confundida con prueba del análisis químico");
  for(const suffix of ["doc-barch-catalogo-vitamultin","doc-schenck-autor-1998","doc-schenck-libro-morell"]){
   const e=mod.edges.find(e=>e.id===tag+"-"+suffix);
@@ -910,9 +934,10 @@ for(const [tag,mod] of [["f71",f71],["f74",f74]]){
 for(const [tag,mod] of [["f71",f71],["f74",f74]]){
  const article=mod.nodes.find(n=>n.id===tag+"-doyle-2005");
  const inj=mod.nodes.find(n=>n.id===tag+"-vitamultin-calcium");
- assert(article?.source.includes("www.rcpe.ac.uk/journal/issue/")&&article.note.includes("Irving")&&
-  inj?.note.includes("no proporciona")&&inj.note.includes("metanfetamina")&&
-  mod.metadata.independentDocumentaryRelations===24,tag+": incompleta la advertencia de procedencia Doyle");
+ assert(article?.source===doyleAppendix&&article.note.includes("Irving")&&
+  inj?.source===doyleAppendix&&/no proporciona un análisis químico/i.test(inj.note)&&
+  inj.note.includes("metanfetamina")&&inj.note.includes("Irving")&&/no permite inferir la composición/i.test(inj.note),
+  tag+": incompleta la advertencia de procedencia Doyle");
  for(const id of ["stmt-doyle-vitamultin-calcium","stmt-doyle-morell","stmt-doyle-pervitin"]){
   const e=mod.edges.find(e=>e.id===tag+"-"+id);
   assert(e?.claimStatus==="hecho_documentado_por_portavoz_citado"&&e.confidence==="documentado"&&
@@ -920,6 +945,23 @@ for(const [tag,mod] of [["f71",f71],["f74",f74]]){
  }
  assert(mod.metadata.verifiedMinuteReferences===0&&!mod.metadata.transcriptAudioMatched,
   tag+": lectura bibliográfica no valida audio del podcast");
+}
+// Las dos entrevistas médicas comparten los IDs canónicos de F71 en la
+// vista visual. Las fuentes externas no llevan minutaje del pódcast.
+for(const [number,mod] of [[71,f71],[73,f73],[74,f74]]){
+ const tag="f"+number+"-";
+ const visual=JSON.parse(read("la-telarana/analisis-fuente/f"+number+"-analysis-map.json"));
+ const rows=[...mod.nodes,...mod.edges].filter(e=>number===73
+   ? ["tribunal-fallo-reproducido-2026","idf-limites-revision-turgeman"].includes(e.id.slice(tag.length))
+   : e.source?.startsWith(cirPdf+"#")||e.source===doyleAppendix);
+ assert(rows.length===(number===73?2:10),tag+"faltan referencias externas revisadas");
+ for(const row of rows){
+  const id=number===74?row.id.replace(/^f74-/,"f71-"):row.id;
+  const entries=visual.entries.filter(e=>e.id===id);
+  const e=entries[0];
+  assert(entries.length===1&&e.mode==="externo"&&e.index===null&&!e.range&&!e.locatorTime&&
+   e.url===row.source&&e.detail===row.note,tag+"el análisis visual discrepa del grafo en "+id);
+ }
 }
 for(const id of ["f71-mention-fuga","f74-mention-fuga"]){
  const e=[...f71.edges,...f74.edges].find(x=>x.id===id);
