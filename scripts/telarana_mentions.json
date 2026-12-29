@@ -2196,6 +2196,12 @@
           "reason": "Uso común de sistema en un contexto económico, político o informático. No se nombra el libro de Mario Conde."
         },
         {
+          "key": "F75/1042/60/1042/64/bbfca8f9d018191e",
+          "text": "José",
+          "entity": "f75-dia-de-san-jose",
+          "reason": "A las 02:12:00 se habla de celebrar el día de San José con una paella. El nombre forma parte de la festividad y no identifica a José, hijo de Jacob."
+        },
+        {
           "key": "F75/1094/76/1094/84/d0c908b982c57469",
           "text": "la clave",
           "discard": true,
