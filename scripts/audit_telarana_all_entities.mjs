@@ -481,7 +481,11 @@ for(const [id,item] of Object.entries(media)){
   item.image==="./entity-media/state-briefing-20221115.webp"&&item.author==="U.S. Department of State";
  const federalReference=federalRecordSources.get(item.image);
  const federalRecord=federalReference?.[0]===credit.href&&federalReference[1]===item.author;
- const federal=(dojAlKassarVerdict||nurembergTranscript||nasaEclipse||fedFischerG30||independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCycleSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum||stateBriefing||federalRecord)&&
+ const fedBricker=id==="libro-libertad-igualdad-jesse-bricker"&&item.kind==="portrait"&&
+  credit.href==="https://www.federalreserve.gov/econres/jesse-bricker.htm"&&
+  item.image==="./entity-media/perfil-74ebef75eb0f2c17.webp"&&
+  item.author==="Board of Governors of the Federal Reserve System"&&item.provider===item.author;
+ const federal=(fedBricker||dojAlKassarVerdict||nurembergTranscript||nasaEclipse||fedFischerG30||independentExpenditure||fecAdvisory||blaschkeReport||whiteHouse||usaid||gao||govinfo||campDavid||dojTestimony||fecFiling||fecExcerpt||fecFundSummary||fecCycleSummary||fecCommittee||eisenhowerArchive||rossiniOpinion||dojUsaid||fedTriffin||fedFleet||clintonForum||stateBriefing||federalRecord)&&
   item.license==="Public domain"&&Boolean(item.author?.trim()&&item.caption?.trim());
  const loc=credit.origin==="https://www.loc.gov"&&credit.pathname==="/item/03009965/"&&
   item.image==="./entity-media/archivo-stoughton-1893.webp"&&item.license==="Public domain"&&
