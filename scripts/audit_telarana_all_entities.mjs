@@ -732,7 +732,7 @@ const report=data.nodes.map(n=>{
  const imageStatus=media[n.id]?"archivo_con_licencia":n.photo?"imagen_registrada":
   wikipediaReview[n.id]?"wikipedia_revisada_sin_imagen":
   portraits[n.id]||p?.portrait||(n.kind==="Persona"&&portraitTitles.has(key))?"wikipedia_pendiente_de_carga":"sin_imagen";
- return {id:n.id,name:n.name,kind:n.kind,topic:n.topic3d||"",issues,priority,imageStatus,wikipediaImageReview:wikipediaReview[n.id]||null,
+ return {id:n.id,name:n.name,kind:n.kind,topic:n.topic3d||"",issues,priority,imageStatus,imageKind:media[n.id]?.kind||null,wikipediaImageReview:wikipediaReview[n.id]||null,
   biography:{status:independent?"con_referencia":"sin_referencia_independiente",length:String(p?.who||curated?.text||n.subtitle||"").length},
   sourceClaims:entries.length,genericClaims:bad.length,allegationTerms:sensitive.length,
   podcastNotes:notes.length,genericPodcastNotes:vaguePodcastNotes.length,sensitivePodcastNotes:sensitivePodcastNotes.length,duplicatedPodcastNotes,baseNoteVague:genericNodeNote,baseNoteSensitive:sensitiveNodeNote,archiveSensitive:sensitiveOneNoteArchive,hasOneNoteArchive:archiveHasProvenance,edges:ownEdges.length,mentions,independentlyClassifiedEdges:reliableEdges,
