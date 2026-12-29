@@ -710,8 +710,8 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-50-miguel-de-lys-revision.js?v=20261205-f50-texto251787"></script>
 <script src="./fuentes-70-74-frattini-inicial.js?v=20261229-f70"></script>
 <script src="./fuente-75-lorenzo-ramirez.js?v=20261205-f75"></script>
-<script src="./photo-catalog.js?v=20261229-perfiles-h"></script>
-<script src="./person-biographies.js?v=20261229-perfiles-h"></script>
+<script src="./photo-catalog.js?v=20261229-perfiles-i"></script>
+<script src="./person-biographies.js?v=20261229-perfiles-i"></script>
 <script src="./personas-fuentes-18-21.js?v=20261110-revision0910"></script>
 <script src="./personas-fuentes-09-10.js?v=20261205-referencia-wikipedia"></script>
 <script src="./personas-fuentes-11-12.js?v=20261110-revision1112-1"></script>
@@ -1250,6 +1250,20 @@ function load(){
    source:"https://www.comillas.edu/tradicion-de-excelencia/luis-de-molina/"
   }]
  });
+ // Faria enumera a Strada en el capítulo 16. La afiliación consta en la biografía externa.
+ const strada=data.nodes.find(n=>n.id==="libro-conde-montecristo-strada");
+ if(strada){
+  strada.religiousOrder="f105-jesuitas";
+  mergeNewEpisode({
+   metadata:{id:"treccani-famiano-strada",title:"Treccani · Famiano Strada"},
+   nodes:[],edges:[{
+    id:"biografia-strada-sj",a:strada.id,b:strada.religiousOrder,type:"Pertenencia",
+    confidence:"documentado",claimStatus:"documentado",
+    note:"Famiano Strada ingresó en la Compañía de Jesús en 1591, según Treccani. El capítulo 16 solo menciona su apellido entre los autores que leyó Faria.",
+    source:"https://www.treccani.it/enciclopedia/famiano-strada/"
+   }]
+  });
+ }
  // Cargar las menciones revisadas después de las fichas que originaron cada identidad.
  for(const [code,doc] of Object.entries(window.IDEA_TELARANA_PASSAGE_REVIEWS||{})){
   // El filtro debe recibir ambos extremos con los mismos identificadores del grafo.

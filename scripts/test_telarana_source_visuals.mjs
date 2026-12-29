@@ -331,6 +331,10 @@ for(const person of joined.nodes.filter(n=>n.kind==="Persona")){
  const profile=[person.subtitle,person.note,person.verifiedBiography?.text,...(person.podcastNotes||[]).map(o=>o.text)].join(" ");
  if(/\bjesuita\b|\bS\.\s*J\./i.test(profile)&&!person.nonMemberReason)jesuits.add(person.id);
 }
+const stradaId="libro-conde-montecristo-strada";
+assert.equal(joined.nodes.find(n=>n.id===stradaId)?.religiousOrder,society);
+jesuits.add(stradaId);
+assert.equal(affiliations(joined.edges,stradaId)[0]?.source,"https://www.treccani.it/enciclopedia/famiano-strada/");
 for(const id of jesuits)assert.equal(affiliations(joined.edges,id).length,1,"Revisar pertenencia jesuita de "+id);
 for(const id of ["f105-kepler","libro-sapiens-galileo-galilei","f106-pau","f107-cat2","f42-jesus"])
  assert.equal(affiliations(joined.edges,id).length,0,"La mera relación con los jesuitas no indica pertenencia");
