@@ -51,6 +51,19 @@ for(let i=0;i<5;i++){
  assert.equal(row.analysisCoverage.signals.relations,mod.edges.length,"Catálogo de relaciones desincronizado F"+order);
  assert.equal(row.analysisCoverage.signals.independentChecks,documented,"Catálogo de contrastes desincronizado F"+order);
  assert(row.tracking.audioVerified===false&&row.tracking.complete===false&&row.tracking.inReview===true,"Fuente cerrada sin audio cotejado F"+order);
+ if(order===70){
+  const node=id=>mod.nodes.find(n=>n.id===id);
+  const prefect=node("f70-martinez-somalo");
+  assert.match(prefect.source,/^https:\/\/www\.vatican\.va\/.+martinez-somalo/);
+  assert.match(prefect.subtitle,/1992.*2004/);
+  assert.doesNotMatch(prefect.subtitle,/1994|90\.000|sobre con efectivo/);
+  assert.match(prefect.note,/21\/01\/1992.*11\/02\/2004/);
+  const decision=node("f70-fallo-dauray-2015");
+  assert.match(decision.source,/^https:\/\/www\.courts\.ri\.gov\/Opinions\//);
+  assert.match(decision.note,/falta de legitimación activa de Dauray/iu);
+  assert.match(decision.note,/revoca.*honorarios/iu);
+  assert.match(decision.note,/no es confirmación de sus presuntos sobornos/iu);
+ }
  allNodes+=mod.nodes.length;allEdges+=mod.edges.length;
 }
 console.log("OK: 5 fuentes; "+allNodes+" nodos, "+allEdges+" aristas; atribución, procedencia, audio y recuentos validados");

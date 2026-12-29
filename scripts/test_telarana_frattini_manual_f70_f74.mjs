@@ -68,8 +68,13 @@ for(let i=0;i<videos.length;i++){
    "La transcripción manual de F"+n+" no está registrada como recibida");
  assert(row.tracking.transcriptCharactersReadBack>100000&&row.tracking.manualTimestampMarkers===expectedMarkers[i],
    "F"+n+": texto insuficiente o marcadores no reconciliados");
- assert(row.tracking.timecodedTranscriptStoredInDrive===false&&row.tracking.manualTranscriptTimecodedInNativeDoc,
-   "No confundir Google Doc manual con archivo TXT separado de NotebookLM");
+ // El documento manual y la importación temporizada de YouTube ya coexisten.
+ const tr=row.tracking;
+ assert(tr.manualTranscriptTimecodedInNativeDoc===true&&tr.timecodedTranscriptStoredInDrive===true&&
+   tr.timecodedTranscriptSource==="YouTube"&&tr.timecodedTranscriptContentImported===true&&
+   tr.timecodedTranscriptReadbackVerified===true&&tr.timecodedTranscriptCharactersReadBack>0&&
+   tr.timecodedTranscriptSegments===expectedMarkers[i]&&tr.timecodedTranscriptAudioVerified===false,
+   "F"+n+": comprobar por separado el documento manual, el texto temporizado y el audio pendiente");
  assert(row.tracking.audioVerified===false&&row.tracking.complete===false&&row.tracking.inReview===true,
    "F"+n+" no puede cerrarse por el solo hecho de disponer de texto");
  assert(review.transcriptDocHasFullText&&review.verifiedMinuteReferences===0&&!review.reviewComplete,
@@ -243,7 +248,8 @@ const oboloClaims=[
 for(const [id,time] of oboloClaims){
  const node=f70.nodes.find(x=>x.id===id);
  assert(node?.podcastNotes?.some(p=>p.timeSec===time&&p.status.includes("sin_cotejo_audio"))&&
- node.note.includes("audio")&&node.source.includes("youtube.com/watch?v="),
+ /audio (?:no cotejado|y hablante aún sin verificación)/iu.test(node.note)&&
+ node.source==="https://www.youtube.com/watch?v="+videos[0]+"&t="+time+"s",
  "F70: 3 menciones no pueden darse como minuto cotejado: "+id);
 }
 for(const id of ["f70-alleg-obolo-50-episodio","f70-alleg-obolo-50-fondo",
@@ -392,7 +398,7 @@ assert(f70.edges.find(e=>e.id==="f70-doc-canon-1302-reportaje")?.claimStatus==="
 const n70=id=>f70.nodes.find(n=>n.id===id),e70=id=>f70.edges.find(e=>e.id===id);
 const mee=n70("f70-gabrielle-mee"),court=n70("f70-fallo-dauray-2015"),claim90=n70("f70-berry-afirm-martinez-90k-2013"),ncr13=n70("f70-ncr-berry-2013");
 assert(mee?.source.includes("courts.ri.gov")&&mee.note.includes("60 M USD")&&
- court?.note.includes("FALTA DE LEGITIMACIÓN")&&
+ /falta de legitimación activa de Dauray/iu.test(court?.note)&&/revoca la condena procesal de honorarios/iu.test(court?.note)&&
  court?.note.includes("1,21 M USD")&&court?.note.includes("590.000 USD")&&
  court?.note.includes("400.000 USD")&&
  ncr13?.source.includes("ncronline.org")&&claim90?.note.includes("NO documento bancario")&&
