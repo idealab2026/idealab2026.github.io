@@ -156,6 +156,10 @@ for(const [id,item] of Object.entries(media)){
  assert(!["Persona anonimizada","Afirmación de entrevista","Alegación no verificada"].includes(node.kind), "Imagen improcedente en "+id);
  assert.equal(ctx.displayPhoto(node),item.image,"El lector de producción rechaza la imagen de "+id);
  const credit=new URL(item.source);
+ const latorreUimp=id==="f99-lt"&&item.kind==="portrait"&&
+  credit.href==="https://theconversation.com/jose-ignacio-latorre-experto-mundial-en-ia-y-cuantica-me-da-rabia-morirme-288856"&&
+  item.image==="./entity-media/perfil-0140be849ad03997.webp"&&item.license==="CC BY 4.0"&&
+  item.author==="The Conversation"&&item.provider===item.author;
  const commons=credit.origin==="https://commons.wikimedia.org"&&credit.pathname.startsWith("/wiki/File:");
  const museum=credit.origin==="https://clevelandart.org"&&/^\/art\/[a-z0-9.]+$/.test(credit.pathname)&&item.image.startsWith("./");
  const metId=credit.pathname.match(/^\/art\/collection\/search\/([0-9]+)$/)?.[1];
@@ -671,7 +675,7 @@ for(const [id,item] of Object.entries(media)){
   item.author==="Origen de los datos: Portal de la Transparencia de la Administración General del Estado";
  const factualReference=factualReferenceSources.get(item.image);
  const factualMetadata=factualReference?.[0]===credit.href&&factualReference[1]===item.author&&item.license==="Public domain";
- assert(commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||grec1807||loQueSomosExtract||aiAntiquityByline||phoenixAgent||crossrefBibliography||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf||readingSurvey||factualMetadata,"Falta una ficha pública de procedencia y licencia: "+id);
+ assert(latorreUimp||commons||deepseekLogo||gssLaw||dgseDecree||gndAuthority||grec1807||loQueSomosExtract||aiAntiquityByline||phoenixAgent||crossrefBibliography||nlmBibliography||shamirErratum||ausbancDecision||webbByline||pewAmericanJews||pewReligiousMajorities||cnmvDelisting||moncloaExtract||moncloaYak||moncloaPress||ceutaDelegation||euCharter||museum||openCollection||munichManuscript||alexandrinusFacsimile||sallierFacsimile||boe||boeExtract||boePublicationPage||boeArchive||boeManosLimpias||boeStc34||gazette||boeHerrero||senate||senateSignature||congress||navarra||pares||borme||bormePdf||bormeLiquidator||bormeAldama||bormeDolset||rijks||article||eu||euBaud||israelBasicLaw||federal||loc||historical||iaea||tacitus||norwayReport||ukCourt||ukOpenJustice||ukParliamentQuote||ukCssf||readingSurvey||factualMetadata,"Falta una ficha pública de procedencia y licencia: "+id);
  // Declaración del archivo para este retrato en Flickr Commons, distinta de una cesión CC0.
  const archivoSinaloa=id==="f76-americo-castro"&&item.kind==="portrait"&&
   credit.href==="https://commons.wikimedia.org/wiki/File:AMERICO_CASTRO_1885_CRITICO_ESPA%C3%91OL_(13451217465).jpg"&&
