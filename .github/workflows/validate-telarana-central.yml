@@ -6,6 +6,7 @@ on:
       - 'scripts/load-telarana-graph.mjs'
       - 'scripts/package-telarana.mjs'
       - 'scripts/test_telarana_themes.mjs'
+      - 'scripts/test_telarana_ideas.mjs'
       - 'scripts/test_telarana_profiles.mjs'
       - 'scripts/test_telarana_person_bios.mjs'
       - 'scripts/telarana-profile-*.json'
@@ -61,6 +62,7 @@ jobs:
         run: |
           node scripts/test_telarana_3d.mjs
           node scripts/test_telarana_themes.mjs "$BASE_SHA"
+          node scripts/test_telarana_ideas.mjs
           node scripts/package-telarana.mjs --check
       - name: Comprobar fichas de personas, imágenes y atribuciones
         env:
