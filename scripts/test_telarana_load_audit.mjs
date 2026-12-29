@@ -136,6 +136,25 @@ for(const mod of [ctx.window.IDEA_TELARANA_PODCAST_150,
 }
 assert(!allowedHosts.has("example-attacker.invalid"),"No se deben permitir dominios arbitrarios");
 
+// Probar el enlace que se muestra junto a la nota, además del catálogo de dominios.
+const panelStart=inner.indexOf("function showEntityNote(");
+const panelEnd=inner.indexOf("\n}",inner.indexOf("function podcastSourceLink("));
+assert(panelStart>0&&panelEnd>panelStart&&inner.includes("else if(obj.note&&scope===null){showEntityNote(p,obj)}"));
+const renderNote=vm.runInNewContext(inner.slice(panelStart,panelEnd+2)+"\nshowEntityNote",{
+ URL,N:(tag,text)=>({tag,text})
+});
+function noteLinks(node){
+ const children=[];
+ renderNote({append:el=>children.push(el)},node);
+ assert.equal(children[0].text,node.note);
+ return children.filter(el=>el.tag==="a").map(el=>el.href);
+}
+const tablet=ctx.data.nodes.find(n=>n.id==="f71-vitamultin");
+assert.deepEqual(noteLinks(tablet),["https://digirepo.nlm.nih.gov/ext/dw/57320060RX2/PDF/57320060RX2.pdf#page=53"]);
+assert.deepEqual(noteLinks({...tablet,podcastNotes:[{source:tablet.source}]}),[]);
+for(const source of ["https://example-attacker.invalid/", "http://digirepo.nlm.nih.gov/", "https://youtu.be/1234"])
+ assert.deepEqual(noteLinks({...tablet,source}),[]);
+
 const summary=audit.reduce((n,r)=>n+r.added,0);
 assert.equal(summary,ctx.data.nodes.length,"Las altas de cada etapa no cuadran con el total");
 const ids=new Set(ctx.data.nodes.map(n=>n.id));

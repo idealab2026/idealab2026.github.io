@@ -710,8 +710,8 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-50-miguel-de-lys-revision.js?v=20261205-f50-texto251787"></script>
 <script src="./fuentes-70-74-frattini-inicial.js?v=20261229-contraste-f71-f74"></script>
 <script src="./fuente-75-lorenzo-ramirez.js?v=20261205-f75"></script>
-<script src="./photo-catalog.js?v=20261229-perfiles-q"></script>
-<script src="./person-biographies.js?v=20261229-perfiles-q"></script>
+<script src="./photo-catalog.js?v=20261229-perfiles-r"></script>
+<script src="./person-biographies.js?v=20261229-perfiles-r"></script>
 <script src="./personas-fuentes-18-21.js?v=20261110-revision0910"></script>
 <script src="./personas-fuentes-09-10.js?v=20261205-referencia-wikipedia"></script>
 <script src="./personas-fuentes-11-12.js?v=20261110-revision1112-1"></script>
@@ -1497,6 +1497,12 @@ function youtubeTimeLabel(sec){
  var hh=Math.floor(sec/3600),mm=Math.floor((sec%3600)/60),ss=sec%60;
  return(hh?String(hh)+":":"")+String(mm).padStart(hh?2:1,"0")+":"+String(ss).padStart(2,"0")
 }
+function showEntityNote(panel,obj){
+ panel.append(N("p",obj.note));
+ if(!obj.source||/^https:\/\/(?:www\.)?(?:youtube\.com|youtu\.be)\//i.test(obj.source))return;
+ if((obj.podcastNotes||[]).some(note=>note.source===obj.source))return;
+ podcastSourceLink(panel,obj.source,"Consultar documento de la ficha ↗");
+}
 function podcastSourceLink(parent,url,title){
  var parsed;try{parsed=new URL(String(url||""))}catch(e){return}
  if(parsed.protocol!=="https:")return;
@@ -1954,6 +1960,7 @@ var media=entityImage(obj),legacyPage=photoPages.get(obj.id);
 if(media||legacyPage){
  var cc=media&&/^CC (BY(?:-SA|-NC(?:-SA)?)?) ([1-4]\.\d)(?: ([a-z]+))?$/i.exec(media.license||"");
  var licenseHref=cc?"https://creativecommons.org/licenses/"+cc[1].toLowerCase()+"/"+cc[2]+"/"+(cc[3]?cc[3].toLowerCase()+"/":""):null;
+ if(media?.source==="https://www.federalreserve.gov/econres/jesse-bricker.htm")licenseHref="https://www.federalreserve.gov/disclaimer.htm";
  if(media?.license==="OGL 3")licenseHref="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/";
  if(media?.license==="CC0 1.0")licenseHref="https://creativecommons.org/publicdomain/zero/1.0/";
  if(media?.license==="OPL 3.0")licenseHref="https://www.parliament.uk/site-information/copyright/open-parliament-licence/";
@@ -1986,7 +1993,7 @@ if(media||legacyPage){
 }var category=window.IdeaLabSourceFilters.entityType(obj);p.append(N("span",category,"badge"));if(obj.kind&&obj.kind!==category)p.append(N("span","Subtipo: "+obj.kind,"badge"));
 var badgeText=(obj.kind==="Persona"&&biographyCatalog().curated?.[obj.id]?.role)||obj.subtitle;
 if(badgeText)p.append(N("span",badgeText,"badge"));
-if(obj.kind==="Persona"){showPersonBiography(p,obj);showPersonResearch(p,obj)}else{var scope=activeEvidenceSources();if(obj.archiveNote&&(scope===null||scope.has("archive:onenote"))){p.append(N("div","Texto original de OneNote · material sin verificar","source-hint original-label"));p.append(N("div",obj.archiveNote,"original-note"))}else if(obj.note&&scope===null){p.append(N("p",obj.note))}var notes=scopedEvidence(obj.podcastNotes);showPodcastNotes(p,notes,scope===null?undefined:"Qué dicen las fuentes seleccionadas");if(scope!==null&&!notes.length)p.append(N("p","No hay declaraciones específicas extraídas para esta entidad en las fuentes seleccionadas.","source-hint"))}if(activeEvidenceSources()===null&&obj.source&&!/^https:\/\//.test(obj.source))p.append(N("p","Fuente de ficha: "+obj.source,"source-hint"));showTimelineForNode(p,obj);showNodeRelationships(p,obj);}
+if(obj.kind==="Persona"){showPersonBiography(p,obj);showPersonResearch(p,obj)}else{var scope=activeEvidenceSources();if(obj.archiveNote&&(scope===null||scope.has("archive:onenote"))){p.append(N("div","Texto original de OneNote · material sin verificar","source-hint original-label"));p.append(N("div",obj.archiveNote,"original-note"))}else if(obj.note&&scope===null){showEntityNote(p,obj)}var notes=scopedEvidence(obj.podcastNotes);showPodcastNotes(p,notes,scope===null?undefined:"Qué dicen las fuentes seleccionadas");if(scope!==null&&!notes.length)p.append(N("p","No hay declaraciones específicas extraídas para esta entidad en las fuentes seleccionadas.","source-hint"))}if(activeEvidenceSources()===null&&obj.source&&!/^https:\/\//.test(obj.source))p.append(N("p","Fuente de ficha: "+obj.source,"source-hint"));showTimelineForNode(p,obj);showNodeRelationships(p,obj);}
 else{obj=displayRelationForScope(obj);p.append(N("h2",obj.type||"Relación"));p.append(N("span",(getNode(obj.a)||{}).name+" ↔ "+(getNode(obj.b)||{}).name,"badge"));p.append(N("span",relationStatusLabel(obj),"badge"));showRelationshipEndpoints(p,obj);var hasEvidence=showRelationshipEvidence(p,obj);if(obj.note&&!hasEvidence)p.append(N("p",obj.note));if(!hasEvidence&&Array.isArray(obj.relatedTypes)&&obj.relatedTypes.length){var tags=N("p","Otros tipos de vínculo descritos: "+obj.relatedTypes.join(" · "),"source-hint");p.append(tags)}showPodcastNotes(p,obj.podcastNotes);if(obj.source&&!hasEvidence){var src=N("p");src.append(N("span","Fuente: "));podcastSourceLink(src,obj.source,/^(https:\/\/)?(www\.)?(youtube\.com|youtu\.be)\//i.test(obj.source)?"Abrir minuto de la relación":"Consultar documento de evidencia");if(!/^https:\/\//.test(obj.source))src.append(N("span",obj.source));p.append(src)}}
 }
 // Solo lectura: no existen acciones de editar o eliminar.
