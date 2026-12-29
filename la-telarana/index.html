@@ -710,8 +710,8 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-50-miguel-de-lys-revision.js?v=20261205-f50-texto251787"></script>
 <script src="./fuentes-70-74-frattini-inicial.js?v=20261205-f72"></script>
 <script src="./fuente-75-lorenzo-ramirez.js?v=20261205-f75"></script>
-<script src="./photo-catalog.js?v=20261229-perfiles-d"></script>
-<script src="./person-biographies.js?v=20261229-perfiles-d"></script>
+<script src="./photo-catalog.js?v=20261229-perfiles-e"></script>
+<script src="./person-biographies.js?v=20261229-perfiles-e"></script>
 <script src="./personas-fuentes-18-21.js?v=20261110-revision0910"></script>
 <script src="./personas-fuentes-09-10.js?v=20261205-referencia-wikipedia"></script>
 <script src="./personas-fuentes-11-12.js?v=20261110-revision1112-1"></script>
@@ -1595,13 +1595,9 @@ function showPersonBiography(panel,node){
   citation(independent.source,independent.sourceTitle);
   panel.append(section);return;
  }
- var role=String(node.subtitle||"").trim();
- var usableRole=role&&!/^perfil citado en el episodio$/i.test(role);
  var awaiting=biographyPage(node);
- context.textContent=usableRole?
-  "Perfil profesional registrado: "+role+".":"Aún no hay una reseña biográfica independiente de identidad confirmada.";
  var note=N("div",awaiting?"Consultando biografía pública independiente…":
-  "Biografía externa pendiente de identificar o verificar. No se atribuyen nacionalidad, residencia ni trayectoria a partir de una entrevista.","biography-limited");
+  "Biografía pendiente de verificación. Las menciones de la fuente figuran a continuación.","biography-limited");
  section.append(note);panel.append(section);
  if(!awaiting||typeof fetch!=="function")return;
  getIndependentBiography(node).then(function(result){
@@ -1956,7 +1952,9 @@ if(media||legacyPage){
  }
  if(media?.license==="MIT"&&media.image==="./entity-media/deepseek-logotipo-oficial.webp")licenseHref="./entity-media/deepseek-logotipo-licencia.txt";
  var credit=N("div",null,"photo-credit");
- var imageSource=N("a",media?[media.caption||"Imagen",media.author,media.provider||"Wikimedia Commons",licenseHref?null:media.license].filter(Boolean).join(" · "):"Imagen y licencia · Wikimedia Commons");
+ var kindLabel=media?.kind==="document"?"Documento o imagen de contexto":media?.kind==="representation"?"Representación":null;
+ if(kindLabel)img.alt=kindLabel+" · "+obj.name+" · "+(media.caption||"");
+ var imageSource=N("a",media?[kindLabel,media.caption||"Imagen",media.author,media.provider||"Wikimedia Commons",licenseHref?null:media.license].filter(Boolean).join(" · "):"Imagen y licencia · Wikimedia Commons");
  imageSource.href=media?media.source:legacyPage;imageSource.target="_blank";imageSource.rel="noopener noreferrer";credit.append(imageSource);
  if(licenseHref){
   var licenseLink=N("a",media.license);

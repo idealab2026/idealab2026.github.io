@@ -222,7 +222,18 @@ jobs:
         run: node scripts/test_telarana_rockefeller_usaid.mjs
       - name: Validar la red documentada de USAID y sus acontecimientos
         run: node scripts/test_telarana_usaid_contexto.mjs
-      - name: Auditar las 527 entidades del grafo y generar informe individual
+      - name: Comprobar las reseñas, los retratos y las incidencias de cada persona
+        env:
+          BASE_SHA: ${{ github.event.before }}
+        run: node scripts/test_telarana_profiles.mjs "$BASE_SHA" --report
+      - name: Conservar informe de perfiles
+        uses: actions/upload-artifact@v4
+        with:
+          name: telarana-perfiles
+          path: audit-results/telarana-profiles.json
+          retention-days: 14
+          if-no-files-found: error
+      - name: Auditar todas las entidades del grafo y generar informe individual
         run: node scripts/audit_telarana_all_entities.mjs
       - name: Conservar informe de auditoría de entidades como artefacto
         uses: actions/upload-artifact@v4
