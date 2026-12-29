@@ -710,8 +710,8 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-50-miguel-de-lys-revision.js?v=20261205-f50-texto251787"></script>
 <script src="./fuentes-70-74-frattini-inicial.js?v=20261229-contraste-f71-f74"></script>
 <script src="./fuente-75-lorenzo-ramirez.js?v=20261205-f75"></script>
-<script src="./photo-catalog.js?v=20261229-perfiles-r"></script>
-<script src="./person-biographies.js?v=20261229-perfiles-r"></script>
+<script src="./photo-catalog.js?v=20261229-perfiles-s"></script>
+<script src="./person-biographies.js?v=20261229-perfiles-s"></script>
 <script src="./personas-fuentes-18-21.js?v=20261110-revision0910"></script>
 <script src="./personas-fuentes-09-10.js?v=20261205-referencia-wikipedia"></script>
 <script src="./personas-fuentes-11-12.js?v=20261110-revision1112-1"></script>
@@ -1960,6 +1960,7 @@ var media=entityImage(obj),legacyPage=photoPages.get(obj.id);
 if(media||legacyPage){
  var cc=media&&/^CC (BY(?:-SA|-NC(?:-SA)?)?) ([1-4]\.\d)(?: ([a-z]+))?$/i.exec(media.license||"");
  var licenseHref=cc?"https://creativecommons.org/licenses/"+cc[1].toLowerCase()+"/"+cc[2]+"/"+(cc[3]?cc[3].toLowerCase()+"/":""):null;
+ if(media?.image==="./entity-media/perfil-2de42eb98c366049.webp")licenseHref="https://www.flickr.com/commons/usage/";
  if(media?.source==="https://www.federalreserve.gov/econres/jesse-bricker.htm")licenseHref="https://www.federalreserve.gov/disclaimer.htm";
  if(media?.license==="OGL 3")licenseHref="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/";
  if(media?.license==="CC0 1.0")licenseHref="https://creativecommons.org/publicdomain/zero/1.0/";
