@@ -650,6 +650,15 @@ for(const code of archiveReadings){
    assert(![286,732,760,761,1521,1681].some(index=>cubre("f50-claudio",index)));
   }
  }
+ if(code==="75"){
+  const holiday="f75-dia-de-san-jose";
+  const entry=map.entries.find(e=>e.id===holiday);
+  assert.equal(joined.nodes.find(n=>n.id===holiday)?.kind,"Acontecimiento","F75 se refiere a una festividad");
+  assert.equal(entry?.subtitle,"Acontecimiento");
+  assert.equal(lines[entry.index].time,"02:12:00");
+  const span=entry.spans[0];
+  assert.equal(lines[span.index].text.slice(span.start,span.end).toLowerCase(),"día de san josé");
+ }
  const active=joined.tracker.filter(joined.nodes,joined.edges,["f"+code]);
  const ev=[...graphIdeas.values()].flatMap(i=>i.evidence.filter(e=>e.sourceId===F).map(e=>[i.id,e]));
  const ids={entidad:active.nodes.map(x=>x.id),relacion:active.edges.map(x=>x.id),idea:ev.map(([id])=>id),acontecimiento:progress.timeline.eventsBySource[code]||[]};
