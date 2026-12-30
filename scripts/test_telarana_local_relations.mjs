@@ -140,8 +140,8 @@ assert.equal(service.wrapRelationLabel(longWord,18).join(""),longWord,"Palabra s
 
 // Caso real del Duque de Lerma: los nombres y subtítulos largos deben verse completos en cada tarjeta.
 const lermaCards=[
- {id:"f04-rey",name:"Felipe III",kind:"Persona",subtitle:"Rey de España (1598–1621)"},
- {id:"f04-compraventas",name:"Compraventas de propiedades de Lerma a la Corona (1601)",kind:"Acontecimiento",subtitle:"Documentación contractual en el Archivo General de Simancas"},
+ {id:"f04-rey",name:"Felipe III",kind:"Persona",subtitle:"Mención del episodio",displaySubtitle:"Rey de España entre 1598 y 1621, hijo de Felipe II y de Ana de Austria."},
+ {id:"f04-compraventas",name:"Compraventas de propiedades de Lerma a la Corona (1601)",kind:"Acontecimiento",subtitle:"Mención del episodio",displaySubtitle:"Operaciones de compraventa de inmuebles documentadas en el Archivo General de Simancas."},
  {id:"f04-lerma",name:"Francisco Gómez de Sandoval y Rojas, duque de Lerma",kind:"Persona",subtitle:"Valido de Felipe III (1598–1618) · 1553–1625"},
  {id:"f04-corte",name:"Traslado de la Corte a Valladolid (1601–1606)",kind:"Acontecimiento",subtitle:"Cambio de sede de la Corte durante Felipe III"}
 ];
@@ -159,7 +159,9 @@ for(const node of lermaCards){
  const titleLines=card.children.filter(child=>child.attrs.class==="local-name").map(child=>child.textContent);
  const subtitleLines=card.children.filter(child=>child.attrs.class==="local-sub").map(child=>child.textContent);
  assert.equal(titleLines.join(" "),node.name,"El nombre debe aparecer completo dentro de la tarjeta: "+node.id);
- assert.equal(subtitleLines.join(" "),node.subtitle,"El subtítulo debe aparecer completo dentro de la tarjeta: "+node.id);
+ const description=node.displaySubtitle||node.subtitle;
+ assert.equal(subtitleLines.join(" "),description,"El subtítulo debe aparecer completo dentro de la tarjeta: "+node.id);
+ assert.equal(card.children.find(child=>child.tagName==="title").textContent,node.name+" · "+description);
  assert(titleLines.every(line=>!line.includes("…"))&&subtitleLines.every(line=>!line.includes("…")),
   "No insertar elipsis en la tarjeta: "+node.id);
  const rect=card.children.find(child=>child.tagName==="rect");

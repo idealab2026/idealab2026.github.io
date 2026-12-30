@@ -39,4 +39,38 @@ assert(js.includes('$("fullscreen-search-clear").addEventListener("click"'),"No 
 assert(js.includes('$("search").value=this.value'),"No se sincroniza la consulta con el renderizado");
 assert(js.includes('if(dimensionMode==="3d"&&graph3d&&graph3d.focusNode)graph3d.focusNode(n.id)'),"No se enfoca el orbe 3D");
 
-console.log("OK: buscador fullscreen dentro del panel, navegación teclado, foco 3D, 2D, CSS móvil y salida nativa/fallback");
+// Simular la edición que inyecta Pages sin leer la hoja en tiempo de navegación.
+const context=vm.createContext({
+ window:{IDEA_TELARANA_BIOGRAPHIES:{curated:{base:{text:"Reseña original de la hoja"}}}},
+ personReport:()=>null,sanitizeIndependentBiography:()=>null
+});
+const sectionJS=(start,end)=>{
+ const first=js.indexOf(start),last=js.indexOf(end,first);
+ assert(first>=0&&last>first,start);
+ return js.slice(first,last);
+};
+vm.runInContext(
+ sectionJS("function biographyCatalog(){","function biographyPage(")+
+ sectionJS("function entityDescription(","applyEditorialText(data,")+
+ sectionJS("function searchCandidates(","function searchNeighbourhood("),context);
+const graph={nodes:[
+ {id:"p",name:"Ejemplo",kind:"Persona",subtitle:"Mención en una entrevista",note:"Original",podcastNotes:[{text:"Testimonio"}]},
+ {id:"base",name:"Otra persona",kind:"Persona",subtitle:"Etiqueta antigua",note:"Referencia de origen"},
+ {id:"obra",name:"Libro",kind:"Obra",note:"Descripción del libro"}
+],edges:[]};
+const text="Descripción editorial de la persona.";
+context.applyEditorialText(graph,[[["p",text]],[]]);
+const person=graph.nodes[0];
+assert.deepEqual(graph.nodes.map(n=>n.displaySubtitle),[text,"Reseña original de la hoja","Descripción del libro"]);
+assert.equal(person.editorialText,text);
+assert.equal(person.originalNote,"Original");
+assert.equal(person.subtitle,"Mención en una entrevista");
+assert.equal(person.podcastNotes[0].text,"Testimonio");
+context.data=graph;context.searchableData=null;context.titleKey=s=>s.toLowerCase();
+assert.equal(context.searchCandidates("editorial").length,0,"Mantener la búsqueda por título");
+assert.equal(context.searchCandidates("ejemplo")[0].displaySubtitle,text);
+assert(js.includes('N("span",n.displaySubtitle,"search-result-sub")'));
+assert(js.includes('N("small",entity.displaySubtitle)'));
+assert(js.includes('addGraphTextLines(group,n.displaySubtitle,'));
+assert(js.includes('card.append(N("small",n.displaySubtitle))'));
+console.log("OK: buscador, pantalla completa, galería y mapa usan la descripción editorial. Búsqueda solo por nombre.");
