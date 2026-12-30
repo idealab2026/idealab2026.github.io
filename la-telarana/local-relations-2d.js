@@ -97,9 +97,11 @@ function buttonGroup(label,click){
    cortar nombres ni subtítulos. No utilizar maxLines ni puntos suspensivos. */
 function cardMetrics(node,center){
  var title=wrapRelationLabel(node.name||"Entidad",center?25:21);
- var subtitle=wrapRelationLabel(node.subtitle||node.kind||"Entidad",center?36:30);
+ // Las tarjetas de fuentes e ideas mantienen su propio subtítulo.
+ var description=node.displaySubtitle||node.subtitle||node.kind||"Entidad";
+ var subtitle=wrapRelationLabel(description,center?36:30);
  var height=Math.max(center?82:90,68+(title.length-1)*16+(subtitle.length-1)*15);
- return {width:center?270:244,height:height,title:title,subtitle:subtitle};
+ return {width:center?270:244,height:height,title:title,subtitle:subtitle,description:description};
 }
 function drawCard(svg,node,x,y,center,selected,onSelect,metrics,nodeSingular){
  var size=metrics||cardMetrics(node,center),width=size.width,height=size.height;
@@ -116,7 +118,7 @@ function drawCard(svg,node,x,y,center,selected,onSelect,metrics,nodeSingular){
  size.subtitle.forEach(function(line,i){
   g.appendChild(el("text",{x:x-width/2+13,y:y+subtitleY+i*15,"class":"local-sub"},line));
  });
- g.appendChild(el("title",{},node.name+(node.subtitle?" · "+node.subtitle:"")));
+ g.appendChild(el("title",{},node.name+" · "+size.description));
  svg.appendChild(g);
 }
 function create(config){

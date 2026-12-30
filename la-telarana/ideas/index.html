@@ -277,7 +277,10 @@ body.graph-expanded{overflow:hidden}
 .fullscreen-search-result+.fullscreen-search-result{border-top:1px solid #ffffff14}
 .fullscreen-search-result:hover,.fullscreen-search-result.is-active,.fullscreen-search-result:focus-visible{background:#33485b;outline:1px solid #d8ac76}
 .fullscreen-search-result strong{font-size:.8rem;display:block;line-height:1.25}
-.fullscreen-search-result small{display:block;margin-top:2px;color:#b4c3d0;font-size:.67rem;line-height:1.25}
+.fullscreen-search-result small{margin-top:2px;color:#b4c3d0;font-size:.67rem;line-height:1.35;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;overflow-wrap:anywhere}
+.fullscreen-search-result>span{min-width:0}
+.search-result-sub{line-height:1.4}
+.gallery-card small{overflow-wrap:anywhere}
 .graph-panel:fullscreen.drawer-open .fullscreen-search-bar,.graph-panel.is-fullscreen.drawer-open .fullscreen-search-bar{right:min(445px,42vw)}
 @media(max-width:750px){
  .fullscreen-search-bar{top:112px;left:9px;right:9px;width:auto}
@@ -666,7 +669,7 @@ body.graph-expanded{overflow:hidden}
 <p class="privacy"><strong>Privacidad:</strong> La Telaraña es una consulta pública de solo lectura. Las ideas, sus relaciones y el progreso de análisis conceptual se cargan desde archivos de IDEA LAB, independientemente de los datos de entidades. Las referencias a fuentes documentan argumentos y testimonios, no hechos corroborados. La nota de lectura inicial sigue pendiente de identificación bibliográfica.</p>
 </main>
 <script src="../graph-3d.js?v=solo-titulos1"></script>
-<script src="../local-relations-2d.js?v=relaciones-continuas"></script>
+<script src="../local-relations-2d.js?v=descripcion-entidad"></script>
 <script src="../source-catalog-public.js?v=lectura-f94"></script>
 <script src="../source-infographics.js?v=lectura-f94"></script>
 <script src="../source-analysis-links.js?v=lectura-f94"></script>
