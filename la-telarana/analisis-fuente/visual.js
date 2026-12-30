@@ -2,6 +2,8 @@
 "use strict";
 const code=document.body.dataset.privateSource||new URLSearchParams(location.search).get("f")||"95";
 const source=(window.IDEA_TELARANA_SOURCE_VISUALS||{})[code];
+const editing=new URLSearchParams(location.search).get("editar")==="1"&&!source?.book&&!document.body.dataset.privateSource;
+if(editing&&source?.editableInventory)source.evidence=true;
 const rows=document.getElementById("rows");
 function node(tag,className,value){const el=document.createElement(tag);if(className)el.className=className;if(value!=null)el.textContent=value;return el;}
 function failure(message){rows.replaceChildren(node("p","empty",message));}
@@ -108,12 +110,13 @@ async function renderPublishedEvidence(transcript){
  const ids=type=>new Set(map.entries.filter(item=>item.type===type).map(item=>item.id));
  if(map.source!=="F"+code||map.captionCount!==transcript.captionCount||categories.some(type=>ids(type).size!==expected[type]))throw Error("El inventario no coincide con el análisis publicado: F"+code);
  if(code==="01"){
+  const originalIds=type=>new Set(map.entries.filter(i=>i.type===type&&!i.sheetAdded).map(i=>i.id));
   const extra=window.IDEA_TELARANA_PASSAGE_REVIEWS?.[code];
   for(const [type,items] of [["entidad",review.nodes.concat(extra?.nodes||[])],["relacion",review.edges.concat(extra?.edges||[])]]){
-   const found=ids(type);
+   const found=originalIds(type);
    if(found.size!==items.length||items.some(item=>!found.has(item.id)))throw Error("Inventario incompleto: "+type);
   }
-  if(expected.idea!==graph.nodes.filter(item=>item.evidence?.some(e=>e.sourceId==="F01")).length||expected.acontecimiento!==99)throw Error("Faltan ideas o acontecimientos F01");
+  if(originalIds("idea").size!==graph.nodes.filter(item=>item.evidence?.some(e=>e.sourceId==="F01")).length||expected.acontecimiento!==99)throw Error("Faltan ideas o acontecimientos F01");
  }
  const {references,byIndex,spansByIndex,rangesByIndex}=indexF01Evidence(map.entries,transcript.captions);
  const related=new Map();
@@ -176,6 +179,7 @@ async function renderPublishedEvidence(transcript){
    time.setAttribute("aria-label","Línea "+(caption.index+1)+(source.book?" del capítulo":" de la transcripción sin minutaje"));
   }else if(source.publicDocument){time.textContent=caption.time;time.href=originalUrl+"#page="+caption.page;time.target="_blank";time.rel="noopener noreferrer";}
   else if(!source.documentary){time.href=captionUrl(originalUrl,caption.time);time.target="_blank";time.rel="noopener noreferrer";}
+  if(editing&&!source.untimed)time.append(node("small","sheet-line","L. "+(caption.index+1)));
   const words=node("div","native-words");
   const gutter=node("span","evidence-gutter");gutter.setAttribute("aria-hidden","true");
   lineNodes.set(caption.index,{line,words,gutter,time});
@@ -502,6 +506,34 @@ function evidenceCardId(item){
  // Una relación y una entidad pueden compartir identificador en el catálogo.
  return "evidence-"+(item.linkId||item.id)+(item.reference>1?"-ref-"+item.reference:"");
 }
+// El lector nunca escribe en Drive. El enlace del índice permite copiar una fila
+// para pegarla en Pasajes, sin exponer direcciones de edición ni credenciales.
+function rowForSheet(item,label){
+ const box=node("div","sheet-copy");
+ const ref=item.reference||1;
+ box.append(node("b","inventory-field","F"+code+" · "+item.id+" · ref. "+ref));
+ if(item.sheet){
+  box.append(node("p","",item.sheetAdded?"Edita la fila de alta en Pasajes.":"Edita la fila de corrección en Pasajes."));
+  return box;
+ }
+ const fields=["Borrador","F"+code,label,item.id,"Corregir",ref,
+   item.range?item.range[0]+1:"",item.range?.[1]||"","","",item.observation||item.detail||"",item.speaker||""];
+ const value=fields.map(v=>String(v).replace(/[\r\n\t]+/g," ").replace(/^[=+@-]/,"'$&")).join("\t");
+ const button=node("button","","Copiar fila para Pasajes");
+ button.type="button";
+ button.addEventListener("click",async()=>{
+  try{
+   await navigator.clipboard.writeText(value);
+   button.textContent="Fila copiada como borrador";
+  }catch{
+   const area=node("textarea");
+   area.value=value;area.readOnly=true;area.setAttribute("aria-label","Fila para copiar a Pasajes");
+   button.replaceWith(area);area.select();
+  }
+ });
+ box.append(button);
+ return box;
+}
 function inventoryCard(item,reference){
  const card=node("details","inventory-card inventory-"+item.type);card.dataset.type=item.type;card.dataset.itemId=item.id;
  card.id=evidenceCardId(item);
@@ -531,6 +563,8 @@ function inventoryCard(item,reference){
  }
  card.append(summary);
  const body=node("div","inventory-detail");
+ if(editing)body.append(rowForSheet(item,label));
+ if(item.speaker)body.append(node("p","","Declarante · "+item.speaker));
  if(item.subtitle)body.append(node("p","",item.subtitle));
  for(const edge of item.conceptLinks||[]){
   body.append(node("b","inventory-field","Relación entre ideas · "+edge.kind.replaceAll("_"," ")),node("p","",edge.note));

@@ -21,6 +21,7 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             scripts/telarana-sheet-base.json
+            scripts/telarana-hoja.json
             scripts/telarana_sheet.py
           sparse-checkout-cone-mode: false
       - id: diff

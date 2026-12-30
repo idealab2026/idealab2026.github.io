@@ -44,3 +44,7 @@
 
 ## Ritmo de análisis de F83 (14-12-2026)
 - Lotes ordinarios de cinco capítulos, cada uno con anclas y hash individuales, deduplicación y ampliación de ideas previas, y un único commit conjunto. No certificar capítulos no leídos.
+
+## Edición desde la hoja de La Telaraña
+
+Aplicar el protocolo «Altas y análisis visuales desde la hoja editorial» del directorio superior. Buscar primero en Índice de ideas e Ideas. Mantener una fila por proposición en Ideas, una por conexión conceptual en Vínculos y una por cada pasaje, con ID estable y atribución. Usar la misma referencia si la idea reaparece en otra fuente y añadir un pasaje independiente. No duplicar el concepto en los módulos históricos. Comprobar ambas ideas de cada conexión, el filtro por fuente y el enlace al tramo publicado. La publicación añade los datos al grafo en la distribución estática. La cobertura de lectura se audita por separado.

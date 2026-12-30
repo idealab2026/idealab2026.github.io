@@ -1,0 +1,65 @@
+{
+ "Altas": [
+  "Estado",
+  "ID de entidad",
+  "Nombre",
+  "Tipo",
+  "Descripción",
+  "Tema",
+  "Criterio del tema",
+  "Referencia pública",
+  "Jesuita"
+ ],
+ "Ideas": [
+  "Estado",
+  "ID de idea",
+  "Título",
+  "Formulación",
+  "Clase",
+  "Ámbito",
+  "Pregunta de contraste",
+  "Referencia pública"
+ ],
+ "Vínculos": [
+  "Estado",
+  "ID de relación",
+  "Red",
+  "ID de origen",
+  "Relación",
+  "ID de destino",
+  "Explicación",
+  "Referencia pública"
+ ],
+ "Pasajes": [
+  "Estado",
+  "Fuente",
+  "Tipo",
+  "ID del elemento",
+  "Acción",
+  "Referencia original",
+  "Desde",
+  "Hasta",
+  "Texto exacto",
+  "Aparición",
+  "Qué dice la fuente",
+  "Quién lo dice"
+ ],
+ "Fuentes nuevas": [
+  "Estado",
+  "Fuente",
+  "Título",
+  "URL de YouTube",
+  "Canal",
+  "Participantes",
+  "Tipo",
+  "Total de líneas",
+  "Infografía pública de Drive"
+ ],
+ "Transcripción": [
+  "Estado",
+  "Fuente",
+  "Línea",
+  "Tiempo",
+  "Texto literal"
+ ]
+}
