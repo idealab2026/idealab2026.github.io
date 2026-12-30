@@ -313,7 +313,8 @@ export function compile(base,net,images=new Map()){
   const type=kinds[clean(kind)],correct=action==="Corregir";
   need(categories.includes(type)&&(correct||action==="Añadir"),"Revisa el tipo y la acción");
   text(description,"Qué dice la fuente",5,1600);if(speaker)text(speaker,"Quién lo dice",1,200);
-  need(/^[\w.:-]{1,350}$/.test(raw),"Identificador no válido");
+  // Los ID de nueva creación son ASCII. Las referencias históricas conservan las tildes.
+  need(/^[\p{L}\p{M}\d_.:-]{1,350}$/u.test(raw),"Identificador no válido");
   const id=type==="entidad"?canonical(raw):raw;
   const same=map.entries.filter(e=>e.type===type&&(e.id===raw||!correct&&type==="entidad"&&canonical(e.id)===id));
   const ref=correct?number(original,"Referencia original"):Math.max(0,...same.map(i=>i.reference||1))+1;
