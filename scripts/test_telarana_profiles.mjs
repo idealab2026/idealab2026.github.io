@@ -97,7 +97,9 @@ function readProfiles() {
   assert(n && !n.photo && (!media[id] || media[id].kind === "document"),id+" · No tapar un retrato con una ilustración");
   validateMedia(m);
   assert(m.kind==="document" && m.author==="IDEA LAB" && m.license==="Obra propia",id);
-  const reference=profiles.curated[id]?.source || profiles.mentions?.[id]?.source;
+  const reference=context.personReport(n)?.biographySources?.[0]?.url ||
+   profiles.curated[id]?.source || context.sanitizeIndependentBiography(n.verifiedBiography)?.source ||
+   profiles.mentions?.[id]?.source;
   assert(reference && m.source===new URL(reference,"https://idealab2026.github.io/la-telarana/").href,id+" · Referencia de contexto");
   assert(!files.has(m.image) && !captions.has(m.caption),id+" · Imagen de contexto repetida");
   files.add(m.image);captions.add(m.caption);
@@ -178,6 +180,8 @@ const totals = {personas:rows.length, sinResena:count(x=>x.pending?.bio),
  conIlustracion:count(x=>x.contextImage), sinRecurso:count(x=>x.pending?.image && !x.contextImage && x.image==="pendiente"),
  sinRetrato:count(x=>x.pending?.image), conDocumento:count(x=>x.image==="document"),
  imagenAnteriorSinClasificar:count(x=>x.image==="anterior_sin_clasificar")};
+assert.equal(totals.conIlustracion,totals.sinRetrato,
+ "Cada ficha sin retrato verificado requiere una ilustración de contexto propia");
 console.log("OK: control de perfiles",JSON.stringify(totals));
 if (process.argv.includes("--report")) {
  fs.mkdirSync("audit-results",{recursive:true});
