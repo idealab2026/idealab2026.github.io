@@ -39,7 +39,7 @@ try{
   const dir=path.join("la-telarana",folder);
   fs.mkdirSync(path.join(base,folder),{recursive:true});
   for(const name of fs.readdirSync(dir)){
-   if(!/^(?:index\.html|.*\.js|f(?:95|96|97|105)-(?:transcript|analysis-map)\.json)$/.test(name))continue;
+   if(!/^(?:index\.html|.*\.js|f(?:63|69|72|95|96|97|105)-(?:transcript|analysis-map)\.json)$/.test(name))continue;
    fs.copyFileSync(path.join(dir,name),path.join(base,folder,name),fs.constants.COPYFILE_FICLONE);
   }
  }
@@ -51,7 +51,27 @@ try{
  wrong["Transcripción"].pop();
  assert.throws(()=>writeDistribution(base,wrong),/falta la línea/);
  const original=read("analisis-fuente/f105-transcript.json");
+ // Una corrección ha de conservar el ID tal como figura en cada referencia histórica.
+ const historical=new Map();
+ for(const code of [63,69,72]){
+  const file="analisis-fuente/f"+code+"-analysis-map.json";
+  const refs=JSON.parse(read(file)).entries.filter(i=>/[^\x00-\x7f]/.test(i.id)&&i.range);
+  assert(refs.length);
+  historical.set(file,refs.map(i=>[i.id,i.reference,i.range]));
+  for(const i of refs)rows.Pasajes.push(["F"+code,i.type,i.id,"Corregir",String(i.reference||1),
+   String(i.range[0]+1),String(i.range[1]),"","",note,""]);
+ }
+ const producer=read("source-catalog-public.js");
  writeDistribution(base,rows);
+ assert.equal(read("source-catalog-public.js"),producer);
+ for(const file of ["index.html","ideas/index.html"]){
+  const html=read(file);
+  assert(html.indexOf("source-catalog-hoja.js")>html.indexOf("source-catalog-public.js"));
+ }
+ for(const [file,expected] of historical){
+  const refs=JSON.parse(read(file)).entries.filter(i=>i.sheet);
+  assert.deepEqual(refs.map(i=>[i.id,i.reference,i.range]),expected);
+ }
  assert.equal(read("analisis-fuente/f105-transcript.json"),original);
  const map=JSON.parse(read("analisis-fuente/f105-analysis-map.json"));
  const fixed=map.entries.filter(e=>e.sheet);
