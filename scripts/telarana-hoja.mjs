@@ -378,7 +378,16 @@ export function compile(base,net,images=new Map()){
  const revision=token(safeJSON(net));
  const append=(file,tail)=>put(file,read(file)+"\n"+tail+"\n");
  append("entity-theme-review.js","Object.assign(window.IDEA_TELARANA_THEME_REVIEW,"+safeJSON(themes)+");\nwindow.IDEA_TELARANA_HOJA="+safeJSON(additions)+";");
- append("source-catalog-public.js","window.IDEA_TELARANA_PUBLIC_SOURCES.push(..."+safeJSON(newSources)+");");
+ // El productor conserva su contrato de una única asignación JSON, byte por byte.
+ // Solo el lector incorpora el suplemento editorial, después de cargar el catálogo.
+ if(newSources.length){
+  put("source-catalog-hoja.js","window.IDEA_TELARANA_PUBLIC_SOURCES.push(..."+safeJSON(newSources)+");\n");
+  for(const [page,prefix] of [["index.html","./"],["ideas/index.html","../"]]){
+   const tag=read(page).match(/<script src="\.\.?\/source-catalog-public\.js(?:\?[^"]*)?"><\/script>/)?.[0];
+   need(tag,"No se ha encontrado el catálogo de "+page);
+   update(page,tag,tag+'\n<script src="'+prefix+'source-catalog-hoja.js?v='+revision+'"></script>');
+  }
+ }
  append("source-infographics.js","window.IDEA_TELARANA_SHEET_PNG="+safeJSON(png)+";");
  append("analisis-fuente/visual-data.js","Object.assign(window.IDEA_TELARANA_SOURCE_VISUALS,"+safeJSON(patches)+");");
  const head="var publicViews={";

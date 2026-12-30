@@ -61,7 +61,13 @@ try{
   for(const i of refs)rows.Pasajes.push(["F"+code,i.type,i.id,"Corregir",String(i.reference||1),
    String(i.range[0]+1),String(i.range[1]),"","",note,""]);
  }
+ const producer=read("source-catalog-public.js");
  writeDistribution(base,rows);
+ assert.equal(read("source-catalog-public.js"),producer);
+ for(const file of ["index.html","ideas/index.html"]){
+  const html=read(file);
+  assert(html.indexOf("source-catalog-hoja.js")>html.indexOf("source-catalog-public.js"));
+ }
  for(const [file,expected] of historical){
   const refs=JSON.parse(read(file)).entries.filter(i=>i.sheet);
   assert.deepEqual(refs.map(i=>[i.id,i.reference,i.range]),expected);

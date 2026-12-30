@@ -11,6 +11,10 @@ const manifest = JSON.stringify({ schema: 'idealab.dataset.snapshot.v1', dataset
 const fetch = async url => url.endsWith('manifest.json') ? manifest : bytes;
 const selected = await choose(source, fetch);
 assert.equal(selected.origin, 'central_verified');
+const legacy = '\nwindow.IDEA_TELARANA_PUBLIC_SOURCES.push(...[]);\n';
+assert.deepEqual(await choose(source + legacy, fetch), selected);
+await assert.rejects(choose(source + legacy.replace('[]','[{}]'), fetch));
+await assert.rejects(choose(source + legacy + legacy, fetch));
 assert.deepEqual(JSON.parse(exportCatalog(selected.source)), JSON.parse(bytes));
 assert.equal((await choose(source, async () => { throw new Error('offline'); })).origin, 'producer_fallback');
 assert.equal((await choose(source, async url => url.endsWith('manifest.json') ? manifest : bytes + ' ')).origin, 'producer_fallback');

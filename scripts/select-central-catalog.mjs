@@ -9,6 +9,10 @@ const BASE = 'https://idealab2026.github.io/idealab-data/v1/telarana/sources/';
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 
 export async function choose(localSource, fetchResource) {
+  // La versión 1073 añadió un suplemento vacío al catálogo. Aceptar únicamente
+  // ese sufijo literal durante la transición. Validar todas las filas igual que antes.
+  const empty = '\nwindow.IDEA_TELARANA_PUBLIC_SOURCES.push(...[]);\n';
+  if (localSource.endsWith(empty)) localSource = localSource.slice(0, -empty.length);
   const localJson = exportCatalog(localSource);
   try {
     const manifest = JSON.parse(await fetchResource(BASE + 'manifest.json'));
