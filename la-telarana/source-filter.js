@@ -26,6 +26,8 @@ function chapterSwitch(cell,groups,onChange){
 }
 function infographicCell(order){
  var cell=document.createElement("td"),path=infographicPath(order);
+ var publicPng=global.IDEA_TELARANA_SHEET_PNG?.[String(order).padStart(2,"0")];
+ if(!path&&publicPng?.digest)path=publicPng.href;
  if(path){
   var link=document.createElement("a");link.className="sources-open-link";
   link.textContent="Ver infografía ↗";
@@ -222,6 +224,26 @@ function createTracker(sourceCatalog,bibliography){
    if(edge){part.edges.add(edge.id);part.nodes.add(edge.a);part.nodes.add(edge.b)}
   });
  }
+ function applySheet(sheet,data){
+  if(!sheet)return;
+  data.nodes.push(...sheet.nodes);data.edges.push(...sheet.edges);
+  graphNodes=new Map(data.nodes.map(n=>[n.id,n]));
+  const edges=new Map(data.edges.map(e=>[e.id,e]));
+  const configs=new Map(publicSources.map(s=>[s.order,s]));
+  for(const {id,rawId,edge,note,priorRange} of sheet.sources){
+   const config=configs.get(note.sourceOrder),part=section(config.id);
+   const item=(edge?edges:graphNodes).get(id);
+   const notes=item.podcastNotes||(item.podcastNotes=[]);
+   const prev=priorRange?notes.findIndex(n=>!n.visualURL&&evidenceSourceKey(n)===config.id&&
+      String(n.transcriptLocator?.segmentRange)===String(priorRange)):-1;
+   if(prev<0)notes.push(note);else notes[prev]=note;
+   part.claims.add(norm(note.text));
+   if(edge){part.edges.add(id);continue}
+   part.nodes.add(id);
+   if(priorRange)transcriptIndex.get(id)?.get(config.id)?.ranges.delete(priorRange.join("-"));
+   indexPassages(config,{id:rawId,podcastNotes:[note]},id);
+  }
+ }
  function entries(){
   var entries=publicSources.map(function(s){
    var p=membership.get(s.id),count=p?p.nodes.size:0,relations=p?p.edges.size:0;
@@ -270,7 +292,7 @@ function createTracker(sourceCatalog,bibliography){
   activeEdges.forEach(function(e){ids.add(e.a);ids.add(e.b)});
   return {nodes:(nodes||[]).filter(function(n){return ids.has(n.id)}),edges:activeEdges};
  }
- return {register:register,entries:entries,filter:filter,transcriptSources:transcriptSources,sourceForModule:sourceForModule,evidenceSourceKey:evidenceSourceKey,filterEvidence:filterEvidence,evidenceLabel:evidenceLabel};
+ return {applySheet:applySheet,register:register,entries:entries,filter:filter,transcriptSources:transcriptSources,sourceForModule:sourceForModule,evidenceSourceKey:evidenceSourceKey,filterEvidence:filterEvidence,evidenceLabel:evidenceLabel};
 }
 function mount(opts){
  var engine=opts.engine,button=opts.button,panel=opts.panel,search=opts.search,

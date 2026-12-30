@@ -1,4 +1,5 @@
 """Importar textos públicos de La Telaraña. Nunca se ejecutan fórmulas ni HTML."""
+import subprocess
 import argparse, base64, hashlib, io, json, os, re, sys, time, unicodedata, urllib.request, urllib.parse
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -10,6 +11,8 @@ HEADERS = {"Entidades": ["Entidad", "Tipo", "Descripción", "ID de entidad"],
            "Relaciones": ["Origen", "Relación", "Destino", "Descripción", "ID de relación"]}
 EDITABLE = {"Entidades": (2,), "Relaciones": (1, 3)}
 PUBLIC = "https://idealab2026.github.io/la-telarana/edicion.json"
+TABLES = json.loads((ROOT / "telarana-hoja.json").read_text())
+NETWORK = PUBLIC.replace("edicion.json","edicion-red.json")
 MARK = "/* edicion-validada */[[],[]]"
 def compact(x):
     return json.dumps(x, ensure_ascii=False, separators=(",",":"))
@@ -30,35 +33,49 @@ def read_url(url, max_size=12*1024**2):
         require(len(buf)<=max_size,"Descarga excesiva")
         return buf
 
-def read_sheet(raw):
+def read_sheet(raw, *, extended=False):
     with ZipFile(io.BytesIO(raw)) as z:
         def xml(path):
             buf=z.read('xl/'+path)
             require(b'<!' not in buf, "XML no admitido")
             return ET.fromstring(buf)
-        require(len(z.infolist())<150 and sum(f.file_size for f in z.infolist())<=65*1024**2,"Libro excesivo")
+        require(len(z.infolist())<150 and sum(f.file_size for f in z.infolist())<=115*1024**2,"Libro excesivo")
         rels={r.get("Id"):r.get("Target") for r in xml("_rels/workbook.xml.rels")}
         parts={s.get("name"):rels[s.get("{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id")] for s in xml("workbook.xml").findall("./{*}sheets/{*}sheet")}
         words=["".join(t.text or "" for t in s.iterfind(".//{*}t")) for s in xml("sharedStrings.xml")]
         out={}
-        for name,headers in HEADERS.items():
+        schema = {**HEADERS, **TABLES} if extended else HEADERS
+        for name,headers in schema.items():
+            require(name in parts, f"Falta la pestaña {name}")
             f=parts[name].removeprefix('/xl/')
             require(re.fullmatch(r'worksheets/sheet[0-9]+\.xml',f),"No se reconoce la pestaña")
             rows=[]
             for row in xml(f).findall("./{*}sheetData/{*}row"):
                 values=[""]*len(headers)
-                for c in row.findall("{*}c"):
+                cells=row.findall("{*}c")
+                # Leer primero el estado. Las filas de trabajo nunca salen en el artefacto.
+                if name in TABLES:
+                    cells=sorted(cells,key=lambda c: not re.fullmatch(r"A[0-9]+",c.get("r","")))
+                for c in cells:
                     ref=c.get("r","")
                     require(re.fullmatch('[A-Z]+[0-9]+',ref),"Celda sin referencia")
+                    if name in TABLES and rows and not ref.startswith("A") and values[0]!="Publicar":
+                        break
                     require(c.find("{*}f") is None,f"{name} {ref} contiene una fórmula")
                     s=c.findtext("{*}v")
                     if s is None and c.find('{*}is') is None:continue
                     k=ord(ref[0])-65
                     require(k<len(headers) and ref[1:].isdigit(),f"{name} {ref} fuera de tabla")
+                    if name in TABLES and c.get("t","n")=="n" and s and re.fullmatch(r"[0-9]{1,6}",s):
+                        values[k]=s
+                        continue
                     require(c.get("t") in ("s","inlineStr","str"),f"{name} {ref} requiere texto")
                     if c.get("t")=="s":s=words[int(s)]
                     if c.get("t")=="inlineStr":s=''.join(t.text or "" for t in c.iterfind(".//{*}t"))
                     values[k]=unicodedata.normalize("NFC",s.replace("\r\n","\n").strip())
+                if name in TABLES and rows:
+                    require(values[0] in ("","Borrador","Publicar"),f"{name} fila {row.get('r')} · estado desconocido")
+                    if values[0]!="Publicar": continue
                 if any(values):rows.append(values)
             require(rows and rows[0]==headers,f"Cabeceras alteradas en {name}")
             out[name]=rows[1:]
@@ -114,6 +131,34 @@ def inject(dst,data):
     filename.write_text(page.replace(MARK,safe))
     (dst/"edicion.json").write_text(text+"\n")
 
+def network_rows(book):
+    # La ordenación de la hoja no debe cambiar la identidad de una referencia.
+    return {name:sorted([r[1:] for r in book[name] if r[0]=="Publicar"]) for name in TABLES}
+
+def prepare(dst,edits,network):
+    validate(edits)
+    require(set(network)==set(TABLES),"Falta una tabla de edición")
+    result=subprocess.run(["node",str(ROOT/"telarana-hoja.mjs"),str(dst)],
+        input=compact(network),text=True,timeout=140)
+    require(result.returncode==0,"Revisar el contenido de las pestañas de edición")
+    inject(dst,edits)
+    (dst/"edicion-red.json").write_text(compact(network)+"\n")
+
+def published():
+    suffix="?t="+str(int(time.time()))
+    return (validate(json.loads(read_url(PUBLIC+suffix))),
+            json.loads(read_url(NETWORK+suffix,32*1024**2)))
+
+def download():
+    key=os.environ.get("TELARANA_SHEET_ID","")
+    require(re.fullmatch(r"[\w-]{25,85}",key),"Falta configurar la hoja editorial")
+    url="https://docs.google.com/spreadsheets/d/"+key+"/export?format=xlsx"
+    for attempt in range(3):
+        try:return read_url(url,32*1024**2)
+        except Exception:
+            if attempt==2:raise ValueError("No se pudo leer el libro.") from None
+            time.sleep(6)
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--xlsx",type=Path)
@@ -121,35 +166,24 @@ def main():
     parser.add_argument("--compare",action='store_true')
     args=parser.parse_args()
     base=json.loads(REFERENCE.read_text())
-    if args.xlsx:
-        data=changes(read_sheet(args.xlsx.read_bytes()),base)
-    else:
-        try:
-            key=os.environ.get("TELARANA_SHEET_ID","")
-            require(re.fullmatch(r"[\w-]{25,85}",key),"Falta configurar la hoja editorial")
-            url="https://docs.google.com/spreadsheets/d/"+key+"/export?format=xlsx"
-            for attempt in range(3):
-                try:
-                    data=changes(read_sheet(read_url(url)),base)
-                    break
-                except ValueError:raise
-                except Exception:
-                    if attempt==2:raise ValueError("No se pudo leer el libro. Se conserva la publicación anterior.") from None
-                    time.sleep(6)
-        except Exception:
-            if not args.publish or args.compare:raise
-            # Una hoja incorrecta no debe bloquear otros productos ni borrar las ediciones.
-            print("::warning::No se ha podido validar la hoja. Se conserva la última edición publicada.")
-            data=validate(json.loads(read_url(PUBLIC+"?t="+str(int(time.time())))))
-    validate(data)
-    print("Cambios editoriales:",len(data[0]),"entidades y",len(data[1]),"relaciones")
+    try:
+        book=read_sheet(args.xlsx.read_bytes() if args.xlsx else download(),extended=True)
+        data=validate(changes(book,base))
+        network=network_rows(book)
+        if args.publish:prepare(args.publish,data,network)
+    except ValueError as exc:
+        if not args.publish or args.compare or args.xlsx:raise
+        # Ante una edición incompleta se vuelven a validar JUNTAS las dos partes previas.
+        print(f"::warning::{exc} Se mantiene la última edición válida.")
+        data,network=published()
+        prepare(args.publish,data,network)
+    print("Ediciones:",len(data[0]),"entidades y",len(data[1]),"relaciones")
+    print("Filas publicables:",{key:len(rows) for key,rows in network.items()})
     if args.compare:
-        live=validate(json.loads(read_url(PUBLIC+"?t="+str(int(time.time())))))
-        changed=data!=live
+        changed=(data,network)!=published()
         if os.environ.get("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"],"a") as out: print("changed="+str(changed).lower(),file=out)
         print("Hay cambios" if changed else "Edición al día")
-    if args.publish:inject(args.publish,data)
 
 if __name__=="__main__":
     try:main()

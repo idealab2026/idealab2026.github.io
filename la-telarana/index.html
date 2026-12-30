@@ -594,6 +594,9 @@ body.graph-expanded{overflow:hidden}
 #load-status{padding:18px;border:1px solid #536a7b;border-radius:12px;background:#172534;margin:16px 0}
 #load-status:not([hidden])~.workspace,#load-status[data-state="error"] .load-wait,#load-status:not([data-state="error"]) .load-error{display:none!important}
 #load-status .btn{margin:8px 0 0}
+.sheet-context{margin:0 0 1rem;padding:1rem;background:var(--panel);color:var(--text);border-left:3px solid var(--warm);overflow-wrap:anywhere}
+.sheet-context figcaption{font-size:.77rem;color:var(--warm)}
+.sheet-context strong{display:block;font:700 1.3rem Georgia,serif;margin:.5rem 0}
 </style>
 </head><body><header class="site-header" id="site-header"><div class="site-header-inner">
 <div class="site-identity"><a href="#graph-panel" class="site-name" id="header-map-home" aria-label="La Telaraña · Mapa relacional">La Telaraña</a>
@@ -1284,6 +1287,10 @@ function load(){
    a:canonicalEpisodeIds.get(edge.a)||edge.a,b:canonicalEpisodeIds.get(edge.b)||edge.b}))};
   auditLoadStep("F"+code+" · pasajes revisados",function(){mergeNewEpisode(resolved)},true,"f"+Number(code),resolved);
  }
+ if(window.IDEA_TELARANA_HOJA){
+  // Las fichas se incorporan después de resolver todos los alias históricos.
+  sourceTracker.applySheet(JSON.parse(JSON.stringify(window.IDEA_TELARANA_HOJA)),data);
+ }
  if(window.IdeaLabGraph3D)window.IdeaLabGraph3D.setEntityAliases(canonicalEpisodeIds);
  seedError=!data.nodes.length;
  showLoadAudit();
@@ -1588,6 +1595,9 @@ async function getIndependentBiography(node){
 function showPersonBiography(panel,node){
  var section=N("section",null,"biography-section");
  section.append(N("h3","Quién es / trayectoria"));
+ if(node.sheetProfile){
+  section.append(N("p",node.note));panel.append(section);return;
+ }
  if(node.editorialText){
   const partial=biographyCatalog().mentions?.[node.id];
   if(partial)section.querySelector("h3").textContent="Contexto de la mención";
@@ -1689,6 +1699,9 @@ function displayRelationForScope(edge){
  });
 }
 function showPersonResearch(panel,node){
+ if(node.sheetProfile){
+  showPodcastNotes(panel,scopedEvidence(node.podcastNotes),"Declaraciones y menciones en las fuentes");return;
+ }
  // Conservar los testimonios de origen incluso cuando cambie la descripción.
  if(node.editorialText)node=Object.assign({},node,{note:node.originalNote});
  var report=typeof personReport==='function'?personReport(node):null,section=N("section",null,"research-section");
@@ -1794,6 +1807,9 @@ function showPodcastNotes(panel,notes,heading){
   }else entry.append(N("p",noteText));
   if(note.transcriptSearch)entry.append(N("div","Localizador en transcripción: «"+note.transcriptSearch+"»","source-claim-caution"));
   if(note.speaker)entry.append(N("div","Declarante: "+note.speaker,"source-claim-speaker"));
+  if(note.visualURL){
+   var passage=N("a","Ver pasaje señalado","sources-open-link");passage.href=note.visualURL;entry.append(passage);
+  }
   if(["relato","opinion_atribuida","declaracion-atribuida"].includes(note.status))entry.append(N("div","Declaración o interpretación atribuida; no equivale a corroboración independiente","source-claim-caution"));
   if(note.status==="contraste-documental-del-contexto")entry.append(N("div","Declaración contrastada en su contexto documental; no valida todas las conclusiones de la fuente","source-claim-caution"));
   if(note.audioVerified===false)entry.append(N("div","Audio sin cotejar · minutaje de transcripción","source-claim-caution"));
@@ -1990,6 +2006,12 @@ var obj=selection.kind==="node"?getNode(selection.id):data.edges.find(function(x
 if(selection.kind==="node"){
  var image=displayPhoto(obj),photoPanel=p;
  var art=window.IDEA_TELARANA_CONTEXT?.[obj.id];
+ if(obj.sheetProfile&&!image&&!art&&obj.kind==="Persona"){
+  const figure=N("figure",null,"sheet-context");
+  const caption=N("figcaption","Ficha de contexto · "+obj.topic);
+  const title=N("strong",obj.name);
+  figure.append(caption,title,N("span",obj.context));p.append(figure);
+ }
  if(art&&(!image||entityImage(obj)?.kind==="document")){
   var visual=N("img",null,"portrait context-image");
   visual.alt="Imagen de contexto · "+art.caption;
@@ -2003,7 +2025,7 @@ if(selection.kind==="node"){
    photoPanel.append(N("summary","Ver documento de referencia"));p.append(photoPanel);
   }
  }
- if(!image&&!art){var fallback=N("div",iconForEntity(obj),"icon-fallback portrait");fallback.setAttribute("role","img");fallback.setAttribute("aria-label","Icono de "+(obj.kind||"entidad"));p.append(fallback)}if(image){var img=N("img",null,"portrait");img.src=image;img.alt=obj.name;
+ if(!image&&!art&&!(obj.sheetProfile&&obj.kind==="Persona")){var fallback=N("div",iconForEntity(obj),"icon-fallback portrait");fallback.setAttribute("role","img");fallback.setAttribute("aria-label","Icono de "+(obj.kind||"entidad"));p.append(fallback)}if(image){var img=N("img",null,"portrait");img.src=image;img.alt=obj.name;
 img.onerror=function(){var replacement=N("div",iconForEntity(obj),"icon-fallback portrait");replacement.setAttribute("role","img");replacement.setAttribute("aria-label","Icono de "+(obj.kind||"entidad"));img.replaceWith(replacement)};
 if(photoPanel!==p)img.loading="lazy";
 photoPanel.append(img);
@@ -2043,7 +2065,10 @@ if(media||legacyPage){
 }}p.append(N("h2",obj.name));if(obj.id==="on-palantir"){
  var studyLink=N("a","Palantir y la defensa europea ↗","sources-open-link");studyLink.href="./palantir/";p.append(studyLink,N("br"));
 }var category=window.IdeaLabSourceFilters.entityType(obj);p.append(N("span",category,"badge"));if(obj.kind&&obj.kind!==category)p.append(N("span","Subtipo: "+obj.kind,"badge"));
-if(obj.kind==="Persona"){showPersonBiography(p,obj);showPersonResearch(p,obj)}else{var scope=activeEvidenceSources();if(obj.archiveNote&&(scope===null||scope.has("archive:onenote"))){p.append(N("div","Texto original de OneNote · material sin verificar","source-hint original-label"));p.append(N("div",obj.archiveNote,"original-note"))}else if(obj.note&&scope===null){showEntityNote(p,obj)}var notes=scopedEvidence(obj.podcastNotes);showPodcastNotes(p,notes,scope===null?undefined:"Qué dicen las fuentes seleccionadas");if(scope!==null&&!notes.length)p.append(N("p","No hay declaraciones específicas extraídas para esta entidad en las fuentes seleccionadas.","source-hint"))}if(activeEvidenceSources()===null&&obj.source&&!/^https:\/\//.test(obj.source))p.append(N("p","Fuente de ficha: "+obj.source,"source-hint"));showTimelineForNode(p,obj);showNodeRelationships(p,obj);}
+if(obj.kind==="Persona"){showPersonBiography(p,obj);showPersonResearch(p,obj)}else{var scope=activeEvidenceSources();if(obj.archiveNote&&(scope===null||scope.has("archive:onenote"))){p.append(N("div","Texto original de OneNote · material sin verificar","source-hint original-label"));p.append(N("div",obj.archiveNote,"original-note"))}else if(obj.note&&scope===null){showEntityNote(p,obj)}var notes=scopedEvidence(obj.podcastNotes);showPodcastNotes(p,notes,scope===null?undefined:"Qué dicen las fuentes seleccionadas");if(scope!==null&&!notes.length)p.append(N("p","No hay declaraciones específicas extraídas para esta entidad en las fuentes seleccionadas.","source-hint"))}if(activeEvidenceSources()===null&&obj.source&&!/^https:\/\//.test(obj.source))p.append(N("p","Fuente de ficha: "+obj.source,"source-hint"));if(obj.sheetProfile&&obj.source){
+  const bio=N("a",obj.kind==="Persona"?"Referencia biográfica ↗":"Referencia documental ↗","sources-open-link");
+  bio.href=obj.source;bio.target="_blank";bio.rel="noopener noreferrer";p.append(bio);
+ }showTimelineForNode(p,obj);showNodeRelationships(p,obj);}
 else{obj=displayRelationForScope(obj);p.append(N("h2",obj.type||"Relación"));p.append(N("span",(getNode(obj.a)||{}).name+" ↔ "+(getNode(obj.b)||{}).name,"badge"));p.append(N("span",relationStatusLabel(obj),"badge"));showRelationshipEndpoints(p,obj);var hasEvidence=showRelationshipEvidence(p,obj);if(obj.note&&(!hasEvidence||(obj.editorialText&&activeEvidenceSources()===null)))p.append(N("p",obj.note));if(!hasEvidence&&Array.isArray(obj.relatedTypes)&&obj.relatedTypes.length){var tags=N("p","Otros tipos de vínculo descritos: "+obj.relatedTypes.join(" · "),"source-hint");p.append(tags)}showPodcastNotes(p,obj.podcastNotes);if(obj.source&&!hasEvidence){var src=N("p");src.append(N("span","Fuente: "));podcastSourceLink(src,obj.source,/^(https:\/\/)?(www\.)?(youtube\.com|youtu\.be)\//i.test(obj.source)?"Abrir minuto de la relación":"Consultar documento de evidencia");if(!/^https:\/\//.test(obj.source))src.append(N("span",obj.source));p.append(src)}}
 }
 // Solo lectura: no existen acciones de editar o eliminar.
@@ -2563,6 +2588,7 @@ load();
 // Entidades!C. Pages integra los cambios de la hoja sobre su base original.
 // Conservar subtitle como metadato de origen para los clasificadores del grafo.
 function entityDescription(n){
+ if(n.sheetProfile)return n.note;
  if(n.editorialText)return n.editorialText;
  if(n.kind==="Persona"){
   const catalog=biographyCatalog();

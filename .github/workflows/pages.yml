@@ -742,14 +742,15 @@ jobs:
           test "$(find dist -maxdepth 1 -type f | wc -l)" -eq 6
       - name: Verificar que todos los scripts públicos están en Pages
         run: node scripts/test_telarana_dist_scripts.mjs
-      - name: Preparar y comprobar los bloques íntegros de La Telaraña
-        run: node scripts/package-telarana.mjs dist
-      - name: Integrar exclusivamente los textos de edición de La Telaraña
+      - name: Validar las fichas y compilar los pasajes públicos de La Telaraña
         env:
           TELARANA_SHEET_ID: ${{ secrets.TELARANA_SHEET_ID }}
         run: |
           python3 scripts/test_telarana_sheet.py
+          node scripts/test_telarana_hoja.mjs
           python3 scripts/telarana_sheet.py --publish dist/la-telarana
+      - name: Preparar y comprobar los bloques íntegros de La Telaraña
+        run: node scripts/package-telarana.mjs dist
       - name: Incorporar el contador solo a las páginas públicas
         run: |
           node --test scripts/test_stats_ui.mjs

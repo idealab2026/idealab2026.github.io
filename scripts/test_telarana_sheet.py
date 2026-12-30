@@ -1,9 +1,16 @@
-from telarana_sheet import changes, baseline, inject, validate, MARK, Path
+from telarana_sheet import changes, baseline, inject, validate, MARK, Path, network_rows, TABLES
 from copy import deepcopy
 from tempfile import TemporaryDirectory
 import unittest
 
 class Edicion(unittest.TestCase):
+    def test_solo_publicar_y_orden_estable(self):
+        red={name:[] for name in TABLES}
+        red["Ideas"]=[["Publicar","titulo-b"],["Borrador","no-exportar"],["","sin-estado"],["Publicar","titulo-a"]]
+        self.assertEqual(network_rows(red)["Ideas"],[["titulo-a"],["titulo-b"]])
+        a=network_rows(red)
+        red["Ideas"].reverse()
+        self.assertEqual(a,network_rows(red))
     def setUp(self):
         self.book={'Entidades':[['A','Lugar','Ciudad','first'],['B','Persona','Autor','second']],
                    'Relaciones':[['A','Lugar natal','B','Nació aquí','r1']]}

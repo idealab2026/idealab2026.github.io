@@ -21,6 +21,10 @@ on:
       - 'scripts/test_telarana_public_privacy.mjs'
       - 'scripts/test_telarana_source_directory.mjs'
       - 'scripts/test_telarana_source_visuals.mjs'
+      - 'scripts/telarana-hoja.*'
+      - 'scripts/test_telarana_hoja.mjs'
+      - 'scripts/telarana_sheet.py'
+      - 'scripts/test_telarana_sheet.py'
       - 'scripts/build_telarana_f01_analysis_map.mjs'
       - 'scripts/build_telarana_source_evidence_maps.mjs'
       - 'scripts/telarana_literal_evidence.mjs'
@@ -100,7 +104,10 @@ jobs:
           node scripts/test_telarana_source_directory.mjs
           node scripts/test_telarana_public_privacy.mjs
       - name: Validar inventarios y pasajes de las vistas de análisis
-        run: node scripts/test_telarana_source_visuals.mjs
+        run: |
+          node scripts/test_telarana_source_visuals.mjs
+          python3 scripts/test_telarana_sheet.py
+          node scripts/test_telarana_hoja.mjs
       - name: Contrastar nombres y obras con los pasajes de cada fuente
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
