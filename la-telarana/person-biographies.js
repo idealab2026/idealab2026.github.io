@@ -1,7 +1,93 @@
 /* Biografías contextualizadas; fuente primaria y cautela sobre atribuciones. */
 window.IDEA_TELARANA_BIOGRAPHIES = {
   "version": 1,
-  "reviewedAt": "2026-12-29",
+  "reviewedAt": "2026-12-30",
+  "mentions": {
+    "f102-hij": {
+      "text": "Al preguntarle si su hijo escribirá, Javier Sierra recuerda que ya ha leído algunos textos suyos. Distingue la facilidad que le reconoce para escribir de la decisión de dedicarse a ello, que deja en manos de Martín.",
+      "source": "./analisis-fuente/?f=102&v=lectura-f102#evidence-f102-hij",
+      "locator": "F102 · 01:44:02",
+      "status": "Identificación parcial"
+    },
+    "f104-car": {
+      "text": "Ibáñez menciona a Carles junto a Enrique al recordar una discusión pública sobre un viaje al espacio. El fragmento recoge la versión de Ibáñez y no precisa qué dijo Carles.",
+      "source": "./analisis-fuente/?f=104&v=lectura-f104#evidence-f104-car",
+      "locator": "F104 · 00:05:15",
+      "status": "Identificación parcial"
+    },
+    "f104-enr": {
+      "text": "El presentador da la bienvenida a Oliver Ibáñez y le cuenta que llega recomendado por Enrique. Así explica el papel de este conocido común en la invitación al programa.",
+      "source": "./analisis-fuente/?f=104&v=lectura-f104#evidence-f104-enr",
+      "locator": "F104 · 00:02:52",
+      "status": "Identificación parcial"
+    },
+    "f107-cel": {
+      "text": "Celia envía desde Sevilla la pregunta que abre el programa. Quiere saber en qué consistió la expulsión de los jesuitas y propone a Alberto Garín que reconstruya el episodio.",
+      "source": "./analisis-fuente/?f=107&v=lectura-f107#evidence-f107-cel",
+      "locator": "F107 · 00:00:34",
+      "status": "Identificación parcial"
+    },
+    "f107-jul": {
+      "text": "Al comparar la enseñanza de los jesuitas con la de la escuela pública, Alberto Garín recuerda a don Julián como uno de los mejores maestros de su infancia. Lo cita para destacar las diferencias entre profesores de una misma escuela.",
+      "source": "./analisis-fuente/?f=107&v=lectura-f107#evidence-f107-jul",
+      "locator": "F107 · 00:50:03",
+      "status": "Identificación parcial"
+    },
+    "f108-tc-is": {
+      "text": "El conferenciante agradece a Isabel que aceptara guardar en casa los restos que iba encontrando. La facultad todavía carecía de un departamento donde conservarlos.",
+      "source": "./analisis-fuente/?f=108&v=lectura-f108#evidence-f108-tc-is",
+      "locator": "F108 · 00:05:27",
+      "status": "Identificación parcial"
+    },
+    "f108-tc-ri": {
+      "text": "El conferenciante atribuye a este profesor el interés de Teilhard por las clases prácticas de física y química en Mongré. Recuerda una demostración de laboratorio con un ácido y una base. Los subtítulos ofrecen varias grafías del apellido.",
+      "source": "./analisis-fuente/?f=108&v=lectura-f108#evidence-f108-tc-ri",
+      "locator": "F108 · 00:19:23",
+      "status": "Identificación parcial"
+    },
+    "f67-florentino-diaz": {
+      "text": "El invitado recuerda al sacerdote que lo acompañó en su primera visita a Tierra Santa. Al hablar del Calvario, evoca cómo pudo entrar en las excavaciones y escuchar las explicaciones de un arqueólogo. Se conserva el nombre tal como se transcribió.",
+      "source": "./analisis-fuente/?f=67&v=lectura-f67#evidence-f67-florentino-diaz",
+      "locator": "F67 · 01:45:25",
+      "status": "Identificación parcial"
+    },
+    "f67-samanta-house": {
+      "text": "El nombre aparece en una comparación con la que un interlocutor critica el enfoque de unas clases. La frase no sitúa a esa persona en el aula. La grafía del subtítulo no permite identificarla con seguridad.",
+      "source": "./analisis-fuente/?f=67&v=lectura-f67#evidence-f67-samanta-house",
+      "locator": "F67 · 01:12:47",
+      "status": "Identidad sin confirmar"
+    },
+    "f72-david-en-el-recuerdo-de-frattini": {
+      "text": "Eric Frattini recuerda una comida de Yom Kipur en la que los adultos animaban a un niño a montar y desmontar una pistola descargada. Usa ese recuerdo para explicar hasta qué punto le sorprendió la presencia de las armas en la vida cotidiana.",
+      "source": "./analisis-fuente/?f=72&v=lectura-f72#evidence-f72-david-en-el-recuerdo-de-frattini",
+      "locator": "F72 · 00:16:17",
+      "status": "Identificación parcial"
+    },
+    "f77-ariel-retic": {
+      "text": "Frattini recuerda haber entrevistado a un dentista de una unidad médica israelí que, según su relato, se negaba a portar armas por razones de conciencia. El apellido del subtítulo no está confirmado.",
+      "source": "./analisis-fuente/?f=77&v=lectura-f77#evidence-f77-ariel-retic",
+      "locator": "F77 · 00:27:59",
+      "status": "Identidad sin confirmar"
+    },
+    "f82-mari-carmen-desahucio-citado-por-colau": {
+      "text": "Ada Colau recuerda la movilización por un desahucio y explica cómo influyó en su decisión de volver a presentarse a las elecciones. Menciona tanto la situación de la inquilina como la respuesta vecinal.",
+      "source": "./analisis-fuente/?f=82&v=lectura-f82#evidence-f82-mari-carmen-desahucio-citado-por-colau",
+      "locator": "F82 · 00:11:29",
+      "status": "Identificación parcial"
+    },
+    "f93-carlos-proyecto-lunar-sin-apellido-citado": {
+      "text": "El presentador dice que escribió a un profesional al que relaciona con un proyecto lunar de la NASA. Lo cita como ejemplo de talento científico. El pasaje solo aporta el nombre de pila y no concreta su responsabilidad en el proyecto.",
+      "source": "./analisis-fuente/?f=93&v=lectura-f93#evidence-f93-carlos-proyecto-lunar-sin-apellido-citado",
+      "locator": "F93 · 00:21:04",
+      "status": "Identificación parcial"
+    },
+    "f99-v": {
+      "text": "Mario Conde afirma que un banquero le transmitió en su casa una propuesta para retirarse durante cinco años. El subtítulo recoge «Bares». No hay corroboración suficiente para identificar al intermediario ni confirmar el encargo.",
+      "source": "./analisis-fuente/?f=99&v=lectura-f99#evidence-f99-v",
+      "locator": "F99 · 00:31:27",
+      "status": "Identidad sin confirmar"
+    }
+  },
   "wikiPages": {
     "on-robert-maxwell": {
       "lang": "en",
@@ -285,6 +371,7 @@ window.IDEA_TELARANA_BIOGRAPHIES = {
     }
   },
   "curated": {
+  "f74-cocinera-citada-en-f74": {"text": "Constanze Manziarly, de Innsbruck, se encargó de la dieta de Adolf Hitler y permaneció en el búnker de Berlín hasta los últimos días de la guerra. El historiador Stefan Dietrich estudió sus cartas y los recuerdos de su familia. La función y el nombre transcrito en F74 apuntan a ella. Los documentos no confirman las palabras que le atribuye el invitado.", "source": "https://www.berlinstory-verlag.de/programm/drittes-reich/constanze-manziarly-hitlers-letzte-diaetkoechin/", "sourceTitle": "Berlin Story Verlag · Las cartas de Constanze Manziarly", "role": "F74 · Cocinera del búnker de Berlín", "also": "https://www.focus.de/wissen/mensch/geschichte/nationalsozialismus/hitlers-diaetkoechin-gezwungen-fuer-den-fuehrer-zu-kochen_id_7877732.html", "alsoTitle": "Focus · La cocinera en los últimos días del búnker"},
   "f04-capitan-alvarez": {"text": "La historiadora menciona al capitán Álvarez entre los regidores de León. En la recreación literaria del caso de Pedro de Villamizar figura un capitán Juan Álvarez. El estudio de María José Pérez Álvarez sitúa la muerte de Villamizar en 1607, pero en la nota sobre el caso no identifica al capitán.", "source": "https://leonestademoda.wordpress.com/2016/03/07/el-ultimo-hombre-justo-de-leon/", "sourceTitle": "Alma de León · Recreación literaria del episodio de Villamizar", "role": "F04 · Regimiento de León", "also": "https://gredos.usal.es/bitstream/handle/10366/142087/Poder_y_conflicto_social_en_el_Cabildo_d.pdf?isAllowed=y&sequence=1#page=12", "alsoTitle": "María José Pérez Álvarez · Universidad de Salamanca, pp. 82 y 83, nota 35"},
   "f04-capitan-obregon": {"text": "F04 cita a un capitán Obregón sin dar su nombre. El historiador Alfredo Martín García documenta a Tristán de Obregón y Cereceda como capitán y regidor de León. Una recreación literaria del episodio de Villamizar llama Antonio a Obregón. La coincidencia del apellido no resuelve a quién se refiere la entrevista.", "source": "https://revistas.usal.es/uno/index.php/Studia_Historica/article/download/shhmo2019412123153/21522/74324#page=6", "sourceTitle": "Alfredo Martín García · Universidad de Salamanca, p. 128", "role": "F04 · Regimiento de León", "also": "https://leonestademoda.wordpress.com/2016/03/07/el-ultimo-hombre-justo-de-leon/", "alsoTitle": "Alma de León · Recreación literaria del episodio de Villamizar"},
   "f104-tat": {"text": "Andrew Tate es un excompetidor de kickboxing y creador de contenido británico y estadounidense. En una entrevista con CEOCAST sostiene que un hombre debe proteger a su pareja si alguien entra en su casa. El ejemplo coincide con el de F104, donde el subtítulo dice «Andrew T». El apellido y la frase sobre el sándwich quedan sin confirmar.", "source": "https://es.wikipedia.org/wiki/Andrew_Tate", "sourceTitle": "Wikipedia · Andrew Tate", "role": "F104 · Posible alusión a Andrew Tate", "also": "https://www.wordtoclip.com/v/05667cc5-e6cd-4c6a-b378-528587fd608f?t=11378", "alsoTitle": "CEOCAST · Entrevista con Andrew Tate, transcripción en WordToClip, 3:09:38"},
