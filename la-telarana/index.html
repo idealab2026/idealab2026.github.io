@@ -37,8 +37,6 @@ body.graph-expanded{overflow:hidden}
 .inspector .original-label{font-size:.69rem;text-transform:uppercase;letter-spacing:.07em;font-weight:750;margin:15px 0 7px}
 .inspector .original-note{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.64;font-size:.85rem;color:#d3deec;margin:0 0 14px;padding:14px 15px;background:#121d29;border:1px solid #384b61;border-radius:10px;max-height:none}
 .inspector .portrait{max-height:170px;object-fit:contain;object-position:center}
-.inspector .portrait.context-image{display:block;width:100%;height:auto;max-height:none;aspect-ratio:9/5;object-fit:contain}
-.context-document{margin:0 0 16px}.context-document summary{color:var(--warm);cursor:pointer;font-weight:650;font-size:.85rem}.context-document[open] summary{margin-bottom:10px}
 .inspector .original-note::selection{background:#785d44;color:#fff}
 .inspector .podcast-section{margin-top:15px;padding:0 0 8px;border-top:1px solid #455365}
 .inspector .podcast-section h3{font-size:.88rem;margin:16px 0 4px;color:#e9b274;font-weight:750}
@@ -588,6 +586,8 @@ body.graph-expanded{overflow:hidden}
 @media(max-width:650px){.telarana-branches{grid-template-columns:1fr;gap:9px;margin-bottom:22px}.telarana-branch{min-height:116px;padding:13px 15px;gap:5px}}
 </style>
 <style>
+.inspector .portrait.context-image{display:block;width:100%;height:auto;max-height:none;aspect-ratio:9/5;object-fit:contain}
+.context-document{margin:0 0 16px}.context-document summary{color:var(--warm);cursor:pointer;font-weight:650;font-size:.85rem}.context-document[open] summary{margin-bottom:10px}
 #load-status{padding:18px;border:1px solid #536a7b;border-radius:12px;background:#172534;margin:16px 0}
 #load-status:not([hidden])~.workspace,#load-status[data-state="error"] .load-wait,#load-status:not([data-state="error"]) .load-error{display:none!important}
 #load-status .btn{margin:8px 0 0}
