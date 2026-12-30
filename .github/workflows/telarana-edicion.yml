@@ -1,0 +1,43 @@
+name: Comprobar edición de La Telaraña
+on:
+  schedule:
+    - cron: '8,23,38,53 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: telarana-edicion
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    if: github.repository == 'idealab2026/idealab2026.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      changed: ${{ steps.diff.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts/telarana-sheet-base.json
+            scripts/telarana_sheet.py
+          sparse-checkout-cone-mode: false
+      - id: diff
+        env:
+          TELARANA_SHEET_ID: ${{ secrets.TELARANA_SHEET_ID }}
+        run: python3 scripts/telarana_sheet.py --compare
+  publicar:
+    needs: comprobar
+    if: needs.comprobar.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Publicar los cambios si no hay ya un despliegue en curso
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          active=$(gh run list --workflow pages.yml --limit 10 --json status --jq '[.[] | select(.status!="completed")] | length')
+          if [ "$active" = 0 ]; then gh workflow run pages.yml --ref main; fi
