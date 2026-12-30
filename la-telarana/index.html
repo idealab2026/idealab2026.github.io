@@ -712,8 +712,8 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-50-miguel-de-lys-revision.js?v=20261205-f50-texto251787"></script>
 <script src="./fuentes-70-74-frattini-inicial.js?v=20261229-contraste-f71-f74"></script>
 <script src="./fuente-75-lorenzo-ramirez.js?v=20261205-f75"></script>
-<script src="./photo-catalog.js?v=20261230-contexto-y04"></script>
-<script src="./person-biographies.js?v=20261230-perfiles-y01"></script>
+<script src="./photo-catalog.js?v=20261230-contexto-y05"></script>
+<script src="./person-biographies.js?v=20261230-perfiles-y05"></script>
 <script src="./personas-fuentes-18-21.js?v=20261110-revision0910"></script>
 <script src="./personas-fuentes-09-10.js?v=20261205-referencia-wikipedia"></script>
 <script src="./personas-fuentes-11-12.js?v=20261110-revision1112-1"></script>
@@ -1301,7 +1301,7 @@ async function hydrateWikipediaPhotos(){
  var todo={en:[],es:[]};
  var resolved=Object.values(titles),reviewed=window.IDEA_TELARANA_WIKIPEDIA_IMAGE_REVIEW||{};
  data.nodes.forEach(function(n){
-  if(Object.prototype.hasOwnProperty.call(reviewed,n.id))return;
+  if(Object.prototype.hasOwnProperty.call(reviewed,n.id)||window.IDEA_TELARANA_CONTEXT?.[n.id])return;
   var profile=personReport(n),item=titles[n.id]||(profile&&profile.portrait);
   if(!item&&n.kind==="Persona"){
    var key=normalizeEntityName(n.name);
@@ -1584,7 +1584,7 @@ function showPersonBiography(panel,node){
   section.append(N("p",node.editorialText));
   const original=N("details"),source=N("summary","Reseña de origen y referencias");
   original.append(source);
-  const base=Object.assign({},node,{editorialText:null});
+  const base=Object.assign({},node,{editorialText:null,note:node.originalNote});
   showPersonBiography(original,base);
   section.append(original);panel.append(section);return;
  }
@@ -1667,7 +1667,7 @@ function sourceEvidenceLabel(item){
  return typeof sourceTracker!=="undefined"&&sourceTracker&&sourceTracker.evidenceLabel?sourceTracker.evidenceLabel(item):"";
 }
 function scopedRelationRecords(edge){
- var records=Array.isArray(edge.relationEvidence)&&edge.relationEvidence.length?edge.relationEvidence:[edge];
+ var records=Array.isArray(edge.relationEvidence)&&edge.relationEvidence.length?edge.relationEvidence:[edge.originalClaim?Object.assign({},edge,edge.originalClaim):edge];
  return scopedEvidence(records);
 }
 function displayRelationForScope(edge){
@@ -1679,6 +1679,8 @@ function displayRelationForScope(edge){
  });
 }
 function showPersonResearch(panel,node){
+ // Conservar los testimonios de origen incluso cuando cambie la descripción.
+ if(node.editorialText)node=Object.assign({},node,{note:node.originalNote});
  var report=typeof personReport==='function'?personReport(node):null,section=N("section",null,"research-section");
  section.append(N("h3","Declaraciones y menciones en las fuentes"));
  var scope=activeEvidenceSources(),filtered=scope!==null,notes=scopedEvidence(node.podcastNotes);
@@ -1849,7 +1851,7 @@ async function hydrateTimelineConnections(){
 function isSourceMentionEdge(edge){
  if(!edge)return false;
  var status=String(edge.claimStatus||"").toLowerCase();
- var type=String(edge.type||"").toLowerCase();
+ var type=String(edge.originalClaim?.type||edge.type||"").toLowerCase();
  if(status.indexOf("mencion_")===0||/^menci[oó]n (de |en |a )/.test(type)||/^citado (en|por) la fuente/.test(type))return true;
  var a=getNode(edge.a),b=getNode(edge.b);
  return [a,b].some(function(n){
@@ -2554,11 +2556,13 @@ function applyEditorialText(graph,edits){
  const people=new Map(edits[0]),relations=new Map(edits[1].map(([key,title,note])=>[key,{title,note}]));
  for(const n of graph.nodes){
   const text=people.get(n.id);
-  if(text){n.editorialText=text;n.note=text}
+  if(text){n.originalNote=n.note;n.editorialText=text;n.note=text}
  }
  for(const edge of graph.edges){
   const edit=relations.get(edge.id);
   if(!edit)continue;
+  // Las ediciones del resumen no cambian las referencias al filtrar por fuente.
+  edge.originalClaim={type:edge.type,note:edge.note};
   if(edit.title)edge.type=edit.title;
   if(edit.note){edge.note=edit.note;edge.editorialText=edit.note}
  }
