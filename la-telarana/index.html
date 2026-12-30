@@ -586,6 +586,8 @@ body.graph-expanded{overflow:hidden}
 @media(max-width:650px){.telarana-branches{grid-template-columns:1fr;gap:9px;margin-bottom:22px}.telarana-branch{min-height:116px;padding:13px 15px;gap:5px}}
 </style>
 <style>
+.inspector .portrait.context-image{display:block;width:100%;height:auto;max-height:none;aspect-ratio:9/5;object-fit:contain}
+.context-document{margin:0 0 16px}.context-document summary{color:var(--warm);cursor:pointer;font-weight:650;font-size:.85rem}.context-document[open] summary{margin-bottom:10px}
 #load-status{padding:18px;border:1px solid #536a7b;border-radius:12px;background:#172534;margin:16px 0}
 #load-status:not([hidden])~.workspace,#load-status[data-state="error"] .load-wait,#load-status:not([data-state="error"]) .load-error{display:none!important}
 #load-status .btn{margin:8px 0 0}
@@ -710,7 +712,7 @@ body.graph-expanded{overflow:hidden}
 <script src="./fuente-50-miguel-de-lys-revision.js?v=20261205-f50-texto251787"></script>
 <script src="./fuentes-70-74-frattini-inicial.js?v=20261229-contraste-f71-f74"></script>
 <script src="./fuente-75-lorenzo-ramirez.js?v=20261205-f75"></script>
-<script src="./photo-catalog.js?v=20261229-perfiles-x"></script>
+<script src="./photo-catalog.js?v=20261230-contexto-y02"></script>
 <script src="./person-biographies.js?v=20261230-perfiles-y01"></script>
 <script src="./personas-fuentes-18-21.js?v=20261110-revision0910"></script>
 <script src="./personas-fuentes-09-10.js?v=20261205-referencia-wikipedia"></script>
@@ -1973,9 +1975,26 @@ function showRelationshipEndpoints(panel,edge){
 }
 function inspect(){$("inspector-drawer-close").hidden=!selection;syncInspectorDrawer();if(isGraphExpanded())$("inspector").scrollTop=0;var p=$("details");p.replaceChildren();if(!selection){p.append(N("h2","Selecciona una entidad"));p.append(N("p","Haz clic en una ficha o en una línea para consultar sus detalles y fuentes."));return;}
 var obj=selection.kind==="node"?getNode(selection.id):data.edges.find(function(x){return x.id===selection.id});if(!obj){selection=null;inspect();return;}
-if(selection.kind==="node"){var image=displayPhoto(obj);if(!image){var fallback=N("div",iconForEntity(obj),"icon-fallback portrait");fallback.setAttribute("role","img");fallback.setAttribute("aria-label","Icono de "+(obj.kind||"entidad"));p.append(fallback)}if(image){var img=N("img",null,"portrait");img.src=image;img.alt=obj.name;
+if(selection.kind==="node"){
+ var image=displayPhoto(obj),photoPanel=p;
+ var art=window.IDEA_TELARANA_CONTEXT?.[obj.id];
+ if(art&&(!image||entityImage(obj)?.kind==="document")){
+  var visual=N("img",null,"portrait context-image");
+  visual.alt="Imagen de contexto · "+art.caption;
+  visual.decoding="async";visual.width=864;visual.height=480;visual.src=art.image;
+  var visualCredit=N("div",null,"photo-credit"),reference=N("a","Ver referencia ↗");
+  reference.href=art.source;reference.rel="noopener noreferrer";reference.target="_blank";
+  visualCredit.append("Imagen de contexto · "+art.author+" · ",reference);
+  p.append(visual,visualCredit);
+  if(image){
+   photoPanel=N("details",null,"context-document");
+   photoPanel.append(N("summary","Ver documento de referencia"));p.append(photoPanel);
+  }
+ }
+ if(!image&&!art){var fallback=N("div",iconForEntity(obj),"icon-fallback portrait");fallback.setAttribute("role","img");fallback.setAttribute("aria-label","Icono de "+(obj.kind||"entidad"));p.append(fallback)}if(image){var img=N("img",null,"portrait");img.src=image;img.alt=obj.name;
 img.onerror=function(){var replacement=N("div",iconForEntity(obj),"icon-fallback portrait");replacement.setAttribute("role","img");replacement.setAttribute("aria-label","Icono de "+(obj.kind||"entidad"));img.replaceWith(replacement)};
-p.append(img);
+if(photoPanel!==p)img.loading="lazy";
+photoPanel.append(img);
 var media=entityImage(obj),legacyPage=photoPages.get(obj.id);
 if(media||legacyPage){
  var cc=media&&/^CC (BY(?:-SA|-NC(?:-SA)?)?) ([1-4]\.\d)(?: ([a-z]+))?$/i.exec(media.license||"");
@@ -2008,7 +2027,7 @@ if(media||legacyPage){
   licenseLink.href=licenseHref;
   licenseLink.target="_blank";licenseLink.rel="license noopener noreferrer";credit.append(" · ",licenseLink);
  }
- p.append(credit);
+ photoPanel.append(credit);
 }}p.append(N("h2",obj.name));if(obj.id==="on-palantir"){
  var studyLink=N("a","Palantir y la defensa europea ↗","sources-open-link");studyLink.href="./palantir/";p.append(studyLink,N("br"));
 }var category=window.IdeaLabSourceFilters.entityType(obj);p.append(N("span",category,"badge"));if(obj.kind&&obj.kind!==category)p.append(N("span","Subtipo: "+obj.kind,"badge"));

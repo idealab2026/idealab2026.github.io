@@ -89,6 +89,19 @@ function readProfiles() {
  }
  const w = context.window, profiles = w.IDEA_TELARANA_BIOGRAPHIES;
  const media = w.IDEA_TELARANA_ENTITY_MEDIA;
+ const art = w.IDEA_TELARANA_CONTEXT;
+ const portraits = new Map(nodes.filter(n=>n.kind==="Persona").map(n=>[n.id,n]));
+ const files = new Set(), captions = new Set();
+ for(const [id,m] of Object.entries(art)){
+  const n=portraits.get(id);
+  assert(n && !n.photo && (!media[id] || media[id].kind === "document"),id+" · No tapar un retrato con una ilustración");
+  validateMedia(m);
+  assert(m.kind==="document" && m.author==="IDEA LAB" && m.license==="Obra propia",id);
+  const reference=profiles.curated[id]?.source || profiles.mentions?.[id]?.source;
+  assert(reference && m.source===new URL(reference,"https://idealab2026.github.io/la-telarana/").href,id+" · Referencia de contexto");
+  assert(!files.has(m.image) && !captions.has(m.caption),id+" · Imagen de contexto repetida");
+  files.add(m.image);captions.add(m.caption);
+ }
  return nodes.filter(n => n.kind === "Persona").map(n => {
   const report = context.personReport(n), id = n.id;
   const local = profiles.curated[id] || context.sanitizeIndependentBiography(n.verifiedBiography);
@@ -101,7 +114,7 @@ function readProfiles() {
    if (local.also || local.alsoTitle) bio.links.push({url:local.also,title:local.alsoTitle});
   } else if (wiki) bio = {page:wiki};
   const image = media[id] || (n.photo ? {photo:n.photo} : undefined);
-  return {n,bio,image};
+  return {n,bio,image,contextImage:art[id]?.image};
  });
 }
 
@@ -155,13 +168,14 @@ assert.equal(entries.length, decisions.size, "Hay decisiones duplicadas");
 const rows = [];
 for (const profile of readProfiles()) {
  const {id,name} = profile.n;
- try { rows.push(check(profile,decisions.get(id),legacy[id])); }
+ try { rows.push({...check(profile,decisions.get(id),legacy[id]),contextImage:profile.contextImage}); }
  catch(e) { throw new Error(id+" ("+name+") · "+e.message); }
  decisions.delete(id);
 }
 assert.equal(decisions.size,0,"Decisiones sin persona en el grafo: "+[...decisions.keys()].join(", "));
 const count = test => rows.filter(test).length;
 const totals = {personas:rows.length, sinResena:count(x=>x.pending?.bio),
+ conIlustracion:count(x=>x.contextImage), sinRecurso:count(x=>x.pending?.image && !x.contextImage && x.image==="pendiente"),
  sinRetrato:count(x=>x.pending?.image), conDocumento:count(x=>x.image==="document"),
  imagenAnteriorSinClasificar:count(x=>x.image==="anterior_sin_clasificar")};
 console.log("OK: control de perfiles",JSON.stringify(totals));
