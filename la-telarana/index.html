@@ -1576,6 +1576,16 @@ async function getIndependentBiography(node){
 function showPersonBiography(panel,node){
  var section=N("section",null,"biography-section");
  section.append(N("h3","Quién es / trayectoria"));
+ if(node.editorialText){
+  const partial=biographyCatalog().mentions?.[node.id];
+  if(partial)section.querySelector("h3").textContent="Contexto de la mención";
+  section.append(N("p",node.editorialText));
+  const original=N("details"),source=N("summary","Reseña de origen y referencias");
+  original.append(source);
+  const base=Object.assign({},node,{editorialText:null});
+  showPersonBiography(original,base);
+  section.append(original);panel.append(section);return;
+ }
  var report=typeof personReport==='function'?personReport(node):null;
  if(report&&report.who){
   section.append(N("p",report.who));
@@ -2005,7 +2015,7 @@ if(media||legacyPage){
 var badgeText=(obj.kind==="Persona"&&biographyCatalog().curated?.[obj.id]?.role)||obj.subtitle;
 if(badgeText)p.append(N("span",badgeText,"badge"));
 if(obj.kind==="Persona"){showPersonBiography(p,obj);showPersonResearch(p,obj)}else{var scope=activeEvidenceSources();if(obj.archiveNote&&(scope===null||scope.has("archive:onenote"))){p.append(N("div","Texto original de OneNote · material sin verificar","source-hint original-label"));p.append(N("div",obj.archiveNote,"original-note"))}else if(obj.note&&scope===null){showEntityNote(p,obj)}var notes=scopedEvidence(obj.podcastNotes);showPodcastNotes(p,notes,scope===null?undefined:"Qué dicen las fuentes seleccionadas");if(scope!==null&&!notes.length)p.append(N("p","No hay declaraciones específicas extraídas para esta entidad en las fuentes seleccionadas.","source-hint"))}if(activeEvidenceSources()===null&&obj.source&&!/^https:\/\//.test(obj.source))p.append(N("p","Fuente de ficha: "+obj.source,"source-hint"));showTimelineForNode(p,obj);showNodeRelationships(p,obj);}
-else{obj=displayRelationForScope(obj);p.append(N("h2",obj.type||"Relación"));p.append(N("span",(getNode(obj.a)||{}).name+" ↔ "+(getNode(obj.b)||{}).name,"badge"));p.append(N("span",relationStatusLabel(obj),"badge"));showRelationshipEndpoints(p,obj);var hasEvidence=showRelationshipEvidence(p,obj);if(obj.note&&!hasEvidence)p.append(N("p",obj.note));if(!hasEvidence&&Array.isArray(obj.relatedTypes)&&obj.relatedTypes.length){var tags=N("p","Otros tipos de vínculo descritos: "+obj.relatedTypes.join(" · "),"source-hint");p.append(tags)}showPodcastNotes(p,obj.podcastNotes);if(obj.source&&!hasEvidence){var src=N("p");src.append(N("span","Fuente: "));podcastSourceLink(src,obj.source,/^(https:\/\/)?(www\.)?(youtube\.com|youtu\.be)\//i.test(obj.source)?"Abrir minuto de la relación":"Consultar documento de evidencia");if(!/^https:\/\//.test(obj.source))src.append(N("span",obj.source));p.append(src)}}
+else{obj=displayRelationForScope(obj);p.append(N("h2",obj.type||"Relación"));p.append(N("span",(getNode(obj.a)||{}).name+" ↔ "+(getNode(obj.b)||{}).name,"badge"));p.append(N("span",relationStatusLabel(obj),"badge"));showRelationshipEndpoints(p,obj);var hasEvidence=showRelationshipEvidence(p,obj);if(obj.note&&(!hasEvidence||(obj.editorialText&&activeEvidenceSources()===null)))p.append(N("p",obj.note));if(!hasEvidence&&Array.isArray(obj.relatedTypes)&&obj.relatedTypes.length){var tags=N("p","Otros tipos de vínculo descritos: "+obj.relatedTypes.join(" · "),"source-hint");p.append(tags)}showPodcastNotes(p,obj.podcastNotes);if(obj.source&&!hasEvidence){var src=N("p");src.append(N("span","Fuente: "));podcastSourceLink(src,obj.source,/^(https:\/\/)?(www\.)?(youtube\.com|youtu\.be)\//i.test(obj.source)?"Abrir minuto de la relación":"Consultar documento de evidencia");if(!/^https:\/\//.test(obj.source))src.append(N("span",obj.source));p.append(src)}}
 }
 // Solo lectura: no existen acciones de editar o eliminar.
 $("mode").addEventListener("click",function(){view=view==="graph"?"gallery":"graph";render()});
@@ -2519,6 +2529,22 @@ syncTopControls();
 
 var statusPanel=$("load-status");
 load();
+// Los textos se integran en Pages sin peticiones del lector a Drive.
+function applyEditorialText(graph,edits){
+ if(!edits[0].length&&!edits[1].length)return;
+ const people=new Map(edits[0]),relations=new Map(edits[1].map(([key,title,note])=>[key,{title,note}]));
+ for(const n of graph.nodes){
+  const text=people.get(n.id);
+  if(text){n.editorialText=text;n.note=text}
+ }
+ for(const edge of graph.edges){
+  const edit=relations.get(edge.id);
+  if(!edit)continue;
+  if(edit.title)edge.type=edit.title;
+  if(edit.note){edge.note=edit.note;edge.editorialText=edit.note}
+ }
+}
+applyEditorialText(data,/* edicion-validada */[[],[]]);
 var expected=statusPanel.dataset;
 var themes=window.IdeaLabGraph3D;
 if(loadAudit.some(function(row){return !row.available}) ||
