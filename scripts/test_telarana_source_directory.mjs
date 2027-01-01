@@ -223,6 +223,12 @@ assert.equal(atChapter(89,22).length,0);
 assert.equal(atChapter(90,15).length,2);
 assert.equal(atChapter(90,26).length,0);
 assert.match(atChapter(91,5)[0].label,/Capítulo 5/);
+const infrastructureLabel = "Capítulo 6: La oportunidad de las infraestructuras";
+const infrastructure = sourceBooks.find(b=>b.order===91).graphics.find(g=>g.label===infrastructureLabel);
+assert.deepEqual(infrastructure?.sections, [], "Un capítulo de la Biblioteca puede estar pendiente de indexar en La Telaraña");
+const indexedInfrastructure = project(f91,[...f91.progress.sections,{title:"6. La oportunidad de las infraestructuras"}])
+ .find(g=>g.label===infrastructureLabel);
+assert.deepEqual(indexedInfrastructure?.sections,[5]);
 console.log("Biblioteca de Montecristo · "+linked.size+" infografías enlazadas por capítulo.");
 
 // Una ficha de capítulo no revela el libro ni duplica el gráfico de la Biblioteca.

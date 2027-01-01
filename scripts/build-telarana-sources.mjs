@@ -15,7 +15,8 @@ export function libraryChapters(root) {
   const {slug} = book;
   assert(books.has(slug) && graphics[slug], "Libro sin ficha en la Biblioteca: "+slug);
   const seen = new Set(), links = [];
-  for (const {id,title} of books.get(slug)) {
+  const consecutive = sections.length > 0 && sections.every((section,i)=>section.title.startsWith(`${i+1}. `));
+  for (const {id,title,number} of books.get(slug)) {
    const image = graphics[slug].chapters?.[id];
    if (!image) continue;
    assert(/^[\w-]{11}$/.test(id) && !seen.has(id), "Vídeo inválido o repetido en "+slug);
@@ -27,10 +28,13 @@ export function libraryChapters(root) {
    assert(fs.statSync(path.join(root,revision||image)).size>0,"Falta la imagen de "+id);
    const label = title.split(" — ").at(-1);
    const indices = chapterSections(label, slug, sections);
-   assert(indices.length && indices.every(i=>i>=0 && i<sections.length), "Revisar correspondencia de "+title);
+   // La Biblioteca puede publicar antes de que el capítulo entre en el índice de lectura.
+   const chapter = label.match(/^Capítulo (\d+): \S/);
+   const libraryOnly = consecutive && chapter && Number(chapter[1])===number && number>sections.length;
+   assert(libraryOnly || (indices.length && indices.every(i=>i>=0 && i<sections.length)), "Revisar correspondencia de "+title);
    links.push({id,label,sections:indices});
   }
-  return links.sort((a,b)=>a.sections[0]-b.sections[0] || a.label.localeCompare(b.label,"es",{numeric:true}));
+  return links.sort((a,b)=>(a.sections[0]??sections.length)-(b.sections[0]??sections.length) || a.label.localeCompare(b.label,"es",{numeric:true}));
  };
 }
 
