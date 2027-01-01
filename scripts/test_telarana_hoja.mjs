@@ -4,10 +4,18 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import vm from "node:vm";
-import {locate,writeDistribution} from "./telarana-hoja.mjs";
+import {auditRoles,locate,writeDistribution} from "./telarana-hoja.mjs";
 import {loadTelaranaGraph} from "./load-telarana-graph.mjs";
 import {buildSources} from "./build-telarana-sources.mjs";
 
+const people=new Map([["p",{id:"p",kind:"Persona",name:"Ejemplo"}],["v",{id:"v",kind:"Organización",name:"Vox"}],["org",{id:"org",kind:"Empresa",name:"Expansión"}]]);
+const check=(description,type="Mención en una fuente",extra={})=>auditRoles(people,new Map([["e",{a:"v",b:"p",type,source:"https://example.org/",...extra}]]),new Map([["p",description]]));
+const presidency="Asumió la presidencia de Vox en 2014.";
+assert.deepEqual(check(presidency),[{id:"p",target:"v",label:"presidencia"}]);
+assert.equal(check(presidency,"Presidencia").length,0);
+assert.equal(check(presidency,"Presidencia",{sheetProfile:true,confidence:"hipotesis"}).length,1);
+assert.equal(check("Fundó Vox y fue presidente de Vox.","Presidencia")[0].label,"fundación");
+for(const s of ["No fue presidente de Vox.","Trabajó en Voxpop.","Dirigió la expansión de Cartago.","Fue asesor del presidente de Vox.","Mencionó a Vox."])assert.equal(check(s).length,0);
 const captions=["Uno dos uno","tres dos","cuatro"].map((text,index)=>({text,index,time:"00:00:0"+index}));
 assert.deepEqual(locate(captions,"1","2","uno tres","").spans,[{index:0,start:8,end:11},{index:1,start:0,end:4}]);
 assert.equal(locate(captions,"00:00:00","2","dos","").spans.length,2);
@@ -43,6 +51,15 @@ try{
    fs.copyFileSync(path.join(dir,name),path.join(base,folder,name),fs.constants.COPYFILE_FICLONE);
   }
  }
+ const person=["prueba-persona","Persona de prueba","Persona","Representante político con una trayectoria municipal y parlamentaria. Asumió la presidencia de Vox en 2014.","España","Trayectoria pública","https://example.org/cargo","No"];
+ const missing=structuredClone(rows);
+ missing.Altas.push(person);
+ assert.throws(()=>writeDistribution(base,missing),/Revisar presidencia/);
+ const documented=["doc-prueba-presidencia","Entidades",person[0],"Presidencia","rv145-vox","La ficha documenta la presidencia de la formación.",""];
+ missing["Vínculos"].push(documented);
+ assert.throws(()=>writeDistribution(base,missing),/prefijo doc-/);
+ rows.Altas.push(person);
+ rows["Vínculos"].push([...documented.slice(0,6),person[6]]);
  const bad=structuredClone(rows);
  bad.Pasajes.pop();
  assert.throws(()=>writeDistribution(base,bad),/Falta un pasaje/);
@@ -82,6 +99,11 @@ try{
  assert.deepEqual(added.entries.find(i=>i.id==="prueba-v").range,[0,2]);
  assert.match(read("source-analysis-links.js"),/f=109&v=/);
  const g=loadTelaranaGraph(temp);
+ const office=g.edges.find(e=>e.id===documented[0]);
+ assert.equal(office.confidence,"documentado");
+ assert.equal(office.claimStatus,"documentado");
+ assert.equal(office.source,person[6]);
+ assert.equal(g.edges.find(e=>e.id==="prueba-v").confidence,"hipotesis");
  const filtered=g.tracker.filter(g.nodes,g.edges,["f109"]);
  assert.equal(filtered.nodes.length,2);assert.equal(filtered.edges[0].id,"prueba-v");
  assert.equal(g.tracker.transcriptSources("f105-dios",new Set(["f109"]))[0].occurrences,1);
