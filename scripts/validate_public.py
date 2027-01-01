@@ -6,7 +6,7 @@ import re, sys, json
 
 ROOT = Path(__file__).resolve().parents[1]
 required = ("la-telarana/investigaciones/palantir.webp", "index.html", "audiencia-v1.js", "audiencia-v2.js", "preferencias-audiencia/preferencia.js", "favicon.svg", "logo-idea-lab.svg", "social-preview.svg", "linea-historia/index.html", "linea-historia/favicon.png", "linea-historia/data.json", "linea-historia/country-links.json", "linea-historia/world-110m.json", "la-telarana/index.html", "la-telarana/ideas/index.html", "la-telarana/fuentes/index.html", "la-telarana/analisis-fuente/index.html", "la-telarana/lectura/f91-03/index.html", "la-telarana/lectura/f91-03/lector.css", "la-telarana/lectura/f91-03/lector.js", "la-telarana/ideas/data.js", "la-telarana/palantir.js", "la-telarana/palantir/index.html", "la-telarana/investigaciones/index.html", "la-telarana/palantir/estudio.css", "la-telarana/palantir/mapa.js", "biblioteca-montecristo/index.html", "biblioteca-montecristo/app.js", "biblioteca-montecristo/styles.css", "biblioteca-montecristo/catalogo.json", "biblioteca-montecristo/infografias/index.json", "icsa/index.html", "icsa/privacidad.html")
-f91_readers = ("la-telarana/lectura/f91-04/", "la-telarana/lectura/f91-05/")
+f91_readers = ("la-telarana/lectura/f91-04/", "la-telarana/lectura/f91-05/", "la-telarana/lectura/f91-06/")
 required += tuple(folder + asset for folder in f91_readers for asset in ("index.html", "lector.css", "lector.js"))
 errors = [f"Missing public asset: {file}" for file in required if not (ROOT / file).is_file()]
 html = (ROOT / "index.html").read_text(encoding="utf-8") if (ROOT / "index.html").exists() else ""
