@@ -1834,6 +1834,7 @@ function relationStatusLabel(edge){
   return edge.relationEvidence.length+" afirmaciones/documentos · ver procedencia";
  if(edge.claimStatus==="relacion_historica_indirecta")return "Vínculo histórico indirecto";
  if(edge.claimStatus==="hecho_verificado_independiente")return "Contrastada externamente";
+ if(edge.sheetProfile&&edge.claimStatus==="relato"&&edge.podcastNotes?.some(n=>n.audioVerified===true&&n.speaker))return "Testimonio atribuido";
  if(edge.claimStatus==="hecho_documentado_por_portavoz_citado")return "Declaración atribuida · no verificación independiente";
  if(edge.confidence==="documentado"&&/youtu(?:be\.com|\.be)/i.test(edge.source||""))return "Afirmada en una fuente";
  return edge.confidence==="documentado"?"Documentada según su fuente":edge.confidence==="indicio"?"Indicio":"Hipótesis";
