@@ -393,7 +393,7 @@ export function compile(base,net,images=new Map()){
  const head="var publicViews={";
  update("source-analysis-links.js",head,head+newSources.map(s=>"\n  "+s.order+':"/la-telarana/analisis-fuente/?f='+s.order+'&v='+revision+'",').join(""));
  put("ideas/data-hoja.js","("+applyIdeas.toString()+")(window.IDEALAB_IDEAS_GRAPH,"+safeJSON(extraIdeas)+");\n");
- const script='<script src="./data-f91-review.js?v=f91-c04-c05"></script>';
+ const script='<script src="./data-f91-review.js?v=f91-c06"></script>';
  update("ideas/index.html",script,script+'\n<script src="./data-hoja.js?v='+revision+'"></script>');
  for(const page of ["fuentes/index.html","ideas/index.html","analisis-fuente/index.html"]){
   const contents=out.get(page)??read(page);

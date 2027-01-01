@@ -26,7 +26,7 @@ const {nodes, edges, entries, aliases, tracker, window, html} = loadTelaranaGrap
   assert.equal(notes.length,item.chapterReferences.length,"Conservar cada pasaje de "+node.name);
   assert(notes.every(n=>n.timeSec===null&&n.status==="mencion_en_obra"));
  }
- for(const [number,count,mentions,links] of [[4,223,731,70],[5,167,389,75]]){
+ for(const [number,count,mentions,links] of [[4,223,731,70],[5,167,389,75],[6,29,104,6]]){
   const review=book.canonicalDriveReview.appendices["capitulo-"+number];
   const references=book.entities.flatMap(n=>n.chapterReferences||[]).filter(r=>r.chapter===number);
   const pairs=book.relationships.flatMap(r=>[r,...r.chapterReferences||[]]).filter(r=>r.chapter===number);

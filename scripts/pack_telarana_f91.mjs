@@ -16,6 +16,10 @@ const chapters = {
   "05": [
     872958,
     "ecceffd9728f67fa0ca06f9bf29e0bee380ded5f432c939886cc7bec6092fc4c"
+  ],
+  "06": [
+    258100,
+    "65be90bbbc106b39f501b2afb706eb6bb0cdb90893f42b34b5f8add99a4468ef"
   ]
 };
 const chapter = process.argv[2] ?? "03";

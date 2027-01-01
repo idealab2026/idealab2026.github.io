@@ -30473,6 +30473,66 @@
           "limits": "La designación formal es posterior a la entrevista original. No acredita los rendimientos de negocios turísticos anticipados por el invitado."
         }
       }
+    },
+    {
+      "id": "study-libro-espana-solucion-phn-2001",
+      "y": 2001.5068493150684,
+      "t": "Aprobación del Plan Hidrológico Nacional",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F91 · capítulo 6",
+      "d": "La Ley 10/2001 aprobó el Plan Hidrológico Nacional. El capítulo lo toma como antecedente de su propuesta de coordinación entre cuencas y de refuerzo del abastecimiento y de las obras hidráulicas.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2001-07-05",
+        "datePrecision": "dia",
+        "bookSourceId": "libro-espana-solucion",
+        "sourceTitle": "España tiene solución · capítulo 6",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=espana-solucion",
+        "confirmedBy": {
+          "label": "BOE · Ley 10/2001 del Plan Hidrológico Nacional",
+          "url": "https://www.boe.es/eli/es/l/2001/07/05/10"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c04-plan-hidrologico-nacional"
+        ],
+        "methodologicalLimits": "La ley acredita la aprobación del plan. El contrafactual del autor sobre las avenidas queda en una ficha separada."
+      }
+    },
+    {
+      "id": "study-libro-espana-solucion-ley-2021",
+      "y": 2021.3808219178081,
+      "t": "Ley de cambio climático y transición energética",
+      "c": "Acontecimientos",
+      "s": "Investigación IDEA LAB · F91 · capítulo 6",
+      "d": "La Ley 7/2021 limitó los nuevos títulos de exploración, investigación y explotación de hidrocarburos. El artículo 9 identifica las zonas geográficas incluidas y regula además las nuevas autorizaciones de fracturación hidráulica de alto volumen.",
+      "g": [
+        "Europa"
+      ],
+      "p": [
+        "ESP"
+      ],
+      "investigation": {
+        "status": "hecho_documentado",
+        "date": "2021-05-20",
+        "datePrecision": "dia",
+        "bookSourceId": "libro-espana-solucion",
+        "sourceTitle": "España tiene solución · capítulo 6",
+        "sourceUrl": "https://idealab2026.github.io/biblioteca-montecristo/?libro=espana-solucion",
+        "confirmedBy": {
+          "label": "BOE · Ley 7/2021, artículo 9",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8447#a9"
+        },
+        "relatedTelarana": [
+          "libro-espana-solucion-c06-ley-clima"
+        ],
+        "methodologicalLimits": "El alcance jurídico se registra según el artículo 9 del BOE."
+      }
     }
   ]
 }
