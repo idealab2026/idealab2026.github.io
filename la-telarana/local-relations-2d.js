@@ -29,6 +29,7 @@ function filterNeighborhoodByTypes(neighborhood,excludedTypes,getNodeType){
 }
 function relationTier(edge){
  if(edge.claimStatus==="hecho_verificado_independiente")return "verified";
+ if(edge.sheetProfile&&edge.claimStatus==="relato"&&edge.podcastNotes?.some(n=>n.audioVerified===true&&n.speaker))return "source";
  var status=String(edge.claimStatus||"").toLowerCase(),confidence=String(edge.confidence||"").toLowerCase();
  if(confidence==="hipotesis"||/no corroborad|hip[oó]tesis|especulaci[oó]n/.test(status))return "hypothesis";
  if(confidence==="indicio")return "indication";

@@ -60,7 +60,7 @@ try{
   const dir=path.join("la-telarana",folder);
   fs.mkdirSync(path.join(base,folder),{recursive:true});
   for(const name of fs.readdirSync(dir)){
-   if(!/^(?:index\.html|.*\.js|f(?:63|69|72|95|96|97|105)-(?:transcript|analysis-map)\.json)$/.test(name))continue;
+   if(!/^(?:index\.html|.*\.js|f(?:63|69|72|95|96|97|102|105)-(?:transcript|analysis-map)\.json)$/.test(name))continue;
    fs.copyFileSync(path.join(dir,name),path.join(base,folder,name),fs.constants.COPYFILE_FICLONE);
   }
  }
@@ -91,9 +91,18 @@ try{
   for(const i of refs)rows.Pasajes.push(["F"+code,i.type,i.id,"Corregir",String(i.reference||1),
    String(i.range[0]+1),String(i.range[1]),"","",note,""]);
  }
+ // Añadir una relación a una fuente ya revisada debe mantener operativo el visor.
+ const f102file="analisis-fuente/f102-analysis-map.json";
+ const before=JSON.parse(read(f102file));
+ rows["Vínculos"].push(["prueba-visita","Entidades","f102-af","Visita de prueba","f102-tre",note,""]);
+ rows.Pasajes.push(["F102","Relación","prueba-visita","Añadir","","316","317","","",note,"Álex Fidalgo"]);
  const producer=read("source-catalog-public.js");
  writeDistribution(base,rows);
  assert.equal(read("source-catalog-public.js"),producer);
+ const after=JSON.parse(read(f102file));
+ assert.equal(after.counts.relacion,before.counts.relacion+1);
+ assert.deepEqual(after.passageAudit,{...before.passageAudit,linked:before.passageAudit.linked+1});
+ assert.equal(after.passageAudit.linked+after.passageAudit.documentary,Object.values(after.counts).reduce((a,b)=>a+b,0));
  for(const file of ["index.html","ideas/index.html"]){
   const html=read(file);
   assert(html.indexOf("source-catalog-hoja.js")>html.indexOf("source-catalog-public.js"));
@@ -105,6 +114,7 @@ try{
  assert.equal(read("analisis-fuente/f105-transcript.json"),original);
  const map=JSON.parse(read("analisis-fuente/f105-analysis-map.json"));
  const fixed=map.entries.filter(e=>e.sheet);
+ assert.equal(map.passageAudit.linked+map.passageAudit.documentary,Object.values(map.counts).reduce((a,b)=>a+b,0));
  assert.equal(fixed.length,1);assert.equal(fixed[0].spans.length,2);
  assert.equal(fixed[0].reference,10);
  const added=JSON.parse(read("analisis-fuente/f109-analysis-map.json"));

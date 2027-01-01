@@ -469,6 +469,13 @@ export function compile(base,net,images=new Map(),review={}){
  for(const [f,map] of maps){
   map.counts=Object.fromEntries(categories.map(type=>[type,new Set(map.entries.filter(i=>i.type===type).map(i=>i.id)).size]));
   map.referenceCount=map.entries.length;
+  // El visor comprueba estos totales antes de mostrar la transcripción. Una
+  // segunda cita del mismo elemento no añade otra ficha al inventario.
+  if(map.passageAudit){
+   const linked=new Set(map.entries.filter(i=>i.range||i.locatorTime).map(i=>i.type+"\\t"+i.id)).size;
+   const total=Object.values(map.counts).reduce((a,b)=>a+b,0);
+   Object.assign(map.passageAudit,{linked,documentary:total-linked});
+  }
   const inv=members(f);
   need(map.counts.entidad===inv.entidad.size&&map.counts.idea===inv.idea.size&&map.entries.every(i=>i.type!=="idea"||inv.idea.has(i.id)),f+" · el inventario del visor difiere del catálogo");
   put(file(f,"analysis-map"),JSON.stringify(map)+"\n");
