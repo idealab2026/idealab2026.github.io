@@ -47051,7 +47051,7 @@
    ["c06-algeciras","Algeciras","Ciudad",["El capítulo se refiere a su puerto y al acceso ferroviario."],[[9156,9165,0],[9531,9540,0],[9660,9669,0]]],
    ["c03-f76-francia","Francia","País",["Referente en lluvia e interconexión. También aparece en la crítica al reparto del coste del gas."],[[11389,11396,0],[12635,12642,0],[12725,12732,0],[13235,13242,0],[13636,13643,0],[14926,14933,0],[15254,15261,0],[23136,23143,0],[39866,39873,0]]],
    ["c06-fundacion-aquae","Fundación Aquae","Organización",["Fuente de la tabla de precipitación europea utilizada en el libro."],[[12920,12935,0]]],
-   ["c06-canal-isabel-ii","Canal de Isabel II","Infraestructura",["Ejemplo de los sistemas urbanos de distribución de agua."],[[19180,19189,0]]],
+   ["c06-canal-isabel-ii","Canal de Isabel II (obra histórica)","Infraestructura",["Ejemplo de los sistemas urbanos de distribución de agua."],[[19180,19189,0]]],
    ["c06-canal-castilla","Canal de Castilla","Infraestructura",["Ejemplo de navegación, comercio cerealista y riego."],[[19316,19327,0]]],
    ["c06-canal-imperial-aragon","Canal Imperial de Aragón","Infraestructura",["Conecta el riego y el transporte en el valle del Ebro."],[[19482,19506,0]]],
    ["c06-ebro","Ebro","Accidente geográfico",["Valle fluvial citado en la historia del regadío y en el inventario de recursos energéticos."],[[19565,19569,0],[31839,31843,0],[31890,31894,0]]],
