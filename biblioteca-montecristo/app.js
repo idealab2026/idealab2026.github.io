@@ -33,7 +33,7 @@ const editorialEpisodeGraphics = new Set([
   '5ymJv5y77jE', 'u-oAjqzugZU', '3I_S1krb95A', 'NSfdJlabFRg',
   'HuR4qqn-3xs', 'SG6yNM53Nu8', 'YXI1Rl4A-5Q', '9_Mg3E420Vw',
   'fmxZaCzcyL8', 'rwnG_ITlvtc', 'rix-sH2byxE',
-  'q5bQrqF08Ro', 'HCQadmsJltc', 'V2dHYG3YhDA', 'rhNsuZzm_Fg',
+  'q5bQrqF08Ro', 'HCQadmsJltc', 'V2dHYG3YhDA', 'rhNsuZzm_Fg', 'jExmFz65flQ',
   'nFPjCk-8FLc', 'HUmkbmHaPp8', 'CX08-Tnla0E', 'QiP44TaS2r8', 'sKnSvy5UwqQ',
   'ktCMNMZBZmI', '6xBfC2iPXmw', 'jdLgGCYRwT8', 'd_c3SSgwMNo', 'FTyjg3qwXeM', 'jn7EXIk6l8w',
   '2q6jw6dmhMM', 'u7xxgc6ZdRE', 'mDPLdefj4mE', 'xYkBGj7UqbE', 'GlTinKILoac',
@@ -66,6 +66,16 @@ function graphicPath(b,ch){
   if(typeof revision==='string' && revision.startsWith(base+'-') &&
      /^[a-f0-9]{12}\.png$/.test(revision.slice(base.length+1))) return revision;
   return path===base+'.png'?path:null;
+}
+function chapterSupplements(slug,id){
+  const entry=visuals.books?.[slug];
+  const images=entry?.chapterPages?.[id]?.supplements;
+  if(!entry?.chapters?.[id] || !Array.isArray(images))return [];
+  const prefix='./infografias/'+slug+'/'+id+'-';
+  return images.filter(item=>item && /^[a-z0-9-]+$/.test(item.id) &&
+    typeof item.title==='string' && typeof item.image==='string' &&
+    item.image.startsWith(prefix+item.id+'-') &&
+    /^[a-f0-9]{12}\.png$/.test(item.image.slice(prefix.length+item.id.length+1)));
 }
 function formatGraphicPosition(page,total){
   return 'Infografía '+(page+1)+' de '+total;
@@ -362,7 +372,7 @@ if(selected){
   $('episode').scrollIntoView({block:'start'});
   if(location.hash==='#infografia-capitulo' && graphicPath(b,selected)){
     const image=$('episode').querySelector('.chapter-visual .notebooklm-image');
-    if(image)openInfographic([{path:image.src,alt:image.alt,title:selected.title}]);
+    image?.click();
   }
 }else{
   if(chs.length)showEpisode(chs[0]);
@@ -382,11 +392,66 @@ const expandedNotebookGraphics = new Set([
   'cGDxQh68e_k', 'oVMG6QzBK64', 'NGOviNtX1WU', '0tBaF1xSn_k', '0kIC9eByrOs'
 ]);
 function renderEpisodeInfographic(visual,ch){
+const supplements=chapterSupplements(book.slug,ch.id);
+if(supplements.length && graphicPath(book,ch)){
+  renderEpisodeGallery(visual,book,ch,supplements);
+  return;
+}
 visual.replaceChildren();const line=el('div','section-head');line.style.marginTop='24px';line.append(el('h3','','Infografía del capítulo'));const dl=el('button','button small','↓ Descargar infografía');dl.type='button';line.append(dl);const shell=el('div','graphic-shell');const published=renderEpisodeGraphic(shell,book,ch,dl);
 let credit='Infografía elaborada con las fuentes de NotebookLM y revisada antes de publicarse.';
 if(editorialEpisodeGraphics.has(ch.id)) credit='Infografía editorial de IDEA LAB, revisada para este episodio.';
 if(expandedNotebookGraphics.has(ch.id)) credit='Ilustración de NotebookLM con lectura ampliada de IDEA LAB.';
 visual.append(line,el('p','sub',published?credit+' Haz clic para ampliar.':'Esquema provisional derivado de la descripción del vídeo; pendiente de infografía basada en las fuentes del capítulo.'),shell);
+}
+function renderEpisodeGallery(visual,b,ch,supplements){
+  const primary=visuals.books[b.slug].chapterPages[ch.id];
+  const items=[{path:graphicPath(b,ch),title:primary.title||ch.title,filename:ch.id+'-infografia.png'},
+    ...supplements.map(item=>({path:item.image,title:item.title,filename:ch.id+'-'+item.id+'.png'}))
+  ].map(item=>({...item,alt:item.title+' · '+ch.title}));
+
+  const catalogue=el('div','graphic-catalogue');
+  const catalogueHead=el('div','graphic-catalogue-head');
+  const position=el('p','graphic-position');
+  position.setAttribute('role','status');
+  catalogueHead.append(el('strong','',items.length+' infografías del capítulo'),position);
+  const picker=el('nav','graphic-picker');
+  picker.setAttribute('aria-label','Elegir infografía del capítulo');
+  catalogue.append(catalogueHead,picker);
+
+  const line=el('div','section-head');
+  const heading=el('h3');
+  const download=el('button','button small','↓ Descargar PNG');
+  download.type='button';
+  line.append(heading,download);
+  const gallery=el('div','graphic-gallery chapter-gallery');
+  const previous=el('button','graphic-arrow','‹');
+  const next=el('button','graphic-arrow','›');
+  previous.type=next.type='button';
+  previous.setAttribute('aria-label','Infografía anterior');
+  next.setAttribute('aria-label','Infografía siguiente');
+  const shell=el('div','graphic-shell');
+  const open=el('button','book-graphic-open');
+  open.type='button';
+  const image=el('img','notebooklm-image');
+  image.loading='lazy';
+  open.append(image);
+  shell.append(open);
+  gallery.append(previous,shell,next);
+
+  function show(page){
+    const active=items[page];
+    heading.textContent=active.title;
+    position.textContent=formatGraphicPosition(page,items.length);
+    image.src=active.path;
+    image.alt=active.alt;
+    open.setAttribute('aria-label','Ampliar la infografía: '+active.title);
+    open.onclick=()=>openInfographic(items,page,show);
+    download.onclick=()=>downloadGraphic(active.path,active.filename);
+    bindGraphicArrows(gallery,previous,next,page,items.length,show);
+    bindGraphicPicker(picker,items,page,show);
+  }
+  visual.replaceChildren(catalogue,line,gallery);
+  show(0);
 }
 let infographicsRefresh;
 let lastInfographicsCheck=0;
@@ -413,9 +478,13 @@ function refreshInfographics(verifyCentral=false){
       lastInfographicsCheck=Date.now();
       document.documentElement.dataset.infographicsOrigin=origin;
       const previousBookItems=book && bookGraphics(book);
-      const previousEpisodePath=episode && graphicPath(book,episode);
+      const previousEpisodeGraphics=episode && [graphicPath(book,episode),chapterSupplements(book.slug,episode.id)];
       visuals=index;
-      const imageCount=Object.entries(visuals.books||{}).reduce((sum,[slug,block])=>sum+(typeof block.book==='string'?1:0)+Object.keys(block.chapters||{}).length+bookEvidenceGraphics(slug,block.evidence).length+(Array.isArray(block.volumes)?block.volumes.length:0),0);
+      const imageCount=Object.entries(visuals.books||{}).reduce((sum,[slug,block])=>{
+        const supplements=Object.keys(block.chapterPages||{}).reduce((count,id)=>count+chapterSupplements(slug,id).length,0);
+        return sum+(typeof block.book==='string'?1:0)+Object.keys(block.chapters||{}).length+
+          supplements+bookEvidenceGraphics(slug,block.evidence).length+(Array.isArray(block.volumes)?block.volumes.length:0);
+      },0);
       $('infographic-count').textContent=imageCount;
       if(book){
         const items=bookGraphics(book);
@@ -423,7 +492,7 @@ function refreshInfographics(verifyCentral=false){
           renderBookInfographic(book,Math.min(bookGraphicPage,Math.max(0,items.length-1)),items);
         }
       }
-      if(episode && previousEpisodePath!==graphicPath(book,episode)){
+      if(episode && JSON.stringify(previousEpisodeGraphics)!==JSON.stringify([graphicPath(book,episode),chapterSupplements(book.slug,episode.id)])){
         renderEpisodeInfographic(document.querySelector('#episode .chapter-visual'),episode);
       }
     }catch(error){

@@ -26,6 +26,9 @@
 .book-gallery.is-paged{width:min(100%,calc(88svh + 120px));margin-inline:auto}
 .book-gallery.is-paged .graphic-shell{aspect-ratio:1800/1517;overflow:hidden}
 .book-gallery.is-paged .book-graphic-open,.book-gallery.is-paged .notebooklm-image{height:100%;max-height:none}
+.chapter-visual .graphic-catalogue{margin-top:24px}
+.chapter-gallery .graphic-shell{aspect-ratio:1800/1316;overflow:hidden}
+.chapter-gallery .book-graphic-open,.chapter-gallery .notebooklm-image{width:100%;height:100%;max-height:none}
 .graphic-arrow{height:48px;padding:0;border:1px solid var(--navy);border-radius:50%;background:var(--paper);color:var(--navy);font:500 2rem/1 Georgia,serif}
 .graphic-arrow:hover:not([aria-disabled="true"]){background:var(--navy);color:var(--paper)}
 .graphic-arrow[aria-disabled="true"]{opacity:.42;cursor:default}
