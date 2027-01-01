@@ -6642,11 +6642,11 @@ window.IDEA_TELARANA_F102_REVIEW = {
     },
     {
       "id": "f102-tre",
-      "name": "Fontana citada por Fidalgo",
+      "name": "Fontana di Trevi",
       "kind": "Obra",
       "topic3d": "cultura",
-      "subtitle": "La referencia parece apuntar a la Fontana di Trevi, pero el topónimo queda incompleto.",
-      "note": "La referencia parece apuntar a la Fontana di Trevi, pero el topónimo queda incompleto.",
+      "subtitle": "Fuente monumental de Roma situada en la plaza de Trevi. Se apoya en la fachada del palacio Poli y marca el final del acueducto del Agua Virgen.",
+      "note": "En la grabación se oye «Fontana di Trevi». Álex Fidalgo recuerda la impresión que le produjo verla en Roma. El subtítulo deja incompleto el nombre.",
       "source": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=2439s",
       "podcastNotes": [
         {
@@ -6656,12 +6656,12 @@ window.IDEA_TELARANA_F102_REVIEW = {
           "timeSec": 2439,
           "source": "https://www.youtube.com/watch?v=PsRqc0LqGXY&t=2439s",
           "status": "relato",
-          "text": "La referencia parece apuntar a la Fontana di Trevi, pero el topónimo queda incompleto.",
-          "speaker": "Álex Fidalgo / Javier Sierra · sin cotejo de audio",
-          "audioVerified": false,
+          "text": "En la grabación se oye «Fontana di Trevi». Álex Fidalgo recuerda la impresión que le produjo verla en Roma. El subtítulo deja incompleto el nombre.",
+          "speaker": "Álex Fidalgo",
+          "audioVerified": true,
           "minuteVerified": false,
           "transcriptVerified": true,
-          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "temporalStatus": "voz_cotejada_minutaje_de_transcripcion",
           "transcriptLocator": {
             "unit": "caption_segments",
             "segmentIndex": 315,

@@ -41,6 +41,12 @@ assert.equal(cleaned[0].transcriptCharOffset,2237);
 assert.equal(cleaned[0].speaker,"Tito Vivas");
 assert.equal(cleaned[0].temporalStatus,"sin_minutaje_validado_en_archivo");
 assert.equal(context.sanitizePodcastNotes([{episodeId:"a",text:"b",timeSec:"desconocido"}])[0].timeSec,null);
+const originalRange=segmentRange=>context.sanitizePodcastNotes([{
+ episodeId:"idealab-f99-revision",text:"Nombre en el audio",
+ transcriptLocator:{unit:"caption_segments",segmentIndex:175,timecode:"00:21:30",segmentRange}
+}])[0].transcriptLocator.segmentRange;
+assert.deepEqual(Array.from(originalRange([175,176])),[175,176]);
+for(const bad of [[174,176],[175,175],[175,177,179],[175,"176"]])assert.equal(originalRange(bad),undefined);
 
 const duplicate={podcastNotes:[{episodeId:"example",timeSec:null,text:"texto"}]};
 assert.equal(context.appendPodcastNotes(duplicate,[{
