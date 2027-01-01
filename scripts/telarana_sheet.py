@@ -135,11 +135,14 @@ def network_rows(book):
     # La ordenación de la hoja no debe cambiar la identidad de una referencia.
     return {name:sorted([r[1:] for r in book[name] if r[0]=="Publicar"]) for name in TABLES}
 
-def prepare(dst,edits,network):
+def prepare(dst,edits,network,book=None):
     validate(edits)
     require(set(network)==set(TABLES),"Falta una tabla de edición")
+    # Solo se entrega al validador el texto público. Los borradores nunca se compilan.
+    review={"descriptions":[[r[-1],r[2]] for r in book["Entidades"]] if book is not None else edits[0],
+            "labels":[[key,label] for key,label,_ in edits[1] if label]}
     result=subprocess.run(["node",str(ROOT/"telarana-hoja.mjs"),str(dst)],
-        input=compact(network),text=True,timeout=140)
+        input=compact({"network":network,"review":review}),text=True,timeout=140)
     require(result.returncode==0,"Revisar el contenido de las pestañas de edición")
     inject(dst,edits)
     (dst/"edicion-red.json").write_text(compact(network)+"\n")
@@ -170,7 +173,7 @@ def main():
         book=read_sheet(args.xlsx.read_bytes() if args.xlsx else download(),extended=True)
         data=validate(changes(book,base))
         network=network_rows(book)
-        if args.publish:prepare(args.publish,data,network)
+        if args.publish:prepare(args.publish,data,network,book)
     except ValueError as exc:
         if not args.publish or args.compare or args.xlsx:raise
         # Ante una edición incompleta se vuelven a validar JUNTAS las dos partes previas.

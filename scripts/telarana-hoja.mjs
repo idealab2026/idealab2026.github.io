@@ -141,7 +141,65 @@ async function publicImages(net){
  }
  return images;
 }
-export function compile(base,net,images=new Map()){
+// Revisión de vínculos durante la publicación, sin trabajo adicional en el navegador.
+// El patrón detecta omisiones. Ni el nombre ni la coincidencia acreditan por sí solos un vínculo.
+const roles=[
+ ["presidencia", /(?:president[ea](?: nacional)?|presidencia) (?:de |del |de la )|presid(?:e|io) /, /\b(?:ex ?)?presid/],
+ ["vicepresidencia", /vicepresident[ea] (?:de |del |de la )/, /vicepresid/],
+ ["fundación", /(?:co)?fundador(?:a)? de(?:l| la)? |(?:co)?fundo /, /fund/],
+ ["secretaría general", /secretari[oa] general de(?:l| la)? /, /secretari/],
+ ["dirección", /(?:director(?:a)?(?: general)?|dirigente|lider) de(?:l| la)? |dirig(?:e|io) /, /direc|dirig|lider|jefatura|presid|secretari|consejer|portavoz/],
+ ["pertenencia", /miembro de(?:l| la)? |milit(?:a|o) en |pertenec(?:e|io) a(?:l| la)? |afiliad[oa] a(?:l| la)? /, /miembro|milita|afilia|perten|integr|politic|presid|secretari|diputad|fundador|academi/],
+ ["representación", /(?:diputad[oa]|senador(?:a)?) (?:por |de |del |de la |en )/, /parlament|diputad|senador|politic|milita|perten|portavoz|afilia|escan/],
+ ["actividad profesional", /trabaj(?:a|o) (?:en|para) |(?:profesor(?:a)?|investigador(?:a)?|catedratic[oa]) (?:en|de) /, /trabaj|emple|profes|investig|docen|catedr|colabor|redacc|corresponsal|direc|present/]
+].map(([label,form,types])=>[label,new RegExp("\\b(?:ex ?)?(?:"+form.source+")(?:el |la |los |las )?","g"),types]);
+
+export function auditRoles(entities,edges,descriptions){
+ const index=new Map(),partners=new Map(),missing=new Map();
+ function register(name,id){
+  const key=norm(name);
+  if(key.length<2||/^\d+$/.test(key))return;
+  index.set(key,index.has(key)&&index.get(key)!==id?null:id);
+ }
+ for(const {id,name,kind} of entities.values()){
+  if(!/^(organizacion|institucion|empresa|partido politico|medio de comunicacion|universidad|fundacion|orden religiosa|asociacion|sindicato|organismo|club|banco)$/.test(norm(kind)))continue;
+  register(name,id);
+  const title=name.replace(/\s+\([^()]+\)$/,"");
+  if(title!==name)register(title,id);
+  for(const [,sigla] of name.matchAll(/\(([A-ZÑÁÉÍÓÚ]{2,9})\)/g))register(sigla,id);
+  if(norm(name)==="partido popular")register("PP",id);
+  if(norm(name)==="psoe")register("Partido Socialista Obrero Español",id);
+ }
+ for(const e of edges.values()){
+  if((!e.source&&!e.podcastNotes?.length)||e.sheetProfile&&e.confidence!=="documentado")continue;
+  for(const [a,b] of [[e.a,e.b],[e.b,e.a]]){
+   if(!partners.has(a))partners.set(a,[]);
+   partners.get(a).push([b,norm(e.type)]);
+  }
+ }
+ for(const [id,description] of descriptions){
+  if(norm(entities.get(id)?.kind)!=="persona")continue;
+  for(const phrase of description.split(/[.;!?\n]/)){
+   const s=norm(phrase),words=phrase.match(/[\p{L}\p{M}\d]+/gu)||[];
+   if(/\b(no|nunca|nego|desmintio|supuest[oa]|posible|presunt[oa]|candidat[oa]|aspirante|seria|podria|habria)\b/.test(s))continue;
+   for(const [label,pattern,types] of roles)for(const m of s.matchAll(pattern)){
+    if(/\b(hij[oa]|herman[oa]|asesor[a]?|espos[oa]|portavoz|padre|madre) de(l| la)? (ex ?)?$/.test(s.slice(0,m.index)))continue;
+    const tail=s.slice(m.index+m[0].length).split(" ",14);
+    while(tail.length&&!index.has(tail.join(" ")))tail.pop();
+    // Evitar homónimos de uso común, como “dirigió la expansión de…”.
+    const first=words[s.slice(0,m.index+m[0].length).trim().split(" ").length];
+    if(!/^\p{Lu}/u.test(first||""))continue;
+    const target=index.get(tail.join(" "));
+    if(!target||target===id)continue;
+    if(!partners.get(id)?.some(([b,t])=>b===target&&types.test(t)))
+     missing.set([id,target,label].join("\t"),{id,target,label});
+   }
+  }
+ }
+ return [...missing.values()];
+}
+
+export function compile(base,net,images=new Map(),review={}){
  need(path.basename(base)==="la-telarana"&&path.resolve(base)!==path.resolve("la-telarana"),"Se requiere una copia de publicación");
  for(const tab of Object.keys(schema))need(Array.isArray(net[tab])&&net[tab].length<=120000,"Faltan datos de "+tab);
  const read=f=>fs.readFileSync(path.join(base,f),"utf8"), out=new Map(), put=(f,s)=>out.set(f,s);
@@ -194,7 +252,8 @@ export function compile(base,net,images=new Map()){
   need(conceptual||red==="Entidades","Elige la red");
   need(a!==b&&map.has(a)&&map.has(b),"Hay un extremo inexistente, repetido o de otra red");
   text(relation,"Relación",2,145);text(note,"Explicación",12,1500);
-  const external=url(link);
+  const external=url(link),documented=id.startsWith("doc-");
+  need(!documented||(!conceptual&&external),"El prefijo doc- requiere una relación de Entidades con referencia independiente HTTPS");
   if(conceptual)relation=clean(relation).replaceAll(" ","_");
   const pair=[a,b,norm(relation)].join("\t");
   need(!pairs.has(pair),"El vínculo existe. Añade otra referencia");pairs.add(pair);
@@ -202,7 +261,7 @@ export function compile(base,net,images=new Map()){
    need(verbs.includes(relation),"Tipo de conexión conceptual inválido");
    add(bridges,extraIdeas.edges,{id,from:a,to:b,kind:relation,note,evidence:[],sheetURL:external},external);
   }else{
-   add(edges,additions.edges,{id,a,b,type:relation,note,source:external,podcastNotes:[],confidence:"hipotesis",claimStatus:"relato",sheetProfile:true},external);
+   add(edges,additions.edges,{id,a,b,type:relation,note,source:external,podcastNotes:[],confidence:documented?"documentado":"hipotesis",claimStatus:documented?"documentado":"relato",sheetProfile:true},external);
   }
  });
  for(const {id,external,name} of affiliations){
@@ -367,6 +426,16 @@ export function compile(base,net,images=new Map()){
  for(const f of codes)need(touched.has(f)&&members(f).entidad.size&&members(f).idea.size,"Faltan pasajes de entidades o ideas en "+f);
 
 
+ // Revisar también el extremo antiguo cuando se incorpora una organización nueva.
+ const people=new Map(review.descriptions||[]),fresh=new Set(additions.nodes.map(n=>n.id));
+ for(const n of additions.nodes)people.set(n.id,n.note);
+ const labels=new Map(review.labels||[]);
+ const current=new Map([...edges].map(([id,e])=>[id,labels.get(id)?{...e,type:labels.get(id)}:e]));
+ const pending=auditRoles(entities,current,people);
+ const missing=pending.find(p=>fresh.has(p.id)||fresh.has(p.target));
+ if(missing)need(false,"Revisar "+missing.label+" de "+missing.id+" con "+missing.target+" en Vínculos o precisar la descripción");
+ if(pending.length)console.warn("::warning::Revisar vínculos en las fichas anteriores ("+pending.length+"). ID de ejemplo: "+pending.slice(0,5).map(p=>p.id+" / "+p.target).join(", "));
+
  for(const [f,map] of maps){
   map.counts=Object.fromEntries(categories.map(type=>[type,new Set(map.entries.filter(i=>i.type===type).map(i=>i.id)).size]));
   map.referenceCount=map.entries.length;
@@ -412,14 +481,14 @@ function applyIdeas(graph,extra){
   if(previous<0)records.push(evidence);else records[previous]=evidence;
  }
 }
-export function writeDistribution(base,rows,images){
- const files=compile(base,rows,images);
+export function writeDistribution(base,rows,images,review){
+ const files=compile(base,rows,images,review);
  for(const [f,body] of files)fs.writeFileSync(path.join(base,f),body);
 }
 if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url){
  try{
-  const network=JSON.parse(fs.readFileSync(0,"utf8"));
-  writeDistribution(path.resolve(process.argv[2]),network,await publicImages(network));
+  const input=JSON.parse(fs.readFileSync(0,"utf8")),network=input.network??input;
+  writeDistribution(path.resolve(process.argv[2]),network,await publicImages(network),input.review);
  }catch(e){
   // Nunca volcar el libro o las filas a los registros de Actions.
   console.error(e instanceof Validation?e.message:"No se pudo construir la edición de La Telaraña.");
