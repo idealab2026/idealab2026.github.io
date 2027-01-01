@@ -109,6 +109,15 @@ export function locate(captions,first,last,quote,ordinal){
  need(spans.every((s,i)=>!i||s.index!==spans[i-1].index||s.start>=spans[i-1].end),"Hay fragmentos solapados en una misma marca");
  return {index:a,range:[a,b+1],spans};
 }
+// Un cotejo de voz vale solo para el pasaje escuchado. La hora sigue siendo la
+// del subtítulo de YouTube, aunque la edición del pódcast tenga otra duración.
+export function checkedVoice(map,{id,type,reference,range,quote,ordinal,speaker,observation}){
+ const log=map.audioChecks;
+ return Boolean(log?.episode && speaker && quote && !ordinal && log.passages.some(c=>
+  c.id===id && c.type===type && c.reference===reference &&
+  c.range[0]===range[0] && c.range[1]===range[1] &&
+  c.quote===quote && c.speaker===speaker && c.observation===observation));
+}
 function loadIdeas(read){
  const ctx=vm.createContext({window:{},URL});
  for(const [,file] of read("ideas/index.html").matchAll(/<script src="((?:\.\/data(?:-[\w-]+)?|\.\.\/(?:passage-reviews|fuentes-biblioteca|biblioteca-capitulos|source-catalog-public))\.js)(?:\?[^"]*)?"/g)){
@@ -412,9 +421,14 @@ export function compile(base,net,images=new Map(),review={}){
   const priorRange=old?.range||null;
   const title=type==="relacion"&&obj?(conceptual?concepts.get(obj.from).title+" → "+concepts.get(obj.to).title:entities.get(obj.a).name+" → "+entities.get(obj.b).name):obj?.name||obj?.title;
   const item=old||{type,id:same[0]?.id||id,title,subtitle:obj.kind||obj.type||"",reference:ref,status:"relato",sheetAdded:true};
+  const heard=checkedVoice(map,{id:raw,type,reference:ref,range:pos.range,quote,ordinal:nth,speaker,observation:description});
   if(!old)map.entries.push(item);
   if(old&&old.detail===old.observation)delete old.detail;
   Object.assign(item,pos,{sheet:true,observation:description,speaker,url:link,mode:"revisado",support:type==="entidad"&&quote?"literal":"contexto"});
+  if(heard){
+   item.status="voz_cotejada_en_el_pódcast";
+   item.support=type==="entidad"?"contexto":"testimonio";
+  }else if(old?.status==="nombre_cotejado_en_el_audio_del_pódcast")item.status="relato";
   if(conceptual)item.conceptLinks=[{from:concepts.get(obj.from).title,to:concepts.get(obj.to).title,kind:obj.kind,note:obj.note}];
   delete item.locatorTime;
   const anchor=(clock===end?clock:clock+"–"+end)+" · L. "+(a+1)+(a+1===b?"":"–"+b);
@@ -427,7 +441,8 @@ export function compile(base,net,images=new Map(),review={}){
    extraIdeas.references.push({id,edge:conceptual,priorRange,evidence:{sheet:true,sourceId:f,anchor,segmentRange:pos.range,speaker,description,role:"atribucion_textual",visualURL}});
   }else if(obj&&type!=="acontecimiento"){
    const note={episodeId:"idealab-f"+code+"-hoja",title:s.title,text:description,sourceOrder:order,timeSec:sec,
-    source:link,transcriptSource:link,status:"relato",speaker,audioVerified:false,transcriptVerified:true,
+    source:link,transcriptSource:link,status:"relato",speaker,audioVerified:heard,transcriptVerified:true,
+    ...(heard?{minuteVerified:false,temporalStatus:"voz_cotejada_minutaje_de_transcripcion"}:{}),
     transcriptLocator:{unit:"caption_segments",segmentIndex:a,timecode:clock,segmentRange:pos.range},
     occurrences:quote&&!quote.includes("|")&&pos.spans.length>1&&a+1===b?pos.spans.length:1,visualURL};
    additions.sources.push({id,rawId:item.id,edge:type==="relacion",note,priorRange});

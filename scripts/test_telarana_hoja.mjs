@@ -4,7 +4,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import vm from "node:vm";
-import {auditRoles,locate,writeDistribution} from "./telarana-hoja.mjs";
+import {auditRoles,checkedVoice,locate,writeDistribution} from "./telarana-hoja.mjs";
 import {loadTelaranaGraph} from "./load-telarana-graph.mjs";
 import {buildSources} from "./build-telarana-sources.mjs";
 
@@ -23,6 +23,13 @@ assert.equal(auditRoles(parties,new Map(),rolesInText).length,2);
 const linked=new Map([["e",{a:"variant",b:"p",type:"Presidencia",source:"https://example.org/cargo"}]]);
 assert.deepEqual(auditRoles(parties,linked,rolesInText),[{id:"p",target:"base",label:"fundación"}]);
 const captions=["Uno dos uno","tres dos","cuatro"].map((text,index)=>({text,index,time:"00:00:0"+index}));
+const spoken={id:"persona",type:"entidad",reference:1,range:[0,1],quote:"dos",speaker:"Ejemplo",observation:"Texto cotejado."};
+const recording={audioChecks:{episode:"https://example.org/programa",passages:[spoken]}};
+assert(checkedVoice(recording,spoken));
+assert(!checkedVoice({},spoken));
+for(const change of [{range:[1,2]},{quote:"tres"},{speaker:"Otra persona"},{type:"idea"},{id:"otra"},{reference:2},{ordinal:"2"},{observation:"Otro texto."}]){
+ assert(!checkedVoice(recording,{...spoken,...change}));
+}
 assert.deepEqual(locate(captions,"1","2","uno tres","").spans,[{index:0,start:8,end:11},{index:1,start:0,end:4}]);
 assert.equal(locate(captions,"00:00:00","2","dos","").spans.length,2);
 assert.equal(locate(captions,"1","","Uno | uno","").spans.length,2);

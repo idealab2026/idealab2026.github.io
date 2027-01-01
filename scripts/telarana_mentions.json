@@ -3784,6 +3784,20 @@
           "reason": "«Um Yeah» en 01:37:07 es una expresión de enlace o asentimiento del diálogo. La mayúscula marca el comienzo de la intervención."
         }
       ]
+    },
+    "F99": {
+      "forms": {
+        "f99-cam": [
+          "Alfonso Cam"
+        ]
+      }
+    },
+    "F102": {
+      "forms": {
+        "f102-tre": [
+          "fontana de It"
+        ]
+      }
     }
   }
 }

@@ -3504,11 +3504,11 @@ window.IDEA_TELARANA_F99_REVIEW = {
     },
     {
       "id": "f99-cam",
-      "name": "Alfonso Cam (transcripción)",
+      "name": "Alfonso Escámez",
       "kind": "Persona",
       "topic3d": "finanzas",
-      "subtitle": "El apellido parece truncado. La identidad queda pendiente de cotejo.",
-      "note": "El apellido parece truncado. La identidad queda pendiente de cotejo.",
+      "subtitle": "Alfonso Escámez López (1916–2010) fue un banquero español. Presidió el Banco Central y, tras su fusión con el Hispano Americano, compartió la presidencia del Banco Central Hispano hasta 1992.",
+      "note": "Mario Conde nombra a Alfonso Escámez al comparar a los banqueros de su época con el anonimato que atribuye al poder financiero actual. El subtítulo acorta el apellido a «Cam».",
       "source": "https://www.youtube.com/watch?v=g-6OuKIq36Q&t=1290s",
       "podcastNotes": [
         {
@@ -3518,12 +3518,12 @@ window.IDEA_TELARANA_F99_REVIEW = {
           "timeSec": 1290,
           "source": "https://www.youtube.com/watch?v=g-6OuKIq36Q&t=1290s",
           "status": "relato",
-          "text": "El apellido parece truncado. La identidad queda pendiente de cotejo.",
-          "speaker": "Uri Sabat / Mario Conde · sin cotejo de audio",
-          "audioVerified": false,
+          "text": "Mario Conde nombra a Alfonso Escámez al comparar a los banqueros de su época con el anonimato que atribuye al poder financiero actual. El subtítulo acorta el apellido a «Cam».",
+          "speaker": "Mario Conde",
+          "audioVerified": true,
           "minuteVerified": false,
           "transcriptVerified": true,
-          "temporalStatus": "transcripcion_minutada_sin_cotejo_de_audio",
+          "temporalStatus": "voz_cotejada_minutaje_de_transcripcion",
           "transcriptLocator": {
             "unit": "caption_segments",
             "segmentIndex": 175,
