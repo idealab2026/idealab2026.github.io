@@ -1,6 +1,22 @@
 // Revisión temática por ID canónico. Cada entrada contiene [tema, criterio].
 // Se edita junto con las fuentes; scripts/test_telarana_themes.mjs valida el inventario real.
 window.IDEA_TELARANA_THEME_REVIEW = {
+  "libro-espana-solucion-c06-boston": ["tecnologia", "actividad: Centro de investigación y empresas biotecnológicas citado en la comparación"],
+  "libro-espana-solucion-c06-next-generation": ["global", "cooperacion: Instrumento común de recuperación e inversión de la Unión Europea"],
+  "libro-espana-solucion-c06-seopan": ["espana", "instituciones_civiles: Asociación sectorial española de construcción y concesiones"],
+  "libro-espana-solucion-c06-sener": ["tecnologia", "actividad: Ingeniería y planificación técnica de infraestructuras"],
+  "libro-espana-solucion-c06-tanger-med": ["sociedad", "contexto_regional: Puerto del Estrecho y nodo logístico marroquí"],
+  "libro-espana-solucion-c06-algeciras": ["sociedad", "contexto_regional: Ciudad portuaria del Estrecho y su hinterland ferroviario"],
+  "libro-espana-solucion-c06-fundacion-aquae": ["ciencia", "disciplina: Divulgación y datos sobre recursos hídricos"],
+  "libro-espana-solucion-c06-canal-isabel-ii": ["espana", "documentacion_espanola: Infraestructura histórica de abastecimiento en Madrid"],
+  "libro-espana-solucion-c06-canal-castilla": ["historia", "contexto_historico: Canal construido para navegación, transporte de cereal y riego"],
+  "libro-espana-solucion-c06-canal-imperial-aragon": ["historia", "contexto_historico: Obra de riego y navegación del valle del Ebro"],
+  "libro-espana-solucion-c06-manuel-lorenzo-pardo": ["historia", "contexto_historico: Planificación hidráulica española del primer tercio del siglo XX"],
+  "libro-espana-solucion-c06-luis-del-rivero": ["finanzas", "actividad: Dirección de una empresa de obra civil y concesiones"],
+  "libro-espana-solucion-c06-ley-clima": ["espana", "documentacion_espanola: Legislación española de transición energética"],
+  "libro-espana-solucion-c06-icog": ["ciencia", "disciplina: Corporación profesional de geología"],
+  "libro-espana-solucion-c06-ciadi": ["global", "cooperacion: Arbitraje de controversias de inversión entre Estados e inversores internacionales"],
+  "libro-espana-solucion-c06-carta-energia": ["global", "cooperacion: Acuerdo multilateral para la cooperación y la inversión energética"],
   "f94-south-carolina": ["sociedad","contexto_regional"],
   "f94-mississippi": ["sociedad","contexto_regional"],
   "f94-georgia": ["sociedad","contexto_regional"],

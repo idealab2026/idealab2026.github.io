@@ -135,11 +135,12 @@ for(const book of books){
 }
 const chapters=context.window.IdeaLabBookChapters;
 const sapiens=books.find(book=>book.slug==="sapiens");
-assert.equal(books.reduce((count,book)=>count+book.progress.sections.length,0),224);
+assert.equal(books.reduce((count,book)=>count+book.progress.sections.length,0),225);
 const f91=books.find(book=>book.order===91);
 assert.deepEqual(Array.from(f91.progress.sections.slice(3),c=>[c.title,c.percent,c.total]),[
  ["4. España desde la Transición",100,84220],
- ["5. La necesidad de reconstruir nuestra nación",100,132420]
+ ["5. La necesidad de reconstruir nuestra nación",100,132420],
+   ["6. La oportunidad de las infraestructuras",100,48007]
 ]);
 assert.equal(books.find(book=>book.slug==="1984").progress.sections.length,26,"F90 incluye los dos bloques finales del TXT");
 assert(books.every(book=>new Set(book.progress.sections.map(section=>section.title)).size===book.progress.sections.length));
@@ -225,10 +226,10 @@ assert.equal(atChapter(90,26).length,0);
 assert.match(atChapter(91,5)[0].label,/Capítulo 5/);
 const infrastructureLabel = "Capítulo 6: La oportunidad de las infraestructuras";
 const infrastructure = sourceBooks.find(b=>b.order===91).graphics.find(g=>g.label===infrastructureLabel);
-assert.deepEqual(infrastructure?.sections, [], "Un capítulo de la Biblioteca puede estar pendiente de indexar en La Telaraña");
-const indexedInfrastructure = project(f91,[...f91.progress.sections,{title:"6. La oportunidad de las infraestructuras"}])
+assert.deepEqual(infrastructure?.sections,[5],"La infografía del capítulo 6 se asocia a su sección de lectura");
+const awaitingIndex = project(f91,f91.progress.sections.slice(0,5))
  .find(g=>g.label===infrastructureLabel);
-assert.deepEqual(indexedInfrastructure?.sections,[5]);
+assert.deepEqual(awaitingIndex?.sections,[],"La Biblioteca conserva sus enlaces mientras La Telaraña incorpora un capítulo");
 console.log("Biblioteca de Montecristo · "+linked.size+" infografías enlazadas por capítulo.");
 
 // Una ficha de capítulo no revela el libro ni duplica el gráfico de la Biblioteca.
@@ -277,7 +278,7 @@ assert.equal(f91Analysis.children[0].href,"/la-telarana/lectura/f91-03/");
 assert.equal(f91Analysis.children[0].target,"_blank","El lector se abre en una pestaña independiente");
 assert.match(f91Analysis.children[0].attrs["aria-label"],/F91 .*capítulo 3/);
 assert.equal(f91Analysis.children[0].rel,"noopener noreferrer");
-for(const chapter of ["03","04","05"]){
+for(const chapter of ["03","04","05","06"]){
  const folder="la-telarana/lectura/f91-"+chapter+"/";
  const args=chapter==="03"?[]:[chapter];
  const anchor=f91Analysis.children[chapter==="03"?0:Number(chapter)-2];

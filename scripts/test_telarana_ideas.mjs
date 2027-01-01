@@ -112,7 +112,7 @@ const graph=context.window.IDEALAB_IDEAS_GRAPH;
  const book=books.find(b=>b.order===91), inChapter=e=>e.sourceId===book.id&&e.chapter===3;
  const items=graph.nodes.filter(n=>n.evidence.some(inChapter));
  const ids=new Set(items.map(n=>n.id)),evidence=items.flatMap(n=>n.evidence.filter(inChapter));
- for(const [number,total,relations] of [[4,30,29],[5,56,58]]){
+ for(const [number,total,relations] of [[4,30,29],[5,56,58],[6,30,21]]){
   const review=graph.sourceProgress[book.id].appendices["capitulo-"+number];
   assert.equal(review.sha256,book.canonicalDriveReview.appendices["capitulo-"+number].sha256);
   const ideas=graph.nodes.filter(n=>n.evidence.some(e=>e.sourceId===book.id&&e.chapter===number));

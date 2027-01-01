@@ -142,7 +142,7 @@ function cell(source){
  }
  td.appendChild(note);
  if(source.order===91){
-  for(const n of [4,5]){
+  for(const n of [4,5,6]){
    const chapter=document.createElement("a");
    chapter.href="/la-telarana/lectura/f91-0"+n+"/";
    chapter.className="sources-open-link";

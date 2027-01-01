@@ -242,7 +242,8 @@
    ["2. La importancia de las ideas", 22384, 106325],
    ["3. España, ¿el mejor país del mundo?", 106367, 153219],
    ["4. España desde la Transición",0,84220,"capitulo-4","abf582dcf61d7f641417ea8db4431f1aa13d7d3b81f7d9a4689469d22d02a8ed"],
-   ["5. La necesidad de reconstruir nuestra nación",0,132420,"capitulo-5","f272f4470ada0bac290617e255ae222b7dea93d35ae34d5342478e5dd8beca7a"]
+   ["5. La necesidad de reconstruir nuestra nación",0,132420,"capitulo-5","f272f4470ada0bac290617e255ae222b7dea93d35ae34d5342478e5dd8beca7a"],
+   ["6. La oportunidad de las infraestructuras",0,48007,"capitulo-6","2c9bb121816fe3d7b5b92d2dee7e93efdfa9759e02830b379d253d5af9f14900"]
   ]}
  };
 
@@ -305,7 +306,7 @@
    const row = document.createElement("li");
    const entries = graphics?.filter(item => item.sections.includes(section)) || [];
    const video = entries[0]?.id || (!graphics && sourceUrl?.endsWith("?libro=espana-solucion") &&
-    ["q5bQrqF08Ro","HCQadmsJltc","V2dHYG3YhDA","rhNsuZzm_Fg","jExmFz65flQ"][section]);
+    ["q5bQrqF08Ro","HCQadmsJltc","V2dHYG3YhDA","rhNsuZzm_Fg","jExmFz65flQ","7KBlGWlGQrY"][section]);
    const name = document.createElement(video ? "a" : "span");
    if (video) {
     name.href = sourceUrl + "&video=" + video;
