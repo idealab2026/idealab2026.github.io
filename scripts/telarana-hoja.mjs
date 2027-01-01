@@ -154,27 +154,42 @@ const roles=[
  ["actividad profesional", /trabaj(?:a|o) (?:en|para) |(?:profesor(?:a)?|investigador(?:a)?|catedratic[oa]) (?:en|de) /, /trabaj|emple|profes|investig|docen|catedr|colabor|redacc|corresponsal|direc|present/]
 ].map(([label,form,types])=>[label,new RegExp("\\b(?:ex ?)?(?:"+form.source+")(?:el |la |los |las )?","g"),types]);
 
+// Equivalencias revisadas en el inventario histórico, solo para el control.
+// No se unen nodos ni se atribuyen pasajes a otra ficha. No deducir alias por similitud.
+const organizationNames=[
+ ["Partido Popular","Partido Popular (PP)","Partido Popular (España)","PP"],
+ ["PSOE","Partido Socialista Obrero Español (PSOE)","Partido Socialista Obrero Español"],
+ ["CIA","Agencia Central de Inteligencia (CIA)","Agencia Central de Inteligencia"],
+ ["Centro Nacional de Inteligencia (CNI)","Centro Nacional de Inteligencia","CNI"],
+ ["Banco Central Europeo","Banco Central Europeo (BCE)","BCE"],
+ ["Organización de las Naciones Unidas","Naciones Unidas","ONU"]
+];
 export function auditRoles(entities,edges,descriptions){
- const index=new Map(),partners=new Map(),missing=new Map();
+ const index=new Map(),partners=new Map(),missing=new Map(),canonical=new Map();
+ const orgs=[...entities.values()].filter(n=>/^(organizacion|institucion|empresa|partido politico|medio de comunicacion|universidad|fundacion|orden religiosa|asociacion|sindicato|organismo|club|banco)$/.test(norm(n.kind)));
+ const known=new Map(orgs.map(n=>[norm(n.name),n.id]));
+ for(const group of organizationNames){
+  const ids=group.map(n=>known.get(norm(n))).filter(Boolean);
+  for(const id of ids)canonical.set(id,ids[0]);
+  if(ids.length)for(const alias of group)index.set(norm(alias),ids[0]);
+ }
  function register(name,id){
   const key=norm(name);
+  id=canonical.get(id)??id;
   if(key.length<2||/^\d+$/.test(key))return;
   index.set(key,index.has(key)&&index.get(key)!==id?null:id);
  }
- for(const {id,name,kind} of entities.values()){
-  if(!/^(organizacion|institucion|empresa|partido politico|medio de comunicacion|universidad|fundacion|orden religiosa|asociacion|sindicato|organismo|club|banco)$/.test(norm(kind)))continue;
+ for(const {id,name} of orgs){
   register(name,id);
   const title=name.replace(/\s+\([^()]+\)$/,"");
   if(title!==name)register(title,id);
   for(const [,sigla] of name.matchAll(/\(([A-ZÑÁÉÍÓÚ]{2,9})\)/g))register(sigla,id);
-  if(norm(name)==="partido popular")register("PP",id);
-  if(norm(name)==="psoe")register("Partido Socialista Obrero Español",id);
  }
  for(const e of edges.values()){
   if((!e.source&&!e.podcastNotes?.length)||e.sheetProfile&&e.confidence!=="documentado")continue;
   for(const [a,b] of [[e.a,e.b],[e.b,e.a]]){
    if(!partners.has(a))partners.set(a,[]);
-   partners.get(a).push([b,norm(e.type)]);
+   partners.get(a).push([canonical.get(b)??b,norm(e.type)]);
   }
  }
  for(const [id,description] of descriptions){
