@@ -124,7 +124,27 @@
         "jExmFz65flQ": "./infografias/espana-solucion/jExmFz65flQ.png",
         "7KBlGWlGQrY": "./infografias/espana-solucion/7KBlGWlGQrY.png"
       },
-      "book": "./infografias/espana-solucion/libro.png"
+      "book": "./infografias/espana-solucion/libro.png",
+      "revisions": {
+        "jExmFz65flQ": "./infografias/espana-solucion/jExmFz65flQ-fd4b7f6aec0d.png"
+      },
+      "chapterPages": {
+        "jExmFz65flQ": {
+          "title": "La clase media y el crecimiento",
+          "supplements": [
+            {
+              "id": "reformas",
+              "title": "Empresas, empleo y cuentas públicas",
+              "image": "./infografias/espana-solucion/jExmFz65flQ-reformas-ce70f4b5f735.png"
+            },
+            {
+              "id": "pensiones-e-inmigracion",
+              "title": "Pensiones, demografía e inmigración",
+              "image": "./infografias/espana-solucion/jExmFz65flQ-pensiones-e-inmigracion-cd82b086eeaa.png"
+            }
+          ]
+        }
+      }
     },
     "la-ola-que-viene": {
       "chapters": {

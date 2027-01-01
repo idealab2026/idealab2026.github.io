@@ -109,6 +109,25 @@ class BibliotecaTests(unittest.TestCase):
                         self.assertTrue(page["label"].strip())
                         self.assertTrue(page["title"].strip())
                         self.assertEqual(data[16:24], overview_bytes[16:24], image_path)
+            for vid, gallery in block.get("chapterPages", {}).items():
+                self.assertIn(vid, block["chapters"])
+                self.assertTrue(gallery["title"].strip())
+                pages = gallery["supplements"]
+                self.assertTrue(pages)
+                self.assertEqual(len({page["id"] for page in pages}), len(pages))
+                primary = block.get("revisions", {}).get(vid, block["chapters"][vid])
+                site = images.parent
+                primary_bytes = (site / primary.removeprefix("./")).read_bytes()
+                for page in pages:
+                    self.assertRegex(page["id"], r"^[a-z0-9-]+$")
+                    self.assertTrue(page["title"].strip())
+                    prefix = f"./infografias/{slug}/{vid}-{page['id']}"
+                    path = page["image"]
+                    self.assertRegex(path, rf"^{re.escape(prefix)}-[a-f0-9]{{12}}[.]png$")
+                    data = (site / path.removeprefix("./")).read_bytes()
+                    self.assertTrue(data.startswith(b"\x89PNG\r\n\x1a\n"), path)
+                    self.assertEqual(path, f"{prefix}-{hashlib.sha256(data).hexdigest()[:12]}.png")
+                    self.assertEqual(data[16:24], primary_bytes[16:24], path)
             originals = dict(paths)
             for name, image_path in block.get("revisions", {}).items():
                 self.assertIn(name, originals)
